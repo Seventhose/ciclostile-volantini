@@ -1,6 +1,6 @@
 # Ciclostile
 
-Volantini pronti da modificare e stampare: 1000 modelli in 20 argomenti, più 1.940 per le feste ortodosse e del rito antico. Nella cartella `calendari/` ci sono anche trentotto calendari ortodossi per i siti.
+Volantini pronti da modificare e stampare: 1000 modelli in 20 argomenti, più 3.240 per le feste ortodosse e del rito antico. Nella cartella `calendari/` ci sono anche trentotto calendari ortodossi per i siti.
 
 ## Aprire l'app
 
