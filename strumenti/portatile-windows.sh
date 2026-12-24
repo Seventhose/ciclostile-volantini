@@ -8,7 +8,7 @@ T="$(mktemp -d)"; trap 'rm -rf -- "$T"' EXIT; C="$T/Ciclostile"; mkdir -p "$C" "
 # solo i file seguiti da git, com'è la cartella adesso
 git ls-files -z -- app calendari connettore docs strumenti/chrome.mjs strumenti/banco.html README.md CREDITI.md LICENSE LICENSE-CC-BY-4.0.txt | tar --null -T - -cf - | tar -xf - -C "$C"
 cp strumenti/windows/Ciclostile.bat strumenti/windows/Calendari.bat strumenti/windows/LEGGIMI.txt "$C/"; printf '%s\r\n' "$versione" > "$C/VERSIONE.txt"
-for f in "$C"/*.bat; do if LC_ALL=C grep -q '[^[:print:][:space:]]' "$f" || ! grep -q $'\r$' "$f"; then echo "$f: servono solo segni ASCII e fine riga di Windows" >&2; exit 1; fi; done
+for f in "$C"/*.bat; do if LC_ALL=C grep -q '[^[:print:][:space:]]' "$f" || grep -qv $'\r$' "$f"; then echo "$f: servono solo segni ASCII e fine riga di Windows" >&2; exit 1; fi; done
 # stessa data a tutti i file: lo stesso contenuto dà sempre lo stesso zip
 find "$C" -exec touch -h -d "@$(git log -1 --format=%ct)" {} +
 nome="Ciclostile-$versione-windows-portatile.zip"

@@ -6,9 +6,13 @@ Volantini pronti da modificare e stampare: 1000 modelli in 20 argomenti, più 1.
 
 - **Dovunque:** doppio clic su `app/index.html`. Funziona senza rete e senza installare niente.
 - **Windows:** `Ciclostile.bat` la apre in una finestra sua, con Edge o Chrome.
-- **Windows, portatile:** uno zip da estrarre anche su una chiavetta. I lavori salvati restano nella sua cartella `Dati` e si spostano con lei. Si costruisce con `strumenti/portatile-windows.sh`.
+- **Windows, un file solo:** `Ciclostile-…-windows.exe`, anche su una chiavetta. Al primo avvio crea accanto a sé la cartella `Ciclostile-Dati`, col programma e i lavori salvati: spostali insieme.
+- **Windows, zip portatile:** lo stesso, ma da estrarre. I lavori restano nella cartella `Dati`.
+- **Mac:** `Ciclostile-…-mac.dmg`, da trascinare in Applicazioni. Serve macOS 12 o più recente. L'app non è registrata presso Apple: la prima volta si apre da Impostazioni di Sistema, «Privacy e sicurezza», «Apri comunque».
 - **Linux:** `ciclostile.sh` fa lo stesso. Con `./ciclostile.sh --menu` si aggiunge al menu delle applicazioni.
-- **Linux, un file solo:** la AppImage, che si costruisce con `strumenti/appimage.sh`.
+- **Linux, un file solo:** la AppImage.
+
+I file pronti sono nelle [versioni pubblicate](https://github.com/Seventhose/ciclostile-volantini/releases).
 
 ### AppImage
 

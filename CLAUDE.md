@@ -16,6 +16,7 @@ Istruzioni per gli agenti che lavorano in questo repo. Che cosa fa l'app e come 
 - L'assistente (`assistente.js`) manda le guide di `app/js/manuale.js`, generato da `strumenti/genera-manuale.mjs`. Le risposte passano sempre da `daRicetta`, che accetta solo i comandi noti.
 - I calendari in `calendari/` sono un componente a parte, per i siti: `calendari/LEGGIMI.md`.
 - `strumenti/portatile-windows.sh` fa lo zip portatile per Windows; i file di avvio sono in `strumenti/windows/`, in ASCII e con i fine riga di Windows.
+- `strumenti/windows/eseguibile.ps1` mette quello zip in un solo `.exe` (`Ciclostile.cs`), solo su Windows. `strumenti/mac/app.sh` fa l'app e il `.dmg` (`Ciclostile.swift`, motore di Safari), solo su Mac. `.github/workflows/pacchetti.yml` li costruisce e li prova tutti a ogni modifica: una versione si pubblica con i file usciti da lì.
 - `strumenti/appimage.sh` fa la AppImage in `dist/`; l'avvio è `strumenti/appimage/AppRun`. La versione è quella scritta in `connettore/ciclostile-mcp.mjs`.
 - `connettore/ciclostile-mcp.mjs` è il server MCP. Scrive solo nella sua cartella di uscita.
 - **Generati, da non toccare a mano:** `docs/2-ricetta.md`, `docs/4-pezzi.md`, `docs/5-idee-usate.md`, `docs/aree/`, `docs/ricette/`, `docs/tavole/`, `app/miniature/`, `app/js/manuale.js`, `calendari/modelli/elenco.js`, `app/materiali/oggetti.js`, `app/materiali/parole.js`. Le sorgenti sono `docs/2-ricetta.sorgente.md`, `docs/pezzi.json`, `strumenti/aree.mjs`, `strumenti/idee.mjs`, `strumenti/uso-caratteri.mjs`, `docs/parole-scene.tsv`.

@@ -1,0 +1,17 @@
+CICLOSTILE PER MAC
+
+1. Trascina Ciclostile sulla cartella Applicazioni.
+2. Aprilo da Applicazioni. La prima volta il Mac lo blocca, perché l'app non è registrata
+   presso Apple. Per aprirlo lo stesso:
+   - premi «Fine» nell'avviso, non «Sposta nel Cestino»;
+   - apri Impostazioni di Sistema, «Privacy e sicurezza», e scendi fino a «Sicurezza»;
+   - accanto al nome di Ciclostile premi «Apri comunque» e conferma.
+   Succede solo la prima volta. Su macOS 14 e precedenti basta il tasto destro sull'app, «Apri».
+
+Serve macOS 12 o più recente. Va bene sia con processore Apple sia con processore Intel.
+
+I TUOI LAVORI restano nel Mac, dentro l'app, e si salvano da soli.
+Per portarli su un altro computer usa «Salva lavoro» e poi «Apri un lavoro».
+I calendari sono nel menu Vista.
+
+Licenze e crediti: README.md e CREDITI.md in https://github.com/Seventhose/ciclostile-volantini

@@ -1,0 +1,65 @@
+# Costruisce i pacchetti per Windows e Mac e li prova su computer veri. Sola lettura, nessun segreto: non pubblica niente.
+name: Pacchetti
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, 'prova/**']
+    paths: ['app/**', 'calendari/**', 'connettore/**', 'strumenti/windows/**', 'strumenti/mac/**', 'strumenti/portatile-windows.sh', 'strumenti/chrome.mjs', 'strumenti/prova-app.mjs', '.github/workflows/pacchetti.yml']
+permissions:
+  contents: read
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: strumenti/portatile-windows.sh pacchetto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: zip, path: pacchetto, retention-days: 3, if-no-files-found: error }
+  windows:
+    needs: zip
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: zip, path: pacchetto }
+      - shell: pwsh
+        run: ./strumenti/windows/eseguibile.ps1 -Zip (Get-Item pacchetto/*.zip).FullName -Uscita exe
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: exe, path: exe, retention-days: 3, if-no-files-found: error }
+      - shell: pwsh
+        run: ./strumenti/windows/prova.ps1 -Zip (Get-Item pacchetto/*.zip).FullName -Exe (Get-Item exe/*.exe).FullName -Foto foto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: foto-windows, path: foto, retention-days: 3 }
+  mac:
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: strumenti/mac/app.sh pacchetto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: dmg, path: pacchetto, retention-days: 3, if-no-files-found: error }
+      - run: strumenti/mac/prova.sh pacchetto/*.dmg foto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: foto-mac, path: foto, retention-days: 3 }
+  # la stessa app su un Mac con processore Apple: GitHub ne ha pochi, quindi se manca non ferma il resto
+  mac-apple:
+    needs: mac
+    runs-on: macos-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: dmg, path: pacchetto }
+      - run: strumenti/mac/prova.sh pacchetto/*.dmg foto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: foto-mac-apple, path: foto, retention-days: 3 }
