@@ -7,6 +7,20 @@ Volantini pronti da modificare e stampare: 1000 modelli in 20 argomenti, più 1.
 - **Dovunque:** doppio clic su `app/index.html`. Funziona senza rete e senza installare niente.
 - **Windows:** `Ciclostile.bat` la apre in una finestra sua, con Edge o Chrome.
 - **Linux:** `ciclostile.sh` fa lo stesso. Con `./ciclostile.sh --menu` si aggiunge al menu delle applicazioni.
+- **Linux, un file solo:** la AppImage, che si costruisce con `strumenti/appimage.sh`.
+
+### AppImage
+
+Si rende eseguibile e si apre con un doppio clic. Vuole un browser già presente: Chrome, Chromium, Edge, Brave o Firefox, anche in versione Snap o Flatpak. Funziona su computer x86-64.
+
+Al primo avvio copia il programma (circa 85 MB) in una cartella che il browser può leggere, di solito `~/.local/share/ciclostile`. I volantini salvati restano nel browser: se cambi browser, portali con «Salva lavoro».
+
+| Opzione | Che cosa fa |
+|---|---|
+| `--calendari` | apre la vetrina dei calendari |
+| `--menu` | aggiunge Ciclostile al menu delle applicazioni |
+| `--connettore` | avvia il connettore per Claude, Codex e Gemini; vuole Node 22 e Chrome |
+| `--versione` | dice la versione |
 
 L'app pesa 33 MB, quasi tutti caratteri, icone e miniature. Il programma è di circa 600 KB, senza librerie. I calendari sono a parte, altri 33 MB.
 

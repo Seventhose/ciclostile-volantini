@@ -1,0 +1,83 @@
+#!/bin/sh
+# Avvio dell'AppImage di Ciclostile. Il programma è una pagina: la apre il browser che c'è già sul computer.
+# Al primo avvio, e a ogni versione nuova, si copia in una cartella che il browser può leggere: quelli Snap e Flatpak
+# non vedono la cartella temporanea dell'AppImage, e con un percorso fisso Firefox ritrova i lavori salvati.
+set -eu
+qui="$(dirname "$(readlink -f "$0")")"; dentro="$qui/usr/share/ciclostile"; versione="$(cat "$dentro/VERSIONE")"
+dati="$(printenv XDG_DATA_HOME || :)"; case "$dati" in /*) ;; *) dati="$HOME/.local/share" ;; esac
+unset ARGV0
+
+avvisa() {
+  echo "$1" >&2
+  if command -v zenity >/dev/null 2>&1; then zenity --error --title=Ciclostile --text="$1" 2>/dev/null || :
+  elif command -v kdialog >/dev/null 2>&1; then kdialog --title Ciclostile --error "$1" 2>/dev/null || :
+  elif command -v notify-send >/dev/null 2>&1; then notify-send Ciclostile "$1" || :; fi
+  exit 1
+}
+
+# prepara <cartella>: mette lì il programma, se manca o è di un'altra versione
+prepara() {
+  base="$1/ciclostile"; P="$base/programma"
+  [ "$(cat "$P/VERSIONE" 2>/dev/null || :)" = "$versione" ] && return 0
+  mkdir -p "$base" || avvisa "Non riesco a scrivere in $base."
+  if command -v flock >/dev/null 2>&1; then exec 9>"$base/.blocco"; flock 9; [ "$(cat "$P/VERSIONE" 2>/dev/null || :)" = "$versione" ] && { exec 9>&-; return 0; }; fi
+  # si sostituisce solo una cartella messa qui da Ciclostile
+  if [ -L "$P" ] || { [ -e "$P" ] && [ ! -f "$P/VERSIONE" ]; }; then avvisa "La cartella $P non è di Ciclostile: spostala e riprova."; fi
+  nuova="$(mktemp -d "$base/nuova.XXXXXX")"; trap 'rm -rf -- "$nuova"' EXIT
+  cp -R "$dentro/." "$nuova/" && chmod -R u+w "$nuova" && chmod 755 "$nuova" || avvisa "Non riesco a copiare il programma in $base: forse il disco è pieno."
+  if [ -e "$P" ]; then rm -rf -- "$P"; fi
+  mv -- "$nuova" "$P"; trap - EXIT
+  if command -v flock >/dev/null 2>&1; then exec 9>&-; fi
+}
+
+indirizzo() { printf 'file://%s/%s' "$(printf '%s' "$P" | sed 's/%/%25/g; s/#/%23/g; s/?/%3F/g; s/ /%20/g')" "$1"; }
+c_e() { command -v "$1" >/dev/null 2>&1; }
+flat() { c_e flatpak && flatpak info "$1" >/dev/null 2>&1; }
+# un comando è di Snap anche quando è un piccolo script che chiama /snap/bin, come firefox e chromium-browser su Ubuntu
+snap_di() {
+  [ -d "/snap/$2/current" ] || return 1; vero="$(readlink -f "$(command -v "$1")")"
+  case "$vero" in /usr/bin/snap|/snap/*) return 0 ;; esac; head -c 4000 "$vero" | grep -aq '/snap/bin/'
+}
+
+apri() {
+  for b in google-chrome google-chrome-stable chromium chromium-browser microsoft-edge microsoft-edge-stable brave-browser; do
+    c_e "$b" || continue
+    if snap_di "$b" chromium; then prepara "$HOME/snap/chromium/common"; else prepara "$dati"; fi
+    exec "$b" --app="$(indirizzo "$1")"
+  done
+  for f in com.google.Chrome org.chromium.Chromium com.brave.Browser com.microsoft.Edge; do
+    flat "$f" || continue; prepara "$HOME/.var/app/$f/data"; exec flatpak run "$f" --app="$(indirizzo "$1")"
+  done
+  if c_e firefox; then
+    if snap_di firefox firefox; then prepara "$HOME/snap/firefox/common"; else prepara "$dati"; fi; exec firefox --new-window "$(indirizzo "$1")"
+  fi
+  if flat org.mozilla.firefox; then prepara "$HOME/.var/app/org.mozilla.firefox/data"; exec flatpak run org.mozilla.firefox --new-window "$(indirizzo "$1")"; fi
+  prepara "$dati"; if c_e xdg-open; then exec xdg-open "$P/$1"; fi
+  avvisa "Per aprire Ciclostile serve un browser: Chrome, Chromium, Edge, Brave o Firefox."
+}
+
+menu() {
+  mio="$(printenv APPIMAGE || :)"; [ -n "$mio" ] || avvisa "«--menu» funziona solo dalla AppImage."
+  mkdir -p "$dati/applications" "$dati/icons/hicolor/scalable/apps"; cp "$qui/ciclostile.svg" "$dati/icons/hicolor/scalable/apps/ciclostile.svg"
+  avvio="$(printf '%s' "$mio" | sed 's/[\\"$`]/\\\\&/g; s/%/%%/g')"
+  sed "s|^Exec=ciclostile|Exec=\"$(printf '%s' "$avvio" | sed 's/[\\&|]/\\&/g')\"|" "$qui/ciclostile.desktop" > "$dati/applications/ciclostile.desktop"
+  echo "Aggiunto al menu: $dati/applications/ciclostile.desktop"
+}
+
+case "$*" in
+  '') apri app/index.html ;;
+  --calendari) apri calendari/index.html ;;
+  --menu) menu ;;
+  --connettore) c_e node || { echo "Il connettore vuole Node 22 o più nuovo, e Chrome." >&2; exit 1; }; exec node "$dentro/connettore/ciclostile-mcp.mjs" ;;
+  --versione) echo "Ciclostile $versione" ;;
+  *) cat <<'AIUTO'
+Ciclostile: volantini, feste e calendari da modificare e stampare.
+
+  (niente)      apre l'app
+  --calendari   apre la vetrina dei calendari
+  --menu        aggiunge Ciclostile al menu delle applicazioni
+  --connettore  avvia il connettore per Claude, Codex e Gemini (vuole Node 22 e Chrome)
+  --versione    dice la versione
+AIUTO
+  [ "$*" = --aiuto ] || [ "$*" = --help ] || exit 2 ;;
+esac

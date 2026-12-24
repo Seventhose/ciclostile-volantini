@@ -27,6 +27,10 @@ I testi delle licenze sono in `app/materiali/licenze`.
 - **Phosphor Icons**, licenza MIT: i pittogrammi di `app/materiali/segni.js`.
 - **Noto Sans Symbols e Symbols 2**, SIL OFL 1.1, e **DejaVu Sans**, licenza Bitstream Vera e pubblico dominio: i segni tipografici dello stesso file.
 
+## AppImage
+
+La AppImage comincia con il motore ufficiale del progetto AppImage, [type2-runtime](https://github.com/AppImage/type2-runtime), licenza MIT. Il motore contiene a sua volta altre librerie libere, fra cui libfuse (LGPL 2.1) e squashfuse: licenze e sorgenti sono nel suo repo.
+
 ## Icone dei santi e delle feste
 
 Le immagini in `app/immagini` e `calendari/img` che raffigurano santi e feste **non sono fotografie di icone dipinte a mano**: l'autore del progetto le ha generate con un'intelligenza artificiale, a partire da descrizioni iconografiche scritte apposta, nello stile delle icone athonite. Sono date con licenza CC BY 4.0 per i diritti che l'autore può avere su immagini fatte così. Non sostituiscono le icone benedette per il culto.

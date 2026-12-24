@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Ciclostile
+GenericName=Volantini e calendari
+Comment=Volantini, feste e calendari da modificare e stampare
+Exec=ciclostile
+Icon=ciclostile
+Categories=Graphics;
+Keywords=volantino;locandina;manifesto;calendario;stampa;
+Terminal=false
+Actions=calendari;
+
+[Desktop Action calendari]
+Name=Calendari
+Exec=ciclostile --calendari
