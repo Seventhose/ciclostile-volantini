@@ -6,6 +6,7 @@ Volantini pronti da modificare e stampare: 1000 modelli in 20 argomenti, più 1.
 
 - **Dovunque:** doppio clic su `app/index.html`. Funziona senza rete e senza installare niente.
 - **Windows:** `Ciclostile.bat` la apre in una finestra sua, con Edge o Chrome.
+- **Windows, portatile:** uno zip da estrarre anche su una chiavetta. I lavori salvati restano nella sua cartella `Dati` e si spostano con lei. Si costruisce con `strumenti/portatile-windows.sh`.
 - **Linux:** `ciclostile.sh` fa lo stesso. Con `./ciclostile.sh --menu` si aggiunge al menu delle applicazioni.
 - **Linux, un file solo:** la AppImage, che si costruisce con `strumenti/appimage.sh`.
 
@@ -37,7 +38,7 @@ L'app pesa 33 MB, quasi tutti caratteri, icone e miniature. Il programma è di c
 
 Nella pagina «Feste» si sceglie la festa, la lingua e l'anno: date e giorni si calcolano da soli.
 
-- **Ortodosse:** 65 feste, 20 composizioni ciascuna, in italiano, greco, rumeno, ucraino e russo, con calendario nuovo o antico.
+- **Ortodosse:** 65 feste, 40 composizioni ciascuna, in italiano, greco, rumeno, ucraino e russo, con calendario nuovo o antico.
 - **Rito antico:** 64 feste, 10 composizioni ciascuna.
 
 Nome della parrocchia, luogo e contatti si scrivono una volta sola nelle impostazioni.

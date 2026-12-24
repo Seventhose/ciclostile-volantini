@@ -1,7 +1,7 @@
 /* Ciclostile · feste
    Una tabella di feste (nomi, versi, uffici in più lingue) incrociata con un insieme di composizioni.
    Ogni incrocio è un volantino come gli altri: si apre, si modifica, si esporta. Qui stanno le date, le parole comuni e gli aiuti per comporre in ogni lingua.
-   Contenuti in feste/feste-or.js e feste/feste-vo.js; composizioni in feste/varianti-or.js e feste/varianti-vo.js. */
+   Contenuti in feste/feste-or.js e feste/feste-vo.js; composizioni in feste/varianti-or.js, varianti-or2.js e varianti-vo.js. */
 'use strict';
 const FESTE = (() => {
   const L5 = ['it', 'el', 'ro', 'uk', 'ru'], LINGUE = { it: 'Italiano', el: 'Ελληνικά', ro: 'Română', uk: 'Українська', ru: 'Русский' }, NOMI = { it: 'italiano', el: 'greco', ro: 'rumeno', uk: 'ucraino', ru: 'russo' };

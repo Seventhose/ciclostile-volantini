@@ -32,7 +32,7 @@ const FAI = {
 };
 const manda = m => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...m }) + '\n'); let coda = Promise.resolve();
 async function rispondi(m) {
-  if (m.id === undefined) return; const { method: q, params: p = {}, id } = m; if (q === 'initialize') return manda({ id, result: { protocolVersion: typeof p.protocolVersion === 'string' ? p.protocolVersion : '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'ciclostile', version: '1.0.0' }, instructions: GUIDA } }); if (q === 'ping') return manda({ id, result: {} }); if (q === 'tools/list') return manda({ id, result: { tools: TOOLS } });
+  if (m.id === undefined) return; const { method: q, params: p = {}, id } = m; if (q === 'initialize') return manda({ id, result: { protocolVersion: typeof p.protocolVersion === 'string' ? p.protocolVersion : '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'ciclostile', version: '1.1.0' }, instructions: GUIDA } }); if (q === 'ping') return manda({ id, result: {} }); if (q === 'tools/list') return manda({ id, result: { tools: TOOLS } });
   if (q === 'tools/call') { if (!Object.hasOwn(FAI, p.name)) return manda({ id, error: { code: -32602, message: 'strumento sconosciuto' } }); try { return manda({ id, result: await FAI[p.name](p.arguments || {}) }); } catch (e) { return manda({ id, result: { isError: true, content: [{ type: 'text', text: 'Non riuscito: ' + String(e.message).slice(0, 2000) }] } }); } } manda({ id, error: { code: -32601, message: 'metodo sconosciuto' } });
 }
 const chiudi = async () => { try { await (await banco)?.chiudi(); } catch {} process.exit(0); };

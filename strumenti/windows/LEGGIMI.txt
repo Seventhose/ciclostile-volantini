@@ -1,0 +1,24 @@
+﻿CICLOSTILE PORTATILE PER WINDOWS
+
+1. Estrai tutta la cartella dallo zip: tasto destro, «Estrai tutto». Va bene anche una chiavetta.
+2. Doppio clic su Ciclostile.bat. Per la vetrina dei calendari: Calendari.bat.
+
+Non installa niente e non chiede permessi di amministratore. Usa Edge, che in Windows 10 e 11
+c'è già, oppure Chrome.
+
+SE WINDOWS AVVISA che il file viene da Internet: prima di estrarre, tasto destro sullo zip,
+«Proprietà», spunta «Annulla blocco», OK.
+
+I TUOI LAVORI
+- I lavori salvati e le impostazioni stanno nella cartella Dati, che nasce al primo avvio.
+  Se sposti la cartella di Ciclostile, si spostano con lei.
+- Prima di togliere la chiavetta chiudi la finestra di Ciclostile.
+- Per sicurezza salva i lavori importanti anche con «Salva lavoro».
+- Se usi l'assistente con una chiave e la fai ricordare all'app, la chiave resta nella cartella Dati
+  e non è protetta: non prestare la chiavetta e non copiare quella cartella ad altri.
+- I file esportati vanno nei Download del computer.
+
+PER UNA VERSIONE NUOVA: estrai la nuova cartella e copiaci dentro la tua cartella Dati.
+PER TOGLIERLO: cancella la cartella.
+
+Licenze e crediti: README.md e CREDITI.md.
