@@ -1,0 +1,23 @@
+{
+ "id": "vo-01",
+ "nome": "Corpus Domini, frontespizio di messale",
+ "area": "vo",
+ "idea": "Frontespizio di messale a due inchiostri: cornice concava rossa, titolo latino su giustezze diverse, ostia raggiante al centro",
+ "formato": "A5",
+ "colori": {"carta":"#f7f0df","nero":"#1c1713","rosso":"#a3221b","oro":"#a67c2d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cornice"],
+  ["cornice","concava",8,8,132,194,{"s":"rosso","sp":0.9,"r":9,"gap":1.8}],
+  ["fig","croce",8.6,8.6,5,{"tipo":"patente","f":"rosso"}],
+  ["fig","croce",134.4,8.6,5,{"tipo":"patente","f":"rosso"}],
+  ["fig","croce",8.6,196.4,5,{"tipo":"patente","f":"rosso"}],
+  ["fig","croce",134.4,196.4,5,{"tipo":"patente","f":"rosso"}],
+  ["liv","Testi"],
+  ["col",22,20,104,[["AD MAIOREM DEI GLORIAM",{"c":8.5,"sp":180}],7,["IN FESTO",{"f":"cinzel","c":15,"sp":160}],5,["SANCTISSIMI",{"f":"cinzel","v":"b","adatta":1,"col":"rosso","sp":20}],4.5,["CORPORIS CHRISTI",{"f":"cinzel","v":"b","adatta":1,"sp":10}]],{"al":"c"}],
+  ["liv","Ornamenti"],
+  ["fig","ostia",74,75,32,{"al":"c","f":"rosso","f2":"carta"}],
+  ["liv","Testi"],
+  ["col",22,153,104,[["Messa cantata e processione eucaristica",{"v":"i","c":15}],6,["Giovedì 27 maggio 2027 · ore 19",{"v":"b","c":13.5}],5,["Chiesa di San Girolamo, via dei Fabbri 12",{"c":11}],5,{"fig":"fregio","tipo":"croce","w":44,"f":"rosso"},4,["Al termine, benedizione solenne sul sagrato",{"c":10.5,"v":"i"}]],{"al":"c"}]
+ ]
+}

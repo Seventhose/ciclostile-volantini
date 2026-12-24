@@ -1,0 +1,22 @@
+{
+ "id": "pr-04",
+ "nome": "Studio di psicologia",
+ "area": "pr",
+ "idea": "Archi morbidi uno dentro l’altro, dal più scuro al più chiaro: una soglia che si apre, nessuna faccia triste",
+ "formato": "A5",
+ "colori": {"carta":"#fbf2ea","a":"#33564b","b":"#7f9c86","c":"#e0a987","d":"#f0cdb4","nero":"#263530"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Archi"],
+  ["d","M12 213V92A62 62 0 0 1 136 92V213Z",{"f":"a"}],
+  ["d","M25 213V92A49 49 0 0 1 123 92V213Z",{"f":"b"}],
+  ["d","M38 213V92A36 36 0 0 1 110 92V213Z",{"f":"c"}],
+  ["d","M51 213V92A23 23 0 0 1 97 92V213Z",{"f":"d"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"Parlarne aiuta",{"f":"nunito","v":"bk","c":30,"al":"c"}],
+  ["liv","Foglio"],
+  ["d","M20 137H128A8 8 0 0 1 136 145V190A8 8 0 0 1 128 198H20A8 8 0 0 1 12 190V145A8 8 0 0 1 20 137Z",{"f":"carta"}],
+  ["liv","Testi"],
+  ["col",20,146,108,[["Dott.ssa Noemi Calvi",{"v":"bk","c":17}],5,["psicologa e psicoterapeuta",{"c":14}],7.5,["Ansia, lutto, coppia, adolescenza.\nLa prima telefonata dura quanto serve.",{"c":13,"il":18}],6.5,["Via dei Tigli 12, Castelmora, tel. 000 000 0000",{"v":"b","c":12.5}]],{"f":"nunito","al":"c"}]
+ ]
+}

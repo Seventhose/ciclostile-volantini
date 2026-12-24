@@ -1,0 +1,16 @@
+{
+ "id": "pr-53",
+ "nome": "Tuttofare, A.A.A.",
+ "area": "pr",
+ "idea": "Le tre A con cui gli annunci economici si facevano trovare per primi in colonna, grandi come il cartoncino: e tutto quello che segue comincia per a",
+ "formato": "A6o",
+ "colori": {"carta":"#ff6fa8","nero":"#26071a","bianco":"#fff4f8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",8,11,132,"A.A.A.",{"f":"archivo","adatta":1,"max":140,"n":"Titolo"}],
+  ["t",9,58,130,"Aggiusto, appendo, avvito, attacco.",{"f":"courier","v":"b","c":16.5,"n":"Che cosa"}],
+  ["t",9,70,130,"Armadi, antine, abat-jour, avvolgibili.\nArrivo anche ad agosto.",{"f":"courier","c":10.5,"il":14}],
+  ["t",9,86,130,"Attilio, Castelmora, 000 000 0000, 20 euro all’ora",{"f":"courier","v":"b","c":11.5,"n":"Contatto"}]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "pe-38",
+ "nome": "Per tutta la scala",
+ "area": "pe",
+ "idea": "La tanica azzurra piena d’acqua del santuario, con sopra l’elenco dei vicini: chi parte la porta sempre anche per chi è rimasto a casa",
+ "formato": "A5",
+ "colori": {"carta":"#ffab91","tanica":"#6db7ea","acqua":"#2f7fc4","scuro":"#1c5a96","tappo":"#e8362a","bianco":"#ffffff","nero":"#1c2440"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tanica"],
+  ["d","M44 66C44 58 48 54 56 54H66V46H84V54H112C124 54 130 60 130 72V152C130 160 126 164 118 164H56C48 164 44 160 44 152ZM92 66C88 66 86 68 86 72V78C86 82 88 84 92 84H112C116 84 118 82 118 78V72C118 68 116 66 112 66Z",{"f":"tanica","n":"Tanica"}],
+  ["d","M44 94C60 90 74 98 92 94S120 92 130 95V152C130 160 126 164 118 164H56C48 164 44 160 44 152Z",{"f":"acqua","n":"Acqua"}],
+  ["r",63,36,24,12,{"f":"tappo","n":"Tappo"}],
+  ["r",66,36,1.2,12,{"f":"nero","n":"Zigrinatura"}],
+  ["r",70.3,36,1.2,12,{"f":"nero","n":"Zigrinatura"}],
+  ["r",74.6,36,1.2,12,{"f":"nero","n":"Zigrinatura"}],
+  ["r",78.9,36,1.2,12,{"f":"nero","n":"Zigrinatura"}],
+  ["r",83.2,36,1.2,12,{"f":"nero","n":"Zigrinatura"}],
+  ["d","M52 102V148",{"s":"tanica","sp":3,"tondo":1,"n":"Riflesso"}],
+  ["r",62,103,58,50,{"f":"bianco","n":"Etichetta"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Per tutta la scala",{"f":"dmserif","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",66,108,50,"Rosa, quarto piano\nI Gallo, terzo\nLa signora Ines\nMario, che non ci crede\nIl portinaio",{"f":"dmserif","v":"i","c":14,"il":24}],
+  ["t",12,173,62,"Al santuario della Fonte in pullman.\nSi torna con l’acqua per chi non\nè potuto venire: una tanica a testa.",{"f":"plex","c":11,"il":16}],
+  ["t",84,173,54,"*Sabato 16 ottobre 2027*\nore 7.30, piazza del Duomo\nCastelmora, 22 euro\nLivia, 000 000 0000",{"f":"plex","c":11,"il":16,"n":"Data"}]
+ ]
+}

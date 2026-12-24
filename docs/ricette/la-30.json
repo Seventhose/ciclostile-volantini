@@ -1,0 +1,33 @@
+{
+ "id": "la-30",
+ "nome": "Pecunia, la pecora",
+ "area": "la",
+ "idea": "Una pecora salvadanaio con la moneta a mezz’aria: pecunia viene da pecus, il bestiame, perché la prima ricchezza belava",
+ "formato": "A5o",
+ "colori": {"carta":"#7fcaa4","lana":"#fffaf0","ombra":"#dcd6c6","muso":"#2f2a35","oro":"#f2b01e","bordo":"#c47f0c","nero":"#17302a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pecora"],
+  ["r",96,86,9,24,{"f":"muso","n":"Zampa"}],
+  ["r",116,86,9,24,{"f":"muso","n":"Zampa"}],
+  ["r",150,86,9,24,{"f":"muso","n":"Zampa"}],
+  ["r",170,86,9,24,{"f":"muso","n":"Zampa"}],
+  ["d","M184,70C195.96 70 192.47 82.56 181.23 79.23C192.47 82.56 182.4 93.6 173.24 87.36C182.4 93.6 166.98 101.8 161 93.38C166.98 101.8 148.06 106.16 145.99 96.59C148.06 106.16 127.94 106.16 130.01 96.59C127.94 106.16 109.02 101.8 115 93.38C109.02 101.8 93.6 93.6 102.76 87.36C93.6 93.6 83.53 82.56 94.77 79.23C83.53 82.56 80.04 70 92 70C80.04 70 83.53 57.44 94.77 60.77C83.53 57.44 93.6 46.4 102.76 52.65C93.6 46.4 109.02 38.2 115 46.62C109.02 38.2 127.94 33.84 130.01 43.41C127.94 33.84 148.06 33.84 145.99 43.41C148.06 33.84 166.98 38.2 161 46.62C166.98 38.2 182.4 46.4 173.24 52.65C182.4 46.4 192.47 57.44 181.23 60.77C192.47 57.44 195.96 70 184 70Z",{"f":"lana","n":"Lana"}],
+  ["d","M112 76q5 6 10 0M134 84q5 6 10 0M154 72q5 6 10 0M128 62q5 6 10 0",{"s":"ombra","sp":1.6,"tondo":1,"n":"Riccioli"}],
+  ["d","M76 52C84 46 98 50 100 62C101 76 92 90 82 90C73 90 66 78 68 66C69 59 71 55 76 52Z",{"f":"muso","n":"Muso"}],
+  ["d","M97 56C106 52 114 56 117 63C108 67 100 65 96 61Z",{"f":"muso","n":"Orecchio"}],
+  ["e",82,65,2.8,{"f":"lana","n":"Occhio"}],
+  ["e",81.5,65.4,1.2,{"f":"nero","n":"Pupilla"}],
+  ["d","M80 44a8 8 0 0 1 15 -2a7 7 0 0 1 8 11a7 7 0 0 1 -13 3a8 8 0 0 1 -14 -3a7 7 0 0 1 4 -9z",{"f":"lana","n":"Ciuffo"}],
+  ["d","M124 46H158A2.2 2.2 0 0 1 158 50.4H124A2.2 2.2 0 0 1 124 46Z",{"f":"nero","n":"Fessura"}],
+  ["liv","Moneta"],
+  ["e",142,22,14,{"f":"bordo","n":"Moneta"}],
+  ["e",142,22,11.5,{"f":"oro","n":"Moneta"}],
+  ["liv","Testi"],
+  ["t",130,17,24,"I",{"f":"cinzel","v":"b","c":33,"al":"c"}],
+  ["t",12,14,100,"Pecunia",{"f":"abril","c":53,"n":"Titolo"}],
+  ["t",12,42,50,"da pecus, il bestiame:\nla ricchezza,\nall’inizio, belava",{"f":"plexs","v":"i","c":15,"il":20}],
+  ["t",12,121,88,"Latino per ragionieri, commercianti e curiosi: contratti, prestiti, prezzi scritti sui muri di Pompei.",{"f":"plexs","c":12,"il":17}],
+  ["t",112,121,88,"*Ogni mercoledì alle 18.30*\ndal 6 ottobre al 15 dicembre 2027\nBiblioteca civica, Castelmora, 60 euro",{"f":"plexs","c":12,"il":17,"n":"Data"}]
+ ]
+}

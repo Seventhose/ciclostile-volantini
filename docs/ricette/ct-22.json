@@ -1,0 +1,27 @@
+{
+ "id": "ct-22",
+ "nome": "Il principe era al verde",
+ "area": "ct",
+ "idea": "Il telefono senza fili con il primo versetto di Giovanni: cinque passaggi bastano a perdere il Verbo, ed è il motivo per cui i catechisti si trovano a studiare",
+ "formato": "A4",
+ "colori": {"carta":"#fff6e4","nero":"#1c1a22","rosso":"#cc2f1e","verde":"#0f7a43"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,20,182,"In principio era il Verbo",{"f":"sserif","v":"b","c":42.3,"n":"Titolo"}],
+  ["t",14,51,182,"In {rosso|principe} era il Verbo",{"f":"sserif","v":"b","c":43.8,"n":"Passaggio"}],
+  ["t",14,82,182,"{rosso|Il} principe era il {rosso|verbo}",{"f":"sserif","v":"b","c":45.3,"n":"Passaggio"}],
+  ["t",14,113,182,"Il principe era {rosso|in verde}",{"f":"sserif","v":"b","c":44.2,"n":"Passaggio"}],
+  ["t",14,144,182,"{verde|Il principe era al verde}",{"f":"sserif","v":"b","c":44.6,"n":"Passaggio"}],
+  ["liv","Filetti"],
+  ["r",14,42.4,182,0.4,{"f":"nero/40"}],
+  ["r",14,73.4,182,0.4,{"f":"nero/40"}],
+  ["r",14,104.4,182,0.4,{"f":"nero/40"}],
+  ["r",14,135.4,182,0.4,{"f":"nero/40"}],
+  ["liv","Testi"],
+  ["t",14,180,182,"Telefono senza fili",{"f":"sserif","v":"i","c":30}],
+  ["t",14,204,84,"Formazione per catechisti: che cosa arriva davvero ai bambini di quello che diciamo. Si comincia giocando e si finisce sul testo.",{"f":"sserif","c":16,"il":22.5}],
+  ["t",110,204,86,"*Lunedì 4, 11 e 18 ottobre 2027*\nore 20.45, salone di San Marco\nvia dei Fornai 9, Castelmora",{"f":"sserif","c":16,"il":22.5,"n":"Data"}],
+  ["t",14,262,182,"Per iscriversi: catechisti@sanmarco.example",{"f":"sserif","c":16,"il":22.5}]
+ ]
+}

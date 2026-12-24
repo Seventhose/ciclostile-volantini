@@ -1,0 +1,22 @@
+{
+ "id": "co-41",
+ "nome": "Sa, sa, prova",
+ "area": "co",
+ "idea": "Le prime parole di ogni convegno sono sempre le stesse e non le ascolta nessuno: qui riempiono il manifesto da bordo a bordo",
+ "formato": "A3",
+ "colori": {"carta":"#ff7bab","nero":"#1c0913"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",16,22,265,"Sa, sa,",{"f":"archivo","adatta":1,"max":260,"n":"Titolo"}],
+  ["t",16,88,265,"prova,",{"f":"archivo","adatta":1,"max":260,"n":"Titolo"}],
+  ["t",16,165.5,265,"uno due",{"f":"archivo","adatta":1,"max":260,"n":"Titolo"}],
+  ["t",16,227,265,"si sente?",{"f":"archivo","adatta":1,"max":260,"n":"Titolo"}],
+  ["liv","Filetti"],
+  ["r",18,292,261,2,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",18,308,124,"Convegno sulla voce amplificata: comizi, sagre, prediche, stadi, e il fischio che nessuno sa fermare.",{"f":"jost","c":22,"il":31}],
+  ["t",158,308,121,"*Giovedì 23 settembre 2027*\nore 15-20\nPiazza del Duomo, Castelmora\ncon la pioggia al Mercato coperto",{"f":"jost","c":22,"il":31,"n":"Data"}],
+  ["t",18,368,261,"Apre Aurelio Tesei, fonico di piazza dal 1978.\nIngresso libero, posti in piedi.",{"f":"jost","c":22,"il":31,"v":"b"}]
+ ]
+}

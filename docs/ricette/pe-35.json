@@ -1,0 +1,24 @@
+{
+ "id": "pe-35",
+ "nome": "Sempre dritto",
+ "area": "pe",
+ "idea": "Sempre dritto, scritto sull’asfalto di una strada tutta curve: è l’indicazione che danno in ogni paese, e il cammino comincia chiedendo",
+ "formato": "A4",
+ "colori": {"carta":"#9ed36a","asfalto":"#2f3336","bianco":"#ffffff","nero":"#17261a","bordo":"#e9f3c9"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Strada"],
+  ["d","M-6 30H105A56 56 0 0 1 105 142A56 56 0 0 0 105 254H216",{"s":"bordo","sp":32,"n":"Ciglio"}],
+  ["d","M-6 30H105A56 56 0 0 1 105 142A56 56 0 0 0 105 254H216",{"s":"asfalto","sp":28,"n":"Asfalto"}],
+  ["arcoTesto",105,86,50,"SEMPRE DRITTO",{"f":"jost","v":"b","c":45,"sp":50,"col":"bianco","a0":0}],
+  ["arcoTesto",105,198,62,"SEMPRE DRITTO",{"f":"jost","v":"b","c":45,"sp":160,"col":"bianco","a0":180,"verso":-1}],
+  ["liv","Testi"],
+  ["t",14,24.4,92,"SEMPRE",{"f":"jost","v":"b","c":45,"sp":50,"col":"bianco","n":"Titolo"}],
+  ["t",118,248.4,82,"DRITTO",{"f":"jost","v":"b","c":45,"sp":50,"col":"bianco","n":"Titolo"}],
+  ["t",14,58,112,"Poi alla curva\nchiedi.",{"f":"jost","v":"m","c":43,"il":47,"n":"Seguito"}],
+  ["t",14,98,90,"Un giorno a piedi verso Santa Tecla\nsenza mappa e senza telefono:\nla strada si chiede a chi c’è.",{"f":"jost","c":15.5,"il":22}],
+  ["t",88,170,108,"*Sabato 10 giugno 2028, ore 7*\nda Porta San Vito, Castelmora\nDiciotto chilometri, forse ventidue\nPane, acqua e buone maniere\nBruno, 000 000 0000",{"f":"jost","c":18,"il":26,"n":"Data"}],
+  ["t",14,278,182,"Vietato fidarsi di chi risponde: sono cinque minuti.",{"f":"jost","v":"i","c":15.5}]
+ ]
+}

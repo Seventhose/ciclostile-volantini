@@ -1,0 +1,20 @@
+{
+ "id": "ed-23",
+ "nome": "Il buco della serratura",
+ "area": "ed",
+ "idea": "Un buco di serratura nero in mezzo al giallo: è la porta chiusa dall’interno dei delitti impossibili, e chi legge ci sta già guardando dentro",
+ "formato": "A5",
+ "colori": {"carta":"#ffc800","nero":"#141210","crema":"#fff4d2"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Serratura"],
+  ["d","M50.77,113.64A53 53 0 1 1 97.23,113.64L126 213H22Z",{"f":"nero","n":"Buco della serratura"}],
+  ["liv","Testi"],
+  ["t",28,36,92,"Chiusa\ndall’interno",{"f":"abril","c":43,"il":45,"al":"c","col":"carta","n":"Titolo"}],
+  ["t",34,73,80,"Il morto è dentro,\nla chiave pure.",{"f":"spectral","v":"i","c":17,"il":22,"al":"c","col":"crema"}],
+  ["t",44,121,60,"Cinque gialli\ndella camera chiusa,\nuno al mese:\nvince chi capisce\nprima di pagina cento",{"f":"spectral","c":13,"il":17.5,"al":"c","col":"crema"}],
+  ["t",38,157,72,"Mercoledì alle 21\ndal 12 gennaio 2028",{"f":"spectral","v":"b","c":17,"il":21,"al":"c","col":"carta","n":"Data"}],
+  ["t",36,181,76,"Libreria del Chiostro\nvia dei Tigli 3, Castelmora\n000 000 0000",{"f":"spectral","c":13,"il":17.5,"al":"c","col":"crema","n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "or-43",
+ "nome": "San Nicola, le tre monete d’oro",
+ "area": "or",
+ "idea": "Tre grandi dischi d’oro scendono come le borse lasciate di notte alla finestra: nel primo c’è il santo, negli altri due i giorni della festa",
+ "formato": "A4",
+ "colori": {"carta":"#17324a","oro":"#d9ab42","crema":"#f6edda","porpora":"#7d1a22","nero":"#2a1a12"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Monete"],
+  ["e",66,64,55,{"f":"oro"}],
+  ["e",66,64,51.6,{"s":"porpora","sp":0.7}],
+  ["e",143,151,55,{"f":"oro"}],
+  ["e",143,151,51.6,{"s":"porpora","sp":0.7}],
+  ["e",66,238,55,{"f":"oro"}],
+  ["e",66,238,51.6,{"s":"porpora","sp":0.7}],
+  ["liv","Icona"],
+  ["img","nicola",15,13,102,102,{"n":"Icona","maschera":"M16,64a50,50,0,1,1,100,0a50,50,0,1,1,-100,0z"}],
+  ["liv","Testi"],
+  ["t",128,26,72,"San Nicola\ndi Mira",{"f":"garamond","c":40,"il":44,"col":"oro","n":"Titolo"}],
+  ["t",128,58,72,"festa patronale\ndella parrocchia",{"f":"garamond","c":21,"il":26,"col":"crema"}],
+  ["col",100,124,86,[["Domenica\n5 dicembre 2027",{"f":"garamond","c":25,"il":29}],8,["ore 18",{"f":"garamond","c":36,"col":"porpora"}],8,["Grande Vespro\ne processione con l’icona",{"f":"garamond","v":"b","c":16,"il":20}]],{"al":"c"}],
+  ["col",23,211,86,[["Lunedì\n6 dicembre 2027",{"f":"garamond","c":25,"il":29}],8,["ore 9.30",{"f":"garamond","c":36,"col":"porpora"}],8,["Divina Liturgia,\npoi doni per i bambini",{"f":"garamond","v":"b","c":16,"il":20}]],{"al":"c"}],
+  ["t",14,138,66,"Di notte, senza farsi vedere, lasciò l’oro a tre sorelle povere.",{"f":"garamond","v":"i","c":17,"il":22,"col":"crema"}],
+  ["t",132,232,66,"Chiesa ortodossa\ndi San Nicola di Mira",{"f":"garamond","c":19,"il":24,"col":"oro"}],
+  ["t",132,252,66,"via del Pozzo Antico 7\nCastelmora",{"f":"garamond","c":15,"il":20,"col":"crema"}]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "la-15",
+ "nome": "Gira lo stilo",
+ "area": "la",
+ "idea": "Una tavoletta di cera con lo stilo: la punta scrive, la spatola cancella, e Orazio consiglia di usare spesso la seconda",
+ "formato": "A5o",
+ "colori": {"carta":"#e6b04a","legno":"#7b3b1c","cera":"#231a17","nero":"#2c160b","segno":"#f0dcc0","ferro":"#4f5d6b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tavoletta"],
+  ["r",-3,14,150,82,{"f":"legno","n":"Cornice"}],
+  ["r",7,23,131,64,{"f":"cera","n":"Cera"}],
+  ["d","M140.7,40a1.8,1.8,0,1,1,3.6,0a1.8,1.8,0,1,1,-3.6,0zM140.7,70a1.8,1.8,0,1,1,3.6,0a1.8,1.8,0,1,1,-3.6,0z",{"f":"carta","n":"Fori"}],
+  ["liv","Cancellatura"],
+  ["d","M14 72C40 66 52 76 78 71S108 72 118 70V79C98 82 84 76 62 81S30 78 14 81Z",{"f":"segno/22/cera","n":"Cera lisciata"}],
+  ["liv","Testi"],
+  ["t",14,33,118,"Saepe stilum\nvertas",{"f":"fell","v":"i","c":48,"il":47,"col":"segno","n":"Titolo"}],
+  ["liv","Stilo"],
+  ["d","M113 82L118 75L186 20L190 24L122 79Z",{"f":"ferro","n":"Stilo"}],
+  ["d","M184 18L193 6L203 16L192 27Z",{"f":"ferro","n":"Spatola"}],
+  ["liv","Testi"],
+  ["t",156,62,44,"Gira spesso\nlo stilo",{"f":"fell","v":"i","c":20,"il":24}],
+  ["t",156,84,44,"Orazio, Satire, I, 10",{"f":"fell","c":12}],
+  ["t",12,107,86,"Con la punta si scrive, con la spatola si cancella: è il consiglio di Orazio a chi vuole essere letto due volte. Lo prendiamo alla lettera.",{"f":"fell","c":13,"il":17}],
+  ["t",112,107,88,"Scrivere in latino, dieci giovedì alle 18\ndal 14 ottobre al 16 dicembre 2027\nIstituto di San Girolamo, Castelmora\nTavoletta e stilo compresi, 90 euro",{"f":"fell","c":13,"il":17}]
+ ]
+}

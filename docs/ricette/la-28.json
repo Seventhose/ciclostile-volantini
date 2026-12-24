@@ -1,0 +1,27 @@
+{
+ "id": "la-28",
+ "nome": "S.V.B.E.E.V.",
+ "area": "la",
+ "idea": "La sigla con cui i Romani aprivano le lettere, sei iniziali al posto di sei parole: è lo stesso gesto di chi oggi scrive tvb",
+ "formato": "A6o",
+ "colori": {"carta":"#4b2a8c","lime":"#d4f04a","bianco":"#f6f0ff","nero":"#1c0f38"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,12,20,"S",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",9,36,20,"si",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",31.2,12,20,"V",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",31.2,36,20,"vales",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",53.4,12,20,"B",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",53.4,36,20,"bene",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",75.6,12,20,"E",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",75.6,36,20,"est",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",97.8,12,20,"E",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",97.8,36,20,"ego",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",120,12,20,"V",{"f":"playfair","v":"b","c":74,"al":"c","col":"lime","n":"Titolo"}],
+  ["t",120,36,20,"valeo",{"f":"playfair","v":"i","c":16,"al":"c","col":"bianco"}],
+  ["t",9,54,130,"Se stai bene, bene. Io sto bene.",{"f":"playfair","v":"b","c":22,"al":"c","col":"bianco","n":"Traduzione"}],
+  ["t",9,77,62,"Cicerone risparmiava tempo e cera.\nLaboratorio di lettere latine, brevi,\nda spedire davvero.",{"f":"plexs","c":10,"il":14.5,"col":"bianco"}],
+  ["t",80,77,60,"*Venerdì 26 novembre 2027, ore 18*\nLibreria del Chiostro, Castelmora\nCarta e francobollo compresi",{"f":"plexs","c":10,"il":14.5,"col":"bianco","n":"Data"}]
+ ]
+}

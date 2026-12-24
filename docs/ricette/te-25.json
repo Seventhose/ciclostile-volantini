@@ -1,0 +1,29 @@
+{
+ "id": "te-25",
+ "nome": "Giona, tre giorni",
+ "area": "te",
+ "idea": "Un pesce più lungo del foglio, con la coda fuori dal bordo: tutto l’invito sta nella sua pancia, dove Giona pregò",
+ "formato": "A5o",
+ "colori": {"carta":"#12746f","nero":"#0c2c34","crema":"#fdf3dc","arancio":"#ff9d4d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Onde"],
+  ["d","M-8 9q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0",{"s":"nero","sp":0.9,"n":"Onda"}],
+  ["d","M-8 15q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0",{"s":"nero","sp":0.9,"n":"Onda"}],
+  ["d","M-8 21q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0q4 -4 8 0q4 4 8 0",{"s":"nero","sp":0.9,"n":"Onda"}],
+  ["liv","Pesce"],
+  ["d","M8 66C22 30 66 20 108 24C146 28 172 44 190 60C198 52 206 38 216 30V126C206 118 198 102 190 92C172 112 142 128 102 129C62 130 26 118 10 92L34 82Z",{"f":"nero","n":"Pesce"}],
+  ["d","M96 25C104 12 122 10 138 14C132 20 132 26 135 32Z",{"f":"nero","n":"Pinna"}],
+  ["e",45,56,5.4,{"f":"crema","n":"Occhio"}],
+  ["e",43.6,56,2.4,{"f":"nero","n":"Pupilla"}],
+  ["d","M58 62q4 13 0 26",{"s":"carta","sp":1,"tondo":1,"n":"Branchia"}],
+  ["d","M62.4 63q4 13 0 26",{"s":"carta","sp":1,"tondo":1,"n":"Branchia"}],
+  ["d","M66.8 64q4 13 0 26",{"s":"carta","sp":1,"tondo":1,"n":"Branchia"}],
+  ["liv","Testi"],
+  ["t",78,42,96,"Tre giorni",{"f":"nunito","v":"bk","adatta":1,"max":60,"col":"arancio","n":"Titolo"}],
+  ["t",78,66,98,"Il libro di Giona letto tutto, un pezzo al giorno:\nla fuga, la pancia, la città che si pente.",{"f":"nunito","c":12.5,"il":17.5,"col":"crema"}],
+  ["t",78,85,98,"10, 11 e 12 marzo 2028",{"f":"nunito","v":"bk","c":19,"col":"crema","n":"Data"}],
+  ["t",78,97,92,"da venerdì a domenica, ore 18\nCappella dei Pescatori, molo Sud, Castelmora",{"f":"nunito","c":12.5,"il":17.5,"col":"crema"}],
+  ["t",12,136,186,"Per ragazzi e adulti insieme. Dopo, zuppa di pesce.",{"f":"nunito","v":"b","c":12.5,"col":"crema","al":"c"}]
+ ]
+}

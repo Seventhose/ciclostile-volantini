@@ -1,0 +1,19 @@
+{
+ "id": "at-13",
+ "nome": "Sei crediti",
+ "area": "at",
+ "idea": "Il numero dei crediti alto quanto il foglio: chi sceglie un corso guarda prima quello, e l’ebraico gli sta accanto in colonna",
+ "formato": "A5",
+ "colori": {"carta":"#ff6a2b","nero":"#24110a","crema":"#fff1de"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Numero"],
+  ["t",52,-9,120,"6",{"f":"bebas","c":925,"deco":1,"col":"crema","n":"Numero"}],
+  ["liv","Testi"],
+  ["t",12,13,44,"Ebraico\nbiblico",{"f":"bebas","c":40,"il":37,"n":"Titolo"}],
+  ["t",12,45,40,"per chi parte\nda zero",{"f":"jost","v":"m","c":13.5,"il":18}],
+  ["t",12,108,38,"Alfabeto\nin due settimane,\nGiona entro\nNatale, un salmo\na memoria per\nl’esame.",{"f":"jost","c":13,"il":18}],
+  ["t",12,155,38,"*Lunedì e giovedì*\nore 11, aula 2\ndal 4 ottobre 2027",{"f":"jost","c":13,"il":18,"n":"Data"}],
+  ["t",12,181,38,"Facoltà di Teologia\nprof.ssa Noemi Artom",{"f":"jost","c":11.5,"il":16}]
+ ]
+}

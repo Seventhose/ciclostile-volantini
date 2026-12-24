@@ -1,0 +1,18 @@
+{
+ "id": "cs-30",
+ "nome": "La metà più uno",
+ "area": "cs",
+ "idea": "Il numero legale scritto come un conto, enorme: quel più uno in rosso è il socio che legge",
+ "formato": "DLo",
+ "colori": {"carta":"#d9e2e6","nero":"#14181b","rosso":"#d3260f"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",8,18,80,"½",{"f":"archivo","c":212,"n":"Titolo"}],
+  ["t",85,36.5,50,"+1",{"f":"archivo","c":106,"col":"rosso","n":"Titolo"}],
+  ["t",139,13,62,"L’assemblea vale\nse viene la metà\ndei soci più uno",{"f":"archivo","c":14.5,"il":18.5}],
+  ["t",139,37,62,"Si votano il bilancio, le nuove quote e l’acquisto della stufa. Dura un’ora e mezza, poi si mangia.",{"f":"plexc","c":12.5,"il":16.5}],
+  ["t",139,65,62,"*Venerdì 28 aprile 2028, ore 18*\nCentro studi, via Lunga 40\nCastelmora. Se non puoi venire,\nfirma la delega in segreteria.",{"f":"plexc","c":12.5,"il":16.5,"n":"Data"}]
+ ]
+}

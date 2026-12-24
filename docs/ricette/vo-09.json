@@ -1,0 +1,24 @@
+{
+ "id": "vo-09",
+ "nome": "Conferenza, movimento liturgico anni Cinquanta",
+ "area": "vo",
+ "idea": "Modernismo cattolico degli anni Cinquanta: cerchio rosso come ostia, colonna nera con la croce tagliata in negativo, bastoni geometrico",
+ "formato": "A5",
+ "colori": {"carta":"#efe9dc","nero":"#171513","rosso":"#d23a22"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Forme"],
+  ["e",98,62,44,{"f":"rosso"}],
+  ["r",-3,-3,45,216,{"f":"nero"}],
+  ["r",17,-3,5,216,{"f":"carta"}],
+  ["r",-3,60,98,5,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",50,118,92,"La Messa\ndei secoli",{"f":"jost","v":"b","c":39,"il":38,"sp":-15}],
+  ["t",50,150,88,"Storia e forma del rito romano dal Sacramentario gregoriano al messale del 1962",{"f":"jost","c":12.5,"il":16.5}],
+  ["liv","Filetti"],
+  ["r",50,170,88,0.7,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",50,175.5,44,"venerdì\n15 ottobre 2027\nore 21",{"f":"jost","v":"b","c":12,"il":15.5}],
+  ["t",97,175.5,42,"Teatro parrocchiale\nvia della Vigna 8\ningresso libero",{"f":"jost","c":12,"il":15.5}]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "or-74",
+ "nome": "L’angolo bello",
+ "area": "or",
+ "idea": "Lo spigolo della stanza dove due pareti si incontrano: nelle case russe l’icona sta lì, in alto, coperta dal panno ricamato",
+ "formato": "A5",
+ "colori": {"carta":"#f4e6cc","muro":"#2f6f78","ombra":"#235861","soffitto":"#8fb9b6","oro":"#d9a93f","lino":"#fffaf0","rosso":"#b3202a","nero":"#1b2f33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Stanza"],
+  ["d","M-3 -3H74V132L-3 153Z",{"f":"ombra","n":"Parete"}],
+  ["d","M74 -3H151V153L74 132Z",{"f":"muro","n":"Parete"}],
+  ["d","M-3 -3H151V5L74 25L-3 5Z",{"f":"soffitto","n":"Soffitto"}],
+  ["liv","Icona"],
+  ["d","M30 113L74 121L118 113V117L74 126L30 117Z",{"f":"oro","n":"Mensola"}],
+  ["r",41,45,66,72,{"f":"oro","n":"Filo d’oro"}],
+  ["img","odigitria",42.4,46.4,63.2,69.2,{"n":"Icona"}],
+  ["liv","Panno"],
+  ["d","M74 34C88 35 104 40 112 48L125 45L125 106L110 106L110 56C102 48 88 45 74 44Z",{"f":"lino","n":"Panno"}],
+  ["d","M110 86L125 86L125 87.6L110 87.6ZM110 90L125 90L125 91.6L110 91.6ZM110 101L125 101L125 102.6L110 102.6Z",{"f":"rosso","n":"Ricamo"}],
+  ["d","M117.5 92.4L121 96.2L117.5 100L114 96.2Z",{"f":"rosso","n":"Ricamo"}],
+  ["d","M110.4 106L111.3 106L111.3 110L110.4 110ZM112.4 106L113.3 106L113.3 110L112.4 110ZM114.4 106L115.3 106L115.3 110L114.4 110ZM116.4 106L117.3 106L117.3 110L116.4 110ZM118.4 106L119.3 106L119.3 110L118.4 110ZM120.4 106L121.3 106L121.3 110L120.4 110ZM122.4 106L123.3 106L123.3 110L122.4 110ZM124.4 106L125.3 106L125.3 110L124.4 110Z",{"f":"lino","n":"Frangia"}],
+  ["d","M74 34C60 35 44 40 36 48L23 45L23 106L38 106L38 56C46 48 60 45 74 44Z",{"f":"lino","n":"Panno"}],
+  ["d","M38 86L23 86L23 87.6L38 87.6ZM38 90L23 90L23 91.6L38 91.6ZM38 101L23 101L23 102.6L38 102.6Z",{"f":"rosso","n":"Ricamo"}],
+  ["d","M30.5 92.4L27 96.2L30.5 100L34 96.2Z",{"f":"rosso","n":"Ricamo"}],
+  ["d","M37.6 106L36.7 106L36.7 110L37.6 110ZM35.6 106L34.7 106L34.7 110L35.6 110ZM33.6 106L32.7 106L32.7 110L33.6 110ZM31.6 106L30.7 106L30.7 110L31.6 110ZM29.6 106L28.7 106L28.7 110L29.6 110ZM27.6 106L26.7 106L26.7 110L27.6 110ZM25.6 106L24.7 106L24.7 110L25.6 110ZM23.6 106L22.7 106L22.7 110L23.6 110Z",{"f":"lino","n":"Frangia"}],
+  ["liv","Testi"],
+  ["t",12,155,124,"Красный угол",{"f":"garamond","v":"b","c":39,"col":"rosso","n":"Titolo"}],
+  ["t",12,174,60,"*Суббота, 23 октября, 16:00*\nКак устроить дома\nместо для молитвы.",{"f":"garamond","c":12.5,"il":17}],
+  ["t",80,174,58,"*Sabato 23 ottobre 2027, ore 16*\nL’angolo bello: come si prepara\nin casa un posto per pregare.",{"f":"garamond","c":12.5,"il":17}],
+  ["t",12,198,124,"Santi Cirillo e Metodio, salita del Forno 2, Castelmora",{"f":"garamond","c":11.5}]
+ ]
+}

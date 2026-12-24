@@ -1,0 +1,29 @@
+{
+ "id": "or-14",
+ "nome": "Foglio con icona, Natale",
+ "area": "or",
+ "idea": "L’icona intera in alto, incorniciata da un filo d’oro, e sotto la notizia centrata: il foglio è la parete, l’icona è la finestra",
+ "formato": "A3",
+ "colori": {"porpora":"#94212a","fondo":"#6b1721","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#f6edda"},
+ "lingue": {"el":["Παραμονή της Γεννήσεως του Χριστού","Παρασκευή 24 Δεκεμβρίου, {porpora|ώρα 17:30}","Ιερά Αγρυπνία και Θεία Λειτουργία","Ορθόδοξος Ναός","Αγίου Νικολάου Μύρων της Λυκίας","via del Pozzo Antico 7, Castelmora"],"ro":["Ajunul Nașterii Domnului","Vineri, 24 decembrie, {porpora|ora 17:30}","Privegherea mare și Sfânta Liturghie","Biserica ortodoxă","„Sfântul Ierarh Nicolae din Mira Lichiei”","via del Pozzo Antico 7, Castelmora"],"uk":["Надвечір’я Різдва Христового","П’ятниця, 24 грудня, {porpora|о 17:30}","Всенічне бдіння і Божественна літургія","Православний храм","Святителя Миколая Мирлікійського","via del Pozzo Antico 7, Castelmora"]},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Icona"],
+  ["r",52.8,10.8,191.4,253.7,{"f":"filo","n":"Filo dell’icona"}],
+  ["img","natale-tavola",55,13,187,249.3,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",14,276,269,"Vigilia della Natività di Cristo",{"f":"garamond","al":"c","adatta":1,"max":69,"col":"porpora"}],
+  ["t",20,300,257,"Venerdì 24 dicembre 2027, {porpora|ore 17.30}",{"f":"garamond","al":"c","c":34}],
+  ["t",20,314.5,257,"Grande Veglia e Divina Liturgia",{"f":"garamond","al":"c","v":"b","c":29}],
+  ["t",20,333,257,"Chiesa ortodossa",{"f":"garamond","al":"c","c":50,"col":"porpora"}],
+  ["t",20,352.5,257,"di San Nicola di Mira",{"f":"garamond","al":"c","c":27,"col":"porpora"}],
+  ["t",20,366.5,257,"via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":21}],
+  ["liv","Firme"],
+  ["fig","bizantina",14,391,15.75,{"f":"nero","f2":"carta","hmax":15}],
+  ["e",275.5,398.5,7.5,{"s":"nero","sp":0.5}],
+  ["fig","croce",275.5,394,9,{"al":"c","tipo":"patente","f":"nero"}],
+  ["liv","Testi"],
+  ["t",32.75,391.6,119.5,"Parrocchia ortodossa\ndi San Nicola di Mira\nCastelmora",{"f":"garamond","c":13,"il":14.95,"col":"nero"}],
+  ["t",148.5,391.6,115.75,"Comunità ortodosse\ndella città e della provincia\nItalia",{"f":"garamond","c":13,"il":14.95,"col":"nero","al":"r"}]
+ ]
+}

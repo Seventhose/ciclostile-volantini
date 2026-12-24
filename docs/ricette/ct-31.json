@@ -1,0 +1,16 @@
+{
+ "id": "ct-31",
+ "nome": "Saranno vent’anni",
+ "area": "ct",
+ "idea": "La frase che tutti dicono appena si inginocchiano, scritta da un bordo all’altro: a chi non si confessa da tanto si dice subito che va bene cominciare così",
+ "formato": "DLo",
+ "colori": {"carta":"#123a35","rosa":"#ffb09c","crema":"#f8efe0","nero":"#0b2320"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,11,192,"Da quanto tempo non ti confessi?",{"f":"dmserif","v":"i","c":16,"col":"crema"}],
+  ["t",9,27,192,"Saranno vent’anni",{"f":"dmserif","adatta":1,"max":110,"col":"rosa","n":"Titolo"}],
+  ["t",9,62,92,"Non serve ricordare le formule. Tre sere con quattro sacerdoti che ascoltano, senza fretta e senza fila: c’è un numero, e si aspetta seduti.",{"f":"atkinson","c":12,"il":16.5,"col":"crema"}],
+  ["t",112,62,89,"*Da martedì 14 a giovedì 16 dicembre 2027*\ndalle 18 alle 22.30\nChiesa di San Marco, porta laterale\nvia dei Fornai, Castelmora",{"f":"atkinson","c":12,"il":16.5,"col":"crema","n":"Data"}]
+ ]
+}

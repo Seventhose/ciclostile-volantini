@@ -1,0 +1,18 @@
+{
+ "id": "af-29",
+ "nome": "Es-se-re",
+ "area": "af",
+ "idea": "Una parola sola spezzata in tre sillabe e impilata come un muro: di tutto il resto si può fare a meno, di questa no",
+ "formato": "A3",
+ "colori": {"carta":"#dfe5f6","blu":"#1c27c9","nero":"#0e1240"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",13,15,242,"ES",{"f":"archivo","c":452,"col":"blu","n":"Titolo"}],
+  ["t",13,129,242,"SE",{"f":"archivo","c":452,"col":"blu","n":"Titolo"}],
+  ["t",13,243,242,"RE",{"f":"archivo","c":452,"col":"blu","n":"Titolo"}],
+  ["t",256,352,340,"si dice in molti modi",{"f":"archivo","c":62,"rot":-90,"n":"Titolo"}],
+  ["t",18,366,125,"*Sabato 16 ottobre 2027*\ndalle 9.30 alle 17.30\nTeatro Comunale, Castelmora",{"f":"plexc","c":24,"il":32,"n":"Data"}],
+  ["t",150,366,129,"Giornata di metafisica: Aristotele al mattino, i suoi nemici al pomeriggio. Ingresso libero, pausa alle 13.",{"f":"plexc","c":24,"il":32}]
+ ]
+}

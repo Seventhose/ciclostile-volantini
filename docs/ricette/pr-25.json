@@ -1,0 +1,19 @@
+{
+ "id": "pr-25",
+ "nome": "Il falegname, coda di rondine",
+ "area": "pr",
+ "idea": "Due legni di colore diverso si incastrano a coda di rondine e dividono il foglio: la giunzione regge da sola, senza chiodi",
+ "formato": "A4",
+ "colori": {"carta":"#e5b872","noce":"#5a2f1a","vena":"#6d3d24","nero":"#3b1d0f","crema":"#fbe7c6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Noce"],
+  ["d","M-3 -3H213V118H198L205 188H173L180 118H156L163 188H131L138 118H114L121 188H89L96 118H72L79 188H47L54 118H30L37 188H5L12 118H-3Z",{"f":"noce","n":"Legno di noce"}],
+  ["d","M18 -3C24 50 18 110 19 188M25 -3C28 60 22 120 26 188M60 -3C60 50 66 110 61 188M67 -3C64 60 70 120 68 188M102 -3C109 50 101 110 103 188M109 -3C113 60 105 120 110 188M144 -3C143 50 151 110 145 188M151 -3C147 60 155 120 152 188M186 -3C192 50 186 110 187 188M193 -3C196 60 190 120 194 188",{"s":"vena","sp":0.8,"n":"Venatura"}],
+  ["liv","Testi"],
+  ["t",14,18,182,"Senza\nchiodi",{"f":"plexs","v":"b","c":118,"il":112,"col":"crema","n":"Titolo"}],
+  ["t",14,207,84,"Tavoli, porte e librerie con incastri fatti a mano. Tra cent’anni si smontano, si aggiustano e si rimontano.",{"f":"plexs","c":16,"il":23}],
+  ["t",112,207,84,"*Falegnameria Zeno Rovati*\nstrada della Segheria 2\nCastelmora, 000 000 0000",{"f":"plexs","c":16,"il":23,"n":"Contatto"}],
+  ["t",14,258,182,"Il sabato mattina il laboratorio è aperto:\nsi entra, si guarda, si tocca il legno.",{"f":"plexs","v":"i","c":20,"il":28}]
+ ]
+}

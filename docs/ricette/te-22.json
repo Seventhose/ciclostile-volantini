@@ -1,0 +1,23 @@
+{
+ "id": "te-22",
+ "nome": "Maranatha",
+ "area": "te",
+ "idea": "Nove lettere in tre file da tre: la stessa parola aramaica si divide in due modi, e l’Avvento sta fra «vieni» e «è venuto»",
+ "formato": "Q",
+ "colori": {"carta":"#c92636","crema":"#fdeccf","nero":"#260a0d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,12,41.3,"M",{"f":"archivo","c":112,"al":"l","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",53.3,12,41.3,"A",{"f":"archivo","c":112,"al":"c","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",94.6,12,41.3,"R",{"f":"archivo","c":112,"al":"r","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",12,45.4,41.3,"A",{"f":"archivo","c":112,"al":"l","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",53.3,45.4,41.3,"N",{"f":"archivo","c":112,"al":"c","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",94.6,45.4,41.3,"A",{"f":"archivo","c":112,"al":"r","col":"crema","intero":1,"n":"Titolo"}],
+  ["t",12,78.8,41.3,"T",{"f":"archivo","c":112,"al":"l","col":"nero","intero":1,"n":"Titolo"}],
+  ["t",53.3,78.8,41.3,"H",{"f":"archivo","c":112,"al":"c","col":"nero","intero":1,"n":"Titolo"}],
+  ["t",94.6,78.8,41.3,"A",{"f":"archivo","c":112,"al":"r","col":"nero","intero":1,"n":"Titolo"}],
+  ["t",12,117,58,"*Marana tha:* vieni, Signore\n*Maran atha:* il Signore è venuto\nPaolo, prima lettera ai Corinzi",{"f":"plex","c":11.5,"il":15.5,"col":"crema"}],
+  ["t",78,117,58,"*Quattro sabati d’Avvento*\n27 novembre, 4, 11\ne 18 dicembre 2027, ore 18\nPieve di San Lorenzo",{"f":"plex","c":11.5,"il":15.5,"col":"crema","n":"Data"}]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "cs-58",
+ "nome": "Tieniti e leggi",
+ "area": "cs",
+ "idea": "La maniglia dell’autobus come la vede chi sta in piedi: una mano tiene lei, l’altra il libro, e il tragitto basta per un racconto",
+ "formato": "A5",
+ "colori": {"carta":"#54258a","giallo":"#ffd02e","cinghia":"#d9a514","barra":"#cfc6de","nero":"#fff5df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Barra"],
+  ["r",-3,11,154,8,{"f":"barra","n":"Barra"}],
+  ["liv","Maniglia"],
+  ["d","M63 6H85L82 46H66Z",{"f":"cinghia","n":"Cinghia"}],
+  ["d","M74 44C80 44 84 46 87 51L124 112C130 123 124 134 112 134H36C24 134 18 123 24 112L61 51C64 46 68 44 74 44Z",{"s":"giallo","sp":10,"n":"Maniglia"}],
+  ["liv","Testi"],
+  ["t",38,86,72,"Tieniti\ne leggi",{"f":"jost","v":"b","c":42,"il":44,"al":"c","n":"Titolo"}],
+  ["t",12,151,59,"Sulla linea 4 c’è una tasca con venti libretti: si prende un racconto, si legge in piedi e si rimette a posto prima di scendere.",{"f":"jost","c":13,"il":18}],
+  ["t",80,151,57,"*Da lunedì 8\nnovembre 2027*\ndalla prima corsa all’ultima\nCentro studi di Castelmora",{"f":"jost","c":13,"il":18,"n":"Data"}],
+  ["t",12,188,124,"Quattro fermate, un racconto. Sei fermate, uno di Čechov.",{"f":"jost","c":13,"il":18,"v":"i","col":"giallo"}]
+ ]
+}

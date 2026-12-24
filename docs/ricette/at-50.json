@@ -1,0 +1,32 @@
+{
+ "id": "at-50",
+ "nome": "Il quarto d’ora accademico",
+ "area": "at",
+ "idea": "Un quarto di quadrante grande quanto il foglio, dalle nove alle nove e un quarto: è il ritardo concesso ai professori, qui riempito dagli studenti",
+ "formato": "Q",
+ "colori": {"carta":"#fdf6e6","rosso":"#c8251c","nero":"#1a1412"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Quadrante"],
+  ["d","M-3 151L-3 25L0 25L6.44 25.17L12.86 25.67L19.24 26.51L25.57 27.69L31.84 29.19L38.01 31.02L44.08 33.17L50.03 35.63L55.84 38.41L61.5 41.48L66.99 44.84L72.3 48.49L77.41 52.41L82.3 56.59L86.97 61.03L91.41 65.7L95.59 70.59L99.51 75.7L103.16 81.01L106.52 86.5L109.59 92.16L112.37 97.97L114.83 103.92L116.98 109.99L118.81 116.17L120.31 122.43L121.49 128.76L122.33 135.14L122.83 141.56L123 148L126 151Z",{"f":"rosso","n":"Quarto d’ora"}],
+  ["d","M13.22 22.19L13.8 16.72",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M26.3 24.26L27.44 18.89",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M39.09 27.69L40.79 22.46",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M51.45 32.44L53.69 27.41",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M63.25 38.45L69.5 27.62",{"s":"nero","sp":2,"n":"Minuto"}],
+  ["d","M74.36 45.66L77.59 41.21",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M84.64 53.99L88.33 49.91",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M94.01 63.35L98.09 59.67",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M102.34 73.64L106.79 70.41",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M109.55 84.75L120.38 78.5",{"s":"nero","sp":2,"n":"Minuto"}],
+  ["d","M115.56 96.55L120.59 94.31",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M120.31 108.91L125.54 107.21",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M123.74 121.7L129.12 120.56",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["d","M125.81 134.78L131.28 134.2",{"s":"nero","sp":0.9,"n":"Minuto"}],
+  ["liv","Testi"],
+  ["t",88,13,48,"Alle 9 non\nc’è nessuno",{"f":"dmserif","c":21,"il":24,"al":"r"}],
+  ["t",12,60,90,"Il quarto\nd’ora\naccademico",{"f":"dmserif","c":44,"il":42,"col":"carta","n":"Titolo"}],
+  ["t",12,107,100,"Prima della lezione uno studente spiega una cosa sola,\nin quindici minuti. Poi arriva il professore.",{"f":"plex","c":11,"il":15,"col":"carta"}],
+  ["t",12,122,100,"*Ogni mercoledì dalle 9 alle 9.15*, dal 6 ottobre 2027\nFacoltà di Teologia, aula 1, Castelmora",{"f":"plex","c":11,"il":15,"col":"carta","n":"Data"}]
+ ]
+}

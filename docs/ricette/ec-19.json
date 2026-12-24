@@ -1,0 +1,21 @@
+{
+ "id": "ec-19",
+ "nome": "Canone a tre voci",
+ "area": "ec",
+ "idea": "Tre righe con le stesse parole che entrano una dopo l’altra, come le voci di un canone: chi legge sente già l’attacco",
+ "formato": "DLo",
+ "colori": {"carta":"#fdf3df","blu":"#1d3fa3","giallo":"#ffcf4a","corallo":"#ff9b83","nero":"#0f1e4d"},
+ "passi": [
+  ["fondo","blu"],
+  ["liv","Voci"],
+  ["t",8,11,400,"Dona nobis pacem, dona nobis",{"f":"dmserif","c":62,"col":"carta","deco":1}],
+  ["t",58,32,400,"Dona nobis pacem, dona nobis",{"f":"dmserif","c":62,"col":"giallo","deco":1}],
+  ["t",108,53,400,"Dona nobis pacem, dona nobis",{"f":"dmserif","c":62,"col":"corallo","deco":1}],
+  ["liv","Testi"],
+  ["t",9,33,46,"Canone per tutti",{"f":"dmserif","c":17,"col":"giallo","n":"Titolo"}],
+  ["t",9,42,46,"Chi sa cantare\ninsegna a chi non sa.",{"f":"atkinson","c":12,"il":16,"col":"carta"}],
+  ["t",9,56,90,"Prove il lunedì alle 20.45\ndal 4 ottobre 2027",{"f":"atkinson","v":"b","c":12,"il":16,"col":"carta"}],
+  ["t",9,78,84,"Coro ecumenico di Castelmora\nSala della Riforma, via Dante 8",{"f":"atkinson","c":12,"il":16,"col":"carta"}],
+  ["t",112,78,89,"Primo concerto domenica 23 gennaio 2028, ore 17. Non si fanno provini.",{"f":"atkinson","c":12,"il":16,"col":"carta"}]
+ ]
+}

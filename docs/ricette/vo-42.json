@@ -1,0 +1,26 @@
+{
+ "id": "vo-42",
+ "nome": "Turiferari, il suono della catena",
+ "area": "vo",
+ "idea": "Il turibolo si impara a orecchio: tre tiri doppi scritti come suonano, con le parole che oscillano una di qua e una di là",
+ "formato": "A4",
+ "colori": {"carta":"#f5e9cf","nero":"#1f1026","notte":"#2b1536","oro":"#f0b23a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","oro"],
+  ["liv","Testi"],
+  ["t",16,22,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":-9,"col":"notte/72/oro","n":"Tiro 1"}],
+  ["t",104,30,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":9,"col":"nero","n":"Tiro 2"}],
+  ["t",16,76,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":-9,"col":"notte/72/oro","n":"Tiro 3"}],
+  ["t",104,84,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":9,"col":"nero","n":"Tiro 4"}],
+  ["t",16,130,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":-9,"col":"notte/72/oro","n":"Tiro 5"}],
+  ["t",104,138,90,"tlin",{"f":"fraunces","v":"b","c":118,"rot":9,"col":"nero","n":"Tiro 6"}],
+  ["liv","Fascia"],
+  ["r",-3,193,216,107,{"f":"notte"}],
+  ["liv","Testi"],
+  ["t",14,203,182,"Tre tiri doppi",{"f":"fraunces","v":"b","c":50,"col":"oro","n":"Titolo"}],
+  ["t",14,235,84,"Un pomeriggio per imparare a portare il turibolo: il braccio fermo, la catena no. Carbone, navicella, e che cosa fare se cade.",{"f":"garamond","c":16.5,"il":21.5,"col":"carta"}],
+  ["t",110,235,86,"Sabato 15 gennaio 2028\ndalle 15 alle 17.30",{"f":"garamond","v":"b","c":21,"il":26,"col":"oro","n":"Data"}],
+  ["t",110,259,86,"Chiostro di San Girolamo, Castelmora\nPer ministranti dai 14 anni",{"f":"garamond","c":16,"il":21,"col":"carta"}]
+ ]
+}

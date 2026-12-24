@@ -1,0 +1,24 @@
+{
+ "id": "pr-31",
+ "nome": "La fisioterapista",
+ "area": "pr",
+ "idea": "La parola schiena messa in piedi, una lettera sull’altra come vertebre: una sola è rossa e fuori posto",
+ "formato": "A5",
+ "colori": {"carta":"#bfe0d2","notte":"#17324d","rosso":"#c9301c","nero":"#17324d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",96,11,46,"S",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",96,38.6,46,"C",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",96,66.2,46,"H",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",96,93.8,46,"I",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",85,128.4,46,"E",{"f":"plexc","v":"b","c":104,"al":"c","rot":-14,"col":"rosso","n":"Titolo"}],
+  ["t",96,149,46,"N",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",96,176.6,46,"A",{"f":"plexc","v":"b","c":104,"al":"c","rot":0,"col":"notte","n":"Titolo"}],
+  ["t",12,13,78,"Qualcosa\nè fuori posto?",{"f":"plexc","v":"b","c":27,"il":30}],
+  ["t",12,42,66,"Mal di schiena, colpi della strega, spalle bloccate, ripresa dopo un intervento.",{"f":"plexc","c":14.5,"il":20}],
+  ["t",12,74,66,"Si comincia con una visita di quaranta minuti e tre esercizi da fare a casa.",{"f":"plexc","c":14.5,"il":20}],
+  ["t",12,166,72,"Dott.ssa Greta Colonna",{"f":"plexc","v":"b","c":18,"col":"rosso"}],
+  ["t",12,176,72,"fisioterapista\nvia dei Tigli 18, Castelmora\n000 000 0000",{"f":"plexc","c":14.5,"il":20,"n":"Contatto"}]
+ ]
+}

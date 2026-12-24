@@ -1,0 +1,30 @@
+{
+ "id": "co-12",
+ "nome": "Farina, tre mani",
+ "area": "co",
+ "idea": "La stessa parola scritta da tre mani in tre secoli, ognuna larga quanto il foglio: farina, la voce che non manca in nessun libro di conti",
+ "formato": "A3",
+ "colori": {"carta":"#f8d7c0","nero":"#1f1512","rosso":"#b3241b","blu":"#1d3d7d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Filetti"],
+  ["liv","Testi"],
+  ["t",18,20,261,"*1487*  il cellerario di San Girolamo",{"f":"ssans","c":21}],
+  ["t",16,39,265,"Farina",{"f":"fraktur","v":"r","adatta":1,"max":300,"col":"nero","n":"Titolo"}],
+  ["liv","Filetti"],
+  ["r",18,125,261,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",18,132,261,"*1692*  la vedova del mugnaio",{"f":"ssans","c":21}],
+  ["t",16,151,265,"Farina",{"f":"fell","v":"i","adatta":1,"max":320,"col":"rosso","n":"Titolo"}],
+  ["liv","Filetti"],
+  ["r",18,233,261,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",18,240,261,"*1888*  la maestra Ada, al quinto figlio",{"f":"ssans","c":21}],
+  ["t",16,256,238,"Farina",{"f":"vibes","v":"r","adatta":1,"max":300,"col":"blu","n":"Titolo"}],
+  ["liv","Zoccolo"],
+  ["r",-3,350,303,73,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",18,364,125,"Tre secoli di conti della spesa. Convegno di storia della scrittura: chi non sapeva il latino sapeva fare le somme.",{"f":"ssans","c":21,"il":29,"col":"carta"}],
+  ["t",158,364,121,"*Giovedì 28 ottobre 2027*\ndalle 9.30 alle 17\nArchivio di Stato, Castelmora\nPane fresco alle 11.",{"f":"ssans","c":21,"il":29,"col":"carta","n":"Data"}]
+ ]
+}

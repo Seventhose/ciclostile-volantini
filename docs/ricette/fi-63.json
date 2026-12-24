@@ -1,0 +1,23 @@
+{
+ "id": "fi-63",
+ "nome": "Barbara, Celarent",
+ "area": "fi",
+ "idea": "La filastrocca con cui per secoli si impararono i sillogismi: le vocali accese dicono il tipo di ogni frase",
+ "formato": "A5",
+ "colori": {"carta":"#d8cdf3","nero":"#211a45","rosso":"#a90f35"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,130,"B{rosso|a}rb{rosso|a}r{rosso|a}",{"f":"plexs","v":"b","c":74,"n":"Titolo"}],
+  ["t",12,40,130,"C{rosso|e}l{rosso|a}r{rosso|e}nt",{"f":"plexs","v":"b","c":74,"n":"Titolo"}],
+  ["t",12,66,130,"D{rosso|a}r{rosso|ii}",{"f":"plexs","v":"b","c":74,"n":"Titolo"}],
+  ["t",12,92,130,"F{rosso|e}r{rosso|io}",{"f":"plexs","v":"b","c":74,"n":"Titolo"}],
+  ["liv","Filetto"],
+  ["r",12,119,124,0.6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,126,60,"{rosso|*a*}  tutti sono\n{rosso|*e*}  nessuno è",{"f":"plexs","c":15,"il":21}],
+  ["t",80,126,58,"{rosso|*i*}  qualcuno è\n{rosso|*o*}  qualcuno non è",{"f":"plexs","c":15,"il":21}],
+  ["t",12,149,60,"Quattro parole inventate nel medioevo per ricordare i sillogismi della prima figura. Funzionano ancora.",{"f":"plexs","c":12,"il":17}],
+  ["t",80,149,58,"*Logica a memoria*\nogni martedì alle 18\ndal 9 novembre\nal 14 dicembre 2027\nBiblioteca Capitolare\nCastelmora, 30 euro",{"f":"plexs","c":12,"il":17}]
+ ]
+}

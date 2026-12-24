@@ -1,0 +1,26 @@
+{
+ "id": "or-75",
+ "nome": "Cinque confetti",
+ "area": "or",
+ "idea": "Cinque confetti grandi come sassi: nelle nozze greche se ne danno in numero dispari, perché non si possano dividere in due",
+ "formato": "A6",
+ "colori": {"carta":"#8dbfa8","zucchero":"#fffdf6","ombra":"#d5e6dc","verde":"#174534","nero":"#143428"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Confetti"],
+  ["d","M-26 1C-26 -10 -13 -16 1 -15C15 -14 27 -6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":28,"y":24,"rot":-24,"f":"zucchero","n":"Confetto"}],
+  ["d","M-26 1C-20 9 -8 11 3 10C14 9 23 6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":28,"y":24,"rot":-24,"f":"ombra","n":"Ombra"}],
+  ["d","M-26 1C-26 -10 -13 -16 1 -15C15 -14 27 -6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":80,"y":18,"rot":14,"f":"zucchero","n":"Confetto"}],
+  ["d","M-26 1C-20 9 -8 11 3 10C14 9 23 6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":80,"y":18,"rot":14,"f":"ombra","n":"Ombra"}],
+  ["d","M-26 1C-26 -10 -13 -16 1 -15C15 -14 27 -6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":53,"y":50,"rot":-6,"f":"zucchero","n":"Confetto"}],
+  ["d","M-26 1C-20 9 -8 11 3 10C14 9 23 6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":53,"y":50,"rot":-6,"f":"ombra","n":"Ombra"}],
+  ["d","M-26 1C-26 -10 -13 -16 1 -15C15 -14 27 -6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":20,"y":76,"rot":32,"f":"zucchero","n":"Confetto"}],
+  ["d","M-26 1C-20 9 -8 11 3 10C14 9 23 6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":20,"y":76,"rot":32,"f":"ombra","n":"Ombra"}],
+  ["d","M-26 1C-26 -10 -13 -16 1 -15C15 -14 27 -6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":84,"y":76,"rot":-30,"f":"zucchero","n":"Confetto"}],
+  ["d","M-26 1C-20 9 -8 11 3 10C14 9 23 6 27 2C27 10 14 16 0 16C-14 16 -26 11 -26 1Z",{"x":84,"y":76,"rot":-30,"f":"ombra","n":"Ombra"}],
+  ["liv","Testi"],
+  ["t",9,101,87,"Cinque, mai sei",{"f":"playfair","v":"b","adatta":1,"col":"verde","n":"Titolo"}],
+  ["t",9,115,42,"Dispari, così non si\ndividono in due.\nQuattro sere per chi\nsi sposa in chiesa.",{"f":"ssans","c":10.5,"il":14}],
+  ["t",54,115,44,"*Il venerdì alle 20.30*\nda venerdì 4 febbraio 2028\nSan Nicola di Mira\nCastelmora",{"f":"ssans","c":10.5,"il":14}]
+ ]
+}

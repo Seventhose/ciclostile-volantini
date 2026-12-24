@@ -1,0 +1,30 @@
+{
+ "id": "te-54",
+ "nome": "Stanotte allo Iabbok",
+ "area": "te",
+ "idea": "Un manifesto di pugilato con caratteri da palestra: Giacobbe contro uno che non dice il nome, un incontro solo, fino all’alba",
+ "formato": "A3",
+ "colori": {"carta":"#f3dfae","rosso":"#c92418","blu":"#143a7b","nero":"#17120e"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fasce"],
+  ["r",-3,-3,303,69,{"f":"blu","n":"Fascia"}],
+  ["r",-3,166,303,7,{"f":"rosso"}],
+  ["r",-3,330,303,93,{"f":"blu","n":"Zoccolo"}],
+  ["liv","Testi"],
+  ["t",18,18,261,"STANOTTE AL GUADO DELLO IABBOK",{"f":"bebas","adatta":1,"col":"carta"}],
+  ["t",18,45,261,"un solo incontro, fino allo spuntare dell’aurora",{"f":"oswald","adatta":1,"max":40,"col":"carta"}],
+  ["t",18,84,261,"GIACOBBE",{"f":"bebas","adatta":1,"col":"rosso","n":"Titolo"}],
+  ["t",18,190,261,"UN TALE",{"f":"bebas","adatta":1,"max":300,"col":"nero","n":"Titolo"}],
+  ["liv","Tondo"],
+  ["e",148.5,169.5,17,{"f":"nero","n":"Contro"}],
+  ["liv","Testi"],
+  ["t",128.5,165,40,"contro",{"f":"oswald","v":"b","c":30,"al":"c","col":"carta"}],
+  ["t",18,282,125,"In palio\nun nome nuovo",{"f":"oswald","v":"b","c":31,"il":45,"col":"rosso"}],
+  ["t",158,282,121,"Colpo decisivo\nall’articolazione dell’anca",{"f":"oswald","v":"b","c":31,"il":45}],
+  ["t",18,343,122,"La lotta di Genesi 32 raccontata round per round\nda un allenatore di boxe e da un biblista.",{"f":"oswald","c":21,"il":31,"col":"carta"}],
+  ["t",158,342,121,"Venerdì 21 gennaio 2028, ore 21",{"f":"oswald","v":"b","c":26,"col":"carta","n":"Data"}],
+  ["t",158,358,121,"Palestra Popolare, ring centrale\nvia del Mattatoio 15, Castelmora\nIngresso libero, si resta in piedi",{"f":"oswald","c":21,"il":31,"col":"carta","n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "or-50",
+ "nome": "Da noi si sta in piedi",
+ "area": "or",
+ "idea": "Due suole viste dall’alto, ferme sul pavimento: chi entra per la prima volta si chiede dove sedersi, e la risposta è sotto i suoi piedi",
+ "formato": "A5",
+ "colori": {"carta":"#236147","suola":"#f7ecd2","nero":"#12291f","giallo":"#ffd35a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Suole"],
+  ["d","M48 11C33 11 25 26 25 45C25 63 32 73 34 88L61 88C63 73 70 61 70 44C70 24 62 11 48 11ZM61 95L34 95C31 109 33 129 48 129C63 129 64 109 61 95Z",{"f":"suola","n":"Suola"}],
+  ["d","M72 23L60 27L47 23L34 27L21 23M72 30.2L60 34.2L47 30.2L34 34.2L21 30.2M72 37.4L60 41.4L47 37.4L34 41.4L21 37.4M72 44.6L60 48.6L47 44.6L34 48.6L21 44.6M72 51.8L60 55.8L47 51.8L34 55.8L21 51.8M72 59L60 63L47 59L34 63L21 59M72 66.2L60 70.2L47 66.2L34 70.2L21 66.2M72 73.4L60 77.4L47 73.4L34 77.4L21 73.4M72 80.6L60 84.6L47 80.6L34 84.6L21 80.6M66 102L28 102M66 108.6L28 108.6M66 115.2L28 115.2M66 121.8L28 121.8",{"s":"carta","sp":1.7,"n":"Disegno della suola"}],
+  ["d","M100 11C115 11 123 26 123 45C123 63 116 73 114 88L87 88C85 73 78 61 78 44C78 24 86 11 100 11ZM87 95L114 95C117 109 115 129 100 129C85 129 84 109 87 95Z",{"f":"suola","n":"Suola"}],
+  ["d","M76 23L88 27L101 23L114 27L127 23M76 30.2L88 34.2L101 30.2L114 34.2L127 30.2M76 37.4L88 41.4L101 37.4L114 41.4L127 37.4M76 44.6L88 48.6L101 44.6L114 48.6L127 44.6M76 51.8L88 55.8L101 51.8L114 55.8L127 51.8M76 59L88 63L101 59L114 63L127 59M76 66.2L88 70.2L101 66.2L114 70.2L127 66.2M76 73.4L88 77.4L101 73.4L114 77.4L127 73.4M76 80.6L88 84.6L101 80.6L114 84.6L127 80.6M82 102L120 102M82 108.6L120 108.6M82 115.2L120 115.2M82 121.8L120 121.8",{"s":"carta","sp":1.7,"n":"Disegno della suola"}],
+  ["liv","Testi"],
+  ["t",12,141,124,"Si sta in piedi",{"f":"archivo","adatta":1,"col":"giallo","n":"Titolo"}],
+  ["t",12,162,60,"Chi è stanco si siede: le\npanche sono lungo i muri.\nSi può arrivare tardi, uscire\ne rientrare.",{"f":"plex","c":12,"il":16.5,"col":"suola"}],
+  ["t",78,162,60,"*Domenica alle 10.30*\nLa Liturgia dura un’ora\ne mezza. All’ingresso c’è\nun libretto in italiano.",{"f":"plex","c":12,"il":16.5,"col":"suola"}],
+  ["t",12,194,124,"San Nicola di Mira, via del Pozzo Antico 7, Castelmora",{"f":"plex","c":11,"col":"giallo"}]
+ ]
+}

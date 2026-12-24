@@ -1,0 +1,28 @@
+{
+ "id": "vo-02",
+ "nome": "Cartagloria a tre pannelli",
+ "area": "vo",
+ "idea": "Le tre cartegloria dell’altare: pannello grande ad arco con gli orari, ai lati i testi veri del Lavabo e dell’Ultimo Vangelo",
+ "formato": "A5o",
+ "colori": {"carta":"#fbf5e4","nero":"#221a14","rosso":"#9c1c1c","velluto":"#5e1218","oro":"#c79a3f"},
+ "passi": [
+  ["fondo","velluto"],
+  ["liv","Pannelli"],
+  ["d","M58,140V55a47,47,0,0,1,94,0V140Z",{"f":"carta","s":"oro","sp":1.6}],
+  ["d","M61,137V55a44,44,0,0,1,88,0V137Z",{"s":"oro","sp":0.35}],
+  ["r",9,34,42,106,{"f":"carta","s":"oro","sp":1.6}],
+  ["r",11.4,36.4,37.2,101.2,{"s":"oro","sp":0.35}],
+  ["r",159,34,42,106,{"f":"carta","s":"oro","sp":1.6}],
+  ["r",161.4,36.4,37.2,101.2,{"s":"oro","sp":0.35}],
+  ["liv","Ornamenti"],
+  ["fig","croce",105,17,13,{"tipo":"calvario","al":"c","f":"rosso"}],
+  ["fig","croce",30,14,12,{"tipo":"trifogliata","al":"c","f":"oro"}],
+  ["fig","croce",180,14,12,{"tipo":"trifogliata","al":"c","f":"oro"}],
+  ["liv","Testi"],
+  ["col",66,44,78,[["SANTA MESSA",{"f":"cinzel","v":"b","adatta":1,"col":"rosso"}],4,["in rito romano antico",{"f":"fell","v":"i","c":17}],6.5,{"filo":40,"s":"oro","sp":0.4},6,["Ogni domenica",{"f":"fell","c":17}],4,["ore 10.30",{"f":"cinzel","v":"b","c":22}],6,["Feste di precetto, ore 19",{"f":"fell","c":12.5}],6.5,["*Oratorio di San Rocco*\npiazza del Mercato Vecchio 3",{"c":11.5}],6,["Confessioni mezz’ora prima della Messa.\nMessalini bilingui all’ingresso.",{"c":10,"v":"i"}]],{"al":"c"}],
+  ["t",15,43,30,"IOANNES I, 1",{"f":"cinzel","c":9,"col":"rosso","al":"c"}],
+  ["t",14,50,32,"{rosso|I}n princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt, et sine ipso factum est nihil quod factum est.",{"f":"fell","c":12,"il":15.4}],
+  ["t",165,43,30,"PSALMUS XXV",{"f":"cinzel","c":9,"col":"rosso","al":"c"}],
+  ["t",164,50,32,"{rosso|L}avábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: ut áudiam vocem laudis, et enárrem univérsa mirabília tua.",{"f":"fell","c":12.5,"il":16}]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "mu-09",
+ "nome": "Pausa",
+ "area": "mu",
+ "idea": "La pausa di semiminima, il segno del silenzio in musica, alta quasi quanto il foglio: per un quarto d’ora l’organista siede e non suona",
+ "formato": "A5",
+ "colori": {"carta":"#f6c21c","nero":"#17130a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pausa"],
+  ["d","M27 0L66 46C52 60 52 70 68 89L77 100C54 88 38 95 58 126C18 108 14 76 52 81L23 47C40 33 41 20 27 0Z",{"x":39,"y":9,"sx":1.31,"f":"nero","n":"Segno di pausa"}],
+  ["liv","Testi"],
+  ["t",12,14,80,"Pausa",{"f":"abril","c":58,"n":"Titolo"}],
+  ["t",12,41,55,"Un quarto d’ora\ndi silenzio\nin cattedrale",{"f":"abril","c":19,"il":25}],
+  ["t",12,122,56,"L’organista sale,\napre la tastiera\ne non suona.\nNessuno parla.",{"f":"ssans","c":15,"il":20.5}],
+  ["t",12,165,62,"Ogni giorno\nalle 13",{"f":"abril","c":24,"il":28,"n":"Ora"}],
+  ["t",12,189,62,"dal 29 novembre\nal 23 dicembre 2027",{"f":"ssans","v":"sb","c":13,"il":17.5}],
+  ["t",78,189,58,"Duomo di Castelmora\nsi entra dalla porta nord",{"f":"ssans","v":"sb","c":13,"il":17.5,"al":"r"}]
+ ]
+}

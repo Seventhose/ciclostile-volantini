@@ -1,0 +1,20 @@
+{
+ "id": "fi-30",
+ "nome": "Io-Tu, il trattino",
+ "area": "fi",
+ "idea": "Due pronomi grandi come case e fra loro un trattino rosso ancora più forte: per Buber la parola è una sola",
+ "formato": "A3",
+ "colori": {"carta":"#d9e4ee","nero":"#13203a","rosso":"#e8452a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Parola"],
+  ["t",12,18,280,"IO",{"f":"archivo","c":490,"deco":1}],
+  ["t",0,222,279,"TU",{"f":"archivo","c":490,"al":"r","deco":1}],
+  ["liv","Trattino"],
+  ["r",72,158,153,40,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",18,362,124,"Martin Buber\nletto in due",{"f":"archivo","c":40,"il":46}],
+  ["t",156,362,123,"Ci si iscrive da soli e si legge in coppia con chi capita. Venti pagine, un tavolo ogni due, nessun relatore.",{"f":"plex","c":17.5,"il":23}],
+  ["t",156,393,123,"*Domenica 14 novembre 2027, ore 16*\nSala San Vito, via Lunga 6, Castelmora",{"f":"plex","c":17.5,"il":23}]
+ ]
+}

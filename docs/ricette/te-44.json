@@ -1,0 +1,20 @@
+{
+ "id": "te-44",
+ "nome": "Non è come un uovo",
+ "area": "te",
+ "idea": "Un uovo al tegamino grande come il foglio: guscio, albume e tuorlo sono la spiegazione della Trinità che tutti hanno sentito, ed è sbagliata",
+ "formato": "Q",
+ "colori": {"carta":"#e5422b","albume":"#fffdf5","tuorlo":"#ffb81c","nero":"#2a0f0a","bordo":"#f1dfc4"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Uovo"],
+  ["d","M20 40C32 14 62 20 82 10C108 -2 138 14 140 42C142 62 134 74 141 94C148 118 128 140 104 136C86 133 76 142 54 139C28 136 6 122 11 94C14 76 10 62 20 40Z",{"x":1.6,"y":2.2,"f":"nero/30/carta","n":"Ombra"}],
+  ["d","M20 40C32 14 62 20 82 10C108 -2 138 14 140 42C142 62 134 74 141 94C148 118 128 140 104 136C86 133 76 142 54 139C28 136 6 122 11 94C14 76 10 62 20 40Z",{"f":"albume","s":"bordo","sp":1.4,"n":"Albume"}],
+  ["e",96,93,34,{"f":"tuorlo","n":"Tuorlo"}],
+  ["d","M70.63,83.77A27,27,0,0,1 87.66,67.32",{"s":"albume","sp":3,"tondo":1,"n":"Luce"}],
+  ["liv","Testi"],
+  ["t",28,33,104,"Non è come\nun uovo",{"f":"fraunces","v":"bk","c":41,"il":40,"n":"Titolo"}],
+  ["t",69,78,54,"*Lunedì\n22 novembre 2027*\nore 21\nBar del Teatro\nCastelmora",{"f":"fraunces","c":13.5,"il":18.5,"al":"c","n":"Data"}],
+  ["t",20,74,38,"E nemmeno come\nun trifoglio, o\ncome l’acqua che\nè anche ghiaccio.\nLa Trinità e i suoi\nesempi sbagliati,\nun’eresia alla volta.",{"f":"fraunces","c":11.5,"il":16}]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "te-20",
+ "nome": "Calcedonia",
+ "area": "te",
+ "idea": "Due campi pieni si sovrappongono e nel tratto comune i colori restano tutti e due, a strisce: uniti senza confondersi, come dice il concilio del 451",
+ "formato": "A4",
+ "colori": {"carta":"#f6f3ea","blu":"#17409a","oro":"#f4b41f","nero":"#121a2e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campi"],
+  ["r",-3,-3,143,186,{"f":"blu","n":"Prima natura"}],
+  ["r",68,84,145,156,{"f":"oro","n":"Seconda natura"}],
+  ["liv","Incontro"],
+  ["r",68,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["r",80,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["r",92,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["r",104,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["r",116,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["r",128,84,6,99,{"f":"blu","n":"Striscia"}],
+  ["liv","Testi"],
+  ["t",14,18,120,"Vero\nDio",{"f":"jost","v":"b","c":88,"il":84,"col":"carta","n":"Titolo"}],
+  ["t",77,196,119,"Vero uomo",{"f":"jost","v":"b","adatta":1,"max":88,"al":"r","n":"Titolo"}],
+  ["t",152,18,46,"Il concilio di Calcedonia in un pomeriggio",{"f":"jost","c":16.5,"il":22}],
+  ["t",14,92,50,"senza confusione\nsenza mutamento",{"f":"jost","v":"m","c":14.5,"il":21,"col":"carta"}],
+  ["t",148,160,50,"senza divisione\nsenza separazione",{"f":"jost","v":"m","c":14.5,"il":21,"al":"r"}],
+  ["t",14,252,90,"Sabato\n9 ottobre 2027",{"f":"jost","v":"b","c":24,"il":28,"n":"Data"}],
+  ["t",108,252,88,"dalle 15 alle 19, Istituto di San Girolamo\nvia del Pozzo 4, Castelmora\nLezione, testo greco a fronte, domande.\nIngresso libero, merenda alle 17.",{"f":"jost","c":14.5,"il":20}]
+ ]
+}

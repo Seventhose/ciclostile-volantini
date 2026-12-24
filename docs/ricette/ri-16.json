@@ -1,0 +1,25 @@
+{
+ "id": "ri-16",
+ "nome": "Il tovagliolo col nome",
+ "area": "ri",
+ "idea": "Il tovagliolo arrotolato nel suo anello di legno: in refettorio è l’unica cosa personale, e chi resta una settimana ha il suo",
+ "formato": "DL",
+ "colori": {"carta":"#8f3b2a","lino":"#f7efdf","piega":"#dccdb2","riga":"#3f6b8a","legno":"#d9a05b","scuro":"#a96f30","nero":"#2c120b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tovagliolo"],
+  ["d","M32 6C44 1 60 10 71 5L68 62H34Z",{"f":"lino","n":"Lembo"}],
+  ["d","M34 62H68L74 128C60 134 44 122 27 129Z",{"f":"lino","n":"Rotolo"}],
+  ["d","M44 7L46 62L41 125M58 8L57 62L61 127",{"s":"piega","sp":1.3,"n":"Pieghe"}],
+  ["d","M32.6 17C44 12 60 21 70.5 16L70.2 21C60 26 44 17 32.9 22ZM29 116C44 110 60 122 73 116L73.6 121C60 127 44 115 28.4 121Z",{"f":"riga","n":"Righe blu"}],
+  ["liv","Anello"],
+  ["d","M25 50C36 55 66 55 77 50V77C66 82 36 82 25 77Z",{"f":"legno","n":"Anello"}],
+  ["d","M25 73C36 78 66 78 77 73V77C66 82 36 82 25 77Z",{"f":"scuro","n":"Spessore"}],
+  ["liv","Testi"],
+  ["t",28,60,46,"il tuo nome",{"f":"alegreya","v":"i","c":20,"al":"c"}],
+  ["t",9,141,82,"A tavola coi monaci",{"f":"alegreya","v":"b","adatta":1,"col":"lino","n":"Titolo"}],
+  ["t",9,153,82,"Una settimana allo stesso posto, in silenzio, mentre uno legge ad alta voce. Poi si lavano i piatti insieme.",{"f":"alegreya","c":12,"il":15.5,"col":"lino"}],
+  ["t",9,175,82,"Da domenica 10 a sabato 16 ottobre 2027",{"f":"alegreya","v":"b","c":12,"col":"legno/40/lino","n":"Data"}],
+  ["t",9,182,82,"Abbazia di San Girolamo, Castelmora\nSei posti, offerta libera\nforesteria@sangirolamo.example",{"f":"alegreya","c":12,"il":15.5,"col":"lino","n":"Luogo"}]
+ ]
+}

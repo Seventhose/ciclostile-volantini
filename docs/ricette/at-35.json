@@ -1,0 +1,24 @@
+{
+ "id": "at-35",
+ "nome": "Se sottolinei tutto",
+ "area": "at",
+ "idea": "La frase è passata tutta con l’evidenziatore, riga dopo riga e colore dopo colore: è la prova di quello che dice",
+ "formato": "A5",
+ "colori": {"carta":"#ffffff","giallo":"#f6ff3d","rosa":"#ff8fc8","verde":"#7dff9a","nero":"#111111"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Evidenziatore"],
+  ["d","M-3,12.2L138,11L141,28L-1,29.2Z",{"f":"giallo","n":"Passata"}],
+  ["d","M7,31L71,32L74,49L9,48Z",{"f":"rosa","n":"Passata"}],
+  ["d","M-3,53.9L148,53L151,70L-1,70.9Z",{"f":"verde","n":"Passata"}],
+  ["d","M8,72.6L101,74L104,91L10,89.6Z",{"f":"giallo","n":"Passata"}],
+  ["d","M7 91L88 89.5L90 96L8 98Z",{"f":"rosa","n":"Seconda passata"}],
+  ["d","M61 33L118 31L121 39L63 41Z",{"f":"verde","n":"Seconda passata"}],
+  ["liv","Testi"],
+  ["t",12,14.5,130,"Se sottolinei\ntutto,\nnon sottolinei\nniente.",{"f":"literata","v":"b","c":45,"il":59.5,"n":"Titolo"}],
+  ["t",12,112,124,"Quattro pomeriggi per imparare a studiare un libro di teologia: leggere con la matita, fare uno schema, spiegarlo a voce, buttare via il resto.",{"f":"literata","c":14,"il":20}],
+  ["t",12,145,60,"Mercoledì 6, 13,\n20 e 27 ottobre 2027\ndalle 15 alle 17",{"f":"literata","v":"b","c":14,"il":20,"n":"Data"}],
+  ["t",80,145,58,"Aula 1, primo piano\nFacoltà di Teologia\nCastelmora",{"f":"literata","c":14,"il":20}],
+  ["t",12,183,124,"Per matricole e per chi matricola non è più. Gratis.\nPorta un capitolo che non hai capito: tutor@facolta-teologia.example",{"f":"literata","c":11,"il":16}]
+ ]
+}

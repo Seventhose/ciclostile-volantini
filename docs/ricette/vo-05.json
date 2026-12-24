@@ -1,0 +1,29 @@
+{
+ "id": "vo-05",
+ "nome": "Corso di canto gregoriano",
+ "area": "vo",
+ "idea": "Il tetragramma rosso esce dal foglio e porta il vero incipit del Veni Creator con le sillabe sotto le note; il resto è allineato a sinistra",
+ "formato": "A5",
+ "colori": {"carta":"#fbf8ef","nero":"#1a1816","rosso":"#c0271d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Notazione"],
+  ["fig","rigo",6,22,150,{"note":"g h g f_g h g_j k j","passo":11,"f":"nero","f2":"rosso","w":154}],
+  ["t",17.43,70,20,"Ve",{"al":"c","f":"fell","c":15}],
+  ["t",33.5,70,20,"ni,",{"al":"c","f":"fell","c":15}],
+  ["t",49.57,70,20,"cre",{"al":"c","f":"fell","c":15}],
+  ["t",65.64,70,20,"á",{"al":"c","f":"fell","c":15}],
+  ["t",81.71,70,20,"tor",{"al":"c","f":"fell","c":15}],
+  ["t",97.79,70,20,"Spí",{"al":"c","f":"fell","c":15}],
+  ["t",113.86,70,20,"ri",{"al":"c","f":"fell","c":15}],
+  ["t",129.93,70,20,"tus",{"al":"c","f":"fell","c":15}],
+  ["liv","Testi"],
+  ["t",12,92,126,"Canto\ngregoriano",{"f":"cormorant","v":"sb","c":58,"il":48,"sp":-15}],
+  ["liv","Filetti"],
+  ["r",12,132,124,0.9,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["col",12,139,56,[["Otto lezioni per leggere e cantare i neumi",{"f":"fell","v":"i","c":15,"il":18}],7,["Ogni martedì dalle 20.45\nda martedì 5 ottobre\na martedì 23 novembre 2027",{"f":"fell","c":12,"il":15.5}]]],
+  ["t",78,139,58,"Lettura della notazione quadrata, solfeggio dei modi, pronuncia del latino. Si finisce cantando la Messa _Cum iubilo_ all’Immacolata. Non serve conoscere la musica: serve ascoltare.",{"f":"fell","c":11.5,"il":15}],
+  ["t",12,194,124,"Sala capitolare di San Girolamo · iscrizioni in sacrestia · 60 euro",{"f":"fell","c":11,"col":"rosso"}]
+ ]
+}

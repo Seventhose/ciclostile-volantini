@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; font-src 'self' file:; connect-src https:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Calendari ortodossi</title>
+<meta name="description" content="Proposte di calendari ortodossi dinamici, in cinque lingue, con stile nuovo e antico, da mettere in una pagina con una sola riga.">
+<link rel="stylesheet" href="vetrina.css">
+</head>
+<body class="vetrina">
+<header class="vetrina__testa" id="testa">
+  <h1 class="vetrina__titolo">Calendari ortodossi</h1>
+  <p class="vetrina__invito">Ogni proposta è viva: cambia mese, lingua e stile del calendario. Tocca un giorno per aprire il santo, il tropario e il digiuno.</p>
+</header>
+<nav class="filtri" id="filtri" aria-label="Filtra le proposte"></nav>
+<main class="vetrina__sala" id="sala"></main>
+<script src="js/motore.js"></script>
+<script src="js/componente.js"></script>
+<script src="dati/ornati.js"></script>
+<script src="modelli/elenco.js"></script>
+<script src="vetrina.js"></script>
+</body>
+</html>

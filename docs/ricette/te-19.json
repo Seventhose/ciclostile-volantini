@@ -1,0 +1,19 @@
+{
+ "id": "te-19",
+ "nome": "Una virgola",
+ "area": "te",
+ "idea": "Una virgola gigantesca fra due frasi uguali: spostandola cambia il giorno in cui il ladrone entra in paradiso",
+ "formato": "Q",
+ "colori": {"carta":"#86d0b1","nero":"#10231f","rosso":"#a81c14"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Virgola"],
+  ["d","M0 -36C22 -36 38 -20 38 6C38 44 12 76 -30 90L-35 80C-10 68 4 54 5 34C-20 38 -37 22 -37 0C-37 -21 -21 -36 0 -36Z",{"x":107,"y":42,"sx":0.84,"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,13,60,"Ti dico{rosso|,}\noggi sarai\ncon me",{"f":"caslon","v":"b","c":23,"il":27,"n":"Titolo"}],
+  ["t",12,53,60,"Ti dico\noggi{rosso|,} sarai\ncon me",{"f":"caslon","v":"b","c":23,"il":27,"n":"Titolo"}],
+  ["t",12,92,56,"Luca non mise la virgola. L’hanno messa gli editori, e non tutti nello stesso posto.",{"f":"plex","c":12,"il":16.5}],
+  ["t",12,119,58,"*La punteggiatura\ndella Bibbia*\nTre versetti in tre sere",{"f":"plex","c":12,"il":16.5}],
+  ["t",88,119,50,"*Lunedì 8, 15 e 22\nnovembre 2027,* ore 21\nLibreria del Chiostro\nCastelmora",{"f":"plex","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

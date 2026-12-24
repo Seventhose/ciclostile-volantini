@@ -1,0 +1,28 @@
+{
+ "id": "mu-37",
+ "nome": "Singhiozzo",
+ "area": "mu",
+ "idea": "La tecnica medievale dell’hoquetus, il singhiozzo: due cantori si dividono la melodia una nota per uno. Qui si dividono una parola, una lettera per colonna",
+ "formato": "A4",
+ "colori": {"carta":"#ffd9e6","rosso":"#e0301e","blu":"#1b2a7a","nero":"#161c4a","crema":"#fff5ee"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Voci"],
+  ["r",-3,-3,108,222,{"f":"rosso","n":"Prima voce"}],
+  ["r",105,-3,108,222,{"f":"blu","n":"Seconda voce"}],
+  ["liv","Testi"],
+  ["t",14,14,82,"S",{"f":"dmserif","c":112,"al":"c","col":"crema","deco":1,"n":"Lettera"}],
+  ["t",14,51,82,"N",{"f":"dmserif","c":112,"al":"c","col":"crema","deco":1,"n":"Lettera"}],
+  ["t",14,88,82,"H",{"f":"dmserif","c":112,"al":"c","col":"crema","deco":1,"n":"Lettera"}],
+  ["t",14,125,82,"O",{"f":"dmserif","c":112,"al":"c","col":"crema","deco":1,"n":"Lettera"}],
+  ["t",14,162,82,"Z",{"f":"dmserif","c":112,"al":"c","col":"crema","deco":1,"n":"Lettera"}],
+  ["t",114,32,82,"I",{"f":"dmserif","c":112,"al":"c","col":"carta","deco":1,"n":"Lettera"}],
+  ["t",114,69,82,"G",{"f":"dmserif","c":112,"al":"c","col":"carta","deco":1,"n":"Lettera"}],
+  ["t",114,106,82,"I",{"f":"dmserif","c":112,"al":"c","col":"carta","deco":1,"n":"Lettera"}],
+  ["t",114,143,82,"Z",{"f":"dmserif","c":112,"al":"c","col":"carta","deco":1,"n":"Lettera"}],
+  ["t",114,180,82,"O",{"f":"dmserif","c":112,"al":"c","col":"carta","deco":1,"n":"Lettera"}],
+  ["t",14,229,182,"Singhiozzo per due voci",{"f":"dmserif","c":34,"n":"Titolo"}],
+  ["t",14,249,88,"Nel Trecento i cantori si passavano la melodia una nota per uno, e il papa si arrabbiò. Si prova a farlo in coppia.",{"f":"ssans","c":15.5,"il":21}],
+  ["t",112,249,86,"*Venerdì 29 ottobre 2027, ore 20.45*\nSanta Cecilia, vicolo dei Cantori\nCastelmora. Laboratorio, 12 euro\n000 000 0000",{"f":"ssans","c":15.5,"il":21,"n":"Data"}]
+ ]
+}

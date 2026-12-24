@@ -1,0 +1,30 @@
+{
+ "id": "pr-33",
+ "nome": "Veterinaria, il cono",
+ "area": "pr",
+ "idea": "Il cane visto di spalle dentro il collare a cono: spuntano solo le orecchie, e chi ha un cane sa già tutto dei prossimi dieci giorni",
+ "formato": "A5",
+ "colori": {"carta":"#1f7a7d","cono":"#f8f5ea","dentro":"#cfd8d0","cane":"#6b3a20","scuro":"#54290f","rosa":"#d98f78","rosso":"#e4502f","nero":"#1c2b2b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cono, dentro"],
+  ["d","M7,47a67,15,0,1,1,134,0a67,15,0,1,1,-134,0z",{"f":"dentro","n":"Bordo"}],
+  ["liv","Cane"],
+  ["d","M44 62C44 34 56 27 74 27C92 27 104 34 104 62Z",{"f":"cane","n":"Testa"}],
+  ["d","M49 44C40 38 32 22 35 8C50 11 62 20 65 32Z",{"f":"scuro","n":"Orecchio"}],
+  ["d","M99 44C108 38 116 22 113 8C98 11 86 20 83 32Z",{"f":"scuro","n":"Orecchio"}],
+  ["d","M50 134C30 142 -3 158 -3 184V213H151V184C151 158 118 142 98 134Z",{"f":"cane","n":"Spalle"}],
+  ["liv","Cono"],
+  ["d","M7 47A67 15 0 0 0 141 47L101 137A27 6 0 0 1 47 137Z",{"f":"cono","n":"Cono"}],
+  ["d","M112 57L89 140",{"s":"dentro","sp":1,"n":"Giunta"}],
+  ["e",110.34,76.26,1.5,{"f":"carta","n":"Bottone"}],
+  ["e",103.9,99.5,1.5,{"f":"carta","n":"Bottone"}],
+  ["e",97.46,122.74,1.5,{"f":"carta","n":"Bottone"}],
+  ["d","M46.6 134A27 6 0 0 0 101.4 134L99.6 141A26 6 0 0 1 48.4 141Z",{"f":"rosso","n":"Collare"}],
+  ["liv","Testi"],
+  ["t",30,74,76,"Dieci\ngiorni\ncosì",{"f":"fraunces","v":"bk","c":38,"il":36,"al":"c","n":"Titolo"}],
+  ["t",12,161,124,"Poi togliamo i punti e passa tutto",{"f":"fraunces","v":"b","c":16,"al":"c","col":"cono"}],
+  ["t",14,175,58,"Dott.ssa Silvia Arru\nveterinaria, cani e gatti\nvia del Fossato 11, Castelmora",{"f":"atkinson","c":11,"il":15.5,"col":"cono"}],
+  ["t",80,175,56,"da lunedì a sabato, 9-12 e 16-19\nurgenze anche la notte\n*000 000 0000*",{"f":"atkinson","c":11,"il":15.5,"col":"cono"}]
+ ]
+}

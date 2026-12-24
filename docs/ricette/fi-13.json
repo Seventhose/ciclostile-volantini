@@ -1,0 +1,18 @@
+{
+ "id": "fi-13",
+ "nome": "Gara di domande",
+ "area": "fi",
+ "idea": "Un punto interrogativo bodoniano fuori scala tagliato dal bordo; tutto il resto piccolo e ordinato nel suo vuoto",
+ "formato": "A5",
+ "colori": {"carta":"#f7d44c","nero":"#17140c","rosso":"#c9271c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno"],
+  ["t",56,14,150,"?",{"f":"bodoni","v":"b","c":690,"deco":1,"col":"nero"}],
+  ["liv","Testi"],
+  ["t",12,15,60,"Gara di\ndomande",{"f":"jost","v":"b","c":29,"il":30}],
+  ["t",12,43,46,"per studenti dai 15 ai 19 anni",{"f":"jost","c":13,"il":16.5}],
+  ["t",12,128,46,"Vince chi fa la domanda migliore, non chi risponde.",{"f":"jost","v":"m","c":15,"il":19}],
+  ["t",12,164,58,"*Sabato 20 marzo 2027*\nore 9, Liceo Classico\n«Vittoria Colonna»\niscrizioni a scuola\nentro il 6 marzo",{"f":"jost","c":13,"il":17}]
+ ]
+}

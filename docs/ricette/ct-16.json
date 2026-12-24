@@ -1,0 +1,28 @@
+{
+ "id": "ct-16",
+ "nome": "Ci vuole vento",
+ "area": "ct",
+ "idea": "Una girandola di carta: da sola sta ferma, e il corso per la Cresima parte da questa osservazione",
+ "formato": "Q",
+ "colori": {"carta":"#fff1cf","a":"#e4402c","b":"#f7b21a","c":"#1d8f7c","d":"#2f56b8","asta":"#7a4a22","nero":"#20222e"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Asta"],
+  ["d","M100 50L88 152H92.6L103.6 50Z",{"f":"asta","n":"Asta"}],
+  ["liv","Girandola"],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C24 -51 40 -44 50 -33C30 -31 12 -18 0 0Z",{"x":101,"y":50,"rot":14,"f":"a","n":"Vela"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C14 -42 18 -32 19 -20C12 -14 5 -7 0 0Z",{"x":101,"y":50,"rot":14,"f":"a/72/nero","n":"Risvolto"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C24 -51 40 -44 50 -33C30 -31 12 -18 0 0Z",{"x":101,"y":50,"rot":104,"f":"b","n":"Vela"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C14 -42 18 -32 19 -20C12 -14 5 -7 0 0Z",{"x":101,"y":50,"rot":104,"f":"b/72/nero","n":"Risvolto"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C24 -51 40 -44 50 -33C30 -31 12 -18 0 0Z",{"x":101,"y":50,"rot":194,"f":"c","n":"Vela"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C14 -42 18 -32 19 -20C12 -14 5 -7 0 0Z",{"x":101,"y":50,"rot":194,"f":"c/72/nero","n":"Risvolto"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C24 -51 40 -44 50 -33C30 -31 12 -18 0 0Z",{"x":101,"y":50,"rot":284,"f":"d","n":"Vela"}],
+  ["d","M0 0C-5 -20 -3 -40 7 -52C14 -42 18 -32 19 -20C12 -14 5 -7 0 0Z",{"x":101,"y":50,"rot":284,"f":"d/72/nero","n":"Risvolto"}],
+  ["e",101,50,4.4,{"f":"nero","n":"Spillo"}],
+  ["liv","Testi"],
+  ["t",12,14,46,"Ci\nvuole\nvento",{"f":"nunito","v":"bk","c":36,"il":37,"n":"Titolo"}],
+  ["t",12,110,70,"Un anno verso la Cresima, per chi fa la seconda media. Si costruisce, si esce, si aiuta qualcuno.",{"f":"nunito","v":"b","c":11.5,"il":16}],
+  ["t",99,110,42,"Domenica 16\ngennaio 2028, ore 11\nSalone di San Marco\nCastelmora",{"f":"nunito","v":"b","c":11.5,"il":16,"n":"Data"}]
+ ]
+}

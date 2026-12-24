@@ -1,0 +1,20 @@
+{
+ "id": "so-09",
+ "nome": "Sta arrivando lunedì",
+ "area": "so",
+ "idea": "Una pinna di squalo taglia l’acqua e sotto c’è scritto lunedì: la scadenza delle iscrizioni si avvicina così, senza far rumore",
+ "formato": "PQ",
+ "colori": {"carta":"#ffd95a","acqua":"#0b6fa4","schiuma":"#ffffff","pinna":"#34465a","nero":"#12293a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Squalo"],
+  ["d","M50 66C54 44 66 26 86 19C82 34 84 52 92 66Z",{"f":"pinna","n":"Pinna"}],
+  ["liv","Acqua"],
+  ["d","M-3 63q6 -4 12 0q6 4 12 0q6 -4 12 0q6 4 12 0q6 -4 12 0q6 4 12 0q6 -4 12 0q6 4 12 0q6 -4 12 0q6 4 12 0V111H-3Z",{"f":"acqua","n":"Acqua"}],
+  ["d","M42 61Q47 57 52 60.5M90 60Q95 56 100 61",{"s":"schiuma","sp":1.6,"tondo":1,"n":"Schiuma"}],
+  ["liv","Testi"],
+  ["t",8,9,60,"Sta\narrivando",{"f":"bebas","c":40,"il":37}],
+  ["t",8,70,92,"lunedì",{"f":"bebas","c":68,"col":"schiuma","n":"Titolo"}],
+  ["t",8,91,92,"Le iscrizioni al corso di nuoto\nchiudono lunedì 20 settembre 2027",{"f":"plexc","v":"sb","c":13,"il":17,"col":"schiuma","n":"Data"}]
+ ]
+}

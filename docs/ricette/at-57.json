@@ -1,0 +1,28 @@
+{
+ "id": "at-57",
+ "nome": "Avvocato del diavolo",
+ "area": "at",
+ "idea": "La targa d’ottone di uno studio legale, avvitata al muro: l’avvocato del diavolo è esistito davvero, nei processi di canonizzazione",
+ "formato": "A6o",
+ "colori": {"carta":"#7b2233","ottone":"#dfae45","scuro":"#8a6216","crema":"#ffeeda","nero":"#2b1a06"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Targa"],
+  ["r",9,9,130,60,{"f":"ottone","n":"Targa"}],
+  ["r",12,12,124,54,{"s":"scuro","sp":0.7,"n":"Filo inciso"}],
+  ["e",17,17,2.5,{"f":"scuro","n":"Vite"}],
+  ["d","M-1.8 0H1.8",{"x":17,"y":17,"rot":30,"s":"ottone","sp":0.7}],
+  ["e",131,17,2.5,{"f":"scuro","n":"Vite"}],
+  ["d","M-1.8 0H1.8",{"x":131,"y":17,"rot":-20,"s":"ottone","sp":0.7}],
+  ["e",17,61,2.5,{"f":"scuro","n":"Vite"}],
+  ["d","M-1.8 0H1.8",{"x":17,"y":61,"rot":70,"s":"ottone","sp":0.7}],
+  ["e",131,61,2.5,{"f":"scuro","n":"Vite"}],
+  ["d","M-1.8 0H1.8",{"x":131,"y":61,"rot":10,"s":"ottone","sp":0.7}],
+  ["liv","Testi"],
+  ["t",24,18,100,"studio legale",{"f":"playfair","v":"i","c":15,"al":"c"}],
+  ["t",19,29,110,"Avv. del Diavolo",{"f":"playfair","v":"b","adatta":1,"max":44,"al":"c","n":"Titolo"}],
+  ["t",19,46,110,"cause dei santi dal 1587\nsi riceve solo su appuntamento",{"f":"playfair","c":14,"il":20,"al":"c"}],
+  ["t",9,77,62,"Il promotore della fede doveva trovare i difetti dei candidati agli altari. Una lezione su come lavorava.",{"f":"ssans","c":11,"il":14.6,"col":"crema"}],
+  ["t",80,77,59,"*Martedì 16 novembre 2027, ore 17*\nFacoltà di Teologia, aula 4\nvia dei Chierici 2, Castelmora\nIngresso libero",{"f":"ssans","c":11,"il":14.6,"col":"crema","n":"Data"}]
+ ]
+}

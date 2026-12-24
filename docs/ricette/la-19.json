@@ -1,0 +1,17 @@
+{
+ "id": "la-19",
+ "nome": "Brekekekex",
+ "area": "la",
+ "idea": "Il verso delle rane di Aristofane riempie lo stagno da riva a riva: il primo greco che si impara gridando",
+ "formato": "DLo",
+ "colori": {"carta":"#0f4a35","nero":"#0b2f22","lime":"#c5e84a","chiaro":"#eefad0"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,12,192,"βρεκεκεκὲξ",{"f":"alegreya","v":"b","adatta":1,"col":"lime","n":"Titolo"}],
+  ["t",9,60,130,"κοὰξ κοάξ",{"f":"alegreya","v":"b","c":46,"col":"chiaro"}],
+  ["t",9,82,88,"Così gracidano le Rane di Aristofane.\nSi legge in coro, in greco, vicino allo stagno.",{"f":"alegreya","c":12,"il":15.5,"col":"chiaro"}],
+  ["t",118,62,84,"*Sabato 10 giugno 2028, ore 21*\nCascina Fontanile, strada dell’Argine 2\nCastelmora. Non serve sapere il greco,\nserve avere voce. Stivali consigliati.",{"f":"alegreya","c":12,"il":15.5,"col":"chiaro"}]
+ ]
+}

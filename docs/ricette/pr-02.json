@@ -1,0 +1,19 @@
+{
+ "id": "pr-02",
+ "nome": "Consulenza, passaggio di testimone",
+ "area": "pr",
+ "idea": "Impianto svizzero: una domanda grande a bandiera, due rettangoli che si passano uno spazio rosso",
+ "formato": "A5",
+ "colori": {"carta":"#ffffff","nero":"#121212","rosso":"#d3230f","grigio":"#e3e3df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Figura"],
+  ["r",-3,98,92,28,{"f":"nero"}],
+  ["r",62,126,89,28,{"f":"grigio"}],
+  ["r",62,112,27,28,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",12,14,128,"Chi comanda\nquando il\nfondatore va\nin pensione?",{"f":"ssans","v":"sb","c":45,"il":48,"sp":-18}],
+  ["t",12,165,58,"Accompagniamo le imprese di famiglia da una generazione all’altra. Senza liti, con un calendario.",{"f":"ssans","c":13,"il":17.5}],
+  ["t",80,165,58,"*Passaggi*\nconsulenza d’impresa\nvia Garibaldi 9, Castelmora\ninfo@passaggi.example",{"f":"ssans","c":13,"il":17.5}]
+ ]
+}

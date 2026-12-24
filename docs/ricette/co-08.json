@@ -1,0 +1,30 @@
+{
+ "id": "co-08",
+ "nome": "Le carte ritrovate, dattiloscritto",
+ "area": "co",
+ "idea": "Foglio d’ufficio battuto a macchina con protocollo, fori, timbro storto e segni di matita rossa",
+ "formato": "A5",
+ "colori": {"carta":"#f2e8cd","nero":"#2a2622","rosso":"#b5261e","timbro":"#2c3f8d","foro":"#8a8070"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fori"],
+  ["e",8.5,62,3,{"f":"foro"}],
+  ["e",8.5,142,3,{"f":"foro"}],
+  ["liv","Testi"],
+  ["t",22,15,80,"Prot. n. 114/27\nCastelmora, 12 marzo 2027",{"f":"courier","c":12.5,"il":19}],
+  ["t",22,37,114,"OGGETTO: le carte ritrovate.\nConvegno di studi storici.",{"f":"courier","c":14,"il":21,"v":"b"}],
+  ["t",22,60,114,"Si porta a conoscenza della S.V. che nel sottotetto del vecchio municipio sono state rinvenute undici casse di documenti, dal 1861 al 1943, che nessuno cercava più.\n \nGli storici che le hanno aperte ne riferiranno in pubblico *sabato 10 aprile 2027, dalle ore 9,* nella sala consiliare.\n \nIn tale occasione i cittadini potranno cercare i nomi dei propri nonni.\n \nCon osservanza,",{"f":"courier","c":12.5,"il":19}],
+  ["t",22,163,60,"l’Archivista\n(dott. G. Balla)",{"f":"courier","c":12.5,"il":19}],
+  ["liv","Matita rossa"],
+  ["d","M22 51.5C50 49.8 74 52.6 92 50.6",{"s":"rosso","sp":0.9,"tondo":1}],
+  ["d","M17 107C13.5 108 14 129 17.4 130",{"s":"rosso","sp":0.9,"tondo":1}],
+  ["liv","Timbro"],
+  ["e",111,172,22,{"s":"timbro","sp":1.1}],
+  ["e",111,172,20.4,{"s":"timbro","sp":0.35}],
+  ["e",111,172,13.2,{"s":"timbro","sp":0.35}],
+  ["arcoTesto",111,172,15.1,"ARCHIVIO COMUNALE",{"f":"oswald","v":"b","c":11.5,"sp":60,"col":"timbro","a0":-102}],
+  ["arcoTesto",111,172,18.4,"CASTELMORA",{"f":"oswald","v":"b","c":11.5,"sp":60,"col":"timbro","a0":78,"verso":-1}],
+  ["liv","Testi"],
+  ["t",99.6,171,24,"INGRESSO\nLIBERO",{"f":"oswald","v":"b","c":11.5,"il":14.5,"al":"c","col":"timbro","rot":-12}]
+ ]
+}

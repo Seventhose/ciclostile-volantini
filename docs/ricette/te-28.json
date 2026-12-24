@@ -1,0 +1,21 @@
+{
+ "id": "te-28",
+ "nome": "Per uno iota",
+ "area": "te",
+ "idea": "La lettera più piccola del greco alta quanto il foglio, in mezzo alla parola di Nicea: con lei o senza di lei cambia tutto",
+ "formato": "A5o",
+ "colori": {"carta":"#eceff0","rosso":"#d3271b","nero":"#17191c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Iota"],
+  ["t",66,-36,80,"ι",{"f":"garamond","v":"b","c":740,"deco":1,"col":"rosso","al":"c","n":"Iota"}],
+  ["liv","Testi"],
+  ["t",8,60,74,"ὁμο",{"f":"garamond","v":"b","c":66,"al":"r","n":"Titolo"}],
+  ["t",128,60,74,"ούσιος",{"f":"garamond","v":"b","c":66,"n":"Titolo"}],
+  ["t",12,13,60,"Per uno iota",{"f":"garamond","v":"b","c":25}],
+  ["t",12,25,58,"Nicea, anno 325",{"f":"garamond","v":"i","c":15}],
+  ["t",12,90,66,"*Senza:* della stessa sostanza.\n*Con:* di sostanza simile.\nIn mezzo, cinquant’anni di litigi.",{"f":"garamond","c":14,"il":19}],
+  ["t",147,88,56,"*Giovedì\n18 novembre 2027, ore 18*\nBiblioteca del Seminario\nvia dei Chierici 2, Castelmora",{"f":"garamond","c":13,"il":18,"n":"Data"}],
+  ["t",147,119,56,"Lezione di storia dei concili,\ncon il testo del Credo in mano",{"f":"garamond","v":"i","c":13,"il":18}]
+ ]
+}

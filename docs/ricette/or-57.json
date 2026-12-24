@@ -1,0 +1,18 @@
+{
+ "id": "or-57",
+ "nome": "Slavo ecclesiastico, la jat’",
+ "area": "or",
+ "idea": "La jat’ è uscita dal russo nel 1918 ma in chiesa si legge ancora: la lettera scomparsa occupa il foglio intero e invita a impararla",
+ "formato": "A3",
+ "colori": {"carta":"#e6402a","nero":"#1e0e0c","crema":"#fff0d8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,24,273,"Ѣ",{"f":"garamond","v":"b","c":1045,"col":"nero","n":"Lettera"}],
+  ["t",20,304,257,"La lettera che non c’è più",{"f":"garamond","adatta":1,"col":"crema","n":"Titolo"}],
+  ["t",20,336,118,"хлѣбъ, вѣра, свѣтъ\npane, fede, luce",{"f":"garamond","v":"b","c":27,"il":35,"col":"nero"}],
+  ["t",20,366,118,"Tolta dal russo nel 1918, in chiesa\nsi legge ancora ogni domenica.",{"f":"garamond","c":21,"il":28,"col":"nero"}],
+  ["t",150,336,127,"Corso di slavo ecclesiastico\nda lunedì 11 ottobre 2027, ore 20.30",{"f":"garamond","v":"b","c":21,"il":28,"col":"nero"}],
+  ["t",150,360,127,"Dieci lunedì per leggere ad alta voce i salmi\ne il Padre nostro. Non serve sapere il russo.\nSanti Cirillo e Metodio, salita del Forno 2,\nCastelmora",{"f":"garamond","c":21,"il":28,"col":"nero"}]
+ ]
+}

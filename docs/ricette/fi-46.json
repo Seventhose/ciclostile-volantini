@@ -1,0 +1,24 @@
+{
+ "id": "fi-46",
+ "nome": "Il maiale di Pirrone",
+ "area": "fi",
+ "idea": "Il foglio è il muso di un maiale tranquillo: Pirrone, nella tempesta, indicò ai compagni un maialino che continuava a mangiare",
+ "formato": "Q",
+ "colori": {"carta":"#f3a3b1","muso":"#e4748a","nero":"#43101f","chiaro":"#ffe3e6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Orecchie"],
+  ["d","M-3 -3H50C44 20 26 36 -3 40Z",{"f":"muso","n":"Orecchio"}],
+  ["d","M151 -3H98C104 20 122 36 151 40Z",{"f":"muso","n":"Orecchio"}],
+  ["liv","Occhi"],
+  ["d","M38 40Q45 33 52 40M96 40Q103 33 110 40",{"s":"nero","sp":2.4,"tondo":1,"n":"Occhi chiusi"}],
+  ["liv","Grugno"],
+  ["e",74,66,38,{"ry":26,"f":"muso","n":"Grugno"}],
+  ["e",60,66,6.5,{"ry":11,"f":"nero","n":"Narice"}],
+  ["e",88,66,6.5,{"ry":11,"f":"nero","n":"Narice"}],
+  ["liv","Testi"],
+  ["t",12,100,124,"Calma in tempesta",{"f":"nunito","v":"bk","adatta":1,"n":"Titolo"}],
+  ["t",12,116,62,"La nave ballava, tutti gridavano, un maialino mangiava. Pirrone lo indicò: il saggio sta così.",{"f":"nunito","v":"b","c":11.5,"il":15.5}],
+  ["t",82,116,56,"Domenica 3 ottobre 2027\nore 17, Agriturismo\nLe Due Querce, Castelmora\nPorta merenda.",{"f":"nunito","v":"b","c":11.5,"il":15.5}]
+ ]
+}

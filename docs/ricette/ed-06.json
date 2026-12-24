@@ -1,0 +1,25 @@
+{
+ "id": "ed-06",
+ "nome": "Scaffale vuoto",
+ "area": "ed",
+ "idea": "Tre ripiani deserti e un solo libro rosso inclinato: la biblioteca del carcere comincia da lì e chiede gli altri",
+ "formato": "A4o",
+ "colori": {"carta":"#17483a","legno":"#c98d4b","rosso":"#e4492d","nero":"#0b261e","crema":"#f8eed6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scaffale"],
+  ["r",-3,70,303,6,{"f":"legno","n":"Ripiano"}],
+  ["r",-3,138,303,6,{"f":"legno","n":"Ripiano"}],
+  ["r",-3,200,303,13,{"f":"legno","n":"Ripiano"}],
+  ["r",196,-3,6,206,{"f":"legno","n":"Montante"}],
+  ["liv","Libro"],
+  ["d","M0 0H21V-56H0Z",{"x":218.6,"y":137.8,"rot":-16,"f":"rosso","n":"Libro"}],
+  ["d","M0 -8H21V-10.4H0ZM0 -45H21V-47.4H0Z",{"x":218.6,"y":137.8,"rot":-16,"f":"crema","n":"Libro"}],
+  ["liv","Testi"],
+  ["t",14,25,176,"Uno c’è già",{"f":"fraunces","v":"b","adatta":1,"max":92,"col":"crema","n":"Titolo"}],
+  ["t",14,92,176,"La biblioteca del carcere di Castelmora\nha ottocento posti sugli scaffali.\nPortaci un libro che rileggeresti.",{"f":"fraunces","c":21,"il":29,"col":"crema"}],
+  ["t",14,152,84,"Romanzi, dizionari, fumetti,\nlibri in arabo, romeno e spagnolo.\nNiente copertine rigide: non entrano.",{"f":"fraunces","c":13.5,"il":20,"col":"crema"}],
+  ["t",112,152,78,"*Dal 4 al 30 ottobre 2027*\nLibreria del Chiostro, via dei Tigli 3\nda lunedì a sabato, 9-13 e 16-19.30",{"f":"fraunces","c":13.5,"il":20,"col":"crema","n":"Data"}],
+  ["t",212,152,72,"Raccolta a cura\ndei volontari di San Vito\n000 000 0000",{"f":"fraunces","c":13.5,"il":20,"col":"crema"}]
+ ]
+}

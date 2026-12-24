@@ -1,0 +1,26 @@
+{
+ "id": "ca-22",
+ "nome": "Tè alle ventidue",
+ "area": "ca",
+ "idea": "Il thermos rosso che la ronda del freddo porta in giro la notte, col bicchiere già svitato: prima delle coperte si offre qualcosa di caldo",
+ "formato": "A6",
+ "colori": {"carta":"#121a35","rosso":"#f5594a","scuro":"#b3241a","acciaio":"#d3d9df","crema":"#fff2d8"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Thermos"],
+  ["d","M73 22H89V31H73Z",{"f":"acciaio","n":"Tappo"}],
+  ["d","M70 31H92C92 38 98 40 98 47V122A4 4 0 0 1 94 126H68A4 4 0 0 1 64 122V47C64 40 70 38 70 31Z",{"f":"rosso","n":"Thermos"}],
+  ["r",64,54,34,4,{"f":"acciaio"}],
+  ["r",64,112,34,4,{"f":"acciaio"}],
+  ["r",88,58,5,54,{"f":"scuro","n":"Ombra"}],
+  ["d","M40 106H60L57.5 126H42.5Z",{"f":"acciaio","n":"Bicchiere"}],
+  ["d","M46 101C43 97 49 94 46 89M54 101C51 97 57 94 54 89",{"s":"crema","sp":1.4,"tondo":1,"n":"Vapore"}],
+  ["r",-3,126,111,25,{"f":"rosso","n":"Banco"}],
+  ["liv","Testi"],
+  ["t",9,12,60,"Tè alle\nventidue",{"f":"caslon","v":"b","c":31,"il":31,"col":"crema","n":"Titolo"}],
+  ["t",9,40,50,"La ronda del freddo\ngira ogni notte fra\nstazione e portici.",{"f":"caslon","c":10.5,"il":15,"col":"crema"}],
+  ["t",9,60,50,"*Dal 10 gennaio\nal 10 marzo 2028*\nPartenza alle 21.30\nvia dei Tigli 9",{"f":"caslon","c":10.5,"il":15,"col":"crema","n":"Data"}],
+  ["t",9,132,87,"Serve chi guidi il furgone una notte ogni dieci.\n000 000 0000, Castelmora",{"f":"caslon","c":10.5,"il":15,"col":"carta"}]
+ ]
+}

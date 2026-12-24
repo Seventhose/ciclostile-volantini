@@ -1,0 +1,23 @@
+{
+ "id": "co-55",
+ "nome": "Che puzza, molletta",
+ "area": "co",
+ "idea": "Una molletta da bucato alta come il manifesto: è quella che si mette sul naso, e il convegno racconta gli odori delle città prima delle fogne",
+ "formato": "A3",
+ "colori": {"carta":"#d6e021","legno":"#e2a25f","scuro":"#a8662c","ferro":"#5b6468","nero":"#1c1f0a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Molletta"],
+  ["d","M1.5 4C2 -8 28 -10 33 2L39 78L33 84V100L40 106L68 246C70 260 50 264 46 252L10 122C4 112 1.5 104 1.5 92V56C13 50 13 32 1.5 26Z",{"x":208,"y":116,"rot":7,"f":"legno","n":"Legno destro"}],
+  ["d","M-1.5 4C-2 -8 -28 -10 -33 2L-39 78L-33 84L-33 100L-40 106L-68 246C-70 260 -50 264 -46 252L-10 122C-4 112 -1.5 104 -1.5 92L-1.5 56C-13 50 -13 32 -1.5 26Z",{"x":208,"y":116,"rot":7,"f":"scuro","n":"Legno sinistro"}],
+  ["d","M-18,92a18,18,0,1,1,36,0a18,18,0,1,1,-36,0zM-10,92a10,10,0,1,0,20,0a10,10,0,1,0,-20,0z",{"x":208,"y":116,"rot":7,"f":"ferro","n":"Molla"}],
+  ["d","M-34 92H-14M14 92H34",{"x":208,"y":116,"rot":7,"s":"ferro","sp":6,"tondo":1,"n":"Filo della molla"}],
+  ["liv","Testi"],
+  ["t",16,24,265,"Che puzza",{"f":"abril","adatta":1,"max":190,"n":"Titolo"}],
+  ["t",18,112,138,"Convegno di storia degli odori: concerie, stalle in centro, cucine senza finestra, incenso, brillantina.",{"f":"ssans","c":29,"il":38}],
+  ["t",18,206,120,"*Mercoledì 15 marzo 2028*\ndalle 9.30 alle 17\nEx conceria, via dei Conciatori 40\nCastelmora",{"f":"ssans","c":23,"il":32,"n":"Data"}],
+  ["t",18,268,100,"Dodici barattoli da annusare:\nchi li riconosce tutti\nriceve una saponetta.",{"f":"ssans","c":23,"il":32}],
+  ["t",18,374,130,"Ingresso libero, finestre aperte.\nInfo 000 000 0000",{"f":"ssans","c":23,"il":32}]
+ ]
+}

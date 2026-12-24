@@ -1,0 +1,24 @@
+{
+ "id": "la-12",
+ "nome": "Muscolo, topolino",
+ "area": "la",
+ "idea": "Un topo grande come il foglio: in latino musculus è il topolino, perché il muscolo che si gonfia sembra un topo sotto la pelle",
+ "formato": "A5",
+ "colori": {"carta":"#f2795a","nero":"#2b1016","chiaro":"#fff0e2","rosa":"#ffc3ad"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Topo"],
+  ["d","M100 88C128 92 122 58 104 48C84 36 90 10 151 14",{"s":"nero","sp":3.2,"tondo":1,"n":"Coda"}],
+  ["d","M10 78C18 62 30 52 46 48C58 34 78 34 92 44C110 57 114 78 108 95H30C20 95 14 90 10 78Z",{"f":"nero","n":"Topo"}],
+  ["e",46,44,11.5,{"f":"nero","n":"Orecchio"}],
+  ["e",46.5,45,7,{"f":"rosa","n":"Orecchio"}],
+  ["e",27,69,2.2,{"f":"chiaro","n":"Occhio"}],
+  ["e",10.5,78.5,3,{"f":"rosa","n":"Naso"}],
+  ["d","M18 80L2 74M18 82L1 83M19 84L4 91",{"s":"nero","sp":0.7,"n":"Baffi"}],
+  ["d","M34 95Q26 101 20 98M84 95Q74 102 66 98",{"s":"nero","sp":4.4,"tondo":1,"n":"Zampe"}],
+  ["liv","Testi"],
+  ["t",12,112,124,"Muscolo vuol\ndire topolino",{"f":"caslon","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",12,157,60,"_Mus_, il topo. _Musculus_, il topolino, e anche quello che si muove nel braccio quando lo pieghi.",{"f":"caslon","c":12,"il":17}],
+  ["t",80,157,58,"*Latino in palestra*\nogni lunedì alle 19\ndal 10 gennaio\nal 29 maggio 2028\nPalestra San Vito\nVenti lezioni, 80 euro",{"f":"caslon","c":12,"il":17}]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "af-43",
+ "nome": "Da che parte guarda?",
+ "area": "af",
+ "idea": "Il cubo di Necker, dodici spigoli uguali: a furia di guardarlo si gira da solo, e nessuno ha toccato il foglio",
+ "formato": "A5",
+ "colori": {"carta":"#cdb9f7","nero":"#1b1033","bianco":"#fffaff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cubo"],
+  ["d","M15 53L95 53L95 133L15 133Z",{"s":"nero","sp":4.2,"n":"Faccia"}],
+  ["d","M53 15L133 15L133 95L53 95Z",{"s":"nero","sp":4.2,"n":"Faccia"}],
+  ["l",15,53,53,15,{"s":"nero","sp":4.2,"n":"Spigolo"}],
+  ["l",95,53,133,15,{"s":"nero","sp":4.2,"n":"Spigolo"}],
+  ["l",95,133,133,95,{"s":"nero","sp":4.2,"n":"Spigolo"}],
+  ["l",15,133,53,95,{"s":"nero","sp":4.2,"n":"Spigolo"}],
+  ["e",15,53,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",95,53,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",95,133,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",15,133,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",53,15,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",133,15,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",133,95,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["e",53,95,4.4,{"f":"bianco","s":"nero","sp":2,"n":"Vertice"}],
+  ["liv","Testi"],
+  ["t",12,149,124,"Da che parte guarda?",{"f":"bebas","adatta":1,"max":70,"n":"Titolo"}],
+  ["t",12,172,60,"Fissatelo per un minuto: si gira. Che cosa è cambiato, se il disegno è lo stesso? Tre ore sul «vedere come» di Wittgenstein.",{"f":"plexc","c":12.5,"il":17}],
+  ["t",80,172,56,"*Giovedì 28 ottobre 2027*\nore 14.30, aula Zeta\nDipartimento di Filosofia\nCastelmora",{"f":"plexc","c":12.5,"il":17,"n":"Data"}]
+ ]
+}

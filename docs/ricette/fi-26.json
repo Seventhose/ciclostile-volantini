@@ -1,0 +1,17 @@
+{
+ "id": "fi-26",
+ "nome": "Perché c’è qualcosa",
+ "area": "fi",
+ "idea": "Un foglio enorme quasi vuoto con un solo punto acceso: la domanda di Leibniz si vede prima di leggerla",
+ "formato": "A3",
+ "colori": {"carta":"#dcdcd6","nero":"#1a1b1e","rosso":"#e2371f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Punto"],
+  ["e",204,92,7,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",18,262,261,"Perché c’è\nqualcosa e non\nil nulla?",{"f":"sserif","c":100,"il":100,"sp":-20}],
+  ["t",18,382,126,"La domanda di Leibniz, da Parmenide a Heidegger, \nin una sera sola.",{"f":"sserif","c":21,"il":28}],
+  ["t",156,382,123,"*Venerdì 19 novembre 2027*\nore 21, Teatro Comunale\nCastelmora",{"f":"sserif","c":21,"il":28}]
+ ]
+}

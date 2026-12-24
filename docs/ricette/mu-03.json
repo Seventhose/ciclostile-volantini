@@ -1,0 +1,33 @@
+{
+ "id": "mu-03",
+ "nome": "Dischi nel chiostro",
+ "area": "mu",
+ "idea": "Un rosone gotico al centro di un disco in vinile: l’abbazia e il giradischi hanno la stessa forma",
+ "formato": "Q",
+ "colori": {"carta":"#e9b53c","nero":"#17140f","solco":"#3a342a","rosso":"#b12f22","crema":"#fbf1d8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Disco"],
+  ["e",106,54,71,{"f":"nero"}],
+  ["e",106,54,34,{"s":"solco","sp":0.35}],
+  ["e",106,54,37.4,{"s":"solco","sp":0.35}],
+  ["e",106,54,40.8,{"s":"solco","sp":0.35}],
+  ["e",106,54,44.2,{"s":"solco","sp":0.35}],
+  ["e",106,54,47.6,{"s":"solco","sp":0.35}],
+  ["e",106,54,51,{"s":"solco","sp":0.35}],
+  ["e",106,54,54.4,{"s":"solco","sp":0.35}],
+  ["e",106,54,57.8,{"s":"solco","sp":0.35}],
+  ["e",106,54,61.2,{"s":"solco","sp":0.35}],
+  ["e",106,54,64.6,{"s":"solco","sp":0.35}],
+  ["e",106,54,68,{"s":"solco","sp":0.35}],
+  ["e",106,54,28,{"f":"rosso"}],
+  ["fig","rosone",106,28,52,{"al":"c","n":12,"f":"crema","f2":"rosso","f3":"rosso"}],
+  ["liv","Testi"],
+  ["t",9,103,60,"Dischi nel\nchiostro",{"f":"fraunces","v":"bk","c":22,"il":24}],
+  ["liv","Etichetta"],
+  ["r",-3,124,154,27,{"f":"crema"}],
+  ["liv","Testi"],
+  ["t",9,129,64,"Ascolto guidato di musica sacra, da Machaut a Pärt",{"f":"fraunces","c":12.5,"il":16.5}],
+  ["t",80,129,60,"*Venerdì di luglio, ore 21.45*\nanno 2027, portare un cuscino",{"f":"fraunces","c":12.5,"il":16.5}]
+ ]
+}

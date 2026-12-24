@@ -1,0 +1,19 @@
+{
+ "id": "so-19",
+ "nome": "Apri le orecchie",
+ "area": "so",
+ "idea": "Un cotton fioc attraversa lo schermo da un angolo all’altro: è l’invito più schietto ad ascoltare un podcast",
+ "formato": "PV",
+ "colori": {"carta":"#3b2a99","bianco":"#ffffff","stecco":"#ff9ec1","nero":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cotton fioc"],
+  ["r",-6,65.4,120,3.6,{"f":"stecco","rot":-49,"n":"Stecco"}],
+  ["d","M34 -2.4C38 -9 46 -9.5 53 -8.5C62 -7.5 66 -4 66 0C66 4 62 7.5 53 8.5C46 9.5 38 9 34 2.4Z",{"x":54,"y":67,"rot":-49,"f":"bianco","n":"Cotone"}],
+  ["d","M-34 -2.4C-38 -9 -46 -9.5 -53 -8.5C-62 -7.5 -66 -4 -66 0C-66 4 -62 7.5 -53 8.5C-46 9.5 -38 9 -34 2.4Z",{"x":54,"y":67,"rot":-49,"f":"bianco","n":"Cotone"}],
+  ["liv","Testi"],
+  ["t",8,11,62,"Apri\nbene le\norecchie",{"f":"alegreya","v":"b","c":37,"il":35,"n":"Titolo"}],
+  ["t",48,94,52,"Storie di paese in dieci\nminuti, ogni giovedì\nda giovedì 4 novembre 2027",{"f":"alegreya","v":"b","c":12.5,"il":17,"al":"r","n":"Data"}],
+  ["t",48,117,52,"Il podcast della biblioteca\ndi Castelmora",{"f":"alegreya","c":12.5,"il":17,"al":"r"}]
+ ]
+}

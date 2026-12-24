@@ -1,0 +1,22 @@
+{
+ "id": "cs-09",
+ "nome": "Borsa di studio",
+ "area": "cs",
+ "idea": "L’importo scritto in verticale, enorme, lungo tutto il lato: chi cerca una borsa vede subito quanto",
+ "formato": "A5",
+ "colori": {"carta":"#efe9d6","oliva":"#4f5c26","nero":"#1e2113","senape":"#d9a52e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fascia"],
+  ["r",-3,-3,59,216,{"f":"oliva"}],
+  ["liv","Testi"],
+  ["t",12,200,190,"4.000 €",{"f":"dmserif","adatta":1,"max":190,"rot":-90,"col":"carta","al":"c"}],
+  ["t",66,14,72,"Una borsa\nper una tesi\ncoraggiosa",{"f":"dmserif","c":29,"il":32}],
+  ["t",66,56,70,"Il Centro studi premia una tesi di dottorato in filosofia, storia o teologia su un autore dimenticato.",{"f":"spectral","c":14,"il":19.5}],
+  ["liv","Filetti"],
+  ["r",66,92,70,0.5,{"f":"oliva"}],
+  ["liv","Testi"],
+  ["t",66,98,70,"*Chi:* dottorandi iscritti in Italia, senza limiti di età.\n \n*Che cosa:* progetto di cinque pagine e una lettera di chi segue il lavoro.\n \n*Quando:* entro venerdì 30 aprile 2027. L’esito si comunica il 15 giugno.",{"f":"spectral","c":13,"il":18}],
+  ["t",66,174,70,"Centro studi di Castelmora\nvia Lunga 40\nborsa@castelmora.example",{"f":"spectral","v":"sb","c":13,"il":18,"col":"oliva"}]
+ ]
+}

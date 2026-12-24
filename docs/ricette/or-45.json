@@ -1,0 +1,21 @@
+{
+ "id": "or-45",
+ "nome": "Uova rosse, lo scontro",
+ "area": "or",
+ "idea": "Due uova rosse arrivano dai due lati e si toccano di punta: è il gioco greco di Pasqua, e quello di destra ha già perso",
+ "formato": "A5o",
+ "colori": {"carta":"#cfe5e2","rosso":"#c8171f","cupo":"#9d0f1a","guscio":"#fffaf0","nero":"#1f2a30"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Uova"],
+  ["d","M104 49C104 30 66 6 30 6C-2 6 -24 26 -24 49C-24 72 -2 92 30 92C66 92 104 68 104 49Z",{"f":"rosso","n":"Uovo che vince"}],
+  ["d","M106 49C106 30 144 6 180 6C212 6 234 26 234 49C234 72 212 92 180 92C144 92 106 68 106 49Z",{"f":"cupo","n":"Uovo che perde"}],
+  ["d","M106 49C106 44 108 39 112 34L117 40L122 33L126 43L134 38L133 48L144 50L134 55L139 64L128 59L125 68L119 60L113 65C108 60 106 54 106 49Z",{"f":"guscio","n":"Rottura"}],
+  ["d","M134 38L143 30L150 31L158 23M144 50L156 48L163 53L174 50M139 64L148 68L152 76",{"s":"guscio","sp":1,"n":"Crepe"}],
+  ["liv","Testi"],
+  ["t",12,101,92,"Κόκκινα αυγά",{"f":"alegreya","v":"b","adatta":1,"max":42,"col":"rosso","n":"Titolo"}],
+  ["t",114,101,84,"Uova rosse",{"f":"alegreya","v":"b","c":37.5,"col":"cupo"}],
+  ["t",12,118,92,"*Μεγάλη Πέμπτη 13 Απριλίου 2028, ώρα 17:00*\nΒάφουμε αυγά με τα παιδιά.\nΕνορία Αγίου Νικολάου",{"f":"alegreya","c":13.5,"il":19}],
+  ["t",114,118,86,"*Giovedì 13 aprile 2028, ore 17*\nSi tingono con i bambini, un uovo a testa.\nSala di San Nicola, Castelmora",{"f":"alegreya","c":13.5,"il":19}]
+ ]
+}

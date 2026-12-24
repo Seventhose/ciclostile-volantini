@@ -1,0 +1,31 @@
+{
+ "id": "co-28",
+ "nome": "Terre alte, il campanaccio",
+ "area": "co",
+ "idea": "Il campanaccio di una mucca grande come il foglio: finché suona, lassù c’è ancora qualcuno",
+ "formato": "A4",
+ "colori": {"carta":"#174a36","bronzo":"#dba63f","scuro":"#a8752a","luce":"#f4d288","cuoio":"#7d3a1e","nero":"#0d2a1f","bianco":"#fdf8ea"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Collare"],
+  ["d","M78 -3H132V44H78Z",{"f":"cuoio","n":"Cuoio"}],
+  ["d","M83 -3V44M127 -3V44",{"s":"luce","sp":0.9,"n":"Cuciture"}],
+  ["e",105,6,2.6,{"f":"nero","n":"Foro"}],
+  ["e",105,18,2.6,{"f":"nero","n":"Foro"}],
+  ["d","M70 30H140V46H70Z",{"s":"luce","sp":4,"n":"Fibbia"}],
+  ["liv","Campanaccio"],
+  ["e",105,171,11,{"f":"nero","n":"Battaglio"}],
+  ["d","M64 66C64 55 78 50 105 50S146 55 146 66L168 152C170 163 143 170 105 170S40 163 42 152Z",{"f":"bronzo","n":"Bronzo"}],
+  ["d","M126 51.5C139 53.5 146 58 146 66L168 152C169.6 160.6 152 166.6 126 169C138 130 137 90 126 51.5Z",{"f":"scuro","n":"Ombra"}],
+  ["d","M72 72L56 146",{"s":"luce","sp":5,"tondo":1,"n":"Luce"}],
+  ["d","M46.6 136C62 145 84 148 105 148S148 145 163.8 136",{"s":"nero/45/scuro","sp":1.6,"n":"Cordone"}],
+  ["e",105,62,3,{"f":"scuro","n":"Chiodo"}],
+  ["e",82,65,3,{"f":"scuro","n":"Chiodo"}],
+  ["e",128,65,3,{"f":"luce/50/scuro","n":"Chiodo"}],
+  ["liv","Testi"],
+  ["t",16,193,178,"Finché suona",{"f":"plexs","v":"b","adatta":1,"max":86,"col":"bianco","n":"Titolo"}],
+  ["t",16,228,84,"*Terre alte*, convegno in cammino sui paesi di montagna: la scuola che chiude, a chi serve un pascolo, chi torna a viverci. Tre soste e 1.035 metri di salita. Scarponi obbligatori, cravatta no.",{"f":"plexs","c":14.5,"il":20,"col":"bianco"}],
+  ["t",110,228,84,"*Sabato 24 giugno 2028*\nRitrovo alle 8, scuola di Pietracava\nIscrizioni entro venerdì 16:\nterrealte@castelmora.example",{"f":"plexs","c":14.5,"il":20,"col":"luce","n":"Data"}]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "la-20",
+ "nome": "Marco, al vocativo",
+ "area": "la",
+ "idea": "Un nome gridato attraverso la strada: in latino chi chiama Marcus cambia la fine, e quella e rossa è già una lezione",
+ "formato": "A6o",
+ "colori": {"carta":"#8fcdec","nero":"#142a3a","rosso":"#b3201a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",10,32,126,"Marc{rosso|e!}",{"f":"abril","adatta":1,"rot":-7,"n":"Titolo"}],
+  ["t",9,66,60,"Marcus, se lo chiami,\ndiventa Marce.\nE tu, come ti chiami?",{"f":"jost","v":"m","c":12,"il":16}],
+  ["t",76,66,63,"*Latino, lezione di prova*\nlunedì 20 settembre 2027\nore 18.30, Liceo Classico\nvia degli Studi 1, Castelmora",{"f":"jost","c":12,"il":16}]
+ ]
+}

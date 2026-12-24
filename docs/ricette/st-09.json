@@ -1,0 +1,23 @@
+{
+ "id": "st-09",
+ "nome": "Guida di pesca, il galleggiante",
+ "area": "st",
+ "idea": "Il biglietto è tagliato dal pelo dell’acqua e il galleggiante sta fermo a metà: è quello che un pescatore guarda tutto il giorno",
+ "formato": "BV",
+ "colori": {"carta":"#f7e3b5","acqua":"#0f4f57","luce":"#5fa7a4","rosso":"#e0351f","bianco":"#fffaf0","nero":"#122b30"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Acqua"],
+  ["r",-3,30,91,28,{"f":"acqua","n":"Acqua"}],
+  ["liv","Galleggiante"],
+  ["r",67.3,4.5,1.8,16,{"f":"nero","n":"Antenna"}],
+  ["r",67.3,4.5,1.8,5,{"f":"rosso","n":"Punta"}],
+  ["d","M59.2 30C59.2 23 63 18 68.2 18C73.4 18 77.2 23 77.2 30Z",{"f":"rosso","n":"Sopra"}],
+  ["d","M59.2 30C59.2 37 64 43 67.2 46H69.2C72.4 43 77.2 37 77.2 30Z",{"f":"bianco","n":"Sotto"}],
+  ["d","M68.2 46C68.4 50 66 53 66.6 58",{"s":"bianco","sp":0.4,"n":"Lenza"}],
+  ["d","M50.5 31.6H57M79.4 31.6H83.5M53.5 34.2H57.6M78.8 34.2H81",{"s":"luce","sp":0.7,"tondo":1,"n":"Increspature"}],
+  ["liv","Testi"],
+  ["t",7,8,52,"Renzo\nTagliaferri",{"f":"dmserif","c":23,"il":23.5,"n":"Titolo"}],
+  ["t",7,35.5,46,"guida di pesca sul fiume\n000 000 0000, dopo le 20\nporto vecchio, Castelmora",{"f":"plexs","v":"sb","c":8.5,"il":12,"col":"bianco"}]
+ ]
+}

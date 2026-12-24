@@ -1,0 +1,24 @@
+{
+ "id": "or-68",
+ "nome": "I medici senza denaro",
+ "area": "or",
+ "idea": "Il prezzo della visita, enorme: zero. I santi Cosma e Damiano sono chiamati anàrgiri, senza denaro, e l’ambulatorio porta il loro nome",
+ "formato": "A4",
+ "colori": {"carta":"#7a1a28","oro":"#ecc268","filo":"#d9a93f","crema":"#f8ecd3","nero":"#2c0d12"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,20,40,"euro",{"f":"garamond","c":40,"col":"crema"}],
+  ["t",12,40,186,"0,00",{"f":"garamond","adatta":1,"max":330,"col":"oro","n":"Prezzo"}],
+  ["liv","Icona"],
+  ["r",12.8,138.8,94.4,94.4,{"f":"filo","n":"Filo d’oro"}],
+  ["img","cosma-damiano",14,140,92,92,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",116,140,82,"Ambulatorio\ndei Santi\nCosma e Damiano",{"f":"garamond","c":29,"il":34,"col":"oro","n":"Titolo"}],
+  ["t",116,180,82,"Curavano tutti e non si facevano\npagare. Due medici e un’infermiera\ndella parrocchia fanno lo stesso.",{"f":"garamond","c":15,"il":21,"col":"crema"}],
+  ["t",116,207,82,"Ogni sabato, ore 10-12\nda sabato 6 novembre 2027",{"f":"garamond","v":"b","c":17,"il":24,"col":"crema","n":"Data"}],
+  ["t",116,226,82,"Non si chiede il documento.",{"f":"garamond","c":15,"col":"crema"}],
+  ["t",14,250,182,"Si misura la pressione, si leggono le analisi, si scrive al medico di base.\nChi parla romeno, greco o ucraino trova un interprete.",{"f":"garamond","c":17,"il":24,"col":"crema"}],
+  ["t",14,275,182,"San Nicola di Mira, via del Pozzo Antico 7, Castelmora. Telefono 000 000 0000",{"f":"garamond","c":15,"col":"oro"}]
+ ]
+}

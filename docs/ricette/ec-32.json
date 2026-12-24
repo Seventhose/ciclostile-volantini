@@ -1,0 +1,24 @@
+{
+ "id": "ec-32",
+ "nome": "Due modi di dire noi",
+ "area": "ec",
+ "idea": "In tok pisin «noi» si dice in due modi: mipela sta chiuso nella sua scatola, yumi esce dai bordi perché comprende anche chi legge",
+ "formato": "A4",
+ "colori": {"carta":"#ffd21f","nero":"#15130c","bianco":"#fffbe9"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,104,216,196,{"f":"nero"}],
+  ["liv","Scatola"],
+  ["r",14,34,116,48,{"s":"nero","sp":2.4,"f":null,"n":"Scatola"}],
+  ["liv","Testi"],
+  ["t",21,45,102,"mipela",{"f":"jost","v":"b","c":82,"al":"c","n":"Titolo"}],
+  ["t",14,17,182,"Due modi di dire noi",{"f":"jost","v":"b","c":25,"n":"Titolo"}],
+  ["t",138,36,58,"noi,\nma non voi",{"f":"jost","c":21,"il":26}],
+  ["t",-8,124,260,"yumi",{"f":"jost","v":"b","c":262,"sp":-15,"col":"carta","deco":1,"n":"Titolo"}],
+  ["t",14,112,100,"noi, con voi",{"f":"jost","c":21,"col":"bianco"}],
+  ["t",14,224,84,"Nel tok pisin della Papua Nuova Guinea chi dice «noi» deve scegliere: con o senza la persona che ascolta. In italiano non si sente la differenza, nelle Chiese sì.",{"f":"jost","c":15,"il":21,"col":"bianco"}],
+  ["t",112,224,84,"Quattro lunedì sulla prima lettera ai Corinzi\ndall’8 al 29 novembre 2027\nore 20.45",{"f":"jost","v":"b","c":15,"il":21,"col":"carta","n":"Data"}],
+  ["t",112,263,84,"Chiesa battista, via Dante 8\nCastelmora. Si legge a turno\ne non serve preparazione.",{"f":"jost","c":15,"il":21,"col":"bianco","n":"Luogo"}]
+ ]
+}

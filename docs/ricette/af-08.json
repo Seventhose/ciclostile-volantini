@@ -1,0 +1,27 @@
+{
+ "id": "af-08",
+ "nome": "Plotino, emanazione",
+ "area": "af",
+ "idea": "Dischi concentrici dal chiaro allo scuro che riempiono il foglio: dall’Uno alla materia, con i nomi greci sui cerchi",
+ "formato": "A5",
+ "colori": {"carta":"#141d3c","luce":"#fff3c9","notte":"#141d3c","nero":"#141d3c"},
+ "passi": [
+  ["fondo","notte"],
+  ["liv","Dischi"],
+  ["e",74,34,196,{"f":"luce/12/notte"}],
+  ["e",74,34,162,{"f":"luce/24/notte"}],
+  ["e",74,34,130,{"f":"luce/38/notte"}],
+  ["e",74,34,101,{"f":"luce/54/notte"}],
+  ["e",74,34,75,{"f":"luce/70/notte"}],
+  ["e",74,34,51,{"f":"luce/85/notte"}],
+  ["e",74,34,30,{"f":"luce/100/notte"}],
+  ["liv","Nomi"],
+  ["t",44,29,60,"τὸ ἕν",{"f":"cardo","v":"i","c":27,"al":"c"}],
+  ["t",44,71,60,"νοῦς",{"f":"cardo","v":"i","c":20,"al":"c"}],
+  ["t",44,95,60,"ψυχή",{"f":"cardo","v":"i","c":20,"al":"c"}],
+  ["liv","Testi"],
+  ["t",12,142,124,"Come la luce dal sole",{"f":"cardo","c":30,"al":"c","col":"luce"}],
+  ["t",12,157,124,"Tre lezioni sulle Enneadi",{"f":"cardo","v":"i","c":17,"al":"c","col":"luce"}],
+  ["t",12,173,124,"*11, 18 e 25 maggio 2027, ore 17*\nDipartimento di Filosofia, sala dei Busti\nRelatrice: Ottavia Serristori",{"f":"cardo","c":14,"il":20,"al":"c","col":"luce"}]
+ ]
+}

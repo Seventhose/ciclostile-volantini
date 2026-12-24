@@ -1,0 +1,27 @@
+{
+ "id": "at-05",
+ "nome": "Porte aperte",
+ "area": "at",
+ "idea": "Una porta gialla in una parete scura: la luce che esce diventa il foglio su cui è scritto il programma",
+ "formato": "A5",
+ "colori": {"carta":"#0d5f5e","scuro":"#0a4a4a","giallo":"#ffd23f","nero":"#0b2829","crema":"#fff6da"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pavimento"],
+  ["r",-3,116,154,97,{"f":"scuro"}],
+  ["liv","Luce"],
+  ["d","M84 116H130L151 126V213H-3V160Z",{"f":"giallo"}],
+  ["liv","Porta"],
+  ["r",81,27,52,89,{"f":"nero"}],
+  ["r",84,30,46,86,{"f":"giallo"}],
+  ["d","M130 30L143 22V126L130 116Z",{"f":"crema"}],
+  ["e",140,76,1.3,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,16,66,"Porte\naperte",{"f":"nunito","v":"bk","c":45,"il":45,"col":"crema"}],
+  ["t",12,56,60,"alla Facoltà\ndi Teologia",{"f":"nunito","v":"b","c":18,"il":23,"col":"giallo"}],
+  ["t",12,78,58,"Una mattina per chi pensa di iscriversi e per chi vuole solo capire che cosa si studia.",{"f":"nunito","c":13.5,"il":18.5,"col":"crema"}],
+  ["t",74,134,64,"Sabato\n8 maggio 2027",{"f":"nunito","v":"bk","c":22,"il":26}],
+  ["t",12,172,60,"*9.30* saluto e giro della sede\n*10.15* lezione di prova\n*11.15* domande ai docenti\n*12* pranzo in mensa, offerto",{"f":"nunito","c":12.5,"il":18.5}],
+  ["t",82,172,54,"Via dei Chierici 2, Castelmora. Ci si iscrive in segreteria o ci si presenta all’ingresso.",{"f":"nunito","c":12.5,"il":18.5}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "la-14",
+ "nome": "Dove cade l’accento",
+ "area": "la",
+ "idea": "I tre accenti del greco ingranditi come segnali: la voce che sale, che resta giù, che sale e ridiscende",
+ "formato": "A5",
+ "colori": {"carta":"#f3f1e6","blu":"#1d43c4","nero":"#111d45"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Accenti"],
+  ["d","M14 80L42 50L51 58L21 85Z",{"f":"blu","n":"Acuto"}],
+  ["d","M21 100L51 127L42 135L14 105Z",{"f":"blu","n":"Grave"}],
+  ["d","M10 180C10 158 24 150 33 150C42 150 56 158 56 180H46C46 168 40 161 33 161C26 161 20 168 20 180Z",{"f":"blu","n":"Circonflesso"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Tre modi di cantare\nuna parola",{"f":"garamond","v":"b","c":33,"il":34,"n":"Titolo"}],
+  ["t",68,57,72,"λόγος",{"f":"garamond","c":42,"col":"blu"}],
+  ["t",68,75,72,"acuto: la voce sale",{"f":"garamond","v":"i","c":15}],
+  ["t",68,106,72,"τὸν λόγον",{"f":"garamond","c":42,"col":"blu"}],
+  ["t",68,124,72,"grave: resta più bassa",{"f":"garamond","v":"i","c":15}],
+  ["t",68,154,72,"δῶρον",{"f":"garamond","c":42,"col":"blu"}],
+  ["t",68,172,72,"circonflesso: sale e ridiscende",{"f":"garamond","v":"i","c":15}],
+  ["t",12,189,60,"Greco da leggere ad alta voce\nLiceo Classico, Castelmora",{"f":"garamond","v":"b","c":12,"il":16}],
+  ["t",76,189,63,"Ogni mercoledì alle 17\ndal 6 ottobre al 1 dicembre 2027",{"f":"garamond","v":"b","c":12,"il":16}]
+ ]
+}

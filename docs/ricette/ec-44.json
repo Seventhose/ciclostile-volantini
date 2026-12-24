@@ -1,0 +1,32 @@
+{
+ "id": "ec-44",
+ "nome": "Pronto, il gemellaggio",
+ "area": "ec",
+ "idea": "Due barattoli e uno spago teso da un bordo all’altro: il telefono dei bambini per dire che due parrocchie lontane si parlano ogni mese",
+ "formato": "DLo",
+ "colori": {"carta":"#a9dcd4","latta":"#e7eceb","riga":"#8fa3a3","rosso":"#d6402a","giallo":"#f6b92b","nero":"#17302f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spago"],
+  ["d","M40 43C80 45 130 45 170 43",{"s":"nero","sp":1,"n":"Spago"}],
+  ["liv","Barattoli"],
+  ["d","M9,22H42V64H9Z",{"f":"latta","n":"Barattolo"}],
+  ["d","M17,22H35V64H17Z",{"f":"rosso","n":"Etichetta"}],
+  ["d","M4,43a5,21,0,1,1,10,0a5,21,0,1,1,-10,0z",{"f":"nero","n":"Bocca"}],
+  ["d","M4,43a5,21,0,1,1,10,0a5,21,0,1,1,-10,0z",{"s":"riga","sp":1.2}],
+  ["d","M39 22L39 64",{"s":"riga","sp":1}],
+  ["r",42,21,2,44,{"f":"riga","n":"Fondo"}],
+  ["d","M201,22H168V64H201Z",{"f":"latta","n":"Barattolo"}],
+  ["d","M193,22H175V64H193Z",{"f":"giallo","n":"Etichetta"}],
+  ["d","M196,43a5,21,0,1,1,10,0a5,21,0,1,1,-10,0z",{"f":"nero","n":"Bocca"}],
+  ["d","M196,43a5,21,0,1,1,10,0a5,21,0,1,1,-10,0z",{"s":"riga","sp":1.2}],
+  ["d","M171 22L171 64",{"s":"riga","sp":1}],
+  ["r",166,21,2,44,{"f":"riga","n":"Fondo"}],
+  ["liv","Testi"],
+  ["t",50,14,110,"Pronto? Vi sentiamo",{"f":"courier","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",50,29,110,"Castelmora chiama Antsirabe, Madagascar",{"f":"courier","c":12,"al":"c"}],
+  ["t",50,54,52,"*Una domenica al mese*\nalle 15, in video\ndal 10 ottobre 2027",{"f":"courier","c":10.5,"il":14,"n":"Data"}],
+  ["t",109,54,52,"Sala della Chiesa\nluterana, corso\nDante 31, Castelmora",{"f":"courier","c":10.5,"il":14,"n":"Luogo"}],
+  ["t",12,77,186,"Una parrocchia cattolica e una luterana di qui, una luterana di là. Mezz’ora\ndi notizie, tre canti, i compleanni del mese. Chi sa il francese fa da interprete.",{"f":"courier","c":10,"il":14}]
+ ]
+}

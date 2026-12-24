@@ -1,0 +1,28 @@
+{
+ "id": "or-23",
+ "nome": "Icona grande, al vivo",
+ "area": "or",
+ "idea": "L’icona quadrata riempie il foglio da bordo a bordo; alla notizia basta la fascia che avanza sotto il filo d’oro",
+ "formato": "A4",
+ "colori": {"porpora":"#94212a","fondo":"#6b1721","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#f6edda"},
+ "lingue": {"el":["Χριστός γεννάται, δοξάσατε!","Σάββατο 25 Δεκεμβρίου, {porpora|ώρα 10:00}","Θεία Λειτουργία των Χριστουγέννων","Ορθόδοξος Ναός","Αγίου Νικολάου Μύρων της Λυκίας, via del Pozzo Antico 7, Castelmora"],"ro":["Hristos Se naște, slăviți-L!","Sâmbătă, 25 decembrie, {porpora|ora 10:00}","Sfânta Liturghie de Crăciun","Biserica ortodoxă","„Sfântul Ierarh Nicolae din Mira Lichiei”, via del Pozzo Antico 7, Castelmora"],"uk":["Христос рождається, славіте!","Субота, 25 грудня, {porpora|о 10:00}","Божественна літургія Різдва Христового","Православний храм","Святителя Миколая Мирлікійського, via del Pozzo Antico 7, Castelmora"]},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Icona"],
+  ["img","natale-quadra",-3,-3,216,208,{"n":"Icona"}],
+  ["r",-3,205,216,1.2,{"f":"filo"}],
+  ["liv","Testi"],
+  ["t",10,214,190,"Cristo nasce, glorificatelo!",{"f":"garamond","al":"c","adatta":1,"max":48,"col":"porpora"}],
+  ["t",12,232,186,"Sabato 25 dicembre 2027, {porpora|ore 10}",{"f":"garamond","al":"c","c":24}],
+  ["t",12,242.4,186,"Divina Liturgia di Natale",{"f":"garamond","al":"c","v":"b","c":20}],
+  ["t",12,254,186,"Chiesa ortodossa",{"f":"garamond","al":"c","c":31,"col":"porpora"}],
+  ["t",12,266,186,"di San Nicola di Mira, via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":14.5}],
+  ["liv","Firme"],
+  ["fig","bizantina",11,278,11.03,{"f":"nero","f2":"carta","hmax":10.5}],
+  ["e",193.75,283.25,5.25,{"s":"nero","sp":0.35}],
+  ["fig","croce",193.75,280.1,6.3,{"al":"c","tipo":"patente","f":"nero"}],
+  ["liv","Testi"],
+  ["t",24.13,278.42,83.5,"Parrocchia ortodossa\ndi San Nicola di Mira\nCastelmora",{"f":"garamond","c":9.1,"il":10.46,"col":"nero"}],
+  ["t",105,278.42,80.88,"Comunità ortodosse\ndella città e della provincia\nItalia",{"f":"garamond","c":9.1,"il":10.46,"col":"nero","al":"r"}]
+ ]
+}

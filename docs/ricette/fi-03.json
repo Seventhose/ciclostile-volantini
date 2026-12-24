@@ -1,0 +1,17 @@
+{
+ "id": "fi-03",
+ "nome": "Labirinto",
+ "area": "fi",
+ "idea": "Labirinto classico rosso ingrandito fino a uscire dai bordi su fondo crema; il titolo entra dalla porta in basso",
+ "formato": "A5",
+ "colori": {"carta":"#f4ead4","nero":"#211915","rosso":"#c3341f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Labirinto"],
+  ["fig","labirinto",74,-14,176,{"al":"c","f":"rosso"}],
+  ["liv","Zoccolo"],
+  ["r",-3,153,154,60,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["col",12,161,124,[["Perdersi con metodo",{"f":"dmserif","adatta":1,"max":46,"col":"carta"}],6,["Passeggiate filosofiche nel centro antico: si parte con una domanda, si torna con tre.",{"f":"ssans","c":13,"il":17,"col":"carta"}],6,["*Ogni ultima domenica, ore 16*, porta di Levante",{"f":"ssans","c":13,"col":"carta"}]]]
+ ]
+}

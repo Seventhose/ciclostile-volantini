@@ -1,0 +1,21 @@
+{
+ "id": "ec-17",
+ "nome": "Filioque, una parola in più",
+ "area": "ec",
+ "idea": "Il Credo latino con la parola aggiunta a mano sopra la riga, come fa un correttore: mille anni di discussione in un segno",
+ "formato": "A5o",
+ "colori": {"carta":"#f7f2e6","nero":"#1c1a1d","rosso":"#c62a2a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Richiamo"],
+  ["d","M137 74C142 64 145 56 147 44C149.5 56 152.5 64 158 74",{"s":"rosso","sp":1.7,"tondo":1}],
+  ["liv","Testi"],
+  ["t",11,40,140,"ex Patre",{"f":"garamond","c":112,"sp":-10,"n":"Credo"}],
+  ["t",60,81,138,"procédit",{"f":"garamond","c":112,"sp":-10,"al":"r","n":"Credo"}],
+  ["t",110,24,92,"Filióque",{"f":"garamond","v":"i","c":68,"col":"rosso","rot":-6,"n":"Aggiunta"}],
+  ["t",12,13,90,"Una parola in più",{"f":"garamond","v":"b","c":21,"n":"Titolo"}],
+  ["t",12,82,48,"I latini la aggiunsero al Credo, i greci no. Se ne parla da più di mille anni: la rileggiamo insieme.",{"f":"garamond","c":13,"il":17}],
+  ["t",12,121,84,"*Mercoledì 10 novembre 2027, ore 18*\nAula dei Teatini, via dei Teatini 2\nCastelmora",{"f":"garamond","c":13,"il":17}],
+  ["t",112,121,86,"Lino Arcuri, cattolico\nElena Dobre, ortodossa\nPaolo Berti, valdese",{"f":"garamond","v":"i","c":13,"il":17,"al":"r"}]
+ ]
+}

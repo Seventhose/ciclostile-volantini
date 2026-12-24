@@ -1,0 +1,16 @@
+{
+ "id": "so-20",
+ "nome": "Boh",
+ "area": "so",
+ "idea": "La risposta che danno tutti a tredici anni, scritta così grande da diventare una cosa seria: l’incontro sulle scuole comincia da lì",
+ "formato": "PQ",
+ "colori": {"carta":"#ff7a2f","nero":"#1d0f33"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",8,11,92,"Boh.",{"f":"caslon","v":"b","adatta":1,"max":170,"n":"Titolo"}],
+  ["t",8,60,92,"È una risposta seria, se hai tredici anni\ne ti chiedono che scuola farai.",{"f":"caslon","v":"b","c":12,"il":17}],
+  ["t",8,81,92,"Ne parliamo mercoledì 12 gennaio 2028\nalle 17, oratorio di San Vito.\nI genitori aspettano fuori.",{"f":"caslon","c":12,"il":17,"n":"Data"}]
+ ]
+}

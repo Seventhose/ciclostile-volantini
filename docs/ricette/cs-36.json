@@ -1,0 +1,23 @@
+{
+ "id": "cs-36",
+ "nome": "Gatti, vedi Felini",
+ "area": "cs",
+ "idea": "Il rimando che gira in tondo, l’errore più comico dei cataloghi: chi cerca i gatti va ai felini, e i felini lo rimandano ai gatti",
+ "formato": "A5",
+ "colori": {"carta":"#a8e0c0","nero":"#10261b","rosso":"#c22a17"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Gatti",{"f":"crimson","v":"b","n":"Titolo","c":104}],
+  ["t",12,45,124,"vedi Felini",{"f":"crimson","v":"i","c":33,"col":"rosso"}],
+  ["t",12,66,124,"Felini",{"f":"crimson","v":"b","n":"Titolo","c":104}],
+  ["t",12,98,124,"vedi Gatti",{"f":"crimson","v":"i","c":33,"col":"rosso"}],
+  ["liv","Filetti"],
+  ["r",12,121,124,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,129,124,"Corso di catalogazione per volontari",{"f":"crimson","v":"b","c":19}],
+  ["t",12,144,58,"Quattro incontri per imparare a dare a ogni libro un posto e una strada sola per arrivarci. Poi si passa ai nostri novemila.",{"f":"crimson","c":13.5,"il":18.5}],
+  ["t",80,144,56,"*Quattro martedì dal 5\nal 26 ottobre 2027, ore 18*\nCentro studi, via Lunga 40\nCastelmora. Gratuito",{"f":"crimson","c":13.5,"il":18.5,"n":"Data"}],
+  ["t",12,189,124,"Per iscriversi: catalogo@castelmora.example",{"f":"crimson","c":13.5,"il":18.5}]
+ ]
+}

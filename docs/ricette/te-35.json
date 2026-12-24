@@ -1,0 +1,23 @@
+{
+ "id": "te-35",
+ "nome": "La gobba",
+ "area": "te",
+ "idea": "Un dromedario riempie il foglio e guarda dall’alto l’ago in cui dovrebbe passare: la sproporzione è la battuta, e il Vangelo l’ha scritta così",
+ "formato": "A5",
+ "colori": {"carta":"#f9c65b","pelo":"#a8522a","nero":"#2a1408","crema":"#fff2d6","acciaio":"#3c4a57","gualdrappa":"#1f5c78"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Dromedario"],
+  ["d","M8 63C7 58 13 53 21 49C27 45 31 42 37 42L39 36C42 36 43 39 43 43C50 48 51 56 50 66C49 78 51 92 58 97C66 101 74 90 80 76C85 62 94 53 102 55C113 58 118 74 124 86C132 97 143 99 151 104V213H42C40 196 38 178 33 158C28 134 27 104 30 78C31 72 27 69 21 70C14 71 9 69 8 63Z",{"f":"pelo","n":"Dromedario"}],
+  ["e",33,52,1.7,{"f":"nero","n":"Occhio"}],
+  ["d","M9 64C14 66 19 65 23 62",{"s":"nero","sp":0.8,"tondo":1,"n":"Bocca"}],
+  ["liv","Ago"],
+  ["d","M13 92C15.6 92 16 98 15.6 106L13.4 199L12.6 199L10.4 106C10 98 10.4 92 13 92ZM13 95C12 95 11.8 100 12.1 105H13.9C14.2 100 14 95 13 95Z",{"f":"acciaio","n":"Ago"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"È più facile",{"f":"abril","c":49,"n":"Titolo"}],
+  ["t",52,119,84,"Il cammello, l’ago\ne il conto in banca",{"f":"abril","c":21,"il":26,"col":"crema"}],
+  ["t",52,141,84,"Il giovane ricco letto in Marco 10. I discepoli rimasero sconcertati, e avevano ragione. Con un economista e una clarissa.",{"f":"atkinson","c":12.5,"il":17.5,"col":"crema"}],
+  ["t",52,172,84,"Venerdì 8 ottobre 2027, ore 21",{"f":"atkinson","v":"b","c":14,"col":"crema","n":"Data"}],
+  ["t",52,181,84,"Sala della Cassa di mutuo soccorso\nvia Larga 12, Castelmora\nIngresso libero",{"f":"atkinson","c":12.5,"il":17.5,"col":"crema","n":"Luogo"}]
+ ]
+}

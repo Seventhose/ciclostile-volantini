@@ -1,0 +1,32 @@
+{
+ "id": "pe-12",
+ "nome": "Quattrocento scalini",
+ "area": "pe",
+ "idea": "La scalinata del santuario taglia il foglio dall’angolo basso a quello alto: ogni gradino disegnato vale quaranta scalini veri",
+ "formato": "A4",
+ "colori": {"carta":"#c8512f","pietra":"#f4e4c6","nero":"#2d120a","crema":"#fff3df"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scalinata"],
+  ["d","M-3 300V262H0V245.4H21V228.8H42V212.2H63V195.6H84V179H105V162.4H126V145.8H147V129.2H168V112.6H189V96H213V300Z",{"f":"pietra","n":"Scalinata"}],
+  ["liv","Cima"],
+  ["fig","chiesetta",199.5,79.4,16,{"al":"c","f":"nero","f2":"nero","f3":"nero","hmax":21.4}],
+  ["liv","Testi"],
+  ["t",0,249.4,21,"40",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",21,232.8,21,"80",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",42,216.2,21,"120",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",63,199.6,21,"160",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",84,183,21,"200",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",105,166.4,21,"240",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",126,149.8,21,"280",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",147,133.2,21,"320",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",168,116.6,21,"360",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",189,100,21,"400",{"f":"marcellus","c":15,"al":"c","col":"carta/78/nero"}],
+  ["t",14,18,176,"Quattrocento\nscalini",{"f":"marcellus","c":79,"il":81,"col":"crema","n":"Titolo"}],
+  ["t",14,86,110,"Si sale a Santa Tecla, uno alla volta.\nA ogni quaranta c’è una panca,\nun salmo e un sorso d’acqua.",{"f":"marcellus","c":18,"il":26,"col":"crema"}],
+  ["t",96,212,100,"Sabato 23 settembre 2028",{"f":"marcellus","c":23,"al":"r","n":"Data"}],
+  ["t",76,226,120,"Partenza alle 8 dal piazzale della fontana,\narrivo per la Messa delle 10.\nChi non può salire trova la navetta alle 9.15.",{"f":"marcellus","c":15,"il":22,"al":"r"}],
+  ["t",46,262,150,"Santuario di Santa Tecla al Monte\nNon serve iscriversi. Notizie: 000 000 0000",{"f":"marcellus","c":15,"il":22,"al":"r"}]
+ ]
+}

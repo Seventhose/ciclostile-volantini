@@ -1,0 +1,28 @@
+{
+ "id": "ri-14",
+ "nome": "Cri cri",
+ "area": "ri",
+ "idea": "Il buio pieno di grilli: il verso è scritto ovunque, vicino e lontano, ed è l’unica voce prevista dal programma",
+ "formato": "A5o",
+ "colori": {"carta":"#14233f","lucciola":"#e6f26b","erba":"#a9c39a","nero":"#0c1628"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,17,24,"cri",{"f":"cormorant","v":"sb","c":26,"rot":-8,"col":"erba","n":"Grillo"}],
+  ["t",47,12,24,"cri",{"f":"cormorant","v":"sb","c":15,"rot":5,"col":"erba","n":"Grillo"}],
+  ["t",80,18,24,"cri",{"f":"cormorant","v":"sb","c":22,"rot":10,"col":"erba","n":"Grillo"}],
+  ["t",124,13,24,"cri",{"f":"cormorant","v":"sb","c":16,"rot":-6,"col":"erba","n":"Grillo"}],
+  ["t",156,20,24,"cri",{"f":"cormorant","v":"sb","c":28,"rot":7,"col":"erba","n":"Grillo"}],
+  ["t",190,14,24,"cri",{"f":"cormorant","v":"sb","c":14,"rot":0,"col":"erba","n":"Grillo"}],
+  ["t",9,52,24,"cri",{"f":"cormorant","v":"sb","c":14,"rot":9,"col":"erba","n":"Grillo"}],
+  ["t",193,60,24,"cri",{"f":"cormorant","v":"sb","c":15,"rot":-9,"col":"erba","n":"Grillo"}],
+  ["t",28,90,24,"cri",{"f":"cormorant","v":"sb","c":20,"rot":-5,"col":"erba","n":"Grillo"}],
+  ["t",70,91,24,"cri",{"f":"cormorant","v":"sb","c":14,"rot":6,"col":"erba","n":"Grillo"}],
+  ["t",112,92,24,"cri",{"f":"cormorant","v":"sb","c":24,"rot":-7,"col":"erba","n":"Grillo"}],
+  ["t",166,90,24,"cri",{"f":"cormorant","v":"sb","c":17,"rot":5,"col":"erba","n":"Grillo"}],
+  ["t",21,37,168,"cri cri",{"f":"cormorant","v":"sb","adatta":1,"max":205,"col":"lucciola","n":"Titolo"}],
+  ["t",12,107,84,"Una notte sull’aia della Trasfigurazione, sdraiati, senza torce. Si parla solo a colazione.",{"f":"cormorant","v":"sb","c":14.5,"il":19,"col":"lucciola"}],
+  ["t",112,107,86,"Sabato 24 giugno 2028, dalle 21\nPortare una stuoia e un maglione",{"f":"cormorant","v":"sb","c":14.5,"il":19,"col":"lucciola","n":"Data"}],
+  ["t",112,122,86,"Monastero della Trasfigurazione, Castelmora\nOfferta libera, 000 000 0000",{"f":"cormorant","v":"sb","c":14.5,"il":19,"col":"erba","n":"Luogo"}]
+ ]
+}

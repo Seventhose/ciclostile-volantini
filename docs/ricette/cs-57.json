@@ -1,0 +1,31 @@
+{
+ "id": "cs-57",
+ "nome": "Teneva la porta",
+ "area": "cs",
+ "idea": "Un libro rosso infilato sotto la porta perché non sbatta: per undici anni ha fatto solo quello, e adesso lo si legge",
+ "formato": "A5",
+ "colori": {"carta":"#2f5d62","luce":"#ffd76a","porta":"#e9f0ec","ombra":"#b9ccc6","pavimento":"#23474b","rosso":"#d8291f","bianco":"#fffdf4","nero":"#132c30"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Stanza"],
+  ["r",-3,124,154,89,{"f":"pavimento","n":"Pavimento"}],
+  ["r",-3,-3,47,127,{"f":"luce","n":"Luce dell’altra stanza"}],
+  ["d","M-3 124H44L16 150H-3Z",{"f":"luce","n":"Luce a terra"}],
+  ["liv","Porta"],
+  ["r",44,-3,5,125,{"f":"ombra","n":"Spessore della porta"}],
+  ["r",49,-3,102,125,{"f":"porta","n":"Porta"}],
+  ["r",61,80,78,30,{"s":"ombra","sp":1.6,"f":null,"n":"Riquadro"}],
+  ["d","M58 62H76",{"s":"nero","sp":4.4,"tondo":1,"n":"Maniglia"}],
+  ["e",58,62,4,{"f":"nero","n":"Rosetta"}],
+  ["liv","Libro"],
+  ["d","M22 118L70 114V123L22 130Z",{"f":"bianco","n":"Pagine"}],
+  ["d","M20 116.5L72 112V115L23 119.5V128L72 121.5V124.5L20 131.5Z",{"f":"rosso","n":"Copertina"}],
+  ["d","M27 122L69 117.6M27 125L69 120.2",{"s":"ombra","sp":0.5,"n":"Fogli"}],
+  ["liv","Testi"],
+  ["t",60,13,80,"Teneva\nla porta",{"f":"sserif","v":"b","c":40,"il":40,"col":"nero","n":"Titolo"}],
+  ["t",12,156,62,"È un romanzo del 1934, «L’inverno di Adele» di Nino Serravalle. L’abbiamo tirato fuori per spolverare e non siamo riusciti a smettere.",{"f":"sserif","c":12.5,"il":17,"col":"bianco"}],
+  ["t",80,156,57,"*Venerdì 11 febbraio 2028\nore 18.30*\nCentro studi, via Lunga 40\nCastelmora",{"f":"sserif","c":12.5,"il":17,"col":"bianco","n":"Data"}],
+  ["t",12,194,124,"Adesso la porta sbatte: chi ha un cuneo di legno è il benvenuto.",{"f":"sserif","c":11,"il":17,"col":"bianco","v":"i"}]
+ ]
+}

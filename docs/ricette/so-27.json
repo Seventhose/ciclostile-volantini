@@ -1,0 +1,30 @@
+{
+ "id": "so-27",
+ "nome": "Fino a taaaardi",
+ "area": "so",
+ "idea": "La parola tardi va a capo quattro volte perché non finisce mai: è l’orario della biblioteca nelle settimane degli esami",
+ "formato": "PV",
+ "colori": {"carta":"#0e2a30","verde":"#2f8f86","giallo":"#ffd84a","nero":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",6,7,24,"t",{"f":"plexm","v":"b","c":92,"al":"c","col":"giallo","deco":1,"n":"Lettera"}],
+  ["t",30,7,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",54,7,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",78,7,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",6,30.8,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",30,30.8,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",54,30.8,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",78,30.8,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",6,54.6,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",30,54.6,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",54,54.6,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",78,54.6,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"verde","deco":1,"n":"Lettera"}],
+  ["t",6,80.2,24,"a",{"f":"plexm","v":"b","c":92,"al":"c","col":"giallo","deco":1,"n":"Lettera"}],
+  ["t",30,80.2,24,"r",{"f":"plexm","v":"b","c":92,"al":"c","col":"giallo","deco":1,"n":"Lettera"}],
+  ["t",54,80.2,24,"d",{"f":"plexm","v":"b","c":92,"al":"c","col":"giallo","deco":1,"n":"Lettera"}],
+  ["t",78,80.2,24,"i",{"f":"plexm","v":"b","c":92,"al":"c","col":"giallo","deco":1,"n":"Lettera"}],
+  ["t",8,110,92,"Biblioteca aperta fino a mezzanotte\nda lunedì 17 a venerdì 28 gennaio 2028\nSala studio, via dei Tintori 11",{"f":"plexm","v":"b","c":11,"il":16.5,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "at-60",
+ "nome": "Sì, ma",
+ "area": "at",
+ "idea": "La risposta del secondo revisore: un sì piccolissimo e un ma che esce dal foglio. Chi ha mandato un articolo a una rivista la conosce",
+ "formato": "A5",
+ "colori": {"carta":"#27286b","albicocca":"#ffb877","crema":"#fff4e4","nero":"#15163d"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Parola"],
+  ["t",-7,49,190,"ma",{"f":"caslon","v":"b","c":292,"deco":1,"col":"albicocca","n":"Ma"}],
+  ["liv","Testi"],
+  ["t",12,14,60,"Sì,",{"f":"caslon","v":"b","c":30,"col":"crema","n":"Titolo"}],
+  ["t",12,139,124,"Come si risponde al secondo revisore",{"f":"caslon","v":"b","adatta":1,"max":24,"col":"albicocca"}],
+  ["t",12,153,60,"Un pomeriggio con tre direttori di riviste teologiche: leggere un giudizio, non offendersi, correggere quello che va corretto.",{"f":"caslon","c":11.5,"il":17,"col":"crema"}],
+  ["t",80,153,58,"*Venerdì 21 gennaio 2028*\ndalle 15 alle 18\nFacoltà di Teologia, aula 1\nvia dei Chierici 2, Castelmora\nPer dottorandi e ricercatori",{"f":"caslon","c":11.5,"il":17,"col":"crema","n":"Data"}]
+ ]
+}

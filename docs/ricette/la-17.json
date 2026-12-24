@@ -1,0 +1,27 @@
+{
+ "id": "la-17",
+ "nome": "Cinque finali",
+ "area": "la",
+ "idea": "La nun in fine di parola scende sotto la riga e attraversa tutta la striscia: cinque lettere ebraiche cambiano forma quando chiudono",
+ "formato": "DL",
+ "colori": {"carta":"#7f1745","nero":"#7f1745","chiaro":"#ffeadb","oro":"#f7b84b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Nun finale"],
+  ["d","M12 10C14 16 19 18 27 18H38C46 18 49 24 48 34L42 150C41.6 160 38 168 32 176C31 168 31 160 31 150L35 42C35 37 33 35 28 35H20C13 35 10 28 10 20C10 16 10.6 13 12 10Z",{"f":"oro","n":"Nun finale"}],
+  ["liv","Testi"],
+  ["t",52,13,38,"Alla fine\nsi allunga",{"f":"cardo","v":"b","adatta":1,"col":"chiaro","n":"Titolo"}],
+  ["t",74,40,16,"כ",{"f":"cardo","c":30,"al":"c","col":"chiaro"}],
+  ["t",54,40,16,"ך",{"f":"cardo","c":30,"al":"c","col":"oro"}],
+  ["t",74,57,16,"מ",{"f":"cardo","c":30,"al":"c","col":"chiaro"}],
+  ["t",54,57,16,"ם",{"f":"cardo","c":30,"al":"c","col":"oro"}],
+  ["t",74,74,16,"נ",{"f":"cardo","c":30,"al":"c","col":"chiaro"}],
+  ["t",54,74,16,"ן",{"f":"cardo","c":30,"al":"c","col":"oro"}],
+  ["t",74,91,16,"פ",{"f":"cardo","c":30,"al":"c","col":"chiaro"}],
+  ["t",54,91,16,"ף",{"f":"cardo","c":30,"al":"c","col":"oro"}],
+  ["t",74,108,16,"צ",{"f":"cardo","c":30,"al":"c","col":"chiaro"}],
+  ["t",54,108,16,"ץ",{"f":"cardo","c":30,"al":"c","col":"oro"}],
+  ["t",52,130,38,"Cinque lettere\nebraiche cambiano\nin fine di parola.",{"f":"cardo","c":12,"il":16.5,"al":"r","col":"chiaro"}],
+  ["t",9,184,81,"*Ebraico, le prime dieci lezioni*\nogni martedì alle 18.30, dall’11 gennaio 2028\nIstituto di San Girolamo, Castelmora",{"f":"cardo","c":11.5,"il":16,"al":"r","col":"chiaro"}]
+ ]
+}

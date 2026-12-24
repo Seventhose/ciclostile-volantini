@@ -1,0 +1,25 @@
+{
+ "id": "cs-11",
+ "nome": "Una pagina al giorno",
+ "area": "cs",
+ "idea": "Foglietto di calendario a strappo: data enorme, bordo strappato, e sotto l’invito a leggere una sola pagina",
+ "formato": "A6",
+ "colori": {"carta":"#ddd5c2","bianco":"#fffdf6","rosso":"#c72c1c","nero":"#191714"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Foglietto"],
+  ["d","M9 20L12 17.60L15 19.86L18 18.00L21 20.84L24 18.56L27 20.49L30 18.39L33 20.58L36 17.87L39 20.92L42 18.02L45 20.59L48 17.96L51 19.87L54 18.79L57 20.47L60 18.75L63 19.78L66 18.56L69 20.95L72 18.97L75 20.82L78 18.48L81 19.74L84 18.52L87 19.61L90 19.03L93 20.95L96 17.62V138H9Z",{"f":"bianco"}],
+  ["r",9,9,87,6.4,{"f":"rosso"}],
+  ["e",30,12.2,1.5,{"f":"carta"}],
+  ["e",75,12.2,1.5,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",15,27,75,"MARZO",{"f":"oswald","v":"b","c":19,"sp":180,"al":"c","col":"rosso"}],
+  ["t",15,38,75,"3",{"f":"abril","c":162,"al":"c"}],
+  ["t",15,83,75,"mercoledì",{"f":"oswald","c":19,"al":"c"}],
+  ["liv","Filetti"],
+  ["r",39,93,27,0.4,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",14,98,77,"Una pagina al giorno: ogni mattina alle 8 se ne legge una sola, ad alta voce, e si va a lavorare.",{"f":"caslon","c":13,"il":17,"al":"c"}],
+  ["t",14,125,77,"Centro studi, via Lunga 40",{"f":"caslon","v":"i","c":12.5,"al":"c"}]
+ ]
+}

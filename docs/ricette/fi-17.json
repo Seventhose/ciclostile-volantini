@@ -1,0 +1,31 @@
+{
+ "id": "fi-17",
+ "nome": "Achille e la tartaruga",
+ "area": "fi",
+ "idea": "Il foglio è la pista di Zenone: ogni campo è la metà del precedente e l’ultimo non tocca mai la striscia della tartaruga",
+ "formato": "DLo",
+ "colori": {"carta":"#fbf3e0","nero":"#16171b","arancio":"#f0632b","verde":"#1f7a5c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Metà"],
+  ["r",-3,-3,97,105,{"f":"arancio","n":"Metà"}],
+  ["r",94,-3,48.5,105,{"f":"nero","n":"Metà"}],
+  ["r",142.5,-3,24.25,105,{"f":"arancio","n":"Metà"}],
+  ["r",166.75,-3,12.13,105,{"f":"nero","n":"Metà"}],
+  ["r",178.88,-3,6.06,105,{"f":"arancio","n":"Metà"}],
+  ["r",184.94,-3,3.03,105,{"f":"nero","n":"Metà"}],
+  ["r",187.97,-3,1.52,105,{"f":"arancio","n":"Metà"}],
+  ["r",189.48,-3,0.76,105,{"f":"nero","n":"Metà"}],
+  ["r",190.24,-3,0.38,105,{"f":"arancio","n":"Metà"}],
+  ["liv","Tartaruga"],
+  ["r",194,-3,19,105,{"f":"verde"}],
+  ["liv","Testi"],
+  ["t",9,12,82,"Achille\nnon arriva",{"f":"bodoni","v":"b","c":42,"il":43,"col":"nero","n":"Titolo"}],
+  ["t",9,49,82,"I paradossi di Zenone in tre sere,\nciascuna lunga la metà della precedente.",{"f":"jost","v":"m","c":12,"il":16,"col":"nero"}],
+  ["t",9,82,82,"Biblioteca civica, sala B, Castelmora",{"f":"jost","v":"m","c":12,"col":"nero"}],
+  ["t",99.5,12,40,"lunedì\n8 novembre\n2027\nore 21",{"f":"bodoni","v":"b","c":17,"il":21,"col":"carta","n":"Data"}],
+  ["t",99.5,49,40,"un’ora",{"f":"jost","v":"m","c":12,"col":"carta"}],
+  ["t",145,12.4,20,"lunedì 15\nmezz’ora",{"f":"jost","v":"m","c":10,"il":14,"col":"nero"}],
+  ["t",200,90,80,"lunedì 22, un quarto",{"f":"jost","v":"m","c":12,"rot":-90,"col":"carta"}]
+ ]
+}

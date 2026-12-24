@@ -1,0 +1,30 @@
+{
+ "id": "so-22",
+ "nome": "È finita la neve",
+ "area": "so",
+ "idea": "Del pupazzo di neve restano la pozza, la carota, la sciarpa e i bottoni: il campetto è di nuovo libero",
+ "formato": "PV",
+ "colori": {"carta":"#6fbf5b","acqua":"#e9f7ff","arancio":"#ff7a1a","rosso":"#d42434","scuro":"#1f2a38","ramo":"#6b4326","nero":"#10301a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pozza"],
+  ["d","M14 88C4 78 14 66 26 64C30 52 48 46 62 50C76 44 94 50 95 62C106 68 106 84 93 88C88 100 70 100 60 97C46 104 22 102 14 88Z",{"f":"acqua","n":"Pozza"}],
+  ["liv","Resti"],
+  ["d","M23 73L7 58M13 64L5 65M12 63L12 55M88 77L102 60M97 66L104 67M98 65L96 57",{"s":"ramo","sp":2,"tondo":1,"n":"Rami"}],
+  ["d","M50 68C54 64 60 67 59 72L38 82Z",{"f":"arancio","n":"Carota"}],
+  ["e",38,65,2.8,{"f":"scuro","n":"Occhio"}],
+  ["e",66,60,2.8,{"f":"scuro","n":"Occhio"}],
+  ["e",73,68,2.2,{"f":"scuro","n":"Bottone"}],
+  ["e",79,73,2.2,{"f":"scuro","n":"Bottone"}],
+  ["e",72,77,2.2,{"f":"scuro","n":"Bottone"}],
+  ["d","M53 88C60 78 68 96 77 86S90 78 97 83",{"s":"rosso","sp":6,"n":"Sciarpa"}],
+  ["d","M56 81.5L59.5 86.5M66.5 86L64 91.5M75 84L79 88.5M86 78.5L87 84.5",{"s":"acqua","sp":1.2,"n":"Righe della sciarpa"}],
+  ["d","M23 90L46 86L47.5 89.5L24 94Z",{"f":"scuro","n":"Tesa"}],
+  ["d","M27 89L25 78L40 75L43 86.5Z",{"f":"scuro","n":"Cappello"}],
+  ["liv","Testi"],
+  ["t",8,11,92,"È finita la neve",{"f":"literata","v":"b","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",8,25,92,"Si gioca di nuovo fuori.",{"f":"literata","v":"sb","c":16}],
+  ["t",8,110,92,"Il campetto di San Vito riapre\ndomenica 5 marzo 2028, ore 15.\nChi ha perso una sciarpa passi pure.",{"f":"literata","v":"sb","c":12.5,"il":17.5,"n":"Data"}]
+ ]
+}

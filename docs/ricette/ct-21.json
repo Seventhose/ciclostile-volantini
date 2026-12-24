@@ -1,0 +1,25 @@
+{
+ "id": "ct-21",
+ "nome": "Sono stato io",
+ "area": "ct",
+ "idea": "Una maglietta bianca con la macchia di gelato e la frase più difficile da dire a otto anni: la prima confessione comincia lì",
+ "formato": "A5o",
+ "colori": {"carta":"#f2a7c0","maglia":"#ffffff","piega":"#d8dde6","macchia":"#5b2a17","nero":"#2a1420"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Maglietta"],
+  ["d","M66 -3C78 14 132 14 144 -3L172 6L214 40V86L184 74L176 62V152H34V62L26 74L-4 86V40L38 6Z",{"f":"maglia","n":"Maglietta"}],
+  ["d","M62 -3C76 20 134 20 148 -3",{"s":"piega","sp":2.2,"n":"Collo"}],
+  ["d","M34 62V40M176 62V40",{"s":"piega","sp":1.4,"n":"Cucitura"}],
+  ["liv","Macchia"],
+  ["d","M56 46C52 32 70 24 84 28C96 18 116 20 124 28C142 24 158 34 154 48C160 60 148 70 138 68C136 74 136 84 132 84C128 84 128 74 126 70C112 76 98 74 90 70C88 78 90 96 85 96C80 96 82 78 79 70C66 72 50 60 56 46Z",{"f":"macchia","n":"Gelato"}],
+  ["e",163,38,2.4,{"f":"macchia","n":"Goccia"}],
+  ["e",48,62,1.8,{"f":"macchia","n":"Goccia"}],
+  ["e",60,78,2.2,{"f":"macchia","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",62,38,86,"Sono stato io",{"f":"nunito","v":"bk","adatta":1,"max":44,"al":"c","col":"maglia","n":"Titolo"}],
+  ["t",43,104,60,"Quattro sabati verso la prima confessione, per chi ha otto anni: si dice che cosa si è sporcato, e qualcuno pulisce.",{"f":"nunito","c":12,"il":16.5}],
+  ["t",110,104,60,"*Sabato 5, 12, 19\ne 26 febbraio 2028, ore 15*\nChiesa di San Marco\nCastelmora",{"f":"nunito","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

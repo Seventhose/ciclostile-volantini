@@ -1,0 +1,24 @@
+{
+ "id": "st-18",
+ "nome": "Saluti dalla nebbia",
+ "area": "st",
+ "idea": "Una cartolina in cui non si vede niente, tranne la punta del campanile: chi conosce la pianura a novembre sa che è una veduta fedele",
+ "formato": "A6o",
+ "colori": {"carta":"#d5dcde","nero":"#33424a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campanile"],
+  ["d","M114 12L124 44H104Z",{"f":"#7f8f98","n":"Cuspide"}],
+  ["r",113.4,6,1.2,8,{"f":"#7f8f98","n":"Asta"}],
+  ["r",102,44,24,5.1,{"f":"#93a1a9","n":"Torre"}],
+  ["r",104,49,20,9.1,{"f":"#a7b3b9","n":"Torre"}],
+  ["r",104,58,20,9.1,{"f":"#b9c3c8","n":"Torre"}],
+  ["r",104,67,20,9.1,{"f":"#c7d0d3","n":"Torre"}],
+  ["r",104,76,20,10.1,{"f":"#d0d7da","n":"Torre"}],
+  ["d","M109 59V54A2 2 0 0 1 113 54V59ZM115 59V54A2 2 0 0 1 119 54V59Z",{"f":"#7f8f98","n":"Cella"}],
+  ["liv","Testi"],
+  ["t",10,14,88,"Saluti da\nCastelmora",{"f":"jost","v":"l","c":45,"il":48,"n":"Titolo"}],
+  ["t",10,77,128,"Nella foto, da sinistra: il municipio, il fiume,\nla piazza con il mercato e il campanile.",{"f":"jost","c":12,"il":17}],
+  ["t",10,93,128,"Pro loco di Castelmora, serie Novembre, numero 11",{"f":"jost","c":9}]
+ ]
+}

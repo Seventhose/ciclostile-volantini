@@ -1,0 +1,20 @@
+{
+ "id": "ca-36",
+ "nome": "Sette per otto",
+ "area": "ca",
+ "idea": "La casella della tavola pitagorica che nessuno ricorda, grande quanto il manifesto: il doposcuola cerca adulti, e chi guarda sta già facendo il conto",
+ "formato": "A3",
+ "colori": {"carta":"#2a2fd0","giallo":"#ffee52","bianco":"#ffffff","nero":"#10123f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,20,128,"7",{"f":"sserif","v":"b","c":620,"col":"giallo","n":"Titolo"}],
+  ["t",145,146,62,"×",{"f":"sserif","v":"b","c":220,"al":"c","col":"bianco","n":"Per"}],
+  ["t",150,214,130,"8",{"f":"sserif","v":"b","c":620,"al":"r","col":"giallo","n":"Titolo"}],
+  ["t",172,24,107,"Non suggerite.",{"f":"sserif","v":"b","c":34,"col":"bianco"}],
+  ["t",172,44,107,"Il doposcuola di San Martino cerca dodici adulti per i compiti delle medie. Le frazioni si ripassano insieme.",{"f":"sserif","c":21,"il":29.5,"col":"bianco"}],
+  ["t",18,212,118,"*Martedì e giovedì\ndalle 15 alle 17*\nda martedì 12 ottobre 2027\nal 3 giugno 2028",{"f":"sserif","c":21,"il":29.5,"col":"bianco","n":"Data"}],
+  ["t",18,262,118,"Oratorio di San Martino\nvicolo San Martino 1\nCastelmora\n000 000 0000",{"f":"sserif","c":21,"il":29.5,"col":"bianco"}],
+  ["t",18,390,261,"Cinquantasei, per chi si è fermato a pensarci.",{"f":"sserif","c":21,"il":29.5,"col":"bianco","v":"i"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "co-42",
+ "nome": "Se si spezza, vetrino",
+ "area": "co",
+ "idea": "Un vetrino murato di traverso su una crepa, con la data scritta sopra: è il modo più vecchio e più economico per sapere se una casa si muove ancora",
+ "formato": "A3",
+ "colori": {"carta":"#dd7a52","nero":"#2a120b","vetro":"#d9f0ec","gesso":"#fff8ee"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Crepa"],
+  ["d","M198.75 -4L194.95 6.85L202.95 17.69L195.39 28.54L195.29 39.38L189.4 50.23L185.44 61.08L179.03 71.92L165.18 82.77L167.77 93.61L167.96 104.46L160.77 115.31L161.87 126.15L149.45 137L145.65 147.85L148.53 158.69L142.25 169.54L138 180.38L128.96 191.23L116.1 202.08L114.05 212.92L111.61 223.77L121.42 234.62L108.04 245.46L106.93 256.31L89.55 267.15L102.71 278L106.45 279.92L93.29 267.64L110.82 255.03L110.74 246.5L124.97 233.93L114.91 221.58L118.06 214.11L121.86 201.98L134.43 188.99L143.55 182.63L147.65 169.54L155.19 156.54L152.96 146.35L155.92 137.73L168.63 126.96L167.28 116.49L175.38 102.78L175.64 95.3L174.8 81L188.37 71.27L194.89 59.81L198.8 51.01L205.53 38.79L205.44 26.16L214.7 17.01L206.96 6.97L209.28 -3.36Z",{"f":"nero","n":"Crepa"}],
+  ["d","M178 92L205 104L226 128",{"s":"nero","sp":1.4,"tondo":1,"n":"Crepa sottile"}],
+  ["d","M128 196L113 195L92 206",{"s":"nero","sp":1.4,"tondo":1,"n":"Crepa sottile"}],
+  ["d","M120 222L143 230L160 250",{"s":"nero","sp":1.4,"tondo":1,"n":"Crepa sottile"}],
+  ["liv","Vetrino"],
+  ["d","M-98 -24C-84 -34 -58 -30 -54 -14C-50 4 -56 26 -72 30C-90 34 -106 22 -106 4C-106 -8 -104 -19 -98 -24Z",{"x":158,"y":142,"rot":20,"f":"gesso","n":"Gesso"}],
+  ["d","M60 -28C76 -36 102 -28 106 -10C110 8 102 28 86 30C68 32 54 20 54 2C54 -12 52 -23 60 -28Z",{"x":158,"y":142,"rot":20,"f":"gesso","n":"Gesso"}],
+  ["d","M-84 -16H-1L4 -5L-3 4L2 16H-84Z",{"x":158,"y":142,"rot":20,"f":"vetro","s":"nero","sp":0.8,"n":"Vetrino, metà"}],
+  ["d","M3 -16H84V16H6L1 4L8 -5Z",{"x":158,"y":142,"rot":20,"f":"vetro","s":"nero","sp":0.8,"n":"Vetrino, metà"}],
+  ["liv","Testi"],
+  ["t",88.29,111.31,70,"9 ott 2026",{"f":"plexm","v":"b","c":31,"rot":20}],
+  ["t",176.62,143.46,62,"via Lunga",{"f":"plexm","v":"b","c":31,"rot":20}],
+  ["t",18,24,150,"Convegno sulle case che si muovono: frane, falde, cantieri vicini, terremoti piccoli",{"f":"plex","v":"sb","c":24,"il":32}],
+  ["t",16,292,265,"Se si spezza",{"f":"plex","v":"b","adatta":1,"max":150,"n":"Titolo"}],
+  ["t",18,346,122,"*Mercoledì 6 ottobre 2027*\ndalle 9 alle 17\nPalazzo Comunale, Castelmora\nIngresso libero",{"f":"plex","c":22,"il":31,"n":"Data"}],
+  ["t",152,346,127,"Ingegneri, muratori e chi ci abita. Nel pomeriggio si va in via Lunga a leggere i vetrini messi un anno fa: ognuno impara a murarne uno.",{"f":"plex","c":22,"il":31}]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "at-55",
+ "nome": "I versetti a cavallo",
+ "area": "at",
+ "idea": "I numeri dei versetti saltano su una strada piena di buche: si racconta che lo stampatore Estienne li mise nel 1551 viaggiando a cavallo",
+ "formato": "A4o",
+ "colori": {"carta":"#f2b9a5","strada":"#7c2f1d","crema":"#fff3e2","nero":"#3b130a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Strada"],
+  ["d","M-3 213L-3 117.96L0 119.37L3 120.6L6 121.64L9 122.46L12 123.06L15 123.44L18 123.61L21 123.6L24 123.44L27 123.15L30 122.78L33 122.37L36 121.97L39 121.59L42 121.29L45 121.09L48 120.99L51 121.03L54 121.18L57 121.44L60 121.8L63 122.23L66 122.69L69 123.15L72 123.57L75 123.9L78 124.11L81 124.15L84 124.01L87 123.66L90 123.08L93 122.27L96 121.25L99 120.02L102 118.61L105 117.07L108 115.43L111 113.74L114 112.06L117 110.43L120 108.9L123 107.53L126 106.35L129 105.4L132 104.69L135 104.26L138 104.08L141 104.17L144 104.5L147 105.05L150 105.77L153 106.64L156 107.6L159 108.61L162 109.63L165 110.61L168 111.52L171 112.32L174 113L177 113.53L180 113.92L183 114.17L186 114.3L189 114.33L192 114.29L195 114.21L198 114.13L201 114.09L204 114.14L207 114.28L210 114.57L213 115.01L216 115.62L219 116.4L222 117.34L225 118.43L228 119.64L231 120.92L234 122.25L237 123.57L240 124.84L243 126.01L246 127.03L249 127.86L252 128.46L255 128.81L258 128.9L261 128.7L264 128.23L267 127.5L270 126.53L273 125.36L276 124.02L279 122.57L282 121.05L285 119.51L288 118L291 116.57L294 115.27L297 114.11L300 113.13L300 213Z",{"f":"strada","n":"Strada"}],
+  ["liv","Testi"],
+  ["t",5.67,99.32,13.07,"1",{"f":"caslon","v":"b","c":76,"rot":-24,"deco":1,"n":"Numero di versetto"}],
+  ["t",30.35,78.99,16.83,"2",{"f":"caslon","v":"b","c":76,"rot":-24,"deco":1,"n":"Numero di versetto"}],
+  ["t",59.44,98.29,16.15,"3",{"f":"caslon","v":"b","c":76,"rot":-5,"deco":1,"n":"Numero di versetto"}],
+  ["t",83.63,73.6,16.89,"4",{"f":"caslon","v":"b","c":76,"rot":-19,"deco":1,"n":"Numero di versetto"}],
+  ["t",110.55,78.15,15.8,"5",{"f":"caslon","v":"b","c":76,"rot":-19,"deco":1,"n":"Numero di versetto"}],
+  ["t",137.21,82.53,17.02,"6",{"f":"caslon","v":"b","c":76,"rot":-12,"deco":1,"n":"Numero di versetto"}],
+  ["t",163.3,66.97,14.98,"7",{"f":"caslon","v":"b","c":76,"rot":-23,"deco":1,"n":"Numero di versetto"}],
+  ["t",191.55,85.72,17.5,"8",{"f":"caslon","v":"b","c":76,"rot":0,"deco":1,"n":"Numero di versetto"}],
+  ["t",219.41,63.61,16.99,"9",{"f":"caslon","v":"b","c":76,"rot":7,"deco":1,"n":"Numero di versetto"}],
+  ["t",236.41,105.66,29.9,"10",{"f":"caslon","v":"b","c":76,"rot":-13,"deco":1,"n":"Numero di versetto"}],
+  ["t",267.98,78.97,25.13,"11",{"f":"caslon","v":"b","c":76,"rot":6,"deco":1,"n":"Numero di versetto"}],
+  ["t",14,16,269,"Chi ha messo i numeri alla Bibbia?",{"f":"caslon","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",14,144,126,"Nel 1551 lo stampatore Robert Estienne divise in versetti il Nuovo Testamento. Il figlio raccontò che lo fece in viaggio da Parigi a Lione, «inter equitandum»: in sella, o forse la sera in locanda.",{"f":"caslon","c":15,"il":23,"col":"crema"}],
+  ["t",164,144,119,"*Giovedì 10 febbraio 2028, ore 17*\nLezione di Pietro Naldi\nBiblioteca della Facoltà di Teologia\nvia dei Chierici 2, Castelmora\nIngresso libero",{"f":"caslon","c":15,"il":23,"col":"crema","n":"Data"}]
+ ]
+}

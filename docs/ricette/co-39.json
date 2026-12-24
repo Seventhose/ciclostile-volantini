@@ -1,0 +1,23 @@
+{
+ "id": "co-39",
+ "nome": "Bufale",
+ "area": "co",
+ "idea": "Una mozzarella enorme con il suo codino, bianca e innocente: il convegno sulle notizie false si tiene il primo di aprile",
+ "formato": "A5o",
+ "colori": {"carta":"#1746c9","bianco":"#ffffff","ombra":"#dfe7f5","giallo":"#ffe04a","nero":"#101c44"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Mozzarella"],
+  ["d","M139 25C132 20 128 12 134 5C142 -2 166 -2 173 6C178 13 173 20 167 25C196 32 220 56 220 90C220 128 190 151 153 151C116 151 88 126 88 90C88 56 110 32 139 25Z",{"f":"bianco","n":"Mozzarella"}],
+  ["d","M139 25C146 29 160 29 167 25C160 33 146 33 139 25Z",{"f":"ombra","n":"Strozzatura"}],
+  ["d","M100 118C116 146 180 152 208 112C196 156 118 164 100 118Z",{"f":"ombra","n":"Ombra"}],
+  ["liv","Testi"],
+  ["t",12,14,110,"Bufale",{"f":"dmserif","c":84,"col":"giallo","n":"Titolo"}],
+  ["t",12,50,70,"Convegno sulle notizie\nfalse: chi le fa, chi le\nspedisce agli amici,\nchi ci ha guadagnato",{"f":"atkinson","c":14.5,"il":20,"col":"bianco"}],
+  ["t",12,92,70,"Teatro Comunale\nCastelmora\nIngresso libero",{"f":"atkinson","c":14.5,"il":20,"col":"bianco"}],
+  ["t",12,122,70,"A pranzo mozzarella.\nQuella è vera.",{"f":"atkinson","v":"b","c":14.5,"il":20,"col":"giallo"}],
+  ["t",106,62,92,"Sabato\n1 aprile 2028",{"f":"dmserif","c":36,"il":39,"al":"c","n":"Data"}],
+  ["t",106,96,92,"dalle 10 alle 17\nLa data non è uno scherzo.",{"f":"atkinson","c":14.5,"il":20,"al":"c"}]
+ ]
+}

@@ -1,0 +1,7 @@
+// node genera-manuale.mjs → app/js/manuale.js: le guide di docs/ che l'assistente dell'app consegna al modello
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs'; import { fileURLToPath } from 'node:url';
+const D = fileURLToPath(new URL('../docs/', import.meta.url)), leggi = f => readFileSync(D + f, 'utf8').replace(/!\[[^\]]*\]\([^)]*\)\n*/g, '').replace(/\]\((?!http)[^)]*\)/g, ']').replace(/\n{3,}/g, '\n\n').trim();
+const pulito = s => s.split('\n').filter(r => !/strumenti\/|docs\/tavole/.test(r)).join('\n');
+const guide = { corta: leggi('6-via-corta.md').split('\n## Gli oggetti dentro')[0].replace(/```bash\n[^`]*```\n*/g, '').replace(/\*\*La via corta\*\*/, ''), metodo: pulito(leggi('1-metodo.md')), ricetta: leggi('2-ricetta.md'), impianti: leggi('3-impianti.md'), pezzi: leggi('4-pezzi.md') }, aree = Object.fromEntries(readdirSync(D + 'aree').filter(f => f.endsWith('.md')).map(f => [f.slice(0, -3), leggi('aree/' + f).split('\n## Esempi')[0].trim()]));
+const timido = leggi('0-istruzioni-modello.md').match(/## Timido e coraggioso[^]*?(?=\n## Consegna)/)[0];
+const testo = '/* Scritto da strumenti/genera-manuale.mjs a partire da docs/: non si modifica a mano */\n\'use strict\';\nconst MANUALE = ' + JSON.stringify({ ...guide, timido, aree }, null, 1) + ';\n'; writeFileSync(D + '../app/js/manuale.js', testo); console.log('manuale.js', testo.length >> 10, 'kB,', Object.keys(aree).length, 'aree');

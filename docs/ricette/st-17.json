@@ -1,0 +1,18 @@
+{
+ "id": "st-17",
+ "nome": "La tessera degli attrezzi",
+ "area": "st",
+ "idea": "Una brugola gira attorno alla tessera: è l’attrezzo che tutti hanno in un cassetto e nessuno trova, e qui si prende in prestito",
+ "formato": "BV",
+ "colori": {"carta":"#ee5a1c","acciaio":"#1d2430","luce":"#6d7a8c","nero":"#1a0d05"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Brugola"],
+  ["d","M90 10.5H19Q10.5 10.5 10.5 19V46",{"s":"acciaio","sp":9,"n":"Brugola"}],
+  ["d","M90 9H19.5Q9 9 9 19.5V46",{"s":"luce","sp":1.6,"n":"Spigolo"}],
+  ["liv","Testi"],
+  ["t",21,21,58,"Attrezzoteca",{"f":"plexc","v":"b","adatta":1,"max":34,"n":"Titolo"}],
+  ["t",21,32.5,58,"Tessera 0147, Ilaria Fontanesi",{"f":"plexc","v":"sb","c":10}],
+  ["t",21,39.5,58,"Tre attrezzi per volta, due settimane.\nIl trapano si riporta carico.",{"f":"plexc","v":"sb","c":9,"il":12.5}]
+ ]
+}

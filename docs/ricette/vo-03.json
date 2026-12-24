@@ -1,0 +1,27 @@
+{
+ "id": "vo-03",
+ "nome": "Requiem per i defunti",
+ "area": "vo",
+ "idea": "Nero pieno, una croce di filetti che esce dai bordi divide la pagina; il Dies irae in notazione quadrata attraversa il foglio",
+ "formato": "A5",
+ "colori": {"carta":"#12110f","nero":"#12110f","bianco":"#f1ede2","argento":"#b9b4a6"},
+ "passi": [
+  ["fondo","nero"],
+  ["liv","Croce"],
+  ["r",30,-3,1.1,216,{"f":"argento"}],
+  ["r",-3,58,154,1.1,{"f":"argento"}],
+  ["liv","Notazione"],
+  ["fig","rigo",38,7,104,{"note":"f e f d e c d d","passo":9.6,"f":"bianco","f2":"argento"}],
+  ["t",46.68,46.5,16,"Di",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",57.59,46.5,16,"es",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",68.51,46.5,16,"i",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",79.42,46.5,16,"ræ,",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",90.34,46.5,16,"di",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",101.25,46.5,16,"es",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",112.17,46.5,16,"il",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["t",123.08,46.5,16,"la",{"al":"c","c":11,"col":"bianco","v":"i"}],
+  ["liv","Testi"],
+  ["col",40,70,98,[["Messa\ndi Requiem",{"f":"cormorant","v":"r","c":46,"il":44,"col":"bianco"}],8,["in suffragio di tutti i fedeli defunti",{"f":"cormorant","v":"i","c":17,"col":"argento"}],12,["Martedì 2 novembre 2027",{"f":"cormorant","v":"sb","c":18,"col":"bianco"}],4.5,["ore 18.30, chiesa del Suffragio",{"f":"cormorant","v":"sb","c":14,"col":"bianco"}],11,["Requiem ætérnam dona eis, Dómine: et lux perpétua lúceat eis.",{"c":15,"v":"i","il":20,"col":"argento"}]]],
+  ["t",40,186,98,"Assoluzione al tumulo. I nomi dei defunti\nsi lasciano in sacrestia entro il 31 ottobre.",{"c":12,"il":16,"col":"argento"}]
+ ]
+}

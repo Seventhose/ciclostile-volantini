@@ -1,0 +1,23 @@
+{
+ "id": "ri-01",
+ "nome": "Ritiro, la finestra",
+ "area": "ri",
+ "idea": "Una finestra ad arco nel muro bianco: colline a fasce e il sole che sorge. Si guarda fuori prima di leggere",
+ "formato": "A5",
+ "colori": {"carta":"#f5f1e8","cielo":"#f6d9b0","sole":"#e8763a","a":"#8fa58a","b":"#5d7f6b","c":"#355a4d","nero":"#26302b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Finestra"],
+  ["d","M30 126V52A44 44 0 0 1 118 52V126Z",{"f":"cielo"}],
+  ["d","M52 78A22 22 0 0 1 96 78Z",{"f":"sole"}],
+  ["d","M30 84C48 72 62 76 78 80S106 74 118 78V126H30Z",{"f":"a"}],
+  ["d","M30 98C46 90 70 92 86 98S110 96 118 92V126H30Z",{"f":"b"}],
+  ["d","M30 114C50 104 74 106 92 112S112 112 118 108V126H30Z",{"f":"c"}],
+  ["d","M30 126V52A44 44 0 0 1 118 52V126Z",{"s":"nero","sp":1.6}],
+  ["r",24,126,100,3.4,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,141,124,"Tre giorni in silenzio",{"f":"cormorant","v":"sb","c":35,"al":"c"}],
+  ["t",12,156,124,"ritiro al monastero della Trasfigurazione",{"f":"cormorant","v":"sbi","c":17.5,"al":"c"}],
+  ["t",12,170,124,"Da venerdì 5 a domenica 7 marzo 2027\nStanza singola, pasti con la comunità, un colloquio al giorno per chi lo chiede. Offerta libera.",{"f":"cormorant","v":"sb","c":14.5,"il":19.5,"al":"c"}]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "or-66",
+ "nome": "La doppia, nono e nonno",
+ "area": "or",
+ "idea": "Due parole nello stesso corpo: la seconda è più lunga di una lettera, ed è la doppia che chi impara l’italiano non sente",
+ "formato": "A4",
+ "colori": {"carta":"#f9c8d0","verde":"#123f33","rosso":"#d22a1f","nero":"#123f33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,190,"nono",{"f":"fraunces","v":"bk","c":172,"col":"verde","n":"Una enne"}],
+  ["t",12,63,186,"viene dopo l’ottavo",{"f":"fraunces","c":25}],
+  ["t",12,86,196,"no{rosso|n}no",{"f":"fraunces","v":"bk","c":172,"col":"verde","n":"Due enne"}],
+  ["t",12,135,186,"viene a prenderti a scuola",{"f":"fraunces","c":25}],
+  ["t",12,163,186,"Italiano per adulti, dalle doppie in poi",{"f":"fraunces","v":"b","adatta":1,"col":"rosso","n":"Titolo"}],
+  ["t",12,191,88,"pala e palla\ncapello e cappello\nsete e sette\ncaro e carro",{"f":"fraunces","c":24,"il":34}],
+  ["t",108,191,90,"*Martedì e venerdì, ore 18-19.30*\nda martedì 5 ottobre 2027\nInsegnanti volontari, gruppi di otto.\nI bambini fanno i compiti\nnella stanza accanto.",{"f":"fraunces","c":16,"il":24}],
+  ["t",12,258,186,"Parrocchia romena di Santa Parascheva\nvia Molino 18, Castelmora. Iscrizioni 000 000 0000",{"f":"fraunces","c":15,"il":21}]
+ ]
+}

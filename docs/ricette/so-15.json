@@ -1,0 +1,21 @@
+{
+ "id": "so-15",
+ "nome": "Piccante davvero",
+ "area": "so",
+ "idea": "Un peperoncino solo, più lungo del titolo: per una cena calabrese è l’avviso più onesto che si possa dare",
+ "formato": "PV",
+ "colori": {"carta":"#a9e2f7","rosso":"#d8160f","luce":"#ff8d78","verde":"#1f7a3c","nero":"#3a0805"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Peperoncino"],
+  ["d","M84 20C82 10 88 4 97 1",{"s":"verde","sp":4,"tondo":1,"n":"Picciolo"}],
+  ["d","M70 25C71 16 95 13 100 24C104 38 100 58 84 73C66 90 38 97 9 91C36 88 56 78 64 62C70 50 68 36 70 25Z",{"f":"rosso","n":"Peperoncino"}],
+  ["d","M68 29C70 14 99 11 101 28C95 25 92 31 86 26C81 31 76 25 68 29Z",{"f":"verde","n":"Calice"}],
+  ["d","M93 38C93 52 86 63 74 71",{"s":"luce","sp":2.6,"tondo":1,"n":"Lucido"}],
+  ["liv","Testi"],
+  ["t",8,10,60,"Piccante\ndavvero",{"f":"abril","c":34,"il":34,"n":"Titolo"}],
+  ["t",8,39,46,"L’acqua non serve.\nIl pane sì.",{"f":"plexs","v":"sb","c":13,"il":18}],
+  ["t",8,107,92,"Cena calabrese, oratorio di San Vito\nsabato 22 gennaio 2028, ore 20\nquindici euro, 000 000 0000",{"f":"plexs","v":"sb","c":13,"il":18,"n":"Data"}]
+ ]
+}

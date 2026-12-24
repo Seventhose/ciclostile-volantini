@@ -1,0 +1,27 @@
+{
+ "id": "pe-43",
+ "nome": "Due fischi",
+ "area": "pe",
+ "idea": "Il fischietto della guida, enorme: un fischio vuol dire fermi, due vuol dire si riparte, ed è l’unica lingua che tutto il gruppo capisce",
+ "formato": "DLo",
+ "colori": {"carta":"#1c1d22","giallo":"#ffd21f","scuro":"#d19a00","nero":"#1c1d22","sughero":"#c98549","rosso":"#f0452f","crema":"#fff8e4"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cordino"],
+  ["d","M156 32C172 44 186 40 192 22S206 -6 213 -6",{"s":"rosso","sp":3,"tondo":1,"n":"Cordino"}],
+  ["liv","Fischietto"],
+  ["e",150,30,7,{"s":"giallo","sp":3.5,"n":"Anello"}],
+  ["d","M26 14H108A39 39 0 1 1 73.4 71C68 60 72 44 62 39H26Z",{"f":"giallo","n":"Fischietto"}],
+  ["d","M26 33H58C64 35 67 39 68.5 44C66 41 64 39 62 39H26Z",{"f":"scuro","n":"Ombra"}],
+  ["d","M72 12H92L80 29H72Z",{"f":"carta","n":"Bocca del fischietto"}],
+  ["e",108,53,28,{"f":"scuro","n":"Camera"}],
+  ["e",116,63,13,{"f":"sughero","n":"Pallina"}],
+  ["d","M76.52,41.54A33.5,33.5,0,0,1 102.18,20.01",{"s":"crema","sp":2.4,"tondo":1,"n":"Riflesso"}],
+  ["liv","Testi"],
+  ["t",9,48,57,"Due fischi",{"f":"bebas","adatta":1,"max":48,"col":"crema","n":"Titolo"}],
+  ["t",9,64,57,"e si riparte. Uno: fermi.",{"f":"plexc","v":"sb","c":13,"il":17,"col":"crema"}],
+  ["t",9,76,57,"Otto chilometri nel bosco fino\na Santa Tecla, con i bambini.",{"f":"plexc","c":11,"il":15,"col":"crema"}],
+  ["t",157,63,45,"*Domenica 2 aprile 2028*\nore 9, Porta San Vito\nCastelmora. Bruno,\n000 000 0000",{"f":"plexc","c":11,"il":15,"col":"giallo","n":"Data"}]
+ ]
+}

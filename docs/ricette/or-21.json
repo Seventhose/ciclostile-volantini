@@ -1,0 +1,33 @@
+{
+ "id": "or-21",
+ "nome": "Porta, Vespro dell’Amore",
+ "area": "or",
+ "idea": "La porta della chiesa è il foglio: un grande arco rosso filettato d’oro contiene croce, titolo, icona e orario",
+ "formato": "A5",
+ "colori": {"porpora":"#94212a","fondo":"#8c1a1f","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#f8f0de"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Porta"],
+  ["d","M10 188V72A64 64 0 0 1 138 72V188Z",{"f":"fondo"}],
+  ["d","M10 188V72A64 64 0 0 1 138 72V188Z",{"s":"filo","sp":1}],
+  ["fig","croce",74,16,12.5,{"al":"c","tipo":"patente","f":"crema"}],
+  ["liv","Testi"],
+  ["t",24,35,100,"Vespro",{"f":"garamond","al":"c","c":23,"col":"oro"}],
+  ["t",24,44.6,100,"dell’Amore",{"f":"garamond","al":"c","c":44,"col":"oro"}],
+  ["liv","Icona"],
+  ["r",23.2,63.2,101.6,63.6,{"f":"filo","n":"Filo dell’icona"}],
+  ["img","anastasi",24,64,100,62,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",16,134,116,"Domenica di Pasqua\n2 maggio, ore 17",{"f":"garamond","al":"c","c":22,"il":26,"col":"oro"}],
+  ["t",16,154.6,116,"Il Vangelo della Risurrezione\nletto in tutte le nostre lingue",{"f":"garamond","al":"c","v":"b","c":13.5,"il":17,"col":"crema"}],
+  ["t",16,170.6,116,"Chiesa ortodossa di San Nicola di Mira",{"f":"garamond","al":"c","c":16,"col":"crema"}],
+  ["t",16,179,116,"via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":11.5,"col":"crema"}],
+  ["liv","Firme"],
+  ["fig","bizantina",10,193.5,7.88,{"f":"nero","f2":"carta","hmax":7.5}],
+  ["e",134.25,197.25,3.75,{"s":"nero","sp":0.25}],
+  ["fig","croce",134.25,195,4.5,{"al":"c","tipo":"patente","f":"nero"}],
+  ["liv","Testi"],
+  ["t",19.38,193.8,56.5,"Parrocchia ortodossa\ndi San Nicola di Mira\nCastelmora",{"f":"garamond","c":8.2,"il":9.43,"col":"nero"}],
+  ["t",74,193.8,54.63,"Comunità ortodosse\ndella città e della provincia\nItalia",{"f":"garamond","c":8.2,"il":9.43,"col":"nero","al":"r"}]
+ ]
+}

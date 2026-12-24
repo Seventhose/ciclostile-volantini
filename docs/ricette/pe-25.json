@@ -1,0 +1,21 @@
+{
+ "id": "pe-25",
+ "nome": "Si riconoscono così",
+ "area": "pe",
+ "idea": "Il segno pallido dell’orologio su un braccio cotto dal sole: è il timbro che il cammino lascia addosso, e dura fino a ottobre",
+ "formato": "A5",
+ "colori": {"carta":"#12b0b8","pelle":"#a4522c","chiara":"#f6cfa8","nero":"#0a2a30","crema":"#fff8ea"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Braccio"],
+  ["d","M-26 -160H28C27 -110 25 -70 27 -30C30 10 40 60 44 170H-46C-42 60 -30 10 -27 -30C-25 -70 -26 -110 -26 -160Z",{"x":69,"y":100,"rot":38,"f":"pelle","n":"Braccio"}],
+  ["d","M-27.5 -34H27L28.5 -16H-28Z",{"x":69,"y":100,"rot":38,"f":"chiara","n":"Segno del cinturino"}],
+  ["d","M-20,-25a20,20,0,1,1,40,0a20,20,0,1,1,-40,0z",{"x":69,"y":100,"rot":38,"f":"chiara","n":"Segno della cassa"}],
+  ["d","M20 -29H25V-21H20Z",{"x":69,"y":100,"rot":38,"f":"chiara","n":"Segno della corona"}],
+  ["liv","Testi"],
+  ["t",12,14,84,"Si\nriconoscono\ncosì",{"f":"jost","v":"b","c":33,"il":34,"n":"Titolo"}],
+  ["t",82,138,56,"Ottocento chilometri,\nun braccio solo.",{"f":"jost","v":"b","c":15,"il":20}],
+  ["t",82,156,54,"Chi è tornato da Santiago porta le foto, chi vuole partire porta le domande.",{"f":"jost","v":"m","c":12.5,"il":17}],
+  ["t",82,179,56,"Giovedì 7 ottobre 2027\nore 20.45, San Giacomo\nvia del Ponte 12\nCastelmora",{"f":"jost","v":"b","c":12.5,"il":16,"n":"Data"}]
+ ]
+}

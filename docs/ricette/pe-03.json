@@ -1,0 +1,26 @@
+{
+ "id": "pe-03",
+ "nome": "Cammino di Santiago, conchiglia",
+ "area": "pe",
+ "idea": "La conchiglia costruita con nove spicchi, grande come il foglio, giallo su blu come i segnali del Cammino",
+ "formato": "A5",
+ "colori": {"carta":"#123f7a","giallo":"#f6c52f","nero":"#0c2748","crema":"#fff8e2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Conchiglia"],
+  ["d","M65.25,109.9L7.92,105.52Q3.21,95 12.22,87.66Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M66.41,107.16L7.81,81.69Q7.2,69.45 18.64,64.72Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M68.4,104.96L16.65,57.38Q20.71,45.01 33.8,43.76Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M71,103.52L34.61,36Q43.29,25.28 56.93,28.12Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M73.92,103L60.56,20.99Q73.14,13.6 86.01,20.79Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M76.86,103.47L89.75,27.86Q103.19,24.75 112.19,35.39Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M79.48,104.86L113.12,43.14Q126.11,44.09 130.49,56.49Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M81.5,107.03L128.61,63.86Q140.04,68.29 139.71,80.66Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M82.71,109.75L135.39,86.7Q144.48,93.77 139.97,104.48Z",{"f":"giallo","n":"Spicchio"}],
+  ["d","M56 112H92L86 124H62Z",{"f":"giallo"}],
+  ["liv","Testi"],
+  ["t",12,134,124,"Gli ultimi cento\nchilometri",{"f":"jost","v":"b","c":33,"il":36,"al":"c","col":"crema"}],
+  ["t",12,164,124,"Da Sarria a Santiago in sei giorni, zaino leggero",{"f":"jost","v":"m","c":15.5,"al":"c","col":"giallo"}],
+  ["t",12,176,124,"Dal 14 al 23 giugno 2027, gruppo di venti persone. Serata di presentazione: venerdì 12 marzo 2027, ore 21, oratorio di San Giacomo.",{"f":"jost","c":13.5,"il":18.5,"al":"c","col":"crema"}]
+ ]
+}

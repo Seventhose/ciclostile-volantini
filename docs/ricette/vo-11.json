@@ -1,0 +1,19 @@
+{
+ "id": "vo-11",
+ "nome": "Cristo Re, acclamazioni",
+ "area": "vo",
+ "idea": "Parato di damasco porpora a gigli; al centro un’etichetta chiara con le tre acclamazioni sovrapposte alla stessa giustezza",
+ "formato": "A5",
+ "colori": {"carta":"#fbf4e2","nero":"#2a1416","porpora":"#6d1425","oro":"#c99a3b"},
+ "passi": [
+  ["fondo","porpora"],
+  ["liv","Parato"],
+  ["motivo","damasco",-6,-6,168,240,28,{"f":"oro/42/porpora"}],
+  ["liv","Etichetta"],
+  ["r",20,42,108,126,{"f":"carta"}],
+  ["cornice","gradini",23,45,102,120,{"s":"porpora","sp":0.9,"r":7}],
+  ["liv","Testi"],
+  ["righe",33,57,82,[["CHRISTUS",{"f":"cinzel","gap":2.6}],["VINCIT",{"f":"cinzel","v":"b","col":"porpora","gap":5}],["CHRISTUS REGNAT",{"f":"cinzel","v":"b","gap":4}],["CHRISTUS IMPERAT",{"f":"cinzel"}]]],
+  ["col",31,114.15,86,[{"fig":"fregio","tipo":"croce","w":40,"f":"oro"},5.5,["Festa di Cristo Re",{"f":"cormorant","v":"sbi","c":19}],5.5,["Domenica 31 ottobre 2027",{"v":"b","c":14}],4.5,["ore 17, Messa pontificale\nBasilica di San Vitale, Borgo Nuovo",{"c":11.5,"il":15}]],{"al":"c"}]
+ ]
+}

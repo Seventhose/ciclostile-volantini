@@ -1,0 +1,23 @@
+{
+ "id": "mu-21",
+ "nome": "V.S., volti subito",
+ "area": "mu",
+ "idea": "L’angolo della pagina si solleva: V.S., volti subito, è scritto in fondo agli spartiti per chi sta accanto all’organista e volta. Quel posto è libero",
+ "formato": "Q",
+ "colori": {"carta":"#0a4fa8","pagina":"#fffdf6","piega":"#cfd6df","righi":"#8d939c","nero":"#15181d","giallo":"#ffdf4a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pagina"],
+  ["d","M-3 -3H151V34L36 151H-3Z",{"f":"pagina","n":"Pagina"}],
+  ["liv","Righi"],
+  ["d","M-3 62H101M-3 64.6H98.4M-3 67.2H95.8M-3 69.8H93.2M-3 72.4H90.6M-3 85H78M-3 87.6H75.4M-3 90.2H72.8M-3 92.8H70.2M-3 95.4H67.6M-3 108H55M-3 110.6H52.4M-3 113.2H49.8M-3 115.8H47.2M-3 118.4H44.6M-3 131H32M-3 133.6H29.4M-3 136.2H26.8M-3 138.8H24.2M-3 141.4H21.6",{"s":"righi","sp":0.35,"n":"Righi vuoti"}],
+  ["liv","Piega"],
+  ["d","M151 34C122 50 92 54 66 58C62 88 54 122 36 151Z",{"f":"piega","n":"Angolo sollevato"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Volti subito",{"f":"bodoni","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",12,37,92,"L’organista ha due mani, due piedi\ne nessuno che gli volti le pagine.",{"f":"ssans","c":14,"il":19}],
+  ["t",76,88,60,"V.S.",{"f":"bodoni","v":"bi","c":62,"al":"r","col":"giallo","deco":1,"n":"V.S."}],
+  ["t",76,109,60,"Serve saper leggere\nla musica e respirare piano.\nMercoledì 15 settembre 2027\nore 18, Duomo di Castelmora",{"f":"ssans","c":12.5,"il":16.5,"al":"r","col":"pagina","n":"Data"}],
+  ["t",76,134,60,"Giacomo, 000 000 0000",{"f":"ssans","v":"sb","c":13,"al":"r","col":"giallo","n":"Contatto"}]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ri-06",
+ "nome": "Una sedia",
+ "area": "ri",
+ "idea": "Un foglio di colore pieno e una sola sedia piccola in fondo: tutto lo spazio che resta è quello che si va a cercare",
+ "formato": "A5",
+ "colori": {"carta":"#a93f23","nero":"#2a0f08","crema":"#fff1dd"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sedia"],
+  ["d","M112 131L114.5 158L112 184M114.4 158H131L133.5 184M112.4 138H113M126 158L125 176M118.5 158L117.5 176",{"s":"crema","sp":1.5,"tondo":1,"n":"Sedia"}],
+  ["d","M112.2 134.5L116.5 133L118.5 156M112.9 141L117.2 139.6M113.6 148L117.8 146.8",{"s":"crema","sp":1.1,"tondo":1,"n":"Sedia"}],
+  ["liv","Testi"],
+  ["t",12,149,84,"Una sedia\nnel bosco",{"f":"cormorant","v":"sb","c":32,"il":32,"col":"crema","n":"Titolo"}],
+  ["t",12,176,92,"Domenica 24 ottobre 2027, dalle 8 alle 17\nEremo di San Bruno. Una sedia a testa,\nun albero a testa. Il pranzo si porta da casa.",{"f":"cormorant","v":"sb","c":14,"il":18.5,"col":"crema","n":"Data"}]
+ ]
+}

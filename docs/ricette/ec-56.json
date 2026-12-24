@@ -1,0 +1,24 @@
+{
+ "id": "ec-56",
+ "nome": "Chiedetemelo, il braccialetto",
+ "area": "ec",
+ "idea": "Il braccialetto di carta dell’ospedale, steso da bordo a bordo: alla voce religione c’è solo un invito a chiedere",
+ "formato": "DLo",
+ "colori": {"carta":"#0f6f63","bianco":"#ffffff","filo":"#b9cfca","nero":"#17302c","rosso":"#c2311d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Braccialetto"],
+  ["d","M-3 14H186A19 19 0 0 1 186 52H-3Z",{"f":"bianco","n":"Fascetta"}],
+  ["e",164,33,2.2,{"f":"carta","n":"Foro"}],
+  ["e",173,33,2.2,{"f":"carta","n":"Foro"}],
+  ["e",182,33,2.2,{"f":"carta","n":"Foro"}],
+  ["e",191,33,2.2,{"f":"carta","n":"Foro"}],
+  ["d","M9,18h13v0.5h-13zM9,19.08h13v1.632h-13zM9,22.19h13v0.915h-13zM9,24.05h13v1.191h-13zM9,26.38h13v0.651h-13zM9,28.04h13v1.41h-13zM9,30.08h13v1.155h-13zM9,32.69h13v1.699h-13zM9,35.16h13v1.131h-13zM9,37.09h13v0.542h-13zM9,38.57h13v0.554h-13zM9,40.61h13v1.156h-13zM9,42.83h13v0.749h-13zM9,44.69h13v1.689h-13z",{"f":"nero","n":"Codice"}],
+  ["liv","Testi"],
+  ["t",28,18.5,124,"reparto 4, letto 12     religione:",{"f":"plexm","c":12}],
+  ["t",28,28,128,"chiedetemelo",{"f":"plexm","v":"b","adatta":1,"max":54,"col":"rosso","n":"Titolo"}],
+  ["t",9,62,88,"Basta dirlo in portineria o a un’infermiera. Sette Chiese hanno qualcuno che viene, anche di notte, e chi non ne vuole nessuno può avere solo compagnia.",{"f":"plexm","c":9.5,"il":13.5,"col":"bianco"}],
+  ["t",112,62,89,"Ospedale civile di Castelmora\ntutti i giorni, a ogni ora\ndal 1 ottobre 2027",{"f":"plexm","v":"b","c":11,"il":15,"col":"bianco","n":"Data"}],
+  ["t",112,82,89,"interno 000",{"f":"plexm","v":"b","c":19,"col":"bianco","n":"Contatto"}]
+ ]
+}

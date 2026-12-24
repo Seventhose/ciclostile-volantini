@@ -1,0 +1,21 @@
+{
+ "id": "or-05",
+ "nome": "Teofania, benedizione delle acque",
+ "area": "or",
+ "idea": "Il Giordano come tappeto di onde a squame in tre azzurri, che scende dall’alto e si ferma dove comincia il testo",
+ "formato": "A5",
+ "colori": {"carta":"#f3f7f6","notte":"#12395a","acqua":"#2b7ea0","chiaro":"#9fd0d6","rosso":"#a8231e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Acqua"],
+  ["r",-3,-3,154,45,{"f":"notte"}],
+  ["r",-3,42,154,42,{"f":"acqua"}],
+  ["r",-3,84,154,28,{"f":"chiaro"}],
+  ["motivo","squame",-14,-2,182,44,14,{"f":"acqua","sp":0.6}],
+  ["motivo","squame",-14,42,182,42,14,{"f":"chiaro","sp":0.6}],
+  ["motivo","squame",-14,84,182,28,14,{"f":"carta","sp":0.7}],
+  ["fig","croce",74,10,34,{"al":"c","tipo":"greca","f":"carta"}],
+  ["liv","Testi"],
+  ["col",14,122,120,[["Santa Teofania",{"f":"alegreya","v":"b","adatta":1,"max":46,"col":"notte"}],6,["Ἐν Ἰορδάνῃ βαπτιζομένου σου, Κύριε",{"f":"alegreya","v":"i","c":14.5,"col":"rosso"}],9,["Mercoledì 6 gennaio 2027",{"f":"alegreya","v":"b","c":17,"col":"notte"}],5,["ore 10, Divina Liturgia · ore 12, grande benedizione delle acque\nal molo vecchio, con lancio della croce",{"f":"alegreya","c":12,"il":16,"col":"notte"}],7,["Portare una bottiglia per l’acqua santa da tenere in casa",{"f":"alegreya","v":"i","c":11.5,"col":"notte"}]],{"al":"c"}]
+ ]
+}

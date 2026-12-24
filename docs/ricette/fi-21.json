@@ -1,0 +1,28 @@
+{
+ "id": "fi-21",
+ "nome": "La scommessa, schedina",
+ "area": "fi",
+ "idea": "Una schedina con 1, X e 2 dove la X non si può giocare: per Pascal il pareggio non esiste, siamo già imbarcati",
+ "formato": "A6o",
+ "colori": {"carta":"#f7c3cb","blu":"#22327d","nero":"#22327d","rosso":"#d5231f","bianco":"#fff6f4"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Caselle"],
+  ["r",12,33,37,36,{"f":"bianco","s":"blu","sp":0.9}],
+  ["r",55.5,33,37,36,{"f":"bianco","s":"blu","sp":0.9}],
+  ["r",99,33,37,36,{"f":"bianco","s":"blu","sp":0.9}],
+  ["liv","Testi"],
+  ["t",12,11,84,"La scommessa",{"f":"oswald","v":"b","c":30,"n":"Titolo"}],
+  ["t",98,11.4,38,"concorso unico\nscheda n. 233",{"f":"oswald","c":11,"il":15,"al":"r"}],
+  ["t",12,25.5,124,"Dio c’è – Dio non c’è",{"f":"oswald","c":13}],
+  ["t",12,38,37,"1",{"f":"oswald","v":"b","c":100,"al":"c"}],
+  ["t",55.5,38,37,"X",{"f":"oswald","v":"b","c":100,"al":"c"}],
+  ["t",99,38,37,"2",{"f":"oswald","v":"b","c":100,"al":"c"}],
+  ["liv","Matita"],
+  ["d","M52 66C66 54 82 43 96 35M53 36C66 46 82 57 95 67",{"s":"rosso","sp":2.2,"tondo":1}],
+  ["liv","Testi"],
+  ["t",12,75,124,"Il pareggio non è ammesso: «siete imbarcati», scrive Pascal.",{"f":"oswald","c":13,"col":"rosso/65/nero"}],
+  ["t",12,84,60,"Venerdì 21 gennaio 2028, ore 21\nBar Centrale, piazza del Grano",{"f":"oswald","v":"b","c":12,"il":16.5}],
+  ["t",78,84,58,"Lettura dei Pensieri e discussione. Si paga solo il caffè.",{"f":"oswald","c":12,"il":16.5}]
+ ]
+}

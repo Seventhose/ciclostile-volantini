@@ -1,0 +1,32 @@
+{
+ "id": "af-58",
+ "nome": "Resta un sandalo",
+ "area": "af",
+ "idea": "Un vulcano che riempie il foglio e sputa un sandalo di bronzo: è tutto quello che, secondo la leggenda, l’Etna restituì di Empedocle",
+ "formato": "A3",
+ "colori": {"carta":"#ffb98a","monte":"#2b1620","lava":"#ee3b1f","bronzo":"#8a4a12","luce":"#ffd36b","crema":"#fff0dc"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Vulcano"],
+  ["d","M-3 330C40 292 84 224 112 168C130 176 166 176 186 168C214 224 258 292 300 330V423H-3Z",{"f":"monte","n":"Monte"}],
+  ["d","M112 168C122 160 176 160 186 168C176 178 122 178 112 168Z",{"f":"lava","n":"Bocca"}],
+  ["d","M120 170C122 190 108 206 106 226C105 238 114 238 116 226C118 212 128 208 131 192C134 204 130 226 134 246C137 260 148 258 148 244C148 226 142 210 148 190C152 200 158 206 160 218C162 230 172 230 171 218C170 204 164 190 172 172Z",{"f":"lava","n":"Lava"}],
+  ["e",118,146,5,{"f":"lava","n":"Lapillo"}],
+  ["e",184,138,6,{"f":"lava","n":"Lapillo"}],
+  ["e",104,120,3.6,{"f":"lava","n":"Lapillo"}],
+  ["e",198,112,4,{"f":"lava","n":"Lapillo"}],
+  ["e",150,146,4.4,{"f":"lava","n":"Lapillo"}],
+  ["e",172,152,3,{"f":"lava","n":"Lapillo"}],
+  ["e",132,130,3.2,{"f":"lava","n":"Lapillo"}],
+  ["liv","Sandalo"],
+  ["d","M-62 10C-64 2 -56 0 -46 2C-24 7 0 12 22 8C36 5 52 2 60 8C66 14 58 20 48 21C20 24 -20 24 -44 21C-56 20 -61 16 -62 10Z",{"x":148,"y":78,"rot":-24,"sx":1.12,"f":"bronzo","n":"Suola"}],
+  ["d","M32 8C32 -9 52 -10 54 6M-44 -32C-34 -38 -22 -36 -14 -28M-14 -28C-2 -18 4 -6 8 9M-36 5C-32 -8 -25 -19 -14 -28",{"x":148,"y":78,"rot":-24,"sx":1.12,"s":"bronzo","sp":6,"tondo":1,"n":"Cinghie"}],
+  ["d","M-61 9C-64 -10 -60 -24 -52 -36L-41 -33C-45 -18 -40 -5 -30 6Z",{"x":148,"y":78,"rot":-24,"sx":1.12,"f":"bronzo","n":"Tallone"}],
+  ["d","M-19,-28a5,5,0,1,1,10,0a5,5,0,1,1,-10,0z",{"x":148,"y":78,"rot":-24,"sx":1.12,"f":"luce","n":"Fibbia"}],
+  ["liv","Testi"],
+  ["t",18,283,261,"Resta\nun sandalo",{"f":"marcellus","c":104,"il":98,"al":"c","col":"crema","n":"Titolo"}],
+  ["t",18,361,126,"Diogene Laerzio racconta che Empedocle\nsi gettò nell’Etna, per sembrare un dio.\nIl vulcano rimandò su la scarpa.",{"f":"marcellus","c":19,"il":28,"col":"crema"}],
+  ["t",158,361,121,"Vite di filosofi, sei letture serali\n{luce|ogni martedì alle 21\ndal 2 maggio al 6 giugno 2028}\nDipartimento di Filosofia, Castelmora",{"f":"marcellus","c":19,"il":28,"col":"crema","n":"Data"}]
+ ]
+}

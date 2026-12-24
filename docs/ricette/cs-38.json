@@ -1,0 +1,16 @@
+{
+ "id": "cs-38",
+ "nome": "Era blu",
+ "area": "cs",
+ "idea": "La richiesta che ogni bibliotecario sente una volta alla settimana, presa sul serio: il foglio è tutto quello che il lettore si ricorda",
+ "formato": "A5",
+ "colori": {"carta":"#1552d6","bianco":"#ffffff","cielo":"#cfe2ff","nero":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,126,"Cerco un libro. Il titolo non lo so,\nl’autore nemmeno. Forse c’era un cane.",{"f":"dmserif","c":18,"il":24,"col":"cielo"}],
+  ["t",12,44,130,"Era\nblu.",{"f":"dmserif","c":192,"il":164,"n":"Titolo"}],
+  ["t",12,163,58,"Ne abbiamo 1.214 con la copertina blu. Allo sportello degli smemorati ne abbiamo ritrovati sessantadue su settanta.",{"f":"ssans","c":13.5,"il":18.5}],
+  ["t",80,163,56,"*Il giovedì dalle 17 alle 19*\ndal 14 ottobre 2027\nCentro studi, via Lunga 40\nCastelmora, al banco",{"f":"ssans","c":13.5,"il":18.5,"n":"Data"}]
+ ]
+}

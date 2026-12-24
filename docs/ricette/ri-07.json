@@ -1,0 +1,27 @@
+{
+ "id": "ri-07",
+ "nome": "Eco",
+ "area": "ri",
+ "idea": "Tre lettere che capovolte restano uguali: ECO si specchia nel lago fermo, e la parola fa quello che dice",
+ "formato": "A5o",
+ "colori": {"carta":"#f3dcb4","acqua":"#28596a","velo":"#6e97a0","nero":"#1c3f4c","crema":"#fdf3df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Acqua"],
+  ["r",-3,61.5,216,90,{"f":"acqua","n":"Acqua"}],
+  ["liv","Riflesso"],
+  ["t",12,61.5,150,"ECO",{"f":"jost","v":"b","c":196,"col":"velo","deco":1,"n":"Riflesso"}],
+  ["liv","Onde"],
+  ["r",-3,70,216,0.7,{"f":"acqua","n":"Onda"}],
+  ["r",-3,78,216,1,{"f":"acqua","n":"Onda"}],
+  ["r",-3,86,216,1.4,{"f":"acqua","n":"Onda"}],
+  ["r",-3,93.6,216,2,{"f":"acqua","n":"Onda"}],
+  ["r",-3,101,216,2.8,{"f":"acqua","n":"Onda"}],
+  ["liv","Parola"],
+  ["t",12,13.1,150,"ECO",{"f":"jost","v":"b","c":196,"n":"Titolo"}],
+  ["liv","Testi"],
+  ["t",163,14,38,"Quattro giorni\nsul lago, quasi\nsenza parlare",{"f":"jost","c":13.5,"il":19}],
+  ["t",12,120,100,"*Da giovedì 27 a domenica 30 aprile 2028*\nCasa di Santa Marina, riva nord, Castelmora",{"f":"jost","c":13,"il":19,"col":"crema","n":"Data"}],
+  ["t",118,120,80,"Camera singola, 180 euro in tutto\nSi scrive a Lucia: 000 000 0000",{"f":"jost","c":13,"il":19,"al":"r","col":"crema"}]
+ ]
+}

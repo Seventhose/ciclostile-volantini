@@ -1,0 +1,28 @@
+{
+ "id": "ed-39",
+ "nome": "Leggere attentamente",
+ "area": "ed",
+ "idea": "Il foglietto illustrativo delle medicine, piegature comprese, scritto per un romanzo: la frase che sta su tutti i bugiardini è anche il miglior consiglio di lettura",
+ "formato": "DLo",
+ "colori": {"carta":"#eaf4ff","blu":"#0b3fb3","piega":"#b5cdec","nero":"#0e1f45","rosso":"#d3203a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testata"],
+  ["r",-3,-3,216,35,{"f":"blu","n":"Testata"}],
+  ["liv","Pieghe"],
+  ["l",54.5,32,54.5,102,{"s":"piega","sp":0.4,"n":"Piega"}],
+  ["l",102,32,102,102,{"s":"piega","sp":0.4,"n":"Piega"}],
+  ["l",149.5,32,149.5,102,{"s":"piega","sp":0.4,"n":"Piega"}],
+  ["liv","Testi"],
+  ["t",10,10,190,"Leggere attentamente",{"f":"plexc","v":"b","adatta":1,"max":62,"col":"carta","n":"Titolo"}],
+  ["t",10,41,43,"Che cos’è",{"f":"plexc","v":"b","c":14,"col":"blu","n":"Voce"}],
+  ["t",10,52,42,"Romanzo da 412 pagine in capitoli rivestiti. Contiene due famiglie, un’eredità e un cane.",{"f":"plexc","c":12.5,"il":18,"n":"Testo"}],
+  ["t",57.5,41,43,"Come si prende",{"f":"plexc","v":"b","c":14,"col":"blu","n":"Voce"}],
+  ["t",57.5,52,42,"Dieci pagine la sera, prima di dormire. Se si salta una dose, non raddoppiare.",{"f":"plexc","c":12.5,"il":18,"n":"Testo"}],
+  ["t",105,41,43,"Effetti indesiderati",{"f":"plexc","v":"b","c":14,"col":"blu","n":"Voce"}],
+  ["t",105,52,42,"Fermata dell’autobus persa. Raramente, pasta scotta. Molto raramente, telefono spento.",{"f":"plexc","c":12.5,"il":18,"n":"Testo"}],
+  ["t",152.5,41,43,"Dove si trova",{"f":"plexc","v":"b","c":14,"col":"rosso","n":"Voce"}],
+  ["t",152.5,52,44,"*Sabato 18 marzo 2028*\nore 18, Libreria\ndel Chiostro, Castelmora\nC’è l’autrice, Irma Valli",{"f":"plexc","c":12.5,"il":18,"n":"Data"}]
+ ]
+}

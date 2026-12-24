@@ -1,0 +1,24 @@
+{
+ "id": "co-22",
+ "nome": "Solo pause",
+ "area": "co",
+ "idea": "Una tazza di caffè vista dall’alto, grande quanto il foglio, con l’invito che galleggia dentro: il convegno è fatto soltanto di pause",
+ "formato": "Q",
+ "colori": {"carta":"#2a63c9","bianco":"#fdfaf2","caffe":"#33180d","crema":"#ffe3bd"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Piattino"],
+  ["e",74,74,82,{"f":"bianco","n":"Piattino"}],
+  ["e",74,74,72,{"s":"carta","sp":0.7}],
+  ["liv","Tazza"],
+  ["d","M50 -7H80A7 7 0 0 1 80 7H50Z",{"x":74,"y":74,"rot":42,"f":"carta","n":"Manico"}],
+  ["e",74,74,62,{"f":"carta","n":"Bordo della tazza"}],
+  ["e",74,74,58.5,{"f":"bianco"}],
+  ["e",74,74,54,{"f":"caffe","n":"Caffè"}],
+  ["liv","Testi"],
+  ["t",34,36,80,"Solo\npause",{"f":"fraunces","al":"c","col":"crema","v":"bk","c":54,"il":48,"n":"Titolo"}],
+  ["t",29,76,90,"Convegno senza relazioni:\ncinque tavoli, cinque domande",{"f":"fraunces","al":"c","col":"crema","c":13,"il":17.5}],
+  ["t",29,92,90,"*Lunedì 20 settembre 2027*\ndalle 10 alle 13",{"f":"fraunces","al":"c","col":"crema","c":13,"il":17.5,"n":"Data"}],
+  ["t",44,107,60,"Caffè del Teatro\nCastelmora",{"f":"fraunces","al":"c","col":"crema","c":13,"il":17.5}]
+ ]
+}

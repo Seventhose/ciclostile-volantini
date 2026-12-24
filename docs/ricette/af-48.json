@@ -1,0 +1,16 @@
+{
+ "id": "af-48",
+ "nome": "Piccolo, grande",
+ "area": "af",
+ "idea": "La parola piccolo riempie il foglio e la parola grande quasi non si trova: è la differenza fra usare una parola e parlarne",
+ "formato": "A4o",
+ "colori": {"carta":"#ff5f93","nero":"#1f0712"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",11,20,275,"piccolo",{"f":"oswald","v":"b","adatta":1,"max":400,"n":"Titolo"}],
+  ["t",14,134,60,"grande",{"f":"oswald","v":"b","c":11,"n":"Titolo"}],
+  ["t",14,158,120,"Certe parole sono quello che dicono, certe no. «Corta» è corta, «lunga» non è lunga. E «eterologica»? Da qui, nel 1908, è partito un paradosso che non si è ancora chiuso.",{"f":"plexc","c":16,"il":22}],
+  ["t",166,158,117,"*Uso e menzione, corso breve*\n*sabato 9 e sabato 16 ottobre 2027, ore 9-13*\nDipartimento di Filosofia, aula Zeta\nvia dei Librai 6, Castelmora",{"f":"plexc","c":16,"il":22,"n":"Data"}]
+ ]
+}

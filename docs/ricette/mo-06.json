@@ -1,0 +1,20 @@
+{
+ "id": "mo-06",
+ "nome": "Quattro centimetri",
+ "area": "mo",
+ "idea": "Un passe-partout larghissimo e in mezzo un quadratino di pittura: la mostra è fatta solo di particolari, uno per parete",
+ "formato": "A5",
+ "colori": {"carta":"#e4ddcc","cornice":"#1f1b18","taglio":"#ffffff","nero":"#1f1b18","rosso":"#a8281c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cornice"],
+  ["d","M-3,-3h154v216h-154zM8,8v194h132v-194z",{"f":"cornice","n":"Cornice"}],
+  ["liv","Particolare"],
+  ["r",52.4,48.4,43.2,43.2,{"f":"taglio","n":"Taglio"}],
+  ["img","natale-tavola",36,-174,210,280,{"maschera":"M54,50h40v40h-40z","n":"Particolare"}],
+  ["liv","Testi"],
+  ["t",20,118,108,"Quattro centimetri",{"f":"cormorant","v":"sb","adatta":1,"max":44,"al":"c","n":"Titolo"}],
+  ["t",20,135,108,"Venti particolari di tavole dipinte,\nda guardare con la lente",{"f":"cormorant","v":"sbi","c":17,"il":21,"al":"c"}],
+  ["t",20,162,108,"*Dal 4 dicembre 2027 al 27 febbraio 2028*\nPinacoteca di San Girolamo, Castelmora\nda giovedì a domenica, dalle 10 alle 17\nQuattro euro, uno per centimetro",{"f":"cormorant","v":"sb","c":14,"il":19,"al":"c","n":"Data"}]
+ ]
+}

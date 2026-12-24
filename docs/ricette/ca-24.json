@@ -1,0 +1,25 @@
+{
+ "id": "ca-24",
+ "nome": "Alle cinque non c’è l’autobus",
+ "area": "ca",
+ "idea": "La sella di una bicicletta vista dall’alto, come la vede chi sta per salirci al buio: chi comincia a lavorare alle cinque non ha altro modo di arrivare",
+ "formato": "A4o",
+ "colori": {"carta":"#c9e04a","nero":"#1a1d12","cuoio":"#3a2417","luce":"#6b4630","ferro":"#7d8577"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sella"],
+  ["d","M118 -26C142 -34 150 -20 150 0C150 20 142 34 118 26",{"x":150,"y":64,"s":"ferro","sp":4,"n":"Molle"}],
+  ["d","M-140 0C-140 -11 -124 -13 -104 -13C-50 -13 -14 -16 20 -30C52 -44 86 -56 112 -52C134 -48 138 -24 138 0C138 24 134 48 112 52C86 56 52 44 20 30C-14 16 -50 13 -104 13C-124 13 -140 11 -140 0Z",{"x":150,"y":64,"f":"cuoio","n":"Sella"}],
+  ["d","M-96 -2.6C-30 -3.4 20 -9 62 -9C78 -9 78 9 62 9C20 9 -30 3.4 -96 2.6C-100 2.4 -100 -2.4 -96 -2.6Z",{"x":150,"y":64,"f":"carta","n":"Scanalatura"}],
+  ["e",24,64,3.4,{"f":"luce","n":"Borchia"}],
+  ["e",246,26,3.4,{"f":"luce","n":"Borchia"}],
+  ["e",246,102,3.4,{"f":"luce","n":"Borchia"}],
+  ["e",266,44,3.4,{"f":"luce","n":"Borchia"}],
+  ["e",266,84,3.4,{"f":"luce","n":"Borchia"}],
+  ["liv","Testi"],
+  ["t",14,130,269,"Alle cinque non c’è l’autobus",{"f":"oswald","v":"b","adatta":1,"max":68,"n":"Titolo"}],
+  ["t",14,162,84,"Fornai, addetti alle pulizie, braccianti: chi comincia presto ci va in bicicletta, se ne ha una. Noi le aggiustiamo.",{"f":"atkinson","c":15,"il":21}],
+  ["t",110,162,84,"*Raccolta di biciclette usate*\n*domenica 17 ottobre 2027, 9-13*\ncortile di San Martino, Castelmora",{"f":"atkinson","c":15,"il":21,"n":"Data"}],
+  ["t",206,162,78,"Vanno bene anche rotte.\nServono luci, lucchetti e\ndue meccanici: 000 000 0000",{"f":"atkinson","c":15,"il":21}]
+ ]
+}

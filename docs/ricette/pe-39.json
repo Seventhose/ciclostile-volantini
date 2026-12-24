@@ -1,0 +1,31 @@
+{
+ "id": "pe-39",
+ "nome": "Un’ora per santuario",
+ "area": "pe",
+ "idea": "Il disco orario che si lascia sul cruscotto: cinque santuari piccoli in un giorno solo, e a ognuno si resta il tempo della sosta",
+ "formato": "Q",
+ "colori": {"carta":"#1657b5","bianco":"#ffffff","nero":"#0b2450","rosso":"#e4321f","cielo":"#cfe0f7"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Finestra"],
+  ["d","M18 106A56 56 0 0 1 130 106Z",{"f":"bianco","n":"Finestra"}],
+  ["d","M56 106A18 18 0 0 1 92 106Z",{"f":"carta","n":"Perno"}],
+  ["d","M19 106L27 106M19.47 98.82L23.44 99.34M20.87 91.77L24.74 92.8M23.19 84.95L26.88 86.48M26.37 78.5L33.3 82.5M30.37 72.52L33.54 74.95M35.11 67.11L37.94 69.94M40.52 62.37L42.95 65.54M46.5 58.37L50.5 65.3M52.95 55.19L54.48 58.88M59.77 52.87L60.8 56.74M66.82 51.47L67.34 55.44M74 51L74 59M81.18 51.47L80.66 55.44M88.23 52.87L87.2 56.74M95.05 55.19L93.52 58.88M101.5 58.37L97.5 65.3M107.48 62.37L105.05 65.54M112.89 67.11L110.06 69.94M117.63 72.52L114.46 74.95M121.63 78.5L114.7 82.5M124.81 84.95L121.12 86.48M127.13 91.77L123.26 92.8M128.53 98.82L124.56 99.34M129 106L121 106",{"s":"nero","sp":0.7,"n":"Tacche"}],
+  ["arcoTesto",74,106,34,"8",{"f":"plexc","v":"b","c":32,"sp":0,"col":"nero","a0":-150}],
+  ["arcoTesto",74,106,34,"9",{"f":"plexc","v":"b","c":32,"sp":0,"col":"nero","a0":-120}],
+  ["arcoTesto",74,106,34,"10",{"f":"plexc","v":"b","c":32,"sp":0,"col":"nero","a0":-90}],
+  ["arcoTesto",74,106,34,"11",{"f":"plexc","v":"b","c":32,"sp":0,"col":"nero","a0":-60}],
+  ["arcoTesto",74,106,34,"12",{"f":"plexc","v":"b","c":32,"sp":0,"col":"nero","a0":-30}],
+  ["d","M74 44L68 33H80Z",{"f":"rosso","n":"Freccia"}],
+  ["d","M68 33H80V28H68Z",{"f":"rosso","n":"Freccia"}],
+  ["liv","Cartello"],
+  ["r",12,12,28,28,{"f":"bianco","n":"Riquadro"}],
+  ["liv","Testi"],
+  ["t",12,17,28,"P",{"f":"plexc","v":"b","c":72,"al":"c","col":"carta","n":"P di parcheggio"}],
+  ["t",76,14,62,"Un’ora\nper santuario",{"f":"plexc","v":"b","c":25,"il":28,"col":"bianco","al":"r","n":"Titolo"}],
+  ["t",56,98,36,"arrivo",{"f":"plexc","v":"sb","c":14,"al":"c","col":"bianco"}],
+  ["t",12,115,62,"Cinque santuari in auto, sessanta\nminuti ciascuno. Il disco si mette\ndavvero.",{"f":"plexc","c":11.5,"il":16.5,"col":"bianco"}],
+  ["t",84,115,54,"*Domenica 24 settembre 2028*\npiazza del Grano, ore 8\nCastelmora. Nino, 000 000 0000",{"f":"plexc","c":11.5,"il":16.5,"col":"cielo","n":"Data"}]
+ ]
+}

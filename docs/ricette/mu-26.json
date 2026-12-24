@@ -1,0 +1,26 @@
+{
+ "id": "mu-26",
+ "nome": "Perde i crini",
+ "area": "mu",
+ "idea": "L’arco del violino attraversa il foglio e un crine si è strappato e penzola: alla fine di ogni concerto ce n’è sempre uno di meno, ed è il segno che si è suonato sul serio",
+ "formato": "A4o",
+ "colori": {"carta":"#123f4a","legno":"#c4562b","ebano":"#0a1a1f","crine":"#fff3d6","argento":"#c9d3d6","nero":"#0a1a1f","giallo":"#ffcf5c"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Crini"],
+  ["d","M-150 17L104 21M-150 17.36L104 21.52M-150 17.72L104 22.04M-150 18.08L104 22.56M-150 18.44L104 23.08M-150 18.8L104 23.6M-150 19.16L104 24.12M-150 19.52L104 24.64M-150 19.88L104 25.16M-150 20.24L104 25.68M-150 20.6L104 26.2M-150 20.96L104 26.72M-150 21.32L104 27.24M-150 21.68L104 27.76M-150 22.04L104 28.28M-150 22.4L104 28.8M-150 22.76L104 29.32",{"x":150,"y":86,"rot":-12,"s":"crine","sp":0.34,"n":"Crini"}],
+  ["d","M104 29C98 42 74 28 58 40C44 52 66 62 46 65C28 68 16 50 -4 55C-18 59 -24 54 -28 47",{"x":150,"y":86,"rot":-12,"s":"crine","sp":0.8,"tondo":1,"n":"Crine strappato"}],
+  ["liv","Arco"],
+  ["d","M-161 -9C-70 8 60 8 170 -10V-4C60 15 -70 15 -153 1Z",{"x":150,"y":86,"rot":-12,"f":"legno","n":"Bacchetta"}],
+  ["d","M-166 -14L-157 -10C-150 -6 -147 0 -146 24H-157C-158 8 -161 -4 -166 -14Z",{"x":150,"y":86,"rot":-12,"f":"legno","n":"Punta"}],
+  ["d","M-157.5 22H-145.5V25H-157.5Z",{"x":150,"y":86,"rot":-12,"f":"crine","n":"Placchetta"}],
+  ["d","M100 2L142 -4V25C142 29 140 31 136 31H104C100 31 98 29 99 25C103 18 103 10 100 2Z",{"x":150,"y":86,"rot":-12,"f":"ebano","n":"Nasetto"}],
+  ["d","M114.6,14a6.4,6.4,0,1,1,12.8,0a6.4,6.4,0,1,1,-12.8,0z",{"x":150,"y":86,"rot":-12,"f":"argento","n":"Occhio"}],
+  ["d","M99 19H107V31H99Z",{"x":150,"y":86,"rot":-12,"f":"argento","n":"Anello"}],
+  ["liv","Testi"],
+  ["t",14,17,190,"Perde i crini",{"f":"playfair","v":"b","c":78,"col":"crine","n":"Titolo"}],
+  ["t",14,153,122,"Un arco ha circa centocinquanta crini di cavallo. Stasera se ne strapperà qualcuno: la Passacaglia di Biber non perdona. Alla fine li contiamo insieme.",{"f":"literata","c":15,"il":21,"col":"crine"}],
+  ["t",160,153,123,"*Venerdì 11 febbraio 2028, ore 21*\nChiesa di San Vito, Castelmora\nH. I. F. Biber, _Sonate del Rosario_\nSuona Nora Valdes. 10 euro, ragazzi gratis",{"f":"literata","c":15,"il":21,"col":"giallo","n":"Data"}]
+ ]
+}

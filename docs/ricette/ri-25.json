@@ -1,0 +1,27 @@
+{
+ "id": "ri-25",
+ "nome": "Niente in tasca",
+ "area": "ri",
+ "idea": "Un paio di pantaloni con le tasche rovesciate: al ritiro si arriva così, dopo aver lasciato all’ingresso chiavi, monete e telefono",
+ "formato": "A5",
+ "colori": {"carta":"#f0b647","stoffa":"#34465a","cucitura":"#7189a0","fodera":"#ffffff","piega":"#d5dbe2","cuoio":"#8a4a22","nero":"#1b2733"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fodere"],
+  ["d","M35 66C22 68 10 82 7 99C5 112 16 118 24 111C27 107 28 101 27 96Z",{"f":"fodera","n":"Fodera della tasca"}],
+  ["d","M26 82C19 86 15 94 16 104",{"s":"piega","sp":1.2,"tondo":1,"n":"Piega"}],
+  ["d","M113 66C126 68 138 82 141 99C143 112 132 118 124 111C121 107 120 101 121 96Z",{"f":"fodera","n":"Fodera della tasca"}],
+  ["d","M122 82C129 86 133 94 132 104",{"s":"piega","sp":1.2,"tondo":1,"n":"Piega"}],
+  ["liv","Pantaloni"],
+  ["d","M36 58H112L128 122L134 213H78L74 132L70 213H14L20 122Z",{"f":"stoffa","n":"Pantaloni"}],
+  ["d","M36 58H112L113.5 67H34.5Z",{"f":"cuoio","n":"Cintura"}],
+  ["r",67,56.5,14,12,{"f":"carta","n":"Fibbia"}],
+  ["r",70,59.5,8,6,{"f":"cuoio","n":"Fibbia"}],
+  ["d","M74 69V118C74 126 66 124 62 118M42 69L31 96M106 69L117 96",{"s":"cucitura","sp":1.1,"n":"Cuciture"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Niente in tasca",{"f":"baskerville","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",12,35,124,"chiavi, monete e telefono restano in portineria",{"f":"baskerville","v":"i","c":13.5}],
+  ["t",23,143,44,"Una giornata di silenzio per chi ha sempre qualcosa da cercare. Si cammina con le mani libere, si mangia, si ascolta un salmo.",{"f":"plex","c":10.5,"il":15,"col":"fodera"}],
+  ["t",83,143,44,"*Sabato 4 dicembre\n2027, dalle 9 alle 17*\nAbbazia di San Girolamo\nCastelmora\nPranzo in refettorio\nOfferta libera\n000 000 0000",{"f":"plex","c":10.5,"il":15,"col":"fodera","n":"Data"}]
+ ]
+}

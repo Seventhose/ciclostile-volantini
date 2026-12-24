@@ -1,0 +1,16 @@
+{
+ "id": "la-34",
+ "nome": "Nai vuol dire sì",
+ "area": "la",
+ "idea": "La parola greca che inganna tutti al primo giorno: ναί sembra un no e vuol dire sì, e grande così non si dimentica più",
+ "formato": "A4o",
+ "colori": {"carta":"#ff86b0","nero":"#1f0f1c","rosso":"#c1121f","bianco":"#fff7f2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,36,269,"ναί",{"f":"literata","v":"b","adatta":1,"max":415,"al":"c","n":"Titolo"}],
+  ["t",14,166,84,"vuol dire sì",{"f":"literata","v":"b","c":36,"n":"Traduzione"}],
+  ["t",110,166,84,"Per dire no si dice οὐ. Greco antico\nper chi comincia adesso, venti lezioni\ne nessuna interrogazione.",{"f":"literata","c":13.5,"il":19.5}],
+  ["t",206,166,78,"*Prova giovedì 23 settembre 2027*\nore 18, Istituto di San Girolamo\nCastelmora. Si risponde ναί\nentro il 20, allo 000 000 0000",{"f":"literata","c":13.5,"il":19.5,"n":"Data"}]
+ ]
+}

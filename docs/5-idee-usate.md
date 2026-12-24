@@ -1,0 +1,1063 @@
+# Idee già usate
+
+Una riga per volantino. Prima di decidere un’idea, controlla che non sia qui.
+
+## Cattolico, rito antico
+
+- **vo-01** Corpus Domini, frontespizio di messale: Frontespizio di messale a due inchiostri: cornice concava rossa, titolo latino su giustezze diverse, ostia raggiante al centro
+- **vo-02** Cartagloria a tre pannelli: Le tre cartegloria dell’altare: pannello grande ad arco con gli orari, ai lati i testi veri del Lavabo e dell’Ultimo Vangelo
+- **vo-03** Requiem per i defunti: Nero pieno, una croce di filetti che esce dai bordi divide la pagina; il Dies irae in notazione quadrata attraversa il foglio
+- **vo-04** Quarant’Ore, manifesto in caratteri mobili: Manifesto parrocchiale ottocentesco: ogni riga in un carattere diverso e portata alla stessa giustezza, filetti grossi e fini, turni in tabella
+- **vo-05** Corso di canto gregoriano: Il tetragramma rosso esce dal foglio e porta il vero incipit del Veni Creator con le sillabe sotto le note; il resto è allineato a sinistra
+- **vo-06** Mese di maggio: Volta blu a stelle d’oro come in una cappella; il testo sta dentro un’arcata chiara, monogramma mariano in chiave
+- **vo-07** Via Crucis, quattordici caselle: Griglia di sedici caselle: quattordici numeri romani per le stazioni, la dodicesima rossa con la croce, le ultime due portano giorno e ora
+- **vo-08** Prima Messa, ricordo: Santino di prima Messa: cartoncino A6 chiaro, calice con ostia in oro, un solo filetto e testo da incisione
+- **vo-09** Conferenza, movimento liturgico anni Cinquanta: Modernismo cattolico degli anni Cinquanta: cerchio rosso come ostia, colonna nera con la croce tagliata in negativo, bastoni geometrico
+- **vo-10** Settimana Santa, tavola dei riti: Pagina di lunario: titolo in gotica, i giorni come grandi numeri viola in colonna, i riti accanto con rubriche rosse
+- **vo-11** Cristo Re, acclamazioni: Parato di damasco porpora a gigli; al centro un’etichetta chiara con le tre acclamazioni sovrapposte alla stessa giustezza
+- **vo-12** Rorate, Messa dell’aurora: Notte blu quasi vuota; una fila di candele cresce da sinistra a destra e fa da base, testo in alto nella parte buia
+- **vo-13** Primi venerdì, striscia: Segnalibro lungo: i dodici primi venerdì dell’anno in colonna come le ore di un ufficio, fiamma rossa in testa
+- **vo-14** Confessioni, la grata: Il foglio è la grata del confessionale, fitta di croci; in mezzo lo sportello è aperto e porta i giorni e le ore
+- **vo-15** Mattutino delle Tenebre: La saettia con quindici candele: quattordici sono spente e fumano, resta accesa quella in cima, come alla fine dell’ufficio
+- **vo-16** Il Canone, riga per riga: La T di Te igitur, prima lettera del Canone, è alta quanto il foglio e diventa la croce, come nei messali miniati; il testo continua sotto il suo braccio
+- **vo-17** Ordinazione, la stola: Una stola bianca scende dal bordo alto e lascia in mezzo la notizia: è il segno che il nuovo sacerdote riceve quel giorno
+- **vo-18** Mercoledì delle Ceneri: Un solo disco di cenere, enorme e tagliato in basso: il segno sulla fronte visto da vicino, con la prima parola del rito
+- **vo-19** Corpus Domini, processione dall’alto: La processione vista dal campanile: due file di candele attraversano il foglio in diagonale e in mezzo avanza il baldacchino rosso
+- **vo-20** Rogazioni, i campi: I campi arati visti dall’alto: la processione passa nelle strade bianche e le tre croci sono i tre giorni; i campi a riposo portano le parole
+- **vo-21** Quattro Tempora 2028: Quattro colonne di colore alte come la luce del giorno in quella stagione: dentro, i tre giorni di digiuno in cifre grandi
+- **vo-22** Quarantore, il quadrante: Quaranta raggi attorno all’ostia, uno per ogni ora di adorazione, con il suo numero: chi prende un turno trova il proprio raggio
+- **vo-23** Vespri della domenica, la tabella dei salmi: La tabella di legno con i numeri dei salmi, quella appesa accanto all’altare: cinque cartelli infilati nelle guide, i cinque salmi della domenica
+- **vo-24** Compieta, si fa notte: Il foglio si fa notte: strisce dal grigio dell’ultima luce al nero, sempre più larghe, ognuna con un verso dell’inno di Compieta
+- **vo-25** Latino dei salmi, le desinenze: Una radice ferma e sei desinenze che cambiano: la declinazione di Dominus è grande come il foglio ed è già la prima lezione
+- **vo-26** Corso per ministranti, la risposta: Le prime due battute della Messa antica scritte come un copione: il sacerdote parla piccolo, la risposta del ministrante riempie il foglio, ed è già la prima cosa da imparare
+- **vo-27** Terz’Ordine, il cordone: Il cordone francescano scende lungo tutta la striscia sul panno bruno: ai tre nodi stanno i tre impegni di chi entra nel Terz’Ordine
+- **vo-28** Esercizi spirituali, la porta socchiusa: Una stanza buia e una porta appena aperta: la lama di luce sul pavimento è tutto quello che serve per cinque giorni di silenzio
+- **vo-29** Novena dell’Immacolata: Nove caselle per nove sere: ogni sera una stella in più e un azzurro più profondo, fino alla vigilia della festa
+- **vo-30** Cinque primi sabati, la corona: Una corona del rosario serpeggia da bordo a bordo: i cinque grani grandi sono i cinque sabati, i piccoli le Ave da dire nel mezzo
+- **vo-31** Benedizione dell’uva: Un grappolo di cerchi grandi esce dal foglio; un solo acino è d’oro, il primo maturo, quello che si porta a benedire
+- **vo-32** Candelora, la fiamma: Una fiamma sola, alta quanto il foglio, e nella fiamma le parole di Simeone che si cantano mentre si accendono le candele
+- **vo-33** San Biagio, le candele incrociate: Le due candele della benedizione della gola si incrociano da angolo ad angolo e dividono il foglio in quattro notizie
+- **vo-34** Antifone maggiori, la grande O: Una O alta quanto il foglio: è la prima lettera delle sette antifone che si cantano nelle sere prima di Natale; le iniziali d’oro, lette dal basso, dicono Ero cras
+- **vo-35** Settuagesima, l’Alleluia sepolto: La parola Alleluia affonda nella terra viola: da quella sera non si canta più fino alla notte di Pasqua
+- **vo-36** Quando si suona: I colpi di campanello della Messa letta scritti come una partitura: tre, uno, tre, tre, tre. Chi serve all’altare la impara a memoria
+- **vo-37** Numero 43, ciabatte per il carcere: Due ciabatte viste dall’alto, come le vede chi le infila: è la cosa più chiesta in carcere, e nel numero sta tutta la richiesta
+- **vo-38** Quaranta fuselli: L’orlo di pizzo di una tovaglia d’altare scende nel foglio a grandezza vera: chi sa contare i punti ha già capito quanto lavoro c’è
+- **vo-39** Pianeta, il cartamodello: Il foglio è quello dei cartamodelli, con le linee dei pezzi una sopra l’altra: chi cuce vede subito che si taglia una pianeta
+- **vo-40** Il corredino: Una spilla da balia larga quanto il foglio tiene insieme il panno: è la cosa più piccola del corredo di un neonato e regge tutto il resto
+- **vo-41** Nove, tre, uno: Il corporale aperto, piegato in tre e piegato ancora: tre misure vere che insegnano il gesto a chi stira i lini dell’altare
+- **vo-42** Turiferari, il suono della catena: Il turibolo si impara a orecchio: tre tiri doppi scritti come suonano, con le parole che oscillano una di qua e una di là
+- **vo-43** Vade retro, la medaglia: La medaglia di san Benedetto grande quanto il foglio, con le sue iniziali al posto giusto: quasi tutti l’hanno in tasca e nessuno la sa leggere
+- **vo-44** Lo scapolare del Carmine: Lo scapolare vero, due pezzi di panno e due nastri, lungo quanto la striscia: un quadretto sta sul petto e l’altro sulla schiena
+- **vo-45** Manca una spalla: La stanga che porta la statua attraversa il foglio con i suoi cuscini: uno non c’è ancora, ed è lì che si mette chi legge
+- **vo-46** Nessuno, il manifesto listato: Un manifesto da morto come quelli incollati sui muri: al posto dei parenti c’è una parola sola, ed è il motivo per cui la confraternita cerca gente
+- **vo-47** Suona, veniamo: Il pulsante appeso accanto al letto d’ospedale, grande come lo vede chi aspetta: qui risponde il gruppo che visita i malati
+- **vo-48** Le persone moleste, la mosca: Una mosca enorme cammina sul titolo e non se ne va: la sesta opera di misericordia spirituale si capisce subito, e viene il dubbio di essere noi la mosca
+- **vo-49** Il gioco dell’oca coi piedi: Il tabellone vero, sessantatré caselle in spirale con le oche al loro posto: alla festa delle famiglie è disegnato nel chiostro e le pedine sono le persone
+- **vo-50** Uèèè: Il pianto di un bambino scritto com’è, così forte che esce dal foglio: alla Messa delle famiglie nessuno si volta
+- **vo-51** D. e R., il catechismo: Due lettere col punto, come nei catechismi di una volta: la domanda e la risposta occupano il foglio e sono già la prima lezione
+- **vo-52** Celo, celo, manca: Lo scambio dei santini funziona come quello delle figurine: due uguali e un posto vuoto, con le parole che si dicono in cortile
+- **vo-53** A Rosina, la dedica: La prima pagina di un messalino usato con la dedica ancora dentro: chi lo compra eredita anche quella
+- **vo-54** Sta in tasca: Un libretto che spunta dal taschino di una giacca: l’Imitazione di Cristo si è sempre letta così, un capitolo in piedi alla fermata
+- **vo-55** La mano di Guido: La mano su cui per secoli si è imparato a cantare: ogni falange è una nota, si parte dal pollice e si gira a spirale
+- **vo-56** Lettere cadute: Una lapide a cui sono cadute due lettere: il nome si legge ancora, ma per poco, ed è per questo che si va a pulire le tombe abbandonate
+- **vo-57** Arsi e tesi: La linea che la mano del maestro disegna nell’aria mentre dirige il gregoriano: slancio e riposo in un solo tratto da bordo a bordo
+- **vo-58** Voci bianche, la finestrella: Una bocca aperta con un dente che manca: è l’età giusta per cantare, e chi ha la finestrella la riconosce subito
+- **vo-59** La fessura delle elemosine: Una moneta enorme a metà nella fessura della cassetta: è il fondo con cui la confraternita paga le bollette di chi non ci arriva
+- **vo-60** Trentatré asole: La bottoniera di una talare lunga quanto la striscia, con i suoi trentatré bottoni: l’ultimo manca, perché lo cuce chi viene al corso
+- **vo-61** Quarantun chilometri, la suola: L’impronta di uno scarpone con i tasselli consumati sul tallone: dice da sola quanta strada c’è da fare
+- **vo-62** P.G.R., il cuore d’argento: Un ex voto d’argento sul velluto, con le tre lettere che si trovano in ogni santuario: Per Grazia Ricevuta
+- **vo-63** Una notte intera: Un cuscino grande quanto il foglio con il segno della testa: per una madre di figli piccoli il primo esercizio spirituale è dormire
+- **vo-64** Via la cravatta: Una cravatta allentata il venerdì sera scende per tutta la striscia: il ritiro degli uomini comincia da quel gesto
+- **vo-65** Due righe al giorno: Lo schema che sant’Ignazio mette negli Esercizi: due righe per ogni giorno, un punto per ogni caduta, e la domenica dopo si contano
+- **vo-66** Quindici gambe, minimum: La parola minimum scritta in gotica è fatta di quindici aste tutte uguali: chi impara quella sola gamba sa già scrivere mezzo alfabeto
+- **vo-67** Trattori sul sagrato: Una ruota di trattore più grande del foglio, col fango ancora fra i tasselli: a fine raccolto si benedice anche quella
+- **vo-68** La benedizione del sismografo: Il tracciato di un terremoto su carta da strumento: nel Rituale c’è una benedizione anche per il sismografo, e da lì parte la conferenza
+- **vo-69** Benedictio cerevisiae: Il foglio è un boccale pieno con la schiuma che trabocca: la birra ha la sua benedizione nel Rituale, ed è stampata nel bicchiere
+- **vo-70** Dove guardare, il messalino: Il percorso degli occhi di chi segue col messalino, dal latino all’italiano e ritorno: visto così non fa più paura
+- **vo-71** Sabato si spazza: Una scopa di saggina grande quanto il foglio spinge via la polvere: è il lavoro meno chiesto e più necessario di tutta la chiesa
+- **vo-72** Tagliare di sbieco: Solo i gambi, ingranditi, tagliati in diagonale: è la prima regola di chi prepara i fiori per l’altare, e dai gambi si capisce tutto
+- **vo-73** La toppa, campo ministranti: Il ginocchio di un paio di jeans con la toppa cucita a mano: chi serve all’altare lo consuma prima degli altri, ed è il destro
+- **vo-74** Rosario nelle case, la catenella: La catenella della porta è una decina del rosario: la casa è socchiusa, dentro c’è luce, e basta suonare
+- **vo-75** Venerdì di magro: Una lisca pulita da un capo all’altro del foglio: il venerdì non si mangia carne, e a fine serata nel piatto non resta altro
+
+## Ortodosso
+
+- **or-01** Orari delle celebrazioni con testata a Π: Stampa ecclesiastica greca: testata a forma di Π con treccia rossa e croce, titolo bilingue, orari a due colonne con iniziali rosse
+- **or-02** Pasqua, Cristo è risorto: Le due parole greche dell’annuncio occupano tutta la giustezza in rosso; sotto, il sole che sorge esce dal foglio
+- **or-03** Festa del santo con icona: Fondo oro uniforme come quello dell’icona, che così sembra entrare nella pagina; arco in alto, zoccolo rosso scuro con la festa
+- **or-04** Le grandi feste, ordine dell’iconostasi: Prospetto di iconostasi: architrave con treccia, cinque arcate con le icone delle feste, date sotto ogni icona come targhette
+- **or-05** Teofania, benedizione delle acque: Il Giordano come tappeto di onde a squame in tre azzurri, che scende dall’alto e si ferma dove comincia il testo
+- **or-06** Inno Akathistos, acrostico: Le 24 stanze dell’inno sono un acrostico dalla Α alla Ω: quattro file di sei lettere, una fila per ogni venerdì con la sua data
+- **or-07** Scuola di psaltica, scala delle voci: La scala diatonica bizantina disegnata in proporzione: i gradini misurano davvero 12, 10 e 8 moria da Νη a Νη
+- **or-08** Visita alla chiesa, pianta con legenda: La pianta a croce inscritta è l’immagine: numeri sui luoghi e legenda sotto, come in una guida di architettura
+- **or-09** Quaresima, la Scala di Climaco: Trenta filetti che si accorciano verso l’alto formano la scala dei trenta gradini; l’icona del santo sta in cima
+- **or-10** Natale, la stella: Cielo blu scuro, un raggio d’oro scende dal margine alto e si apre in tre sull’icona della Natività
+- **or-11** La prosfora, sigillo: Il timbro del pane liturgico ingrandito fino a riempire la pagina: croce e ΙC ΧC ΝΙ ΚΑ, testo piccolo in basso
+- **or-12** Parrocchia slava, bilingue: Le cupole a bulbo fanno da zoccolo scuro; sopra, orari in due colonne parallele, cirillico a sinistra e italiano a destra
+- **or-13** Domenica dell’Ortodossia, mosaico: Un arco absidale di tessere d’oro, rosse e blu occupa la metà alta; il titolo sta nel vuoto dell’abside
+- **or-14** Foglio con icona, Natale: L’icona intera in alto, incorniciata da un filo d’oro, e sotto la notizia centrata: il foglio è la parete, l’icona è la finestra
+- **or-15** Cielo aperto, Teofania: Il cielo a semicerchi concentrici manda un solo raggio d’oro fino all’icona: il raggio divide le parole in due colonne
+- **or-16** Grotta, Natale di notte: L’icona orizzontale al vivo in testa e tutto il resto nero: la grotta è l’unica luce, le scritte sono d’oro
+- **or-17** Libro liturgico, Annunciazione: Pagina di Minèo: fascia intrecciata sopra e sotto, iniziale rossa, inno a sinistra e icona a destra
+- **or-18** Tavola d’oro, Dormizione: Tutto il foglio è una tavola dorata con il bordo rialzato, come la culla di un’icona; una sola riga porpora la chiude
+- **or-19** Icona a destra, Trasfigurazione: Due terzi di colore pieno e l’icona attaccata al bordo destro; il testo scende a sinistra come una didascalia di museo
+- **or-20** Scene, il racconto del Natale: L’icona grande e sotto cinque particolari ritagliati dalla stessa tradizione: chi guarda trova i pastori, i Magi, Giuseppe
+- **or-21** Porta, Vespro dell’Amore: La porta della chiesa è il foglio: un grande arco rosso filettato d’oro contiene croce, titolo, icona e orario
+- **or-22** Disco, San Giorgio: L’icona in un medaglione porpora con il tropario scritto in tondo: l’inno gira attorno al santo
+- **or-23** Icona grande, al vivo: L’icona quadrata riempie il foglio da bordo a bordo; alla notizia basta la fascia che avanza sotto il filo d’oro
+- **or-24** Trittico con predella, Tre Gerarchi: Tre ante ad arco: l’icona al centro su oro, giorno e inno ai lati; la predella porta i nomi e la base la chiesa
+- **or-25** Trittico dipinto, le grandi feste: Cinque icone in un trittico: l’Anastasi al centro, le altre feste nelle ante; sotto, il calendario dell’anno in due colonne
+- **or-26** Tavola dei dodici mesi: Come nelle icone agiografiche: al centro il titolo, tutt’attorno dodici riquadri, uno per mese, ciascuno con la sua festa
+- **or-27** Vespro del sabato, la lampada: La lampada rossa dell’iconostasi pende dal bordo alto e riempie il foglio: è la luce gioiosa che si canta al Vespro
+- **or-28** A porte aperte, la Liturgia spiegata: Le porte regali si aprono verso chi guarda e lasciano vedere l’Annunciazione, l’icona che di solito portano dipinta: è una catechesi su ciò che accade dietro
+- **or-29** Artoclasia, cinque pani: Cinque pani tondi visti dall’alto, tre sopra e due sotto, come stanno sul tavolino in mezzo alla chiesa: escono dal bordo perché sono per tutti
+- **or-30** Quaranta giorni: Quaranta tacche in file da sette, come chi conta i giorni sul muro: le domeniche sono rosse e portano il loro nome
+- **or-31** Il rotolo dell’inno, Natale: Un rotolo di pergamena srotolato su porpora, come quello di san Romano il Melode: in cima l’icona, sotto l’inno e la notizia
+- **or-32** San Panteleimone, preghiera per i malati: L’icona del santo medico prende metà foglio come un’anta aperta; accanto, sul verde calmo di una stanza di casa, l’invito per i malati
+- **or-33** La domenica comincia il sabato sera: Una linea di ventiquattr’ore che parte dal Vespro: metà foglio è notte e metà è giorno, perché il giorno della Chiesa inizia al calare della sera
+- **or-34** Leggere il Vangelo in greco: Il primo versetto di Giovanni in lettere enormi con la parola italiana sotto ogni parola greca: il manifesto è la prima lezione
+- **or-35** Il coro cerca voci, l’ison: La barra ferma è l’ison, la nota tenuta che regge il canto bizantino; sopra si muove la melodia, a gradini. Al coro servono tutte e due
+- **or-36** La ruota dell’anno: L’anno della Chiesa è una ruota che parte da settembre: le dodici feste stanno sul cerchio nel loro giorno esatto e la Pasqua sta al centro, fuori dal conto
+- **or-37** Credo, dodici sere: La parola Credo sta in piedi, alta quanto il foglio, come chi la dice in chiesa; accanto, i dodici articoli diventano dodici sere
+- **or-38** Quando si digiuna, 2028: L’anno come una striscia: ogni tacca è un mercoledì o un venerdì, i blocchi pieni sono i quattro digiuni, i vuoti le settimane senza digiuno
+- **or-39** Benedizione delle case: Il volantino è la casa: tetto, architrave con la croce, e dentro il modulo da riempire per chiamare il sacerdote con l’acqua della Teofania
+- **or-40** Memoria dei defunti, i kòlliva: Il piatto dei kòlliva visto dall’alto: centinaia di chicchi di grano, uno accanto all’altro, e la croce di mandorle; ogni chicco è un nome
+- **or-41** La prosfora, due dischi: Il pane dell’altare smontato come un pezzo di officina: il disco di sopra con il sigillo e quello di sotto, le due nature di Cristo in un solo pane
+- **or-42** Domande, serata per i giovani: In greco il punto interrogativo è il nostro punto e virgola: un segno enorme, che per chi legge i Vangeli in lingua è già una domanda
+- **or-43** San Nicola, le tre monete d’oro: Tre grandi dischi d’oro scendono come le borse lasciate di notte alla finestra: nel primo c’è il santo, negli altri due i giorni della festa
+- **or-44** Due giorni in monastero, il tàlanton: La lunga tavola di legno che i monaci battono per svegliare: attraversa la striscia da bordo a bordo, con il martelletto e i colpi che accelerano
+- **or-45** Uova rosse, lo scontro: Due uova rosse arrivano dai due lati e si toccano di punta: è il gioco greco di Pasqua, e quello di destra ha già perso
+- **or-46** Tè dopo la Liturgia, il samovar: Un samovar d’ottone alto due terzi del foglio, con la teiera in cima che resta calda: nella parrocchia russa la domenica continua attorno a lui
+- **or-47** Punto croce, il rushnyk: Il volantino è un pezzo di rushnyk, il panno ricamato ucraino: ogni segno è un punto a croce, contato uno per uno come farà chi viene a imparare
+- **or-48** Cozonac, la fetta: La fetta del dolce romeno di noci con le sue due spirali, grande come il foglio: chi l’ha mangiato da bambino lo riconosce prima di leggere
+- **or-49** Qui si può piangere: Un ciuccio grande quanto il foglio appeso all’ingresso della chiesa: dice ai genitori che i bambini restano dentro, anche quando fanno rumore
+- **or-50** Da noi si sta in piedi: Due suole viste dall’alto, ferme sul pavimento: chi entra per la prima volta si chiede dove sedersi, e la risposta è sotto i suoi piedi
+- **or-51** Giovedì libero, il grembiule: Il grembiule è appeso al chiodo: è il giovedì pomeriggio, le ore libere di chi assiste gli anziani, scritto nelle tre lingue di chi lo indossa
+- **or-52** Aiuti per l’Ucraina, il pacco: Il foglio è il coperchio di uno scatolone già chiuso: il nastro adesivo che lo tiene insieme ha i due colori della bandiera ucraina
+- **or-53** Suona San Nicola, il citofono: Il citofono di un palazzo qualunque: i cognomi vengono da cinque paesi e l’ultimo tasto, quello rosso, è la chiesa al piano terra
+- **or-54** Su la saracinesca: La saracinesca di una vecchia officina è a metà e sotto esce la luce: molte parrocchie ortodosse in Italia cominciano così, in un locale che era altro
+- **or-55** Si monta in quaranta minuti: Il foglio di montaggio di un mobile, ma il mobile è l’iconostasi: la parrocchia è ospite in una sala e ogni domenica monta e smonta la sua chiesa
+- **or-56** Senza organo, il diapason: Un diapason che vibra attraversa tutto il foglio: nelle chiese ortodosse slave il coro canta senza strumenti e l’unico metallo che suona è questo
+- **or-57** Slavo ecclesiastico, la jat’: La jat’ è uscita dal russo nel 1918 ma in chiesa si legge ancora: la lettera scomparsa occupa il foglio intero e invita a impararla
+- **or-58** Scuola di greco, il tracciato dell’alfa: La prima alfa sul quaderno a righe, con le freccette e i numeri che dicono da dove parte la mano: è la prima lezione della scuola del sabato
+- **or-59** Vasilopita, la fetta con la moneta: Una fetta di vasilopita vista di lato con la moneta che spunta: è il momento in cui a tavola tutti guardano nel piatto degli altri
+- **or-60** Benvenuti, lo zerbino: Lo zerbino davanti alla porta, con il benvenuto nelle cinque lingue che si sentono la domenica: si legge entrando, quindi guardando in basso
+- **or-61** Un fiore per chi è lontano: L’annaffiatoio verde di tutti i cimiteri italiani: la parrocchia lo prende in mano per le tombe che nessuno può visitare, perché la famiglia vive altrove
+- **or-62** Grazie in greco: La parola greca per dire grazie spezzata in tre righe enormi: dentro ci sono «bene» e «grazia», la stessa radice di Eucaristia
+- **or-63** Lunedì puro, l’aquilone: L’aquilone greco è un esagono di carta con la coda di fiocchi: la Quaresima comincia così, all’aperto, con il naso per aria
+- **or-64** Dieci e trenta: L’ora della Liturgia è l’unica cosa che tutti chiedono al telefono: i quattro numeri riempiono il foglio, il giorno è scritto nelle cinque lingue della parrocchia
+- **or-65** Venute in valigia: Una valigia aperta sul letto, con i vestiti piegati e in mezzo l’icona di casa: è così che molte icone sono arrivate in Italia
+- **or-66** La doppia, nono e nonno: Due parole nello stesso corpo: la seconda è più lunga di una lettera, ed è la doppia che chi impara l’italiano non sente
+- **or-67** Benedizione delle auto, lo specchietto: Lo specchietto visto dal posto di guida, con la crocetta che dondola: la benedizione delle auto si annuncia da dove tutti la vedranno
+- **or-68** I medici senza denaro: Il prezzo della visita, enorme: zero. I santi Cosma e Damiano sono chiamati anàrgiri, senza denaro, e l’ambulatorio porta il loro nome
+- **or-69** Campo estivo, la cerniera: La cerniera della tenda aperta a metà: fuori c’è già il bosco. È il primo gesto di ogni mattina al campo
+- **or-70** Cinque parrocchie, il calciobalilla: Il campo del calciobalilla visto dall’alto con gli omini di cinque colori mescolati sulle stesse stecche: si gioca a squadre miste, per forza
+- **or-71** Sotto l’icona, gli strati: L’icona sfogliata strato per strato, dal legno al colore: ogni striscia che sporge è una lezione, e san Luca arriva solo alla fine
+- **or-72** La cera sul tappeto: Dove si prega con le candele, la cera finisce sul tappeto: il ferro da stiro grande come il foglio è il segreto di chi pulisce la chiesa il venerdì
+- **or-73** Il basilico della Croce: Un vaso di basilico a palla, come sui davanzali greci: il 14 settembre se ne porta un rametto a casa dalla chiesa, e un mese prima qualcuno deve curarlo
+- **or-74** L’angolo bello: Lo spigolo della stanza dove due pareti si incontrano: nelle case russe l’icona sta lì, in alto, coperta dal panno ricamato
+- **or-75** Cinque confetti: Cinque confetti grandi come sassi: nelle nozze greche se ne danno in numero dispari, perché non si possano dividere in due
+- **or-76** La camicina del battesimo: La camicina bianca del battesimo grande come il foglio, con l’elenco di ciò che serve scritto sopra nelle due lingue di casa
+- **or-77** Il Salterio, venti lettori: Un ventaglio di venti stecche, una per ogni càtisma del Salterio: aperto è una comunità che legge, chiuso è un libro solo
+- **or-78** Sportello documenti, la marca da bollo: Una marca da bollo grande come il foglio: chi arriva da un altro paese impara quella cifra prima dell’alfabeto, e qui trova chi gli spiega il resto
+- **or-79** Mărțișor, il filo ritorto: Il filo bianco e rosso che in Romania si regala il primo di marzo, ingrandito fino a far vedere come i due colori si tengono
+- **or-80** Viaggio alle Meteore, la rete: Per secoli ai monasteri delle Meteore si saliva dentro una rete tirata con la corda: la striscia è alta e stretta come quella parete
+- **or-81** I nomi, due foglietti: I due foglietti che nelle chiese russe si consegnano prima della Liturgia: in rosso i nomi dei vivi, in nero quelli dei defunti
+- **or-82** Le due sono le tre: Alle due sono già le tre: il numero grigio lascia il posto a quello nero, e chi non cambia l’orologio arriva quando la Liturgia finisce
+- **or-83** Scuola di turibolo: Il turibolo fotografato cinque volte mentre dondola: è il primo gesto che un ragazzo impara all’altare, e serve il polso, non il braccio
+- **or-84** Murături, il barattolo: Il barattolo dei cetrioli in salamoia visto da vicino, prima che si chiuda: in ottobre nelle case romene si prepara l’inverno, e qui lo si fa in trenta
+
+## Ecumenico
+
+- **ec-01** Settimana per l’unità, otto strisce: Otto strisce verticali, una per giorno: numero in alto e luogo scritto in verticale; il titolo sta in una fascia chiara in basso
+- **ec-02** Tre cerchi, un battesimo: Tre cerchi a solo filo, uguali e intrecciati, ognuno col versetto in una lingua; nell’intersezione la parola comune
+- **ec-03** La stessa barca, veglia: Mare fatto di filetti orizzontali che si infittiscono verso il basso; una barca con albero a croce sull’orizzonte, titolo nel cielo
+- **ec-04** Lettura continua di Giovanni: Il prologo in greco, latino e italiano fa da tessuto su tre colonne; sopra, una parola enorme lo attraversa
+- **ec-05** Tavola comune: Tavolo tondo visto dall’alto con dodici sedie colorate; il titolo è apparecchiato al centro
+- **ec-06** Ponti, camminata tra le chiese: Archi concentrici ripetuti formano un ponte a tre luci; i luoghi del percorso sono scritti sotto i piloni
+- **ec-07** Tempo del creato: Anelli di accrescimento di un tronco, tagliati dal bordo destro, a un solo inchiostro verde; testo a bandiera sulla sinistra
+- **ec-08** Il Simbolo di Nicea, iscrizione: Il testo greco del 325 inciso a lettere continue in una griglia di dieci per riga; una sola parola in rosso, «uno»
+- **ec-09** Il pane in otto: Un pane tondo diviso in otto spicchi uguali, uno per comunità: uno si stacca verso chi legge, perché è il suo
+- **ec-10** Due date per la Pasqua: Le due date della Pasqua del 2027, enormi, una per campo di colore: la distanza fra i due numeri è l’argomento della serata
+- **ec-11** Trama e ordito: Un telaio visto da vicino: le strisce di due colori passano sopra e sotto, l’ultima è ancora a metà e aspetta altre mani
+- **ec-12** Padre nostro in dodici lingue: La prima parola della preghiera comune in dodici lingue, tutte portate alla stessa larghezza: nessuna conta più delle altre
+- **ec-13** Due candele, una fiamma: Due candele diverse accostate fino a fare una fiamma sola: è la casa di chi si sposa fra due Chiese
+- **ec-14** Tre campanili, un suono: Tre campanili di forma diversa attraversati dalle stesse onde: dove il suono incontra la pietra i colori si scambiano
+- **ec-15** Metropolitana delle Chiese: La mappa di una metropolitana: quattro linee dello stesso spessore partono da quartieri diversi e per un tratto corrono insieme
+- **ec-16** Una e commerciale: La e commerciale è il legame più breve che la tipografia conosca: gigante e tagliata dal bordo, unisce due Chiese per sera
+- **ec-17** Filioque, una parola in più: Il Credo latino con la parola aggiunta a mano sopra la riga, come fa un correttore: mille anni di discussione in un segno
+- **ec-18** Dispensa comune, gli ingredienti: Una scatola di latta con l’etichetta degli ingredienti: ogni comunità ha messo il suo, e la scatola è una sola
+- **ec-19** Canone a tre voci: Tre righe con le stesse parole che entrano una dopo l’altra, come le voci di un canone: chi legge sente già l’attacco
+- **ec-20** La radice porta te: Tre quarti del foglio sono radici e sopra cresce un ramo solo: è l’olivo di san Paolo, detto dalla parte che non si vede
+- **ec-21** Come si dice da voi: Un frasario da viaggio per vicini di casa: la stessa cosa in tre colonne, con il nome che le dà ogni Chiesa
+- **ec-22** Auguri due volte: Una busta di posta aerea con due francobolli e due timbri: il Natale arriva il 25 dicembre e di nuovo il 7 gennaio
+- **ec-23** Dammi da bere, il pozzo: Il pozzo della Samaritana tagliato a metà come in un manuale: ogni strato di terra è una sera, l’acqua sta in fondo
+- **ec-24** Vetri nuovi: Una vetrata di triangoli irregolari legati a piombo: i colori riempiono il foglio e una sola lastra è rimasta trasparente per scriverci
+- **ec-25** Già insieme, elenco: L’elenco delle cose che le Chiese fanno già insieme, spuntate a pennarello: manca una sola casella ed è l’invito
+- **ec-26** 1054 e 1965, lo strappo ricucito: Un foglio strappato in due e ricucito a filo grosso: sopra l’anno della rottura, sotto quello in cui le scomuniche furono tolte
+- **ec-27** Sedetevi dove capita: La chiesa vista dall’alto: nelle prime file ogni comunità sta per conto suo, verso il fondo i colori si mescolano
+- **ec-28** Porta a porta, cineforum: Una pellicola con quattro fotogrammi della stessa porta, che da chiusa si apre: ogni film è un passo verso i vicini
+- **ec-29** Il caffè dopo: Una moka enorme al centro della piazza: tre chiese finiscono quasi alla stessa ora e la domenica continua attorno alla stessa caffettiera
+- **ec-30** Stesso numero: La targa di smalto col numero civico, grande quanto la porta: quattro Chiese abitano lo stesso portone e la posta arriva a tutte lì
+- **ec-31** Uno spazzolino in più: Il bicchiere del bagno con gli spazzolini di casa e uno nuovo, bianco: ospitare un ragazzo per quattro notti comincia da lì
+- **ec-32** Due modi di dire noi: In tok pisin «noi» si dice in due modi: mipela sta chiuso nella sua scatola, yumi esce dai bordi perché comprende anche chi legge
+- **ec-33** Uno tu, uno io: Un paio di auricolari divisi: un filo solo che si apre in due, una parte per ciascuno, e la musica degli altri si ascolta così
+- **ec-34** Una melanzana, sei paesi: Una melanzana sola, enorme: nei giorni senza carne passa dalle cucine di sei paesi e cambia nome sei volte
+- **ec-35** Preghiera con i sottotitoli: Un fotogramma quasi vuoto con una riga sola in basso: chi non sa il siriaco segue i sottotitoli e resta fino alla fine
+- **ec-36** Tenere insieme: Una graffetta alta quasi quanto il foglio: le carte firmate da cinque famiglie di Chiese restano diverse, e lei le tiene in ordine
+- **ec-37** Un bicchiere d’acqua: Un bicchiere colmo grande come il foglio, su un arancio da mezzogiorno d’agosto: è il gesto più piccolo del Vangelo e basta un rubinetto
+- **ec-38** In ordine alfabetico: Dodici Chiese nello stesso corpo, una riga ciascuna, dalla A alla V: è l’unico ordine che non fa torto a nessuno
+- **ec-39** Tifoserie a Corinto: Quattro sciarpe da stadio con le parole di Paolo ai Corinzi: le tifoserie nella Chiesa c’erano già nell’anno 55
+- **ec-40** Tre accordi: I tre diagrammi per chitarra che tutti hanno imparato in parrocchia: con Sol, Do e Re si suona già il repertorio di cinque Chiese
+- **ec-41** Quattro fuochi: Il piano cottura visto dall’alto con tutti i fuochi accesi: quattro cuoche di quattro Chiese, una manopola ciascuna
+- **ec-42** Bussate, il Vangelo in casa: Un batacchio di ottone sulla porta verde: per leggere il Vangelo con i vicini di un’altra Chiesa basta alzarlo e lasciarlo cadere
+- **ec-43** Come si chiude un raviolo: Quattro paste ripiene ingrandite: cambia solo il modo di chiuderle, a rotella, a pizzico, a barchetta, a rettangolo, e ognuno difende il suo
+- **ec-44** Pronto, il gemellaggio: Due barattoli e uno spago teso da un bordo all’altro: il telefono dei bambini per dire che due parrocchie lontane si parlano ogni mese
+- **ec-45** Basta attraversare: Le strisce pedonali fra due chiese dirimpettaie viste dall’alto: su un marciapiede San Marco, sull’altro il Tempio valdese, in mezzo sei passi
+- **ec-46** Un mestolo a testa: Un mestolo appeso, lungo quanto la striscia, con la minestra dentro: cinque Chiese, cinque giorni, uno passa il manico all’altra
+- **ec-47** Auguri ai vicini, sul frigo: Lo sportello di un frigorifero con le lettere magnetiche dei bambini e il foglio delle feste di chi abita accanto: gli auguri si fanno il giorno giusto
+- **ec-48** Concerto di soli amen: La parola Amen in piedi, alta quanto il foglio: passa da una lingua all’altra senza traduzione, e il concerto è fatto soltanto di quella
+- **ec-49** Il più vicino: Le bocce viste dall’alto con il metro teso verso il pallino: le squadre sono mescolate e i colori si contendono solo i centimetri
+- **ec-50** Attaccare bottone: Un bottone enorme cucito a croce con il filo rosso: si rammendano i vestiti di tutti e intanto si attacca bottone
+- **ec-51** Constatazione amichevole: Il modulo blu e giallo che si firma dopo un tamponamento, compilato per la Riforma: due conducenti, le stesse domande, nessuno firma per l’altro
+- **ec-52** Ti porto io: Un casco da scooter grande come il foglio, con il cinturino slacciato e nessuno dentro: è quello in più, per chi non ha modo di arrivare
+- **ec-53** Il tetto dei vicini: Un tetto di tegole che si ferma a metà dell’ultima fila: il temporale l’ha scoperto e la fila la finiscono i vicini di un’altra Chiesa
+- **ec-54** Se nevica: Una pala rossa piantata nella neve alta: ogni Chiesa spala il sagrato di un’altra, così alle sette sono tutti aperti
+- **ec-55** Si dorme in chiesa: Un sacco a pelo arancione disteso di traverso sulle lastre del pavimento: per una notte la navata è una camera da venti
+- **ec-56** Chiedetemelo, il braccialetto: Il braccialetto di carta dell’ospedale, steso da bordo a bordo: alla voce religione c’è solo un invito a chiedere
+- **ec-57** Allacciati fino a Ravenna: La cintura del pullman un attimo prima dello scatto: lingua da una parte, fibbia dall’altra, e il posto accanto è sorteggiato
+- **ec-58** Serve un adattatore: Quattro prese di quattro paesi sulla stessa parete: per dividere una sala fra Chiese diverse non si cambia la spina, si trova l’adattatore
+
+## Filosofia
+
+- **fi-01** Eraclito, la natura si nasconde: La parola φύσις enorme è coperta a metà da un blocco pieno: il titolo fa ciò che dice il frammento
+- **fi-02** Il quadrato logico: Quadrato delle opposizioni disegnato a penna blu su carta quadrettata: A E I O ai vertici, le relazioni sui lati
+- **fi-03** Labirinto: Labirinto classico rosso ingrandito fino a uscire dai bordi su fondo crema; il titolo entra dalla porta in basso
+- **fi-04** Che cos’è il tempo: Quadrante senza lancette: sessanta tacche in cerchio, la domanda di Agostino al posto delle ore
+- **fi-05** La caverna: Pagina nera; un fascio di luce obliquo entra dall’angolo e porta il testo, le ombre restano fuori
+- **fi-06** Proposizioni numerate: Il volantino è scritto come il Tractatus: proposizioni decimali rientrate secondo il livello, l’ultima è il silenzio
+- **fi-07** Caffè filosofico, listino: Listino da bar con le domande al posto delle consumazioni e le date al posto dei prezzi; alone di tazza sul foglio
+- **fi-08** Timeo, i cinque solidi: I cinque solidi regolari in colonna come una tavola scientifica: nome, elemento e data su ogni riga, oro su nero
+- **fi-09** Il cielo stellato: Pagina divisa in due: sopra il cielo, sotto la terra; la frase di Kant passa il confine e cambia colore
+- **fi-10** Voce di dizionario: Pagina di vocabolario ingrandita: parola guida in testa, lemma, etimo, accezioni numerate; le accezioni sono il programma
+- **fi-11** Col martello: Manifesto costruttivista: fascia rossa e testo inclinati di quattordici gradi, bastoni nerissimo, due soli inchiostri
+- **fi-12** Dialogo a due voci: Il volantino è un dialogo: due colori, due allineamenti; le battute rispondono alle domande del pubblico
+- **fi-13** Gara di domande: Un punto interrogativo bodoniano fuori scala tagliato dal bordo; tutto il resto piccolo e ordinato nel suo vuoto
+- **fi-14** Clessidra di parole: Le righe si accorciano fino a una parola e poi si allargano: il testo è la clessidra e chi legge vede passare l’ora
+- **fi-15** La nave di Teseo: Una nave fatta di tavole grandi, metà vecchie e metà nuove: a ogni incontro se ne cambia una e la domanda resta
+- **fi-16** Il rasoio di Occam: Una riga rossa taglia di traverso un nome enorme e tutto quello che sta sotto sparisce: resta solo ciò che serve
+- **fi-17** Achille e la tartaruga: Il foglio è la pista di Zenone: ogni campo è la metà del precedente e l’ultimo non tocca mai la striscia della tartaruga
+- **fi-18** L’asino di Buridano: Due mucchi di fieno identici occupano i due lati e il testo sta esattamente in mezzo, come l’asino che non decide
+- **fi-19** Il dado da ritagliare: Lo sviluppo di un dado da ritagliare e incollare: ogni faccia è un incontro, con i punti al posto del numero
+- **fi-20** E domani? Hume e l’alba: Diciannove albe identiche e una casella vuota: è il problema dell’induzione detto con un calendario
+- **fi-21** La scommessa, schedina: Una schedina con 1, X e 2 dove la X non si può giocare: per Pascal il pareggio non esiste, siamo già imbarcati
+- **fi-22** La stessa cera: La cera di Cartesio si scioglie dal bordo alto e cola su tutto il foglio: ha perso la forma, ed è ancora lei?
+- **fi-23** Monadi, il palazzo murato: Un palazzo con tutte le finestre murate: le monadi di Leibniz non ne hanno e ognuna contiene lo stesso il mondo intero
+- **fi-24** Anatra o coniglio: La figura che Wittgenstein disegnò per dire che vedere è vedere come: anatra letta diritta, coniglio girando il foglio
+- **fi-25** Da capo, eterno ritorno: Il segno musicale del ritornello occupa il foglio: la stessa serata si ripete tre volte con le stesse parole, come vuole Nietzsche
+- **fi-26** Perché c’è qualcosa: Un foglio enorme quasi vuoto con un solo punto acceso: la domanda di Leibniz si vede prima di leggerla
+- **fi-27** Il giusto mezzo: La tavola delle virtù di Aristotele: ai lati il troppo poco e il troppo, al centro una colonna piena che tiene tutto
+- **fi-28** Simone Weil, cartellino: Il foglio intero è un cartellino da orologio marcatempo: le sere del seminario sono timbrate come i turni in fabbrica
+- **fi-29** La linea divisa: La linea di Platone tagliata secondo la sua proporzione: quattro campi sempre più grandi e più chiari, dalle ombre alle idee
+- **fi-30** Io-Tu, il trattino: Due pronomi grandi come case e fra loro un trattino rosso ancora più forte: per Buber la parola è una sola
+- **fi-31** Aut aut, due sale: La stessa parola due volte, una in positivo e una in negativo: due conferenze alla stessa ora e bisogna scegliere
+- **fi-32** Tetrafarmaco di Epicuro: Un blister con quattro capsule: i quattro rimedi di Epicuro contro la paura, uno alla settimana
+- **fi-33** Il mentitore: Due frasi enormi che si smentiscono a vicenda, una per metà del foglio: chi legge resta intrappolato nel paradosso
+- **fi-34** Bipede senza piume: Due zampe di pollo scendono dal bordo alto: Platone aveva definito l’uomo un bipede senza piume e Diogene gli portò un pollo spennato
+- **fi-35** Passami il sale: Una saliera rovesciata lascia cadere i grani: per Aristotele due amici si conoscono solo dopo aver mangiato insieme molto sale
+- **fi-36** Due manici: Una tazza con due manici che escono dal foglio: per Epitteto ogni cosa ha due manici, uno per portarla e uno no
+- **fi-37** Aspettare lo zucchero: Una zolletta enorme che si sbriciola nell’acqua: Bergson spiega la durata con il tempo che lo zucchero ci mette a sciogliersi
+- **fi-38** Cento talleri: Una banconota da cento che non si può spendere: per Kant cento talleri pensati e cento veri sono uguali nel concetto, non in tasca
+- **fi-39** Vicini, ma quanto?: Due porcospini che si cercano e si pungono: nella favola di Schopenhauer il freddo li avvicina e gli aculei li allontanano
+- **fi-40** La luce del frigo: Un frigorifero aperto nel buio della cucina: nessuno sa se la luce resta accesa a sportello chiuso, ed è la domanda di Berkeley
+- **fi-41** Cubo o sfera?: La parola cubo in braille grande come il foglio: il quesito di Molyneux chiede se chi conosce con le dita riconosce con gli occhi
+- **fi-42** Dieci birilli: Dieci birilli in triangolo, uno, due, tre e quattro: è la tetraktys dei pitagorici, il numero perfetto, in una sala da bowling
+- **fi-43** Non sono un robot: La casella da spuntare che tutti incontrano in rete, grande come il foglio: è la domanda di Turing rivolta a chi legge
+- **fi-44** La leva dello scambio: I binari visti dall’alto si dividono: cinque da una parte, uno dall’altra. Il dilemma del carrello si capisce prima di leggerlo
+- **fi-45** Perché ridiamo: Una buccia di banana grande come il foglio: Bergson comincia il suo libro sul riso da un uomo che inciampa e cade per strada
+- **fi-46** Il maiale di Pirrone: Il foglio è il muso di un maiale tranquillo: Pirrone, nella tempesta, indicò ai compagni un maialino che continuava a mangiare
+- **fi-47** La teiera di Russell: Una teiera di porcellana in orbita fra i pianeti: Russell la immaginò per chiedere a chi tocca provare quello che non si vede
+- **fi-48** Una rondine: Cinque fili della luce e una rondine sola: per Aristotele non basta a fare primavera, come un giorno non basta a fare felice
+- **fi-49** Dunque: Penso e sono riempiono il foglio, e in mezzo al vuoto resta piccolissimo il dunque: tutto il ragionamento di Cartesio passa da lì
+- **fi-50** Piove o non piove: Un bollettino del tempo che non sbaglia mai: ogni giorno piove o non piove. È una tautologia, vera sempre e inutile a chi esce
+- **fi-51** Trenta raggi: Una ruota di bicicletta con trenta raggi contati e il mozzo vuoto: Laozi dice che la ruota serve grazie a quel buco
+- **fi-52** La gatta di Montaigne: Una gatta di spalle e un filo rosso: Montaigne si chiedeva se fosse lui a giocare con lei o lei con lui
+- **fi-53** L’altra metà: Un uovo sodo tagliato in due: nel Simposio Aristofane dice che gli uomini furono divisi così, come si taglia un uovo con un crine
+- **fi-54** Senza ringhiera: Una ringhiera di ferro interrotta proprio dove serve: Hannah Arendt chiamava così il pensare, senza un appoggio per la mano
+- **fi-55** Quanta felicità fa: Un pallottoliere con sette aste: sono le sette misure con cui Bentham voleva fare il conto esatto di un piacere
+- **fi-56** E se lo facessero tutti?: Il sotto di un banco pieno di gomme masticate: è l’imperativo di Kant visto da chi pulisce la scuola
+- **fi-57** Lo scarabeo nella scatola: Una scatola di fiammiferi chiusa: per Wittgenstein ognuno guarda solo nella sua e tutti chiamano scarabeo ciò che ci trovano
+- **fi-58** La levatrice: Una spilla da balia lunga quanto il foglio: Socrate era figlio di una levatrice e diceva di fare lo stesso mestiere con le idee
+- **fi-59** Le pere: Una pera sola nel buio: Agostino ne rubò tante da ragazzo, senza fame, e non smise mai di chiedersi perché
+- **fi-60** L’anello di Gige: Una telecamera di sorveglianza che guarda dall’altra parte: è l’anello di Gige oggi, che cosa faresti se nessuno ti vedesse
+- **fi-61** Lo scoiattolo di James: Un tronco e ai lati la coda e il muso di uno scoiattolo: William James racconta la lite su chi gli gira davvero intorno
+- **fi-62** Carneade: La domanda di don Abbondio in lettere enormi: il filosofo più famoso per non essere conosciuto trova finalmente una risposta
+- **fi-63** Barbara, Celarent: La filastrocca con cui per secoli si impararono i sillogismi: le vocali accese dicono il tipo di ogni frase
+
+## Teologia
+
+- **te-01** Quaestio disputata: Pagina di Summa: rubriche in fraktur a sinistra, risposta a destra; il programma segue lo schema della quaestio
+- **te-02** Scutum fidei: Lo schema medievale della Trinità come unica immagine: tre cerchi, un centro, legami scritti lungo i bracci
+- **te-03** Pagina glossata: La disposizione della Glossa medievale: poche parole grandi al centro, commenti piccoli tutt’attorno
+- **te-04** In principio, quattro volte: Quattro campi di colore, quattro lingue, lo stesso versetto; ogni lingua tiene il suo verso e il suo allineamento
+- **te-05** Alfa e Omega: Due lettere gigantesche ai due angoli, tagliate dal foglio; il testo vive nello spazio che resta fra il primo e l’ultimo segno
+- **te-06** I tre Cappadoci: Tre arcate piene, tre nomi, tre sere: i Padri sono presentati come architettura, senza ritratti inventati
+- **te-07** Teologia dell’icona: Un nimbo crocesignato vuoto, geometrico, su fondo oro: al posto del volto una frase del Vangelo
+- **te-08** Notte di fuoco: Il Memoriale di Pascal ricomposto come lo piegò lui: una parola enorme al centro, il resto a bassa voce
+- **te-09** Teologia negativa: Una colonna di negazioni che sbiadisce riga dopo riga fino al bianco: l’ultima cosa leggibile è l’invito
+- **te-10** Dodici articoli: Dodici piastrelle di colore pieno, un articolo del Credo ciascuna; la scacchiera è il calendario
+- **te-11** Tredici libri: Una M onciale costruita ad archi, abitata da due rami, apre le Confessioni; sotto, tredici bolli per tredici mesi
+- **te-12** Rosa mystica: Rosa araldica a cinque petali grande quasi quanto il foglio, circondata dai titoli delle litanie scritti in tondo
+- **te-13** Giobbe, il muro: Un muro di mattoni scuri si sgretola dall’alto, riga dopo riga: dove i mattoni sono caduti si legge l’invito, come nel libro la parola arriva dopo il crollo
+- **te-14** La scala di Giacobbe: Due montanti che escono dal bordo alto e sei pioli gialli: ogni piolo porta una data e si legge dal basso, salendo
+- **te-15** Sette sigilli: Un documento chiuso da sette dischi di ceralacca, uno per sera: l’ultimo è spezzato e lì la carta comincia ad aprirsi
+- **te-16** Il roveto: Fiamme enormi escono da rami verdi e pieni di foglie: il fuoco occupa mezzo foglio e il cespuglio resta intatto
+- **te-17** La tenda: Una tenda a strisce prende mezzo foglio e l’ingresso aperto porta l’invito: come nell’Esodo, per parlare con Dio si esce dall’accampamento
+- **te-18** Quattrocentonovanta: Settanta mazzetti di sette tacche graffiate sul muro: il perdono contato davvero, con l’ultima tacca ancora bianca
+- **te-19** Una virgola: Una virgola gigantesca fra due frasi uguali: spostandola cambia il giorno in cui il ladrone entra in paradiso
+- **te-20** Calcedonia: Due campi pieni si sovrappongono e nel tratto comune i colori restano tutti e due, a strisce: uniti senza confondersi, come dice il concilio del 451
+- **te-21** Sulla capocchia di uno spillo: Uno spillo alto quanto il foglio, con la capocchia enorme e vuota: la domanda più derisa del medioevo presa sul serio
+- **te-22** Maranatha: Nove lettere in tre file da tre: la stessa parola aramaica si divide in due modi, e l’Avvento sta fra «vieni» e «è venuto»
+- **te-23** Le cinque madri: La genealogia di Matteo in tre colonne di nomi piccoli e grigi: le cinque donne sono enormi e rosse, perché nell’elenco dei padri sono loro la notizia
+- **te-24** Il velo squarciato: Un tessuto di porpora strappato dal bordo alto a quello basso: il bianco che si apre è il Santo dei Santi e il titolo sta sui due lembi
+- **te-25** Giona, tre giorni: Un pesce più lungo del foglio, con la coda fuori dal bordo: tutto l’invito sta nella sua pancia, dove Giona pregò
+- **te-26** Un tempo per: I ventotto tempi di Qoelet su quattordici fasce: il confine fra scuro e chiaro si sposta a ogni riga come una marea
+- **te-27** Paolo, orario delle partenze: Il primo viaggio di Paolo come un orario ferroviario giallo: stazioni, capitolo, giorno e, nelle note, quello che andò storto
+- **te-28** Per uno iota: La lettera più piccola del greco alta quanto il foglio, in mezzo alla parola di Nicea: con lei o senza di lei cambia tutto
+- **te-29** Tre colonne, i sinottici: I vangeli di Matteo, Marco e Luca ridotti a tre colonne di righe colorate: il colore dice chi condivide che cosa ed è anche il calendario
+- **te-30** Non era nel vento: Vento, terremoto e fuoco gridano sempre meno; Dio sta nella riga più piccola del foglio, in fondo al nero
+- **te-31** Il pane di Ezechiele: Una ricetta presa alla lettera dalla Bibbia: sei ciotole viste dall’alto con i sei ingredienti, da impastare insieme
+- **te-32** L’arca in scala: L’arca di Noè disegnata come un progetto navale con le quote in cubiti: Genesi dà le misure, il foglio le prende sul serio
+- **te-33** Quanto era alto Golia: Lo stipite della porta con le tacche a matita, come si fa coi bambini: Golia ci sta due volte, perché il testo ebraico e quello greco non gli danno la stessa altezza
+- **te-34** La trave: Una trave da tetto attraversa il foglio e copre quasi tutto; la pagliuzza è lì sotto, lunga due centimetri: è la proporzione del Vangelo presa sul serio
+- **te-35** La gobba: Un dromedario riempie il foglio e guarda dall’alto l’ago in cui dovrebbe passare: la sproporzione è la battuta, e il Vangelo l’ha scritta così
+- **te-36** Sette trecce: Le sette trecce di Sansone pendono dal bordo alto come una tenda; l’ultima è già tagliata e sta per terra: la storia è finita lì
+- **te-37** Rane nel forno: Una rana vista dall’alto, più grande di tutto il resto: nell’Esodo entrano nei letti, nei forni e nelle madie, e la seconda piaga fa ridere prima di fare paura
+- **te-38** Centocinquantatré: I pesci della rete di Pietro contati davvero: centocinquantatré, in diciassette file, fanno un triangolo perfetto. Agostino se n’era accorto
+- **te-39** Babele, lavori sospesi: Il cartello obbligatorio di ogni cantiere, appeso alla rete arancione e compilato per la torre di Babele: Genesi 11 dà tutti i dati, compreso il motivo della sospensione
+- **te-40** Il vitello d’oro: La marca gialla che ogni vitello porta all’orecchio, sul mantello pezzato: il codice è quello del capitolo in cui Israele lo fuse, Esodo 32
+- **te-41** È passata di qui: Un ciuffo di lana rimasto sul filo spinato: della pecora perduta si vede solo il punto in cui è scappata, ed è da lì che il pastore comincia a cercare
+- **te-42** Zero a zero: Il segnapunti a cartelle dei campetti fermo sullo zero a zero: domenicani e gesuiti discussero dieci anni sulla grazia davanti ai papi, e nel 1607 Paolo V li mandò a casa senza vincitore
+- **te-43** Maggiore di: Il segno di maggiore prende il foglio da bordo a bordo: è la definizione di Anselmo scritta come una disuguaglianza, e a destra della punta non c’è più posto per niente
+- **te-44** Non è come un uovo: Un uovo al tegamino grande come il foglio: guscio, albume e tuorlo sono la spiegazione della Trinità che tutti hanno sentito, ed è sbagliata
+- **te-45** Per cento: Il segno di percento grande come il foglio: i due tondi sono due zeri, perché la Bibbia vieta di chiedere interesse a chi è povero
+- **te-46** Fredda, se no calda: Due manopole da vecchio rubinetto sulle piastrelle: la Didaché, verso l’anno 100, aveva già previsto il caso in cui l’acqua del battesimo è troppo fredda
+- **te-47** Costola o fianco: La radiografia di un torace: una costola è solo tratteggiata. In ebraico la parola vuol dire anche fianco, e allora la donna non viene da un ossicino ma da metà dell’uomo
+- **te-48** Che frutto era: Una mela enorme con il bollino del fruttivendolo, che invece della provenienza porta la rettifica: in Genesi 3 il frutto non ha nome
+- **te-49** L’asina ha visto prima: Due orecchie d’asino dritte, alte quanto la striscia: nel libro dei Numeri l’asina di Balaam vede l’angelo tre volte prima del profeta
+- **te-50** Seicentosedici: Il contachilometri scatta mentre lo guardi e il sei di mezzo sta diventando un uno: il papiro più antico di quel passo dell’Apocalisse porta 616, non 666
+- **te-51** Qui stava un’icona: La tappezzeria scolorita e, al centro, il rettangolo rimasto vivo dove per anni è stata appesa un’icona: gli iconoclasti le tolsero, ma il posto si vedeva
+- **te-52** Marcione, le forbici: Un paio di forbici taglia la lista dei libri della Bibbia: è quello che fece Marcione, che buttò l’Antico Testamento e di quattro vangeli ne tenne uno
+- **te-53** Perché niente cheeseburger: Un panino smontato a strati con la fetta di formaggio che scappa di lato: tre volte la Legge dice di non cuocere il capretto nel latte, e da lì nasce una cucina intera
+- **te-54** Stanotte allo Iabbok: Un manifesto di pugilato con caratteri da palestra: Giacobbe contro uno che non dice il nome, un incontro solo, fino all’alba
+- **te-55** Cerca Dio in Ester: Un gioco di parole nascoste da settimana di vacanza: ci sono Ester, il digiuno, le sorti, ma la parola Dio non si trova, perché nel testo ebraico di quel libro non c’è
+- **te-56** Sono le nove del mattino: Un fiasco che si rovescia ed è vuoto: a Pentecoste li credono ubriachi, e Pietro risponde con la difesa più pratica della Bibbia, è troppo presto
+- **te-57** Gloria vuol dire peso: Una bilancia pesapersone vista dall’alto con l’ago fuori scala: in ebraico gloria e peso sono la stessa parola, il contrario di un’aureola
+- **te-58** Soffia dove vuole: Una manica a vento gonfia, larga quanto il foglio: vento e Spirito in ebraico sono la stessa parola, e quel telo a strisce è l’unico modo di vederli
+- **te-59** Stessa paga: Gli orari dei braccianti della parabola messi in un grafico: cinque turni che finiscono insieme, lunghissimo il primo e cortissimo l’ultimo, e in fondo la stessa moneta per tutti
+- **te-60** Quattro ancore: Quattro ancore calate dal bordo alto verso un fondo che non si vede: nella notte del naufragio di Paolo è tutto quello che i marinai possono fare prima dell’alba
+- **te-61** Grande come una nocciola: Una nocciola sola, ingrandita fino a riempire il cartoncino: Giuliana di Norwich ne vide una nel palmo e capì che era tutto ciò che è stato creato
+- **te-62** Come in uno specchio: Lo specchio del bagno appannato, con la passata di una mano: Paolo dice che per ora vediamo così, confusamente, e questa è la mattina di tutti
+
+## Accademico teologico
+
+- **at-01** Lectio magistralis: Bodoni e bianco: due filetti, contrasto massimo, nessun ornamento. La solennità viene solo dai margini
+- **at-02** Dies academicus, epigrafe a calice: Capitali romane centrate che si restringono riga dopo riga come un calice, su rosso pompeiano
+- **at-03** Call for papers: Tutto in un solo carattere a spaziatura fissa: titolo a tre righe, linea del tempo verticale, un colore che segna solo le scadenze
+- **at-04** Seminario di esegesi: La pagina di un’edizione critica: testo greco grande con richiami, filetto, e nell’apparato le notizie pratiche
+- **at-05** Porte aperte: Una porta gialla in una parete scura: la luce che esce diventa il foglio su cui è scritto il programma
+- **at-06** Stemma codicum: L’albero dei manoscritti diventa scaletta: ogni testimone è una relazione, la linea tratteggiata è la discussione
+- **at-07** Dottorato, calendario di ammissione: L’anno intero in quadratini: cinque sono rossi e numerati, il resto è attesa. Si legge in tre secondi
+- **at-08** Rivista con sommario: Copertina da rivista di studi: fascia di carta colorata con titolo in verticale, sommario impaginato come si deve
+- **at-09** Inaugurazione, emiciclo: La pianta dell’aula: file di posti rosa, uno solo acceso di rosso. È l’invito più semplice che c’è
+- **at-10** Grazia e libertà: Le due parole del tema si incrociano come un cruciverba: la R è in comune. Il resto del foglio risponde alle definizioni
+- **at-11** Premio di tesi: Il foglio è la copertina in tela di una tesi rilegata: dorso, titolo impresso in oro, etichetta incollata con il bando
+- **at-12** La lavagna: Una lavagna dopo la lezione: maschera, ruolo, individuo sono stati cancellati e in gesso resta una parola sola, persona
+- **at-13** Sei crediti: Il numero dei crediti alto quanto il foglio: chi sceglie un corso guarda prima quello, e l’ebraico gli sta accanto in colonna
+- **at-14** Bibliografia ragionata: Un elenco alfabetico fitto da fondo di volume: la relatrice sta al suo posto fra la R e la S, ma è l’unica in rosso e l’unica viva
+- **at-15** Manca una firma: La pagina di un registro con le firme degli altri: l’ultima riga è gialla e vuota, ed è quella di chi legge
+- **at-16** Timbro postale: Un annullo postale gigantesco e storto, con le onde che escono dal foglio: la data del timbro è la scadenza della domanda
+- **at-17** Bonaventura, Tommaso: Due barre lunghe quanto due vite: cominciano in anni diversi e si fermano tutte e due al 1274
+- **at-18** Erasmo & Lutero: Una «&» grande come un personaggio tiene insieme due uomini che si scrissero contro: è lei il vero argomento del convegno
+- **at-19** Girolamo, Agostino: Una zucca e una foglia d’edera stampate a punti grossi si sovrappongono: su quella pianta di Giona i due si scrissero per anni
+- **at-20** Sic et non: Come una carta da gioco: una metà dice sì, l’altra capovolta dice no, e per sapere come finisce bisogna girare il foglio
+- **at-21** Palinsesto: Sotto l’avviso si vede ancora la scrittura greca raschiata, girata di un quarto come nei codici riusati: il foglio è già un palinsesto
+- **at-22** Concordanza: Una concordanza al calcolatore: dodici versetti incolonnati sulla stessa parola, che sta tutta nella barra rossa
+- **at-23** Ti spiego l’aoristo: Un’istantanea con la tazza ferma a mezz’aria: l’aoristo è questo, un fatto preso intero, senza dire quanto è durato
+- **at-24** La tesi in tre minuti: Un contasecondi fermo sul tre: le cifre a segmenti prendono mezzo foglio e dicono la regola della gara
+- **at-25** Cattedra libera: Una sedia grande quanto il foglio, vista di fronte e vuota: lo schienale porta il titolo e fra le gambe c’è il bando
+- **at-26** Loquerisne Latine?: Due fumetti: uno chiede se parli latino, l’altro risponde «un pochino». Basta questo per iscriversi
+- **at-27** Settantadue traduttori: La stessa parola greca ripetuta settantadue volte, come nella leggenda dei Settanta; una sola casella dice altro, ed è la versione di Aquila
+- **at-28** Primo giorno, la pianta: La pianta della facoltà attorno al chiostro, con il percorso delle matricole in rosso: i numeri sono insieme le stanze e gli orari
+- **at-29** Undici grotte: Una parete d’ocra con undici buchi neri numerati, com’è la rupe di Qumran: nel più grande, la grotta 4, c’è l’appuntamento
+- **at-30** Paragrafo: Il segno di paragrafo enorme e tagliato dal bordo alto: chi entra in un codice comincia da lì
+- **at-31** Anselmo, Gaunilone: Un’isola a trattini in mezzo a un mare pieno: Gaunilone rispose ad Anselmo che anche l’isola più bella si può pensare, e non per questo esiste
+- **at-32** Teresa, Giovanni: Una torre da scacchi tagliata a metà fra il giorno e il buio: è il castello di Teresa d’Avila ed è la notte di Giovanni della Croce
+- **at-33** Origene, Celso: Il nome di Celso è fatto di lettere ritagliate, come una lettera anonima: il suo libro è perduto e lo conosciamo solo dai pezzi che Origene copiò per rispondergli
+- **at-34** Tocca a te, il numeretto: Il distributore rosso dei numeri, quello del banco: al ricevimento dei professori si aspetta il turno come tutti, e il quarantasette è già fuori
+- **at-35** Se sottolinei tutto: La frase è passata tutta con l’evidenziatore, riga dopo riga e colore dopo colore: è la prova di quello che dice
+- **at-36** La tesi, versione finale: Sei nomi di file uno sotto l’altro, sempre più disperati: chi ha scritto una tesi riconosce la cartella del proprio computer
+- **at-37** Nessun segnale: Lo schermo blu del proiettore scollegato, con la scritta che rimbalza da un bordo all’altro: per una sera si fa lezione senza diapositive
+- **at-38** Senza guanti: Un guanto bianco di cotone, enorme e vuoto, pende dal bordo alto: i manoscritti si toccano a mani nude, e il guanto resta appeso
+- **at-39** La combinazione: Un lucchetto a quattro rotelle fermo sul 1517: per aprire la storia della Chiesa moderna bisogna sapere da quale anno si comincia
+- **at-40** Il copista si è addormentato: La riga del Genesi va avanti ordinata finché la penna scivola giù per tutto il foglio: gli errori dei manoscritti cominciano da uomini stanchi
+- **at-41** Tre dita: Tre impronte d’inchiostro, le dita che tengono la penna: i copisti si lamentavano che tre dita scrivono e tutto il corpo fatica
+- **at-42** Scusate il pollice: Una fotocopia fatta in fretta: pagina storta, bordo nero e il pollice di chi teneva fermo il libro. Le tesi vecchie esistono solo così
+- **at-43** La macchia che non c’è: Uno schizzo d’inchiostro enorme sull’intonaco: alla Wartburg si mostrava il muro dove Lutero avrebbe tirato il calamaio al diavolo, e la macchia veniva rifatta
+- **at-44** Tutto si allontana: Lo stesso spettro di luce due volte, con le righe nere spostate verso il rosso: così nel 1927 un prete capì che l’universo si allarga
+- **at-45** Fino a quando: Una sacca della flebo piena a metà, con la domanda scritta sopra e il tubo che scende lungo il foglio fino a uscire
+- **at-46** Ctrl Z: I due tasti che annullano l’ultima azione, grandi come mattoni: il seminario comincia da quello che nella vita non si può premere
+- **at-47** Suonare una volta sola: Il campanello d’ottone del bancone, grande come si sente: la segreteria studenti chiede di premerlo una volta e aspettare
+- **at-48** Latino, a che punto sei: Il foglio a lettura ottica con i pallini anneriti a matita: è il test d’ingresso di latino, e le risposte disegnano già un’onda di incertezza
+- **at-49** Torno a studiare: Un paio di occhiali da lettura largo quanto il foglio: è attraverso quelle lenti che si riaprono i libri dopo i sessanta
+- **at-50** Il quarto d’ora accademico: Un quarto di quadrante grande quanto il foglio, dalle nove alle nove e un quarto: è il ritardo concesso ai professori, qui riempito dagli studenti
+- **at-51** L’ultima lezione: Un mozzicone di gesso, consumato fino alle dita: è quello che resta in mano a un professore dopo quarantadue anni di lezioni
+- **at-52** Ti trema la mano: Il puntino rosso del laser e la scia che lascia chi lo tiene per la prima volta davanti a un’aula: la paura si vede sul muro
+- **at-53** Più che una domanda: La domanda che non arriva mai, scritta grande quanto il foglio: a un certo punto un riquadro rosa la interrompe, ed è il mestiere di chi modera
+- **at-54** Mancano quattro lettere: Dns con la lineetta sopra: gli amanuensi scrivevano così Dominus, e le quattro lettere saltate stanno in piccolo al loro posto
+- **at-55** I versetti a cavallo: I numeri dei versetti saltano su una strada piena di buche: si racconta che lo stampatore Estienne li mise nel 1551 viaggiando a cavallo
+- **at-56** Adesso si può leggere: Una pagina quasi tutta coperta da barre nere: le poche parole rimaste dicono che quell’archivio, chiuso per secoli, adesso è aperto agli studiosi
+- **at-57** Avvocato del diavolo: La targa d’ottone di uno studio legale, avvitata al muro: l’avvocato del diavolo è esistito davvero, nei processi di canonizzazione
+- **at-58** L’oriente sta in alto: Il mappamondo dei manoscritti di Isidoro, una O con dentro una T: tre continenti, il mare in mezzo e l’oriente in cima, dove sorge il sole
+- **at-59** Sopra o sotto: Un letto a castello visto di fianco: al collegio la prima amicizia comincia da quella domanda, e i due piani portano le due parole
+- **at-60** Sì, ma: La risposta del secondo revisore: un sì piccolissimo e un ma che esce dal foglio. Chi ha mandato un articolo a una rivista la conosce
+
+## Accademico filosofico
+
+- **af-01** Aristotele, righe Bekker: Le righe sono numerate a margine come nelle edizioni di Aristotele: il testo greco finisce alla riga 14, l’avviso comincia alla 20
+- **af-02** Epoché, fra parentesi: Due parentesi alte quanto il foglio mettono il mondo fra parentesi: tutto il testo sta sospeso nel mezzo
+- **af-03** Hegel, tre quarti di cerchio: Un anello spesso a tre quarti, il quarto che manca è solo tratteggiato: l’intero è ancora da compiere
+- **af-04** Tavola di verità: La tavola del condizionale occupa mezzo foglio; una sola casella è falsa e cambia colore
+- **af-05** Scienza nuova, frontespizio: Frontespizio settecentesco a due inchiostri: righe di corpo diverso, sfera armillare, luogo e anno in calce
+- **af-06** Giovani ricercatori, schede: Schede di biblioteca posate storte su un tavolo blu, una per relatore: ordine e disordine della ricerca
+- **af-07** Ordine geometrico: La geometria a colori di Oliver Byrne applicata a Spinoza: figura in tre tinte primarie, definizione, proposizione, Q.E.D.
+- **af-08** Plotino, emanazione: Dischi concentrici dal chiaro allo scuro che riempiono il foglio: dall’Uno alla materia, con i nomi greci sui cerchi
+- **af-09** Albero di Porfirio: Il diagramma scolastico come albero vero: tronco di generi e specie, rami con le differenze, in fondo Socrate
+- **af-10** Del bello e dello storto: Griglia perfetta di punti, uno fuori posto: l’occhio va lì. Impaginazione svizzera, due colori, allineamento unico a sinistra
+- **af-11** Bayle, nota a piè di pagina: La pagina è quasi vuota e tutto l’avviso sta nelle note, come nel Dizionario di Bayle, dove il testo occupa tre righe e le note il resto del foglio
+- **af-12** Puntini di sospensione: Tre dischi neri sulla stessa linea di base, grandi come tre punti che non finiscono: il testo comincia dopo il terzo, dove Platone ha smesso di scrivere
+- **af-13** Che cos’è un numero, insiemi: Due dischi larghi quanto il foglio, uno dei filosofi e uno dei matematici: la domanda comune sta dove si sovrappongono
+- **af-14** Frasi mai scritte, errata corrige: Una frase famosa stampata grande e cancellata dal correttore: Machiavelli non l’ha mai scritta, e in rosso a margine c’è quello che scrisse
+- **af-15** Sofista, il pescatore con la lenza: La linea si divide a ogni domanda, come nel Sofista di Platone quando si definisce il pescatore: otto bivi, e l’ultimo ramo finisce in un amo
+- **af-16** Zero, sul nulla: Una O gigantesca, che è anche uno zero: intorno c’è il segno, dentro c’è il niente di cui si parla, e il testo ci sta comodo
+- **af-17** Hume, Kant: Un occhio chiuso e uno aperto: Kant scrisse che fu Hume a svegliarlo dal sonno dogmatico, e il convegno sta in quel risveglio
+- **af-18** Leibniz, Newton: Le due scritture del calcolo, una accanto all’altra: la d di Leibniz e il puntino di Newton. La lite cominciò anche da lì
+- **af-19** Cartesio, Elisabetta: Due buste che si incrociano: per sei anni la principessa Elisabetta chiese per lettera a Cartesio come fa l’anima a muovere il corpo
+- **af-20** Il Portico, il Giardino: Una fila di sostegni che comincia con le colonne degli stoici e finisce con gli alberi di Epicuro: due scuole a pochi passi, nella stessa Atene
+- **af-21** Dieci caselle, le categorie: L’avviso è un modulo da ufficio con le dieci categorie di Aristotele già compilate: per dire che cos’è un seminario bastano davvero quelle
+- **af-22** Il mucchio: Un mucchio di chicchi giallo riempie il fondo del foglio e un chicco solo sta ancora cadendo: è il paradosso del sorite, visto un attimo prima della risposta
+- **af-23** Chi rade il barbiere: L’insegna a strisce del barbiere, alta quanto il foglio: il paradosso di Russell si discute proprio in una barberia
+- **af-24** Un giorno da Kant: Il foglio è una giornata tagliata a strisce larghe quanto le ore: la passeggiata è la più stretta, la notte la più larga
+- **af-25** Un gallo ad Asclepio: Le ultime parole di Socrate parlano di un debito, così l’avviso è una ricevuta da cassa: una voce sola, un gallo, ancora da saldare
+- **af-26** Più oltre, Bacone: Le due colonne d’Ercole alte quanto il foglio e una nave piccola che le ha già passate, come sul frontespizio della Grande instaurazione del 1620
+- **af-27** Se cade il primo: Una fila di tessere del domino a metà della caduta, con l’ultima, rossa, ancora in piedi: la causalità in un fermo immagine
+- **af-28** La causa della causa: La stessa frase si ripete sempre più piccola fino a sparire: il regresso all’infinito si vede, e si capisce perché qualcuno vuole fermarlo
+- **af-29** Es-se-re: Una parola sola spezzata in tre sillabe e impilata come un muro: di tutto il resto si può fare a meno, di questa no
+- **af-30** Scheda perforata, Boole: Una scheda perforata vera: sotto ogni lettera del titolo ci sono i fori che la scrivono nel codice delle macchine, l’ultima casa della logica di Boole
+- **af-31** La civetta di Minerva: Una civetta in volo larga da un bordo all’altro: per Hegel la filosofia si alza quando la giornata è finita, e il seminario comincia alle sette di sera
+- **af-32** Domani, battaglia navale: Il foglio a quadretti della battaglia navale, a metà partita: Aristotele si chiede se la frase «domani ci sarà una battaglia navale» sia già vera oggi
+- **af-33** Sono uguali: Due segmenti lunghi uguali che nessuno riesce a vedere uguali: è l’illusione di Müller-Lyer, e misurarla non basta a farla passare
+- **af-34** Concettografia: L’invito è scritto nella notazione di Frege: i tratti dicono che se è martedì e se sono le 17, allora vieni al seminario
+- **af-35** La torpedine: Una torpedine vista dall’alto, grande come il foglio: Menone dice a Socrate che gli somiglia, perché chi gli si avvicina resta intorpidito
+- **af-36** La lanterna di Aristotele: Il guscio di un riccio di mare visto da sopra: la sua bocca a cinque denti si chiama ancora lanterna di Aristotele, che la descrisse per primo
+- **af-37** Chiuso nella stufa: Una stufa di maiolica con lo sportello acceso: Cartesio racconta di aver cominciato il suo metodo in una stanza così, d’inverno, da solo
+- **af-38** Pigne in testa: Una pigna grande come il foglio: Cartesio mise l’anima nella ghiandola pineale, che si chiama così perché somiglia proprio a quella
+- **af-39** Duemilaventisette in binario: L’anno scritto con le sole cifre di Leibniz, uno e zero: sotto ogni cifra c’è quanto vale, e chi somma gli uno trova 2027
+- **af-40** Verde, per ora: Uno smeraldo più grande del foglio, metà verde e metà blu: Goodman chiede come sappiamo che gli smeraldi resteranno verdi anche dopo una certa data
+- **af-41** Dieci minuti a Cambridge: Un attizzatoio da camino di traverso sul foglio: nel 1946 Wittgenstein lo agitò davanti a Popper e chi era nella stanza non fu mai d’accordo su come andò
+- **af-42** Lo stivale e i corvi: Uno stivale di gomma rosso come prova scientifica: se tutti i corvi sono neri, per Hempel lo conferma anche ogni cosa non nera che non è un corvo
+- **af-43** Da che parte guarda?: Il cubo di Necker, dodici spigoli uguali: a furia di guardarlo si gira da solo, e nessuno ha toccato il foglio
+- **af-44** La neve è bianca: La stessa frase due volte: sopra è fra virgolette e resta scritta nel buio, sotto le virgolette sono cadute e la frase sta sulla neve vera, come nell’esempio di Tarski
+- **af-45** Hai le corna: Un trofeo di corna di cervo e sulla targa il sofisma del cornuto: quello che non hai perso ce l’hai, le corna non le hai perse, quindi
+- **af-46** Il coccodrillo: Le mascelle di un coccodrillo tengono in bocca tutto l’avviso: nel paradosso antico chi parla con lui ha ragione e perde lo stesso
+- **af-47** La vecchia porta la sbarra: Una frase sola con due alberi, uno sopra e uno sotto: cambia il modo di raggruppare le parole e la vecchia signora diventa una porta
+- **af-48** Piccolo, grande: La parola piccolo riempie il foglio e la parola grande quasi non si trova: è la differenza fra usare una parola e parlarne
+- **af-49** La maniglia: Una maniglia a grandezza vera: Wittgenstein passò due anni a progettare porte, termosifoni e maniglie della casa della sorella a Vienna, e poi tornò a scrivere
+- **af-50** Assegno di ricerca: Un assegno di ricerca scritto su un assegno bancario vero e proprio: importo, beneficiario ancora in bianco, firma e scadenza
+- **af-51** Spinoza, Huygens: Una lente raccoglie sette raggi in un punto: Spinoza le molava per vivere, Huygens le puntava sul cielo e lodava per lettera le sue
+- **af-52** Voltaire, Rousseau: Una parrucca a riccioli e un berretto di pelliccia, senza nessuno sotto: Voltaire portava la prima, Rousseau a un certo punto si vestì da armeno
+- **af-53** Eraclito, Democrito: I due filosofi che la tradizione dipinge uno in lacrime e uno che ride, ridotti alle faccine di tastiera: due punti e una parentesi, girata di qua o di là
+- **af-54** Il primo capitolo si butta: Il primo capitolo della tesi scende nella macchina che taglia le carte ed esce a strisce: succede a tutti, e il laboratorio comincia da lì
+- **af-55** Il secchio di Newton: Un secchio appeso a una corda ritorta, visto in sezione con l’acqua che si incava: Newton ci voleva dimostrare che lo spazio esiste da solo
+- **af-56** La trottola di Cusano: Una trottola in piedi, perfettamente ferma perché gira al massimo: Cusano la fa lanciare ai ragazzi per spiegare come moto e quiete possano coincidere
+- **af-57** La linea che piace: La linea a esse che Hogarth chiuse in una piramide di vetro sul frontespizio della sua Analisi della bellezza: né dritta né troppo curva
+- **af-58** Resta un sandalo: Un vulcano che riempie il foglio e sputa un sandalo di bronzo: è tutto quello che, secondo la leggenda, l’Etna restituì di Empedocle
+- **af-59** Tedesco per filosofi: Una parola tedesca è un treno merci: si aggancia un vagone dopo l’altro, e per capirla basta sganciarli e leggere che cosa c’è dentro
+- **af-60** Le travi di Montaigne: Il soffitto visto stando sdraiati: Montaigne fece dipingere sulle travi della sua biblioteca le frasi greche e latine che voleva avere sopra la testa
+
+## Convegni
+
+- **co-01** Programma in due giornate: Testata piena verde con titolo grande; sotto, due giornate affiancate con orari allineati a filetti
+- **co-02** Save the date: Due numeri impilati alti quanto il foglio; tutto il resto in una colonna stretta. Si legge dall’altra parte della strada
+- **co-03** Relatori a monogramma: Al posto delle foto, le iniziali di ciascuno in un carattere diverso: otto voci, otto alfabeti
+- **co-04** Convegno diffuso, mappa: La città ridotta a strade bianche, un fiume e cinque segnaposto numerati; la legenda è il programma
+- **co-05** Tre lingue, tre fasce: Lo stesso avviso in tre lingue su tre fasce orizzontali: ogni lingua ha il suo allineamento e il suo colore
+- **co-06** Dice di sì, dice di no: Due virgolette gigantesche, una per angolo, contengono due tesi opposte: il manifesto è già la discussione
+- **co-07** Sessioni parallele, matrice: Orario a tabella: righe le ore, colonne le aule, il colore dice il tema. Si sceglie il percorso seguendo una tinta
+- **co-08** Le carte ritrovate, dattiloscritto: Foglio d’ufficio battuto a macchina con protocollo, fori, timbro storto e segni di matita rossa
+- **co-09** Simposio, vaso attico: I due colori della ceramica greca: fondo nero, figure e scritte in terracotta, greca sopra e sotto
+- **co-10** Programma a righello: Un righello lungo il bordo misura la giornata: ogni ora vale sedici millimetri, gli interventi occupano lo spazio del loro tempo
+- **co-11** Biglietto con matrice: Un biglietto vero: incavi, perforazione, matrice da staccare con lo stesso numero
+- **co-12** Farina, tre mani: La stessa parola scritta da tre mani in tre secoli, ognuna larga quanto il foglio: farina, la voce che non manca in nessun libro di conti
+- **co-13** In ritardo, tabellone: Il programma è il tabellone a palette di una stazione: ora, relatore, titolo e binario, con l’ultima riga che annuncia già il ritardo
+- **co-14** Oggetti smarriti, cartellino: Il cartellino di un deposito legato con uno spago che scende dai due angoli: il convegno parla delle cose che nessuno è tornato a prendere
+- **co-15** Chi ascolta, le sedie: Una sala vista dall’alto con le sedie tutte in fila e una sola voltata: il convegno guarda il pubblico invece del palco
+- **co-16** La voce, registrazione: Una voce registrata che attraversa il foglio da un bordo all’altro: dove le barre si abbassano, chi parlava ha preso fiato
+- **co-17** Cognome e nome, rubrica: Una rubrica telefonica con le linguette che sporgono a destra: i relatori stanno alla loro lettera, perché si parla di cognomi
+- **co-18** Verga, Deledda: Una barca rossa e un canneto nero piegati dallo stesso vento: la Provvidenza di Verga e le canne di Deledda, due isole una di fronte all’altra
+- **co-19** Il sale, lo zucchero: Due mucchi bianchi che a vederli sembrano la stessa cosa: il cono di zucchero nella sua carta blu e il cumulo di sale delle saline
+- **co-20** Galileo, Keplero: Un cerchio e un’ellisse che si tagliano senza accordarsi: Keplero mandò a Galileo i suoi libri, Galileo tenne per sé i cerchi
+- **co-21** Il fiume in piazza: L’acqua color fango occupa due terzi del foglio e ne spuntano solo tetti, lampione e campanile: è la piazza il giorno della piena
+- **co-22** Solo pause: Una tazza di caffè vista dall’alto, grande quanto il foglio, con l’invito che galleggia dentro: il convegno è fatto soltanto di pause
+- **co-23** Dieci minuti a testa: Il semaforo che i relatori hanno davanti sul palco: verde si parla, giallo si chiude, rosso si ascoltano le domande
+- **co-24** Qui si parla, microfono: Un microfono da studio radiofonico nero su giallo, alto quanto il foglio: ai convegni di storia della radio si comincia accendendolo
+- **co-25** Chi leggeva il giornale: La locandina è la prima pagina di un quotidiano: testata, titolo d’apertura e articoli che sono le relazioni della giornata
+- **co-26** Venerdì 17: Un foglietto del calendario a blocco fermo su venerdì 17, con il giorno dopo che spunta dall’angolo: il convegno sulla scaramanzia si tiene quel giorno apposta
+- **co-27** A tavola, menu: Una tovaglia a quadri rossi copre tutto il foglio e sopra c’è il menu della trattoria: ogni portata è una relazione, con l’ora in cui esce dalla cucina
+- **co-28** Terre alte, il campanaccio: Il campanaccio di una mucca grande come il foglio: finché suona, lassù c’è ancora qualcuno
+- **co-29** Muto, pellicola: Quattro fotogrammi di pellicola uno sotto l’altro, ognuno tinto di un colore come si faceva ai tempi del muto: il conto alla rovescia, il titolo, la data, il luogo
+- **co-30** Mezzo giorno: Una parola tagliata in due come la giornata a mezzogiorno: metà foglio nero e metà giallo, e nel taglio il Sud di cui si discute
+- **co-31** Parole incrociate: Uno schema di parole incrociate già risolto: orizzontali e verticali dicono che cosa si fa, in che giorno e dove
+- **co-32** In coda: I nastri che tengono in fila la gente, visti dall’alto: fra un nastro e l’altro ci sono le frasi che si sentono in tutte le code, e in fondo c’è lo sportello
+- **co-33** Stare stretti, sardine: Una scatola di sardine appena aperta: ogni sardina è una relazione, e il convegno parla di chi abita in quaranta metri quadrati
+- **co-34** Sarò breve: Il segno che in metrica sta sopra le sillabe brevi, grande come mezzo foglio: è la promessa di tutti i relatori, e qui qualcuno la fa mantenere
+- **co-35** Chi lavora di notte: La schiena di un gilet catarifrangente, l’unica cosa che si vede di chi lavora mentre gli altri dormono: il programma è stampato lì
+- **co-36** Il burro, l’olio: La linea del burro taglia il foglio in diagonale come taglia le cucine d’Europa: sopra il panetto, sotto l’oliera col becco lungo
+- **co-37** Trentasette e due: Il termometro di vetro fermo su trentasette e due, la febbre che non basta per restare a casa e non lascia lavorare: lungo quanto la striscia, come lo si legge in controluce
+- **co-38** Nomi, cose, città: Il foglio del gioco che si fa quando manca il professore, già compilato: ogni cosa ha preso il nome da una persona o da una città, e le righe sono le relazioni
+- **co-39** Bufale: Una mozzarella enorme con il suo codino, bianca e innocente: il convegno sulle notizie false si tiene il primo di aprile
+- **co-40** La fine del pane: L’ultimo pezzo del filone, quello che ogni famiglia chiama a modo suo: tagliato e spostato un poco, aspetta che qualcuno dica il nome giusto
+- **co-41** Sa, sa, prova: Le prime parole di ogni convegno sono sempre le stesse e non le ascolta nessuno: qui riempiono il manifesto da bordo a bordo
+- **co-42** Se si spezza, vetrino: Un vetrino murato di traverso su una crepa, con la data scritta sopra: è il modo più vecchio e più economico per sapere se una casa si muove ancora
+- **co-43** Due gusti: Un cono con due palline, una per lingua: chi cresce bilingue non deve scegliere, e il convegno si tiene in tutte e due
+- **co-44** Pasteur, Pouchet: Il matraccio a collo di cigno e quello aperto: nello stesso brodo uno rimase limpido e l’altro no, e la lite sulla generazione spontanea finì lì
+- **co-45** Sedici caratteri: Il volantino ha un codice fiscale, che si legge come quello di una persona: dentro ci sono già l’anno, il mese e il giorno del convegno
+- **co-46** Zampirone: La spirale verde che brucia piano nelle sere d’estate, accesa da una parte: porta il nome del farmacista che la vendeva, e apre un convegno sulla malaria
+- **co-47** Lavori in corso: Un cono stradale piantato in mezzo al foglio: qui si presentano solo ricerche non finite, e chi ha già le conclusioni resta fuori dal cantiere
+- **co-48** Fine delle trasmissioni: Il monoscopio, l’immagine che restava accesa quando la televisione non aveva più niente da dire: il convegno comincia il giorno del suo compleanno
+- **co-49** Abbiamo sbagliato: Un foglio appallottolato, grande come il cestino da cui è stato ripescato: i relatori portano la ricerca che non ha funzionato e la riaprono davanti a tutti
+- **co-50** Che ora è da voi?: Lo stesso minuto su cinque orologi, dal mattino di Lima alla sera di Manila: il convegno è in collegamento e qualcuno ascolta in pigiama
+- **co-51** D come Domodossola: L’iniziale che tutti dettano al telefono: ci sono città conosciute in tutta Italia solo per la loro prima lettera, e per un giorno parlano loro
+- **co-52** Nightingale, Semmelweis: Una saponetta e le sue bolle: due persone che, in due ospedali lontani, fecero la stessa richiesta ai medici, lavatevi le mani
+- **co-53** Usa e getta: Una forchetta di plastica bianca con un dente rotto, come succede sempre alla prima insalata: è servita undici minuti e durerà secoli
+- **co-54** In corsia: La piscina vista dall’alto con cinque corsie, una per relazione: chi parla più tardi è più indietro, e la corsia è anche quella dell’ospedale
+- **co-55** Che puzza, molletta: Una molletta da bucato alta come il manifesto: è quella che si mette sul naso, e il convegno racconta gli odori delle città prima delle fogne
+- **co-56** Rompere il vetro: La scatola rossa dell’allarme con il vetrino da rompere, grande come il foglio: a scuola la vedono tutti ogni giorno e nessuno sa che cosa succede dopo
+- **co-57** Fare la punta: Il truciolo che esce dal temperamatite, con l’orlo smerlato di vernice rossa: il convegno sulla scrittura a mano comincia da quel gesto
+- **co-58** Senza pile: La molla che scendeva da sola le scale, ferma ad arco a metà del passo: il convegno è sui giocattoli che si muovono senza pile
+- **co-59** Cancellare: La gomma rosa e blu che passa sugli scarabocchi e lascia una strada pulita: il convegno parla del diritto di farsi dimenticare
+- **co-60** Troppo forte: Un manico di scopa che batte sul soffitto: è il modo in cui dal piano di sotto si chiede silenzio, e l’intonaco ne porta i segni
+- **co-61** L’assente, cavaliere: Il cartoncino piegato col nome che aspetta sul tavolo dei relatori: questa volta il posto è di chi non è venuto, ed è di lui che si parla
+
+## Centro studi
+
+- **cs-01** La stagione sullo scaffale: Otto dorsi di libro in fila: ogni dorso è un incontro, titolo in verticale e data al piede
+- **cs-02** Diventa socio, la tessera: La tessera stessa, posata storta sul foglio, è l’immagine; accanto le tre quote
+- **cs-03** Manifesto a tutta pagina: Un solo blocco di testo giustificato riempie il foglio; le parole in rosso, lette da sole, formano il titolo
+- **cs-04** Scheda di catalogo: La scheda bibliografica in formato vero, battuta a macchina, col foro per l’asta: descrive il centro come se fosse un libro
+- **cs-05** Giovedì, acrostico: Le sette lettere di GIOVEDÌ sono sette conferenze: ogni titolo comincia con la sua lettera, una riga per settimana
+- **cs-06** Gruppo di lettura, marginalia: Una pagina stampata già letta da qualcuno: sottolineature, parentesi, note a matita blu e rossa con le informazioni
+- **cs-07** Biblioteca di notte: La facciata della biblioteca al buio: le finestre accese disegnano un libro aperto
+- **cs-08** Cinque per mille: Il modulo della dichiarazione ingrandito: undici caselle per il codice e una firma. Mostra il gesto da fare
+- **cs-09** Borsa di studio: L’importo scritto in verticale, enorme, lungo tutto il lato: chi cerca una borsa vede subito quanto
+- **cs-10** Scuola estiva: Tenda da spiaggia a righe in alto, onde in basso, il programma all’ombra: studiare in vacanza senza vergogna
+- **cs-11** Una pagina al giorno: Foglietto di calendario a strappo: data enorme, bordo strappato, e sotto l’invito a leggere una sola pagina
+- **cs-12** Scambio di libri: Due libri visti di taglio si incrociano a X, uno rosso e uno blu: uno arriva e l’altro parte, come in ogni scambio
+- **cs-13** Timbri di restituzione: Il foglietto incollato in fondo ai libri di biblioteca: le date timbrate storte raccontano chi ha letto prima, l’ultima in rosso è quella dell’incontro
+- **cs-14** Il segnalibro: Un nastro rosso largo scende dal bordo alto e taglia il foglio, fermo alla pagina dove il lettore ha smesso
+- **cs-15** Sotto la lampada: Un paralume verde da sala di lettura e il suo cono di luce, che contiene tutto il testo: fuori dalla luce non c’è niente da sapere
+- **cs-16** La scala e gli scaffali: Scaffali pieni da bordo a bordo e una scala appoggiata: il lavoro da fare si vede tutto, manca solo chi sale
+- **cs-17** Ex libris: Il volantino è un ex libris inciso su legno: nero pieno, raggi scavati, l’iniziale del paese e il motto di chi presta
+- **cs-18** Machiavelli e Guicciardini: Due pennini enormi si toccano di punta, uno nero e uno blu: due amici che si scrivevano e non erano d’accordo
+- **cs-19** Verne e Dumas: Le due iniziali ridotte a figure piene, un triangolo e un mezzo tondo: dove si incrociano nasce il nero dell’inchiostro, il romanzo a puntate
+- **cs-20** Chisciotte e Bovary: Due libri appoggiati l’uno all’altro fanno un tetto, con i nomi sui dorsi: due lettori che hanno abitato nei romanzi fino a farsi male
+- **cs-21** Ssst: Il verso con cui si chiede silenzio, che cala di corpo lettera dopo lettera: il volantino abbassa la voce
+- **cs-22** Dieci lunedì, dieci scaffali: I numeri della classificazione, da 000 a 900, giganti e in colonna: ogni centinaio è uno scaffale e una lezione
+- **cs-23** La Gazzetta di ieri: Prima pagina di giornale su carta rosa: la notizia è che i giornali vecchi si possono leggere, e l’invito è scritto come cronaca
+- **cs-24** Come si chiamava questo campo: La carta delle colline a curve di livello con i nomi delle contrade: uno manca, ed è quello che si chiede a chi legge
+- **cs-25** Ci manca il 1943: La parete dell’archivio, una scatola per anno: al posto del 1943 c’è il vuoto, ed è il motivo dell’appello
+- **cs-26** Cento parole: Il bando per racconti di cento parole è scritto in cento parole esatte, una per casella, contate a margine
+- **cs-27** Il bibliobus: Un autobus giallo pieno di libri fino ai finestrini esce dal foglio: la biblioteca è in viaggio e sotto c’è il suo orario
+- **cs-28** La biblioteca dei semi: Un fagiolo enorme sopra e dieci piccoli sotto: il prestito funziona così, un seme esce e dieci tornano
+- **cs-29** Trentotto capitoli in un giorno: Il quadrante di ventiquattr’ore diviso in trentotto spicchi, uno per capitolo dei Promessi sposi: gialli di giorno, blu di notte
+- **cs-30** La metà più uno: Il numero legale scritto come un conto, enorme: quel più uno in rosso è il socio che legge
+- **cs-31** Raccontaci com’era: Una musicassetta grande quanto il foglio con il titolo scritto sull’etichetta: l’archivio raccoglie voci, non carte
+- **cs-32** Il pesciolino d’argento: La lepisma che vive dietro gli scaffali, grande come un gatto: mangia la colla delle rilegature, e chi ha libri in casa l’ha già vista scappare
+- **cs-33** Qui c’è fresco: Le pale del ventilatore a soffitto viste da chi ha smesso di leggere e guarda in su: d’estate la sala studio si sceglie per quello
+- **cs-34** Distributore di racconti: La molla dei distributori automatici con i libri fra una spira e l’altra: l’ultimo sta già per cadere
+- **cs-35** Trovato a pagina 88: Una viola del pensiero schiacciata fra due pagine e, di fronte, la macchia che ha lasciato: il libro la teneva da ottant’anni senza dirlo
+- **cs-36** Gatti, vedi Felini: Il rimando che gira in tondo, l’errore più comico dei cataloghi: chi cerca i gatti va ai felini, e i felini lo rimandano ai gatti
+- **cs-37** Il nome del cane: Otto pallini in una casella: dietro c’è quasi sempre il nome del cane, e il corso comincia proprio da lì
+- **cs-38** Era blu: La richiesta che ogni bibliotecario sente una volta alla settimana, presa sul serio: il foglio è tutto quello che il lettore si ricorda
+- **cs-39** Uno legge, gli altri fanno la maglia: Il foglio è un lavoro a maglia ancora sul ferro, con l’invito scritto nei punti: mentre uno legge a voce alta gli altri sferruzzano
+- **cs-40** Varie ed eventuali: L’ordine del giorno dell’assemblea, dove tutti aspettano l’ultimo punto: è scritto grande quanto ci si resterà sopra
+- **cs-41** La mossa del cavallo: Dal centro della scacchiera il cavallo può andare in otto case e in nessun’altra: sono gli otto venerdì del corso
+- **cs-42** Tandem: Lo scambio di lingue si chiama davvero tandem: una bicicletta a due posti, davanti pedala l’italiano, dietro il romeno, e dopo mezz’ora ci si scambia
+- **cs-43** Di chi sono questi baffi?: Un paio di baffi enormi e nessun volto: l’archivio ha centinaia di ritratti senza nome, e a volte il nipote li riconosce solo da lì
+- **cs-44** Arrivo sabato stop: Un telegramma con le strisce incollate sul modulo giallo: ogni parola si pagava, e per questo l’invito è tutto qui
+- **cs-45** Leggere in amaca: Un’amaca a righe tesa da un bordo all’altro del foglio, con il libro lasciato sopra: è il posto da cui si legge peggio e meglio di tutti
+- **cs-46** Collodi, Carroll: Un naso lunghissimo che finisce in una tana nera: il burattino e il coniglio, due libri per bambini scritti da due scapoli con le bugie e con i sogni
+- **cs-47** Shelley, Stoker: Tre punte che scendono nel buio alla stessa altezza: la saetta di Frankenstein e i due canini di Dracula
+- **cs-48** Leopardi, Dickinson: Una siepe che copre l’orizzonte e un’ape sola: Leopardi e Emily Dickinson hanno visto l’infinito senza muoversi da casa
+- **cs-49** Manca la prima lettera: Nei primi libri a stampa l’iniziale si lasciava bianca, con una letterina per dire quale disegnare: il quadrato vuoto è rimasto vuoto per cinque secoli
+- **cs-50** Turno di notte: Un pipistrello largo quanto il foglio: a Coimbra vive nella biblioteca antica e di notte mangia gli insetti che mangiano i libri
+- **cs-51** Prima il libro, poi il film: Il chicco e il popcorn: la storia è la stessa, ma il cinema la fa scoppiare
+- **cs-52** Quanta neve: Quarant’anni di neve misurata da una maestra, appesi come ghiaccioli alla gronda: ogni inverno è lungo quanto i suoi centimetri
+- **cs-53** Tu come la chiami?: Una lucertola enorme sul muro caldo: cambia nome da una frazione all’altra, e l’archivio delle parole comincia da lei
+- **cs-54** Tombola dei titoli: Una cartella della tombola regolare, quindici numeri su tre righe: ogni numero è il titolo di un libro famoso, e chi lo riconosce lo segna
+- **cs-55** Aperti a Ferragosto: Una fetta d’anguria larga quanto il foglio, con i semi attorno al titolo: il 15 agosto è l’unica cosa aperta in paese insieme alla biblioteca
+- **cs-56** Libri da mordere: L’angolo del volantino è stato mangiato: i primi libri si leggono coi denti, e la biblioteca ne ha comprati apposta di cartone grosso
+- **cs-57** Teneva la porta: Un libro rosso infilato sotto la porta perché non sbatta: per undici anni ha fatto solo quello, e adesso lo si legge
+- **cs-58** Tieniti e leggi: La maniglia dell’autobus come la vede chi sta in piedi: una mano tiene lei, l’altra il libro, e il tragitto basta per un racconto
+- **cs-59** A memoria: L’angolo di un fazzoletto col nodo, il promemoria di quando non si scriveva niente: qui serve a tenere a mente una poesia intera
+- **cs-60** Traslochiamo: Dodici formiche in fila, ognuna con una lettera sulla schiena: il trasloco dei libri si farà proprio così, passandoseli di mano in mano
+- **cs-61** Slegare: Il fiocco di fettuccia che chiude un faldone, grande quanto il foglio: nessuno lo tira dal 1913, e il laboratorio comincia da quel gesto
+
+## Professionali
+
+- **pr-01** Studio notarile, arabesco: Rosone di sicurezza da carta valori, a filo sottilissimo, come sigillo dello studio; testo centrato e silenzioso
+- **pr-02** Consulenza, passaggio di testimone: Impianto svizzero: una domanda grande a bandiera, due rettangoli che si passano uno spazio rosso
+- **pr-03** Restauro, prima e dopo: Lo stesso pavimento cosmatesco a metà spento e a metà ritrovato: il taglio verticale è la dimostrazione
+- **pr-04** Studio di psicologia: Archi morbidi uno dentro l’altro, dal più scuro al più chiaro: una soglia che si apre, nessuna faccia triste
+- **pr-05** Architetto, cianografica: La pianta di una casa vera e propria, quotata, su carta blu: i testi stanno nelle stanze
+- **pr-06** Traduzioni, sette parole: La stessa parola in sette lingue e sette caratteri, incastrata come composizione tipografica
+- **pr-07** Correzione di bozze: Il titolo contiene tre errori, già corretti in rosso con i segni del mestiere: la prova di bravura è il volantino
+- **pr-08** Ripetizioni, linguette: L’avviso da bacheca con le linguette da strappare: nove numeri tagliati, uno già preso
+- **pr-09** Commercialista, partita doppia: Foglio di registro contabile: a sinistra il dare, a destra l’avere. I servizi sono scritti come una partita doppia
+- **pr-10** Paramenti, campionario: Cinque campioni di stoffa con i bordi dentellati, uno per colore liturgico: il volantino è il campionario del negozio
+- **pr-11** Bottega organaria: La facciata d’organo da bordo a bordo, canne chiare su legno scuro; il testo prende il posto della tastiera
+- **pr-12** Ottica, tavola di lettura: La tavola optometrica che si legge come una frase: riga dopo riga le lettere calano fino al corpo minimo
+- **pr-13** Idraulico, un gomito solo: Un tubo di rame grosso entra dal bordo alto ed esce da quello destro con un solo gomito: dal giunto cade una goccia, ed è lì che serve l’idraulico
+- **pr-14** L’apicoltrice: Un favo di celle vuote da bordo a bordo, una sola piena di miele: è il vasetto che resta da prenotare
+- **pr-15** Il fabbro: Una chiave alta quanto il foglio: nella testa stanno i dati, il pettine in basso si ferma sul numero di telefono
+- **pr-16** La sarta, il metro: Il metro giallo della sarta attraversa il foglio dall’alto in basso e i prezzi stanno alle sue misure, dall’orlo al cappotto
+- **pr-17** La legatoria: Il foglio è un quaderno aperto visto dall’alto: nella piega si vede il filo rosso della cucitura, che è il mestiere
+- **pr-18** L’orologiaio: Un solo ingranaggio di ottone, enorme e tagliato dal bordo: la pausa di un dente mancante spiega perché l’orologio si è fermato
+- **pr-19** Il forno: Una pagnotta incisa sorge dal piano come un sole, perché il pane si fa prima dell’alba; sotto, le ore a cui esce
+- **pr-20** Il barbiere: Un pettine nero largo quanto il foglio, con i denti che scendono fino in fondo e si infittiscono: il nome sta sul dorso
+- **pr-21** L’elettricista: La parola luce attraversa il foglio: metà è spenta sul nero, metà è accesa sul giallo. In mezzo c’è il lavoro dell’elettricista
+- **pr-22** Traslochi: La parola è stata spostata: metà è rimasta in alto a sinistra, metà è già in basso a destra, dentro lo scatolone
+- **pr-23** Lo scrivano pubblico: Quattro modi di cominciare una lettera, dal più freddo al più caldo: il corpo cresce con la confidenza
+- **pr-24** La dentista: La bocca aperta disegnata come la scheda dei denti: trentadue caselle numerate, una sola colorata, quella da guardare
+- **pr-25** Il falegname, coda di rondine: Due legni di colore diverso si incastrano a coda di rondine e dividono il foglio: la giunzione regge da sola, senza chiodi
+- **pr-26** Il giardiniere, quando si pota: Una tabella che serve davvero: dieci piante, dodici mesi e una foglia nel mese giusto per potare. Si appende in garage e ci resta
+- **pr-27** Mediazione familiare: Due fili aggrovigliati che a poco a poco si sciolgono e proseguono paralleli: non tornano insieme, ma smettono di tirarsi
+- **pr-28** Fototessere: La striscia della macchinetta con i suoi quattro scatti: al posto della faccia ci sono gli ordini del fotografo
+- **pr-29** La lavanderia: L’etichetta cucita dentro i vestiti, ingrandita: i simboli che nessuno sa leggere diventano il listino
+- **pr-30** Insegne dipinte: Le due parole che contano sono disegnate come un’insegna, lettere piene con l’ombra spessa: il mestiere si vede prima di leggerlo
+- **pr-31** La fisioterapista: La parola schiena messa in piedi, una lettera sull’altra come vertebre: una sola è rossa e fuori posto
+- **pr-32** Lo spazzacamino: La canna fumaria vista da sotto: quadrati neri uno dentro l’altro e, in fondo, un pezzetto di cielo
+- **pr-33** Veterinaria, il cono: Il cane visto di spalle dentro il collare a cono: spuntano solo le orecchie, e chi ha un cane sa già tutto dei prossimi dieci giorni
+- **pr-34** L’arrotino, il pomodoro: Un pomodoro maturo tagliato in fette sottili come carta: è la prova che tutti fanno in cucina quando il coltello torna affilato
+- **pr-35** Il calzolaio, il tacco: La scarpa rossa della festa e il suo tacco, rimasto per terra: succede sempre la sera in cui serve, e il calzolaio parte da lì
+- **pr-36** Il tappezziere, la molla: La molla che buca la poltrona e salta fuori: chi ci si è seduto ha detto una parola sola, ed è il titolo
+- **pr-37** La cintura, un buco in più: Una cintura che attraversa la striscia con i suoi cinque buchi e un sesto, appena fatto: il lavoro più piccolo della pellettiera è anche il più richiesto
+- **pr-38** L’imbianchino, la rullata: Il rullo ha appena finito la prima passata: il colore nuovo è la striscia dove sta scritto tutto, il vecchio è quello che resta intorno
+- **pr-39** Il meccanico, la spia: La spia arancione del motore accesa nel buio del cruscotto: è il momento in cui uno alza il volume della radio, invece di telefonare
+- **pr-40** La logopedista, trentatré trentini: Lo scioglilingua che si dà a chi impara la erre, composto a tutta giustezza: le tr sono accese, cinque ostacoli in quattro righe
+- **pr-41** L’ostetrica, quaranta righe: Quaranta righe, una per settimana: messe in fila disegnano il profilo della pancia, e l’ultima è quella che si aspetta
+- **pr-42** Il muratore, la bolla: Una livella che attraversa il foglio con la bolla fuori dai segni: nelle case vecchie è storto il muro, non lo strumento
+- **pr-43** L’avvocata, firma qui: Le linguette adesive che spuntano da un contratto: tre dicono «firma qui», la quarta l’ha messa l’avvocata e dice di aspettare
+- **pr-44** Il condominio, mille quadretti: Un palazzo fatto di mille quadretti contati, tanti per ogni appartamento quanti sono i suoi millesimi: la riunione si capisce prima di cominciare
+- **pr-45** L’accordatore: La parola scordato con ogni lettera un po’ sopra o un po’ sotto la nota giusta; la riga sottile dice dove dovrebbero stare tutte
+- **pr-46** La rammendatrice: La maglia vista da vicinissimo con una smagliatura che scende: i punti persi diventano una scaletta di fili, e in fondo c’è quello da riprendere
+- **pr-47** La sfoglina, otto millimetri: Le tagliatelle appese ad asciugare, disegnate alla loro larghezza vera di otto millimetri: chi vuole può misurarle sul foglio
+- **pr-48** Il salumiere, lascio?: Una fetta di mortadella più grande del foglio e la domanda che si sente a ogni banco, quando la bilancia ha già passato i due etti
+- **pr-49** La cantina, la damigiana: Una damigiana impagliata grande come il manifesto: chi ne ha una in garage sa che il vino sfuso comincia riportando il vuoto
+- **pr-50** Derattizzazione, il buco: Il battiscopa visto da terra e un buco ad arco con due occhi in fondo: è quello che si immagina di notte, quando si sente grattare
+- **pr-51** Spurghi, il tombino: Il chiusino di ghisa in mezzo alla strada, con la scritta fusa come quelli veri: ci si passa sopra tutti i giorni finché qualcosa non scende
+- **pr-52** Farmacie di turno: La croce verde a led che si cerca di notte girando in macchina: qui porta scritto subito chi è aperto nelle feste
+- **pr-53** Tuttofare, A.A.A.: Le tre A con cui gli annunci economici si facevano trovare per primi in colonna, grandi come il cartoncino: e tutto quello che segue comincia per a
+- **pr-54** La parrucchiera, i bigodini: Una testa piena di bigodini vista da dietro, come la vede chi aspetta il suo turno: i colori non sono un vezzo, dicono il diametro
+- **pr-55** Apparecchi acustici, eh?: Una frase detta normale, piccola, e la risposta enorme: è la scena di tutte le case in cui qualcuno sente poco e non lo dice
+- **pr-56** L’infermiera a casa: Una siringa lunga quanto la striscia, con la goccia che esce dall’ago: la frase del titolo la dicono tutti gli infermieri un secondo prima
+- **pr-57** Il carrozziere, il graffio: Una fiancata celeste e un graffio che la attraversa da un bordo all’altro: chi parcheggia sotto casa lo riconosce e gli viene male allo stomaco
+- **pr-58** Autoscuola, tre pedali: I tre pedali come li vede chi si siede al volante la prima volta: sono uno più dei piedi, ed è tutta lì la prima lezione
+- **pr-59** Computer, sta pensando: La rotellina che gira mentre il computer non risponde, grande quanto il foglio: è il momento in cui molti spengono tutto e chiamano il nipote
+- **pr-60** L’orafa, la misura dell’anello: Venti cerchi a grandezza vera, dalla misura 8 alla 27: si appoggia sopra un anello che va bene e il volantino dà la risposta, prima ancora di entrare in bottega
+- **pr-61** Il corniciaio: La parete degli angoli campione, appesi uno sotto l’altro come in ogni bottega di cornici: si sceglie da lì, prima ancora di tirare fuori il quadro
+- **pr-62** Il tavolo che balla: La gamba di un tavolo e, sotto, il foglio piegato in quattro che lo tiene fermo: il volantino può fare davvero quel lavoro fino all’arrivo del restauratore
+
+## Musica sacra
+
+- **mu-01** Vespri d’organo, tastiera: La tastiera a grandezza naturale chiude il foglio in basso; un solo tasto rosso è la nota che si terrà per tutta la sera
+- **mu-02** Sicut cervus, quattro voci: Le quattro voci della polifonia come quattro nastri di colore che entrano una dopo l’altra e si intrecciano
+- **mu-03** Dischi nel chiostro: Un rosone gotico al centro di un disco in vinile: l’abbazia e il giradischi hanno la stessa forma
+- **mu-04** Rassegna di cori, le bocche: Trenta O di trenta caratteri diversi: un coro di bocche aperte. Nessuna immagine, solo tipografia
+- **mu-05** Concerto di campane: Una campana sola, grande, e le onde del suono che escono dal foglio: il suono si vede da lontano
+- **mu-06** Metronomo, cinque tempi: Un metronomo alto due terzi del foglio con l’asta tutta a destra: sulla cassa, al posto dei battiti, ci sono i cinque tempi e le loro date
+- **mu-07** Mantice, il respiro dell’organo: Le pieghe di un mantice si aprono dall’alto in basso, prima strette e poi larghe come un respiro: a sinistra l’aria, a destra il concerto
+- **mu-08** Quattro corde: Quattro corde attraversano il foglio da bordo a bordo, dalla più grossa alla più sottile: solo il la vibra, e il concerto è già cominciato
+- **mu-09** Pausa: La pausa di semiminima, il segno del silenzio in musica, alta quasi quanto il foglio: per un quarto d’ora l’organista siede e non suona
+- **mu-10** Canone, le oche in fila: Tre oche in fila, colte nello stesso momento: la prima è già a pacem, la seconda a nobis, la terza comincia. Il canone è questo inseguirsi
+- **mu-11** Mancano tre tenori: La pianta del coro vista dall’alto, un cerchio per ogni cantore: tre cerchi fra i tenori sono vuoti, e sono i posti da occupare
+- **mu-12** Adotta una canna: Le canne dell’organo dalla più grande alla più piccola: quelle piene sono già pagate, quelle a filo aspettano ancora qualcuno
+- **mu-13** Crescendo: La parola crescendo cresce davvero, lettera dopo lettera, da un sussurro a una O che riempie il foglio
+- **mu-14** Tiratutti: I pomelli dei registri d’organo in fila sulla consolle, uno tirato fuori e rosso: il pubblico sceglie il suono, l’organista improvvisa
+- **mu-15** Due cantorie: Il foglio ha due versi, uno per cantoria: metà si legge diritto e metà capovolto, come due cori che si rispondono da un lato all’altro della navata
+- **mu-16** Scartatela adesso: Una caramella per la tosse grande quanto il foglio: in chiesa la carta che fruscia si sente fino all’ultimo banco, quindi la si scarta prima, tutti insieme
+- **mu-17** Coi piedi: La pedaliera vista dalla panca, con le scarpe rosse dell’organista già sui tasti: metà della musica d’organo si suona guardando in basso
+- **mu-18** Tacciono le campane: Una raganella di legno, la voce della Settimana Santa quando le campane sono legate: ruota dentata, linguetta e manico, come la si costruisce al laboratorio
+- **mu-19** Cinque campane, dieci giri: Lo schema che i campanari inglesi imparano a memoria: a ogni giro le campane si scambiano di posto con la vicina, e il filo rosso segue la prima finché torna a casa
+- **mu-20** Il serpentone: Il serpentone, il tubo nero a curve che per due secoli ha sostenuto il canto nelle chiese di Francia: disegnato grande quanto il manifesto, si capisce da solo perché si chiama così
+- **mu-21** V.S., volti subito: L’angolo della pagina si solleva: V.S., volti subito, è scritto in fondo agli spartiti per chi sta accanto all’organista e volta. Quel posto è libero
+- **mu-22** Otto bicchieri: Otto calici riempiti a livelli diversi fanno una scala: più acqua, nota più bassa. Il pubblico la legge con gli occhi prima che qualcuno passi il dito sul bordo
+- **mu-23** Il tamburello di Miriam: Un tamburello con i nastri che volano, grande quanto il foglio: è il primo strumento che la Bibbia mette in mano a delle donne, sulla riva del mare
+- **mu-24** Attenti al piede: La mazza con cui Lully batteva il tempo sta per finire sulla sua scarpa: dirigeva il proprio Te Deum, e di quel colpo morì. La bacchetta è venuta dopo
+- **mu-25** Le effe: La tavola di un violoncello vista da vicinissimo: le due effe e quattro corde. È il primo repertorio scritto per lui solo, quando nessuno credeva che bastasse
+- **mu-26** Perde i crini: L’arco del violino attraversa il foglio e un crine si è strappato e penzola: alla fine di ogni concerto ce n’è sempre uno di meno, ed è il segno che si è suonato sul serio
+- **mu-27** Si bagna, poi canta: L’ancia dell’oboe ingrandita cento volte: due lamelle di canna legate con un filo rosso. Prima di suonare l’oboista la tiene in bocca, e nessuno osa chiedere perché
+- **mu-28** Novena a domicilio: La zampogna vera, con l’otre gonfio e le quattro canne che scendono insieme: per nove sere sale le scale dei condomini, e si sente un piano prima di vederla
+- **mu-29** Canti solo in bagno: La paperella di gomma nella vasca: è l’unico pubblico che molti hanno mai avuto, e il coro cerca proprio quelle voci
+- **mu-30** Se vi addormentate, grazie: La giostrina appesa sopra la culla, vista da chi ci sta sotto: è un concerto di ninne nanne e il pubblico che dorme è il complimento migliore
+- **mu-31** Diciotto denti: Il cuore di un carillon visto da vicinissimo: il cilindro con le punte e il pettine d’acciaio, un dente per ogni nota. Tutto l’avviso sta inciso sulla piastra
+- **mu-32** Un colpo solo: Il triangolo d’acciaio appeso, grande quanto il foglio: è lo strumento che aspetta più di tutti, e quando tocca a lui non può sbagliare
+- **mu-33** Organico del Salmo 150: Il Salmo 150 letto come fa un direttore, cioè come l’elenco degli strumenti da convocare: l’ultima voce è la più grande e riguarda chi legge
+- **mu-34** Sette giri: Lo shofar, il corno di montone che girò sette volte attorno a Gerico, grande quanto il foglio: è lo strumento più vecchio che si suona ancora, e non ha nemmeno un buco
+- **mu-35** In fondo al cassetto: Il flauto dolce di plastica delle medie, lungo quanto la striscia: ce l’hanno tutti in fondo a un cassetto, e una sola canzone la sanno ancora le dita
+- **mu-36** È uscito a suonare: La custodia del violino aperta sul marciapiede, con il posto vuoto e le monete dentro: i musicisti del Duomo suonano per strada per riparare l’organo
+- **mu-37** Singhiozzo: La tecnica medievale dell’hoquetus, il singhiozzo: due cantori si dividono la melodia una nota per uno. Qui si dividono una parola, una lettera per colonna
+- **mu-38** Comincia lui: Un merlo enorme sull’antenna, con il becco giallo spalancato: alle cinque canta da solo, poi il flauto gli risponde
+- **mu-39** Sordina: Lo sturalavandini, che i trombettisti di New Orleans tenevano davanti alla campana per far parlare lo strumento: la sordina più economica che ci sia, in un concerto di spirituals
+- **mu-40** Piano, piano: Un pianoforte appeso alle corde a metà del cielo, un po’ storto: il titolo è la frase che dicono tutti sotto la gru, ed è anche il programma
+
+## Libri ed editoria
+
+- **ed-01** Presentazione, il volume: Il libro disegnato in assonometria piatta, copertina tipografica vera: il volantino è il ritratto dell’oggetto
+- **ed-02** Incipit interrotto: La prima frase del romanzo in corpo enorme esce dal foglio a destra e si interrompe: per finirla bisogna venire
+- **ed-03** Mercato del libro usato: Una pila instabile di libri visti di taglio, coi titoli sui dorsi orizzontali e un cartellino del prezzo
+- **ed-04** Poesia che piove: I versi cadono in diagonale come pioggia, all’uso dei calligrammi; il titolo resta asciutto in basso
+- **ed-05** Bozza, corso per correttori: Una pagina di bozza con la frase sbagliata in corpo enorme e i segni rossi del correttore: il volantino mostra il mestiere che insegna
+- **ed-06** Scaffale vuoto: Tre ripiani deserti e un solo libro rosso inclinato: la biblioteca del carcere comincia da lì e chiede gli altri
+- **ed-07** Sei fogli, laboratorio: Sei fogli sfalsati, ognuno sporge quanto basta per leggere la sua data: la pila cresce a ogni incontro come il racconto di chi scrive
+- **ed-08** Copertina muta: Il foglio è la copertina in tela di un libro che non dice niente: titolo, giorno e luogo stanno tutti sulla fascetta gialla
+- **ed-09** Amnistia dei libri in ritardo: Il conto della multa fatto per davvero, dal 1974 a oggi, e poi tagliato con un tratto rosso: sotto c’è la risposta della bibliotecaria
+- **ed-10** Letture fra virgolette: Due virgolette caporali enormi chiudono il foglio come due mani a megafono: in mezzo c’è posto per chi legge ad alta voce
+- **ed-11** La cassa dei caratteri: La cassa del compositore con gli scomparti di misura diversa, più grandi per le lettere che servono di più: sei scomparti accesi scrivono PIOMBO
+- **ed-12** Il foglio che diventa libro: Otto pagine su un foglio solo, quattro capovolte come nella stampa vera: si piega, si taglia al centro e il volantino diventa il libretto della fiera
+- **ed-13** Trentotto capitoli: Il numero dei capitoli dei Promessi sposi, così grande che esce dal foglio: è anche il numero delle sere per leggerli tutti
+- **ed-14** Una notte in biblioteca: Un libro aperto a faccia in giù diventa una tenda da campeggio con la luce accesa dentro: si dorme, o non si dorme, fra le pagine
+- **ed-15** Carta marmorizzata: Il foglio è una carta marmorizzata tirata col pettine, quella delle vecchie sguardie: si guarda il mestiere prima di sapere che lo si può imparare
+- **ed-16** Codice a barre: Il codice a barre di un libro, alto due terzi del foglio: le cifre che stanno sotto sono il giorno e le ore della fiera
+- **ed-17** Fai le orecchie: L’angolo della pagina piegato, grande come mezzo foglio: chi lo fa di nascosto si riconosce subito, e questa volta può confessare
+- **ed-18** L’ha già letto tutto: La galleria di un tarlo attraversa le righe da un angolo all’altro della pagina: è l’unico lettore che quel libro ha avuto negli ultimi cent’anni
+- **ed-19** La riga vedova: Una parola sola in cima a una pagina vuota: è la riga vedova, l’errore che chi impagina impara a vedere per primo
+- **ed-20** Fuori registro: Le parole stampate con i quattro colori che non combaciano: in tipografia si dice fuori registro, e una visita insegna a rimetterli a posto
+- **ed-21** N.d.T.: La sigla che i traduttori lasciano in fondo alla pagina, qui grande come il foglio: per una sera la nota conta più del testo
+- **ed-22** Si comincia dalla fine: La parola con cui si chiudono i romanzi apre il foglio, e in fondo, piccolo, c’è l’inizio: il gruppo legge i libri a rovescio
+- **ed-23** Il buco della serratura: Un buco di serratura nero in mezzo al giallo: è la porta chiusa dall’interno dei delitti impossibili, e chi legge ci sta già guardando dentro
+- **ed-24** Undici sillabe: Il primo verso della Commedia diviso in undici colonne, alte dove cade l’accento: si vede il ritmo prima di sentirlo
+- **ed-25** Purtroppo: La parola che ogni scrittore cerca per prima nella lettera dell’editore: quando c’è lei, il resto non serve leggerlo. Una sera si leggono ad alta voce tutte le altre righe
+- **ed-26** Lampeggia: Il cursore del programma di scrittura, da solo sulla pagina bianca: acceso, spento, acceso. Chi scrive lo guarda da settimane, e qui trova una stanza per farlo in compagnia
+- **ed-27** Il coautore: Quello che resta scritto quando il gatto attraversa la tastiera, con le zampate sopra: ogni romanzo in lavorazione ha una riga così, e una volta all’anno si pubblica
+- **ed-28** Pésca o pèsca: Una pesca presa all’amo: due parole diverse che si scrivono uguali. A leggere ad alta voce si impara da qui, da un accento che non si vede
+- **ed-29** Tira la barra: Il torchio di legno a vite, alto quanto il manifesto: il titolo sta sulla barra, perché è l’unica cosa che si chiede di fare a chi viene
+- **ed-30** Lettura da bagno: Un racconto intero stampato sulla carta igienica: è l’unico posto della casa dove tutti leggono ancora fino in fondo
+- **ed-31** Portate il phon: Un asciugacapelli grande quanto il foglio: la biblioteca si è allagata e i libri si salvano così, una pagina alla volta e con l’aria fredda
+- **ed-32** A capo: Una delle parole più lunghe dell’italiano spezzata nelle sue sillabe, un trattino per riga: chi impagina passa la vita a decidere dove andare a capo
+- **ed-33** Si alza da solo: Un libro pop-up nel momento in cui si apre: dal piatto della pagina si alza in piedi un paese intero, con le linguette di carta che lo tirano su
+- **ed-34** Vai al 12: Il volantino è un librogame: si leggono solo i paragrafi scelti, si salta da un numero all’altro, e tutte le strade tranne una portano all’appuntamento
+- **ed-35** Gift: Una bottiglia di veleno con il fiocco: la stessa parola in inglese vuol dire regalo e in tedesco veleno, e chi traduce impara presto a non fidarsi
+- **ed-36** La lettera g: La g minuscola con le sue parti chiamate per nome, come in una tavola di anatomia: è la lettera più difficile da disegnare e quasi nessuno la sa rifare a memoria
+- **ed-37** Scrivo io, firmi tu: Un fantasma con la penna in mano: è il ghostwriter, quello che scrive i libri degli altri e non si fa vedere alle presentazioni. Questa volta viene
+- **ed-38** Chi ha ucciso il romanzo?: La sagoma di gesso sul pavimento, ma il morto è un libro aperto a faccia in giù: ogni dieci anni qualcuno lo dichiara defunto, e qui si riapre il caso
+- **ed-39** Leggere attentamente: Il foglietto illustrativo delle medicine, piegature comprese, scritto per un romanzo: la frase che sta su tutti i bugiardini è anche il miglior consiglio di lettura
+
+## Pellegrinaggi
+
+- **pe-01** Cammino, curve di livello: La carta topografica del percorso: curve di livello a filo, un tracciato rosso a tratti e tre soste
+- **pe-02** Pellegrinaggio in metropolitana: Tre itinerari disegnati come linee di metropolitana, solo angoli di quarantacinque gradi: ogni fermata è una tappa
+- **pe-03** Cammino di Santiago, conchiglia: La conchiglia costruita con nove spicchi, grande come il foglio, giallo su blu come i segnali del Cammino
+- **pe-04** Sette chiese, credenziale: La credenziale del pellegrino: sette caselle, tre già timbrate con segni diversi, quattro da riempire quella notte
+- **pe-05** Il bastone, sette tacche: Un bastone alto quanto il foglio con sette tacche incise: ogni tacca è una tappa, come il conto dei giorni che il pellegrino tiene col coltello
+- **pe-06** Su e giù, il profilo: Il profilo altimetrico vero del cammino riempie il foglio da bordo a bordo: chi legge vede subito quanto si sale e dove si riprende fiato
+- **pe-07** Cinque strade: Il palo dei cartelli davanti al santuario: cinque frecce verso cinque paesi, con i chilometri e l’ora di partenza di ciascuno
+- **pe-08** Treno per il santuario: Il volantino è il biglietto del treno, con la matrice da staccare e il foro del controllore: chi lo riceve ha già metà del viaggio in mano
+- **pe-09** Sei chili: Lo zaino diventa una pila di strati alti quanto pesano: si vede che un litro d’acqua conta più di mantella, sandali e taccuino insieme
+- **pe-10** Si parte di notte: Il cielo diviso in fasce, una per ogni ora di cammino, dal nero al giallo: in fondo il sole sorge e il gruppo è arrivato
+- **pe-11** Il cerotto: Un cerotto enorme messo di traverso sul foglio: prima delle preghiere e delle mappe, chi cammina deve imparare a curarsi i piedi
+- **pe-12** Quattrocento scalini: La scalinata del santuario taglia il foglio dall’angolo basso a quello alto: ogni gradino disegnato vale quaranta scalini veri
+- **pe-13** Cartolina dal santuario: Una cartolina già scritta e affrancata: l’invito arriva da chi c’è andato l’anno prima, con il francobollo che mostra il santuario sul colle
+- **pe-14** Limite quattro all’ora: Un segnale stradale col limite di quattro chilometri all’ora, il passo di un nonno: è il cammino per chi di solito resta indietro
+- **pe-15** Il segno bianco e rosso: Il segnavia dipinto sulla roccia, bianco e rosso, grande come il foglio: qualcuno ogni tanto deve tornare a ripassarlo, e si cercano pennelli
+- **pe-16** Il guado: Cinque sassi per attraversare un fiume, visti dall’alto: ogni sasso è una domenica di cammino e all’ultimo si tocca l’altra riva
+- **pe-17** Prova le scarpe: Uno scarpone visto da chi lo allaccia: i lacci rossi salgono a croce da un occhiello all’altro e dicono che prima di partire le scarpe si provano
+- **pe-18** Guardate la scadenza: La pagina del passaporto con le righe da macchina in fondo: per la Terra Santa deve valere altri sei mesi, ed è la prima cosa da controllare
+- **pe-19** Qualcuno russa: Due tappi per le orecchie grandi come il foglio: è la prima cosa che si regala in un ostello di pellegrini, prima della coperta
+- **pe-20** Si va anche se piove: Il parabrezza del pullman sotto la pioggia: dove è passato il tergicristallo si vede già la strada che sale al santuario
+- **pe-21** A pedali: La catena della bicicletta gira attorno alla corona e al pignone e chiude dentro tutto il viaggio: chilometri sopra, giorni sotto
+- **pe-22** Il ritorno di Sigerico: L’elenco delle tappe scritto nel 990 da un arcivescovo che tornava a casa: Roma sta in fondo, e si legge dal basso in alto come si cammina verso nord
+- **pe-23** Non si ripiega più: Una carta escursionistica aperta a fisarmonica, sei facciate e una linea rossa che le attraversa: tutti sanno aprirla e nessuno richiuderla
+- **pe-24** Posto finestrino: Tre finestrini d’aereo in fila, tre momenti dello stesso viaggio: le luci di casa, l’ala sul mare, l’isola bianca di Patmos
+- **pe-25** Si riconoscono così: Il segno pallido dell’orologio su un braccio cotto dal sole: è il timbro che il cammino lascia addosso, e dura fino a ottobre
+- **pe-26** Centoquattordici curve: Il sacchetto di carta che si trova nella tasca del sedile, aperto e pronto: la strada per il santuario è bellissima e bisogna dirlo prima
+- **pe-27** Un sasso a testa: L’ometto di pietre che in montagna tiene il posto dei cartelli: lo fanno quelli che passano, un sasso ciascuno, e serve a chi arriva con la nebbia
+- **pe-28** Molla gli ormeggi: La bitta del porto con la cima ancora avvolta: finché sta lì si è a casa, e il pellegrinaggio comincia quando qualcuno la sfila
+- **pe-29** Meglio dal vero: La palla di vetro con la neve finta e il santuario dentro: in vetrina costa sette euro, ma a gennaio lassù nevica davvero
+- **pe-30** Pantaloni lunghi: Una pianta d’ortica alta quanto la striscia: è il consiglio più utile dell’intero foglio, e chi non l’ha seguito l’anno scorso se lo ricorda ancora
+- **pe-31** Non correre: La targhetta magnetica che si teneva sul cruscotto, con le foto di casa: le vecchie automobili salgono al santuario in fila, e nessuna può permettersi di correre
+- **pe-32** E cantò lo stesso: Il pollo arrosto sul vassoio: a Santo Domingo de la Calzada si racconta che si alzò e cantò per salvare un innocente, e in cattedrale tengono ancora un gallo vivo
+- **pe-33** Si vede già: Il cannocchiale a gettone del belvedere, che di fronte sembra una faccia stupita: guarda verso il santuario, e da lì in poi si va a piedi
+- **pe-34** Manca poco: La bugia di tutte le guide, ripetuta sei volte sempre uguale: accanto, piccoli, ci sono i chilometri veri
+- **pe-35** Sempre dritto: Sempre dritto, scritto sull’asfalto di una strada tutta curve: è l’indicazione che danno in ogni paese, e il cammino comincia chiedendo
+- **pe-36** Seguite il piumino: Un piumino della polvere rosa alzato sopra le teste: a Roma ogni gruppo ha il suo segnale, e questo non si confonde con nessuno
+- **pe-37** Ventotto in ginocchio: Un paio di ginocchiere da pallavolo: a Roma i ventotto gradini della Scala Santa si salgono in ginocchio, e chi c’è stato le consiglia
+- **pe-38** Per tutta la scala: La tanica azzurra piena d’acqua del santuario, con sopra l’elenco dei vicini: chi parte la porta sempre anche per chi è rimasto a casa
+- **pe-39** Un’ora per santuario: Il disco orario che si lascia sul cruscotto: cinque santuari piccoli in un giorno solo, e a ognuno si resta il tempo della sosta
+- **pe-40** Serve chi tira: La carrozza blu col mantice che a Lourdes porta i malati alla grotta, vista di fianco e ancora ferma: manca qualcuno alla stanga
+- **pe-41** Anche seduti: Una seggiovia a due posti: da una parte c’è già una borsetta, dall’altra il posto è libero. Al santuario in quota si sale anche senza gambe buone
+- **pe-42** E Franca?: L’appello sul pullman prima di ripartire: si conta fino a cinquantuno, ne manca sempre una, e il suo nome riempie il foglio
+- **pe-43** Due fischi: Il fischietto della guida, enorme: un fischio vuol dire fermi, due vuol dire si riparte, ed è l’unica lingua che tutto il gruppo capisce
+- **pe-44** Peregrini, romei, palmieri: I tre nomi che Dante dà ai pellegrini secondo la meta, messi al loro posto come su una carta: a occidente, a Roma, oltremare
+
+## Carità
+
+- **ca-01** Raccolta alimentare, scontrino: Uno scontrino lunghissimo su fondo rosso: la lista della spesa da donare, col totale che non è in euro
+- **ca-02** Mensa, il posto apparecchiato: Tovaglia a quadri vista dall’alto, un piatto bianco con l’invito scritto dentro: un posto pronto per chi legge
+- **ca-03** Il cappotto sospeso: Una gruccia vuota appesa al bordo del foglio, disegnata con un solo filo: manca il cappotto, ed è quello che si chiede
+- **ca-04** Dona il sangue: Una goccia che occupa tutto il foglio, con il testo in negativo: un gesto, un colore, un orario
+- **ca-05** La coperta: Una coperta di riquadri cuciti da mani diverse copre tutto il foglio: il vuoto bianco in mezzo è il pezzo che manca e che si chiede
+- **ca-06** La dispensa: Tre ripiani di barattoli pieni e gli ultimi due vuoti, solo il contorno: si vede a colpo d’occhio quanto manca per arrivare alla consegna dopo
+- **ca-07** Qui sotto non piove: Un ombrello visto dall’alto, otto spicchi e uno giallo: chi entra allo sportello trova qualcuno che gli tiene un posto al riparo
+- **ca-08** Prima la casa: Una chiave che attraversa il foglio con una casa ritagliata nell’anello: chi dorme fuori ha bisogno prima di tutto di una porta sua
+- **ca-09** Cerco chi mi legga il giornale: L’annuncio da bacheca con le linguette da strappare: due mancano già, segno che qualcuno ha risposto
+- **ca-10** Una in più: Un blister di dieci pastiglie, due già aperte e una rossa: è quella comprata in più, per chi in farmacia deve scegliere che cosa lasciare
+- **ca-11** Una su centosessantotto: Le 168 ore della settimana in una griglia di sette colonne e ventiquattro righe: una sola è accesa, ed è quella che si chiede
+- **ca-12** Minestrone per duecento: La pentola tagliata a metà mostra gli strati del minestrone con le dosi per duecento: la ricetta è anche l’elenco di ciò che si può portare
+- **ca-13** Meno due, i berretti: Un berretto di lana col pompon, grande come il foglio e senza nessuno sotto: la testa da coprire è fuori, e stanotte fa freddo
+- **ca-14** Noi abitiamo: La coniugazione del verbo abitare a tutta altezza: la prima lezione di italiano è anche il motivo per cui la scuola esiste, e sta nella riga rossa
+- **ca-15** Diciannove gradi: Un termosifone di ghisa grande come il foglio con la manopola rossa chiusa: in certe case resta spento tutto l’inverno, e il fondo paga la bolletta
+- **ca-16** Acqua calda, la doccia: Il soffione aperto in cima alla striscia e l’acqua che scende fino in fondo: per chi dorme in macchina la cosa più difficile da trovare è questa
+- **ca-17** Fino alla tacca, biberon: Il biberon con le tacche fa da misura della raccolta: il latte è arrivato a centoquaranta scatole e si vede quanto manca alla riga di sopra
+- **ca-18** Sei centimetri, il gradino: Un gradino a grandezza vera e la ruota di una carrozzina che ci si ferma contro, vera anche lei: sul foglio si misura quello che chi cammina non vede
+- **ca-19** Ha dormito bene?: La cornetta del telefono fisso con il filo a ricciolo che attraversa il foglio: ogni mattina qualcuno chiama chi vive solo, e la domanda è sempre questa
+- **ca-20** Storta, la carota: Una carota con due gambe, di quelle che al mercato nessuno compra: a fine mattina si raccolgono le verdure brutte e diventano la cena della mensa
+- **ca-21** Lo porto fuori io: Un guinzaglio che attraversa il foglio e finisce in un collare vuoto: quando il padrone è in ospedale, qualcuno deve pensare al cane
+- **ca-22** Tè alle ventidue: Il thermos rosso che la ronda del freddo porta in giro la notte, col bicchiere già svitato: prima delle coperte si offre qualcosa di caldo
+- **ca-23** Dove le fa male?: La prima domanda del pronto soccorso in sei lingue, ognuna sulla sua striscia di colore: chi ne sa una può accompagnare chi non sa rispondere
+- **ca-24** Alle cinque non c’è l’autobus: La sella di una bicicletta vista dall’alto, come la vede chi sta per salirci al buio: chi comincia a lavorare alle cinque non ha altro modo di arrivare
+- **ca-25** Riempiamone quaranta: Il carrello del supermercato più grande del foglio, con la spesa che spunta: la raccolta si misura in carrelli, non in chili
+- **ca-26** Il posto davanti: Il sedile del passeggero visto di fronte, vuoto, con la cintura già tirata: c’è chi alle visite in ospedale non ha nessuno che lo porti
+- **ca-27** Manca il quarto: Il settebello calato sul tavolo: alla casa di riposo ci sono tre giocatori di scopone e nessun quarto, e la carità qui è saper contare i sette
+- **ca-28** In cantina non serve: Una stampella alta quanto la striscia: si usa quaranta giorni e poi resta dieci anni in cantina, mentre a qualcuno serve domani
+- **ca-29** La posta che straripa: Una cassetta della posta così piena che non ci entra più niente: è il primo segno, sulle scale, che da giorni qualcuno non scende
+- **ca-30** Si aggiusta: Un tostapane che fa saltare due fette con sopra la risposta: in officina gli elettrodomestici rotti si riparano e vanno a chi ha una cucina vuota
+- **ca-31** Il vassoio: Il vassoio della mensa visto dall’alto: al posto delle pietanze, ogni scomparto porta un pezzo del turno, da chi cucina a chi lava
+- **ca-32** Quaranta gradi: La lavatrice vista di fronte, con i panni che girano nell’oblò: chi non ha casa può avere un vestito, ma lavarlo è un altro problema
+- **ca-33** Le manca la macchina: Una macchina da cucire e la stoffa rossa che scende e diventa il foglio: il piccolo prestito compra l’attrezzo, il mestiere c’è già
+- **ca-34** La colla finisce a novembre: Una colla stick consumata fino in fondo: negli astucci è la prima cosa che manca, e nessuno la mette negli elenchi della solidarietà
+- **ca-35** Permesso?: La parola che si dice entrando in casa d’altri, grande quanto la striscia, e la risposta piccola di chi sta a letto: visitare un malato comincia sulla soglia
+- **ca-36** Sette per otto: La casella della tavola pitagorica che nessuno ricorda, grande quanto il manifesto: il doposcuola cerca adulti, e chi guarda sta già facendo il conto
+- **ca-37** E adesso che ci faccio?: Un codice da inquadrare che riempie il foglio con in mezzo la domanda di chi non sa come si inquadra: lo sportello aiuta con ricette, bollette e appuntamenti
+- **ca-38** Un pigiama di ricambio: Il foglio è la giacca di un pigiama a righe, coi bottoni e le tasche che portano le notizie: chi viene ricoverato da solo resta con quello che aveva addosso
+- **ca-39** Di niente: La risposta di chi ha fatto un favore, enorme, sotto quattro grazie piccoli: è la festa dei volontari, che di ringraziamenti si vergognano sempre un po’
+
+## Catechesi
+
+- **ct-01** Prima comunione: Calice, uva e spighe in tre tinte piatte e molto bianco: un invito che i nonni conservano nel messale
+- **ct-02** Catechismo, abbecedario: L’abbecedario di una volta: sei caselle colorate, una lettera grande e una parola della Bibbia per ciascuna
+- **ct-03** Corso per fidanzati: Due anelli grandi, uno sopra e uno sotto l’altro davvero intrecciati, tagliati dal foglio: niente cuori
+- **ct-04** Cresima, sette doni: Sette fiamme fatte di due petali, ognuna con il nome di un dono: dal giallo al rosso cupo
+- **ct-05** Dieci parole, due tavole: Due tavole di pietra ad arco grandi come il foglio: cinque parole per parte, e ogni parola ha già la sua sera
+- **ct-06** Sei settimane sull’arca: Un’arca enorme che galleggia da un bordo all’altro: ogni finestra colorata è una settimana di oratorio estivo
+- **ct-07** La campana: Il gioco della campana disegnato col gesso sull’asfalto: si salta di casella in casella, un incontro per volta, fino al cielo
+- **ct-08** La goccia e il fonte: Una goccia tocca l’acqua e gli anelli si allargano fino a uscire dal foglio: chi battezza un figlio muove tutta la parrocchia
+- **ct-09** Perché, perché, perché: La stessa domanda sei volte, sempre più grande: è il modo in cui la fanno i bambini, finché qualcuno risponde
+- **ct-10** Si scioglie: Una corda tutta aggrovigliata a sinistra esce dritta a destra: la prima confessione raccontata ai genitori senza parlare di colpa
+- **ct-11** Il dado della cena: Lo sviluppo di un cubo da ritagliare ha la forma di una croce: si piega, si incolla e diventa un dado di domande per la tavola
+- **ct-12** Zaccheo, scendi: Un sicomoro che riempie il cielo e una vocina minuscola fra le foglie: Zaccheo è nascosto lì, come tanti ragazzi
+- **ct-13** Un po’ di lievito: L’impasto cresciuto di notte che esce dalla ciotola: nella parabola la donna usa tre misure di farina, abbastanza per sfamare un paese
+- **ct-14** Cercasi padrino: Un paio di braccioli gonfiati che galleggiano: il padrino della Cresima serve a quello, a tenere su qualcuno finché non nuota da solo
+- **ct-15** Va e torna: Uno yo-yo in fondo al suo filo, un attimo prima di risalire: è la storia del figlio che se ne va e del filo che non si è mai staccato
+- **ct-16** Ci vuole vento: Una girandola di carta: da sola sta ferma, e il corso per la Cresima parte da questa osservazione
+- **ct-17** Un mattoncino a testa: La facciata della chiesa costruita con i mattoncini a incastro: ogni pezzo porta il nome del bambino che l’ha messo
+- **ct-18** Dov’è adesso il nonno?: Un palloncino scappato di mano che sta per uscire dal foglio: è la domanda dei bambini su chi è morto, vista dal basso come la vedono loro
+- **ct-19** Da grande: Un’altalena vuota ancora in movimento: la Cresima per chi ha vent’anni, quaranta o sessanta e da piccolo era sceso a metà
+- **ct-20** Da dove si schiaccia?: Il tubetto del dentifricio premuto a metà, la prima vera lite di ogni matrimonio: il corso per fidanzati parte da lì
+- **ct-21** Sono stato io: Una maglietta bianca con la macchia di gelato e la frase più difficile da dire a otto anni: la prima confessione comincia lì
+- **ct-22** Il principe era al verde: Il telefono senza fili con il primo versetto di Giovanni: cinque passaggi bastano a perdere il Verbo, ed è il motivo per cui i catechisti si trovano a studiare
+- **ct-23** Giona, assente: Il registro dell’appello con i chiamati della Bibbia: tutti rispondono «eccomi», Giona è su una nave per Tarsis e l’ultima riga aspetta un nome
+- **ct-24** Non hanno più vino: Un cavatappi piantato nel tappo: a Cana la prima cosa che va storta in un matrimonio è una faccenda pratica, e il gruppo delle coppie parte da lì
+- **ct-25** Contro Golia: Una fionda tesa verso chi guarda, alta quanto il foglio: per un ragazzo di dodici anni la storia di Davide comincia da qui, non dal gigante
+- **ct-26** I primi passi: L’impronta del piede di un neonato a grandezza vera, sette centimetri e mezzo: chi chiede il battesimo per un figlio decide da che parte cominciare a camminare
+- **ct-27** Il canestro c’è: Il canestro dell’oratorio in un pomeriggio qualunque, senza nessuno sotto: il campo è pronto, mancano gli animatori
+- **ct-28** Un quadretto alla volta: Una tavoletta di cioccolato mezza scartata: ogni quadretto è un sabato di catechismo, e i due che mancano sono stati la merenda della prima volta
+- **ct-29** Si cade, si risale: La pancia di uno skateboard con i graffi di tutte le cadute: ai ragazzi delle superiori la conversione si racconta meglio così
+- **ct-30** Spingere: Il maniglione rosso dell’uscita di sicurezza largo quanto il foglio: dopo la Cresima i ragazzi trovano sempre quella porta, e i genitori ne parlano
+- **ct-31** Saranno vent’anni: La frase che tutti dicono appena si inginocchiano, scritta da un bordo all’altro: a chi non si confessa da tanto si dice subito che va bene cominciare così
+- **ct-32** Chi ce l’ha?: Il telecomando, l’oggetto più conteso di ogni casa: i tasti dei canali sono le nove sere del gruppo sposi, e si sceglie insieme
+- **ct-33** Vengo anch’io: Una frase scritta con i simboli della comunicazione aumentativa, una casella per parola: chi non parla la indica col dito, e il catechismo è anche per lui
+- **ct-34** Senza muovere gli altri: I bastoncini dello shangai caduti alla rinfusa: chi guida un gruppo deve toglierne uno senza far crollare tutti, ed è un corso per imparare a farlo
+- **ct-35** Arrivo!: La conta del nascondino da uno a venti riempie il foglio e finisce con un grido: nella Bibbia la prima domanda di Dio è di uno che cerca, «Dove sei?»
+- **ct-36** Vendette tutto: Un’ostrica aperta e la perla: nella parabola il mercante vende quello che ha per comprarne una sola, e gli adulti vogliono sapere se ha fatto bene i conti
+- **ct-37** Portate l’accappatoio: Un accappatoio bianco appeso al gancio: quando a ricevere il battesimo è un adulto ci si bagna davvero, ed è la prima cosa pratica da sapere
+
+## Mostre e musei
+
+- **mo-01** Mostra di codici, il canone: La costruzione geometrica della pagina medievale disegnata a filo sulle due facciate: i testi cadono dove cadevano quelli degli amanuensi
+- **mo-02** Presepi, la notte: Case nere con poche finestre accese e una stella enorme a otto punte: il presepe visto da fuori
+- **mo-03** Museo diocesano, vetrina: Nove oggetti ridotti a sagoma e numerati come in una vetrina: la forma basta, il nome è in legenda
+- **mo-04** Visita guidata, la pianta: La pianta della basilica come manifesto: otto numeri rossi sono le tappe, la didascalia è il percorso
+- **mo-05** Uomo che aspetta: Il cartellino di un quadro ingrandito fino a coprire la parete: del quadro si legge tutto e non si vede niente, per vederlo bisogna venire
+- **mo-06** Quattro centimetri: Un passe-partout larghissimo e in mezzo un quadratino di pittura: la mostra è fatta solo di particolari, uno per parete
+- **mo-07** Torna a marzo: Un piedistallo vuoto e l’ombra lunga di un’anfora che non c’è: è in prestito, e la mostra racconta la sua assenza
+- **mo-08** Segui il filo: Un filo rosso continuo entra dal bordo, attraversa tutte le sale e riesce dall’altra parte: la visita è già disegnata
+- **mo-09** Meno uno: La pulsantiera di un ascensore con un solo tasto acceso, quello che di solito è chiuso a chiave: il piano dei depositi
+- **mo-10** Filo per filo: Un tessuto vero, trama su ordito, che riempie il foglio e finisce in una frangia: la mostra di paramenti guardata da vicinissimo
+- **mo-11** Sotto la piazza: Lo scavo in sezione: più si scende con gli occhi più si torna indietro, dall’asfalto alla sabbia del fiume, con un oggetto per strato
+- **mo-12** Uno dei due è falso: Lo stesso vaso due volte, nero su rosso e rosso su nero: sembrano gemelli, ma chi guarda bene il fregio trova quello sbagliato
+- **mo-13** Toccare, prego: Il cordone rosso del museo è sganciato e sta per terra: per una volta le sculture si guardano con le mani
+- **mo-14** Ottanta centimetri: Una parete altissima e vuota con i quadri appesi tutti in basso: la mostra è montata all’altezza degli occhi di un bambino di tre anni
+- **mo-15** Restauro aperto, i tasselli: Le prove di pulitura su un quadro annerito: sei quadratini, ognuno un poco più pulito, e nell’ultimo torna fuori il celeste
+- **mo-16** Il retro dei quadri: Il foglio è un quadro voltato: telaio, cunei e le etichette dei viaggi che ha fatto. Le notizie della mostra sono incollate lì, dove di solito non guarda nessuno
+- **mo-17** La collezione delle farfalle: Un’Aglais io larga quanto il foglio, ferma sullo spillo con il suo cartellino: da vicino gli occhi sulle ali sembrano guardare chi guarda
+- **mo-18** Il trilobite: Un trilobite più grande del foglio dentro la sua pietra: è l’unico abitante di Castelmora che ricorda quando qui c’era il mare
+- **mo-19** Senza titolo: L’elenco delle opere in mostra: si chiamano tutte senza titolo, anno dopo anno, e l’ultima riga è vuota perché il nome lo dà chi guarda
+- **mo-20** Un prete nel letto: Il telaio di legno che teneva alte le coperte sopra lo scaldino, chiamato da tutti il prete: l’oggetto è innocente, il nome fa ancora ridere
+- **mo-21** I bollini sul palo: Il palo fuori dal museo con tutti i bollini dell’ingresso che la gente si stacca dal cappotto e attacca lì: è la mostra più visitata della città
+- **mo-22** La tastiera italiana: I tasti tondi di una macchina per scrivere italiana, con la zeta in alto e la emme in fondo: chi la usava lo sa ancora con le dita
+- **mo-23** Tre metri e dieci: Una zanna di mammut che gira attorno al foglio e quasi si richiude: nella curva resta lo spazio per dire quanto è lunga
+- **mo-24** Carica a molla: Un robot di latta con la chiavetta nella gamba: sul petto, al posto delle lucine, porta le notizie della mostra
+- **mo-25** Chi tiene i fili: Il bilancino di legno in cima alla striscia e i fili che scendono oltre il bordo: la marionetta non si vede, come non si vede mai chi la muove
+- **mo-26** Acqua di selz: Un sifone di vetro blu grande come il foglio, con le notizie incise dove una volta c’era il nome della ditta
+- **mo-27** La erre va e viene: L’insegna al neon di un bar con l’ultima lettera spenta: nella mostra le insegne sono accese tutte insieme, e fanno anche rumore
+- **mo-28** Rotto e ricucito: Un piatto spaccato e tenuto insieme da graffe di ferro, come faceva il conciabrocche che passava per le strade: la crepa si vede, e il piatto serve ancora
+- **mo-29** Bello, ma che freddo: La pagina di un libro delle firme con i commenti dei visitatori, scritti a penne diverse: per una volta è il pubblico a stare in mostra
+- **mo-30** Sotto la gonna: La gabbia di cerchi d’acciaio che nel 1860 teneva larghe le gonne, senza la stoffa sopra: la moda si capisce meglio guardando l’armatura
+- **mo-31** Il quattro è blu: Un disegno da dipingere coi numeri lasciato a metà: la natura morta del museo la finisce chi viene, un numero alla volta
+- **mo-32** Cantano a mezzogiorno: Un orologio a cucù con le pigne che pendono: in sala ce ne sono sessanta, e a mezzogiorno escono tutti insieme
+
+## Ritiri
+
+- **ri-01** Ritiro, la finestra: Una finestra ad arco nel muro bianco: colline a fasce e il sole che sorge. Si guarda fuori prima di leggere
+- **ri-02** Horarium, l’anello del giorno: Le ventiquattro ore dei monaci come un anello: un colore per pregare, uno per lavorare, uno per dormire
+- **ri-03** Che cosa lasciare a casa: Due elenchi, quello da portare e quello da lasciare; il secondo è cancellato a mano voce per voce
+- **ri-04** La cella dall’alto: Una cella vista dall’alto, con i muri che fanno da cornice al foglio: letto, tavolo, sedia e la luce che entra; c’è già tutto
+- **ri-05** Tre rintocchi: Tre tondi sempre più larghi scendono nel buio come tre colpi di campana: mattino, mezzogiorno e sera; nell’ultimo ci si sta dentro
+- **ri-06** Una sedia: Un foglio di colore pieno e una sola sedia piccola in fondo: tutto lo spazio che resta è quello che si va a cercare
+- **ri-07** Eco: Tre lettere che capovolte restano uguali: ECO si specchia nel lago fermo, e la parola fa quello che dice
+- **ri-08** Sette battute d’aspetto: Il segno con cui in partitura si tace per più battute, grande come il foglio: sette battute, sette giorni di pausa
+- **ri-09** Eremo, due ore e quaranta: I cartelli del sentiero: uno, grande, manda all’eremo; l’altro, piccolo, riporta dove si era partiti
+- **ri-10** Spegnere: Un interruttore da muro grande come il foglio, premuto dalla parte dello spento: è l’unica cosa che si chiede di fare
+- **ri-11** C’è una stanza libera: La facciata della foresteria con tutte le persiane chiuse e una finestra sola aperta e accesa: è quella di chi legge
+- **ri-12** Nessun servizio: Le quattro tacche del segnale, enormi e tutte vuote: nella valle il telefono non prende, e qui è una buona notizia
+- **ri-13** Tre giorni di legna: La catasta vista di testa riempie il foglio: chi viene spacca e accatasta per l’inverno dei monaci, e parla poco perché ha da fare
+- **ri-14** Cri cri: Il buio pieno di grilli: il verso è scritto ovunque, vicino e lontano, ed è l’unica voce prevista dal programma
+- **ri-15** Lenzuola pulite: Tre lenzuola stese al sole con le mollette: per chi tutto l’anno rifà il letto a qualcuno, cinque giorni in cui lo trova fatto
+- **ri-16** Il tovagliolo col nome: Il tovagliolo arrotolato nel suo anello di legno: in refettorio è l’unica cosa personale, e chi resta una settimana ha il suo
+- **ri-17** Fino in fondo: Un pontile di assi che si stringe verso l’acqua: non porta da nessuna parte, e ci si va per questo
+- **ri-18** Si dorme: Il gatto del convento acciambellato: nessuno gli chiede di rendere, e per tre giorni nessuno lo chiede agli ospiti
+- **ri-19** L’asterisco dei salmi: Nei salmi l’asterisco a metà verso dice al coro di fermarsi un respiro: qui è grande come il foglio, perché si viene per quello
+- **ri-20** Un libro solo, intonso: Il foglio è una pagina ancora chiusa e il tagliacarte la sta aprendo: cinque giorni con un libro solo, letto alla velocità della lama
+- **ri-21** Solo andata, nella neve: Un’unica fila di impronte attraversa la neve e arriva a una casa: non ce n’è nessuna che torni indietro, almeno per una settimana
+- **ri-22** Mi ritiro: Una tartaruga rientrata del tutto nel guscio: è il modo più antico di ritirarsi, e per due giorni nessuno bussa
+- **ri-23** Risposta automatica: Il volantino è la risposta automatica della posta elettronica: tre parole enormi che al lavoro si scrivono di nascosto e qui si prendono sul serio
+- **ri-24** Remi in barca: Una barca vista dall’alto con i remi tirati dentro: per cinque giorni si va dove porta l’acqua, cioè quasi da nessuna parte
+- **ri-25** Niente in tasca: Un paio di pantaloni con le tasche rovesciate: al ritiro si arriva così, dopo aver lasciato all’ingresso chiavi, monete e telefono
+- **ri-26** E adesso?: Un nido vuoto sul ramo, con una piuma che sta ancora cadendo: il ritiro è per i genitori che hanno appena visto partire l’ultimo figlio
+- **ri-27** Il cesto dei telefoni: Il cestino del pane pieno di telefoni infilati come fette: in refettorio si mettono lì, al centro del tavolo, e nessuno allunga la mano
+- **ri-28** Prima che fischi: Una pentola a pressione che sfiata dalla valvola: è il rumore di chi non si ferma mai, e il ritiro serve ad aprirla piano
+- **ri-29** Fare il morto: Due piedi che spuntano dall’acqua ferma: fare il morto è la prima cosa che si impara al mare e l’ultima che si riesce a fare da grandi
+- **ri-30** Ci vuole il suo tempo: Un bozzolo appeso al ramo: da fuori non succede niente, e chi ha vent’anni e deve decidere sa che cosa vuol dire
+- **ri-31** Stasera tocca a Maria: Il foglio dei turni appeso in cucina, con le due sorelle del Vangelo che si danno il cambio: una sera lava Marta e ascolta Maria, la sera dopo il contrario
+
+## Lingue antiche
+
+- **la-01** Latino, rosa rosae: La prima declinazione composta grande su due colonne, la radice chiara e le desinenze accese: la grammatica è l’illustrazione
+- **la-02** Greco, ventiquattro lettere: L’alfabeto greco intero in una griglia a scacchi; la lettera del giorno d’inizio è l’unica in un altro colore
+- **la-03** Ebraico, si comincia da destra: Una alef gigantesca tagliata a destra e tutto il testo allineato a destra: il foglio si legge nel verso della lingua
+- **la-04** Meridiana: Una meridiana sul muro con le ore latine: l’ombra è già ferma sull’ora in cui comincia il corso
+- **la-05** Tre lettere: Una radice ebraica di tre consonanti riempie il foglio, e sotto ogni lettera pendono parole nate da lì: scrivere, lettera, contratto di nozze
+- **la-06** Coccio: Un coccio nero con graffiato il nome di Temistocle, come quelli con cui gli ateniesi mandavano qualcuno in esilio: è il primo testo del corso
+- **la-07** Siste, viator: Un’iscrizione di quelle lungo le strade romane, lettere continue e triangoli fra le parole: ferma chi passa, e gli dice di leggere
+- **la-08** Parli già latino: Un muro di parole che usiamo tutti i giorni e che sono latino intatto: il corso è già cominciato senza dirlo
+- **la-09** Il duale: Due theta enormi diventano due occhi: il greco ha un numero apposta per le cose che vanno in coppia
+- **la-10** Acrostico: Uno schema da risolvere: le definizioni sono giorno, mese, luogo e prezzo, e in verticale esce la lingua del corso
+- **la-11** Aqua: Una parola latina scende come un fiume e si apre a delta: ogni ramo arriva in un paese e cambia nome
+- **la-12** Muscolo, topolino: Un topo grande come il foglio: in latino musculus è il topolino, perché il muscolo che si gonfia sembra un topo sotto la pelle
+- **la-13** La A è un bue: La A capovolta torna a essere quello che era tremila anni fa: la testa di un bue con le corna, la prima lettera dei Fenici
+- **la-14** Dove cade l’accento: I tre accenti del greco ingranditi come segnali: la voce che sale, che resta giù, che sale e ridiscende
+- **la-15** Gira lo stilo: Una tavoletta di cera con lo stilo: la punta scrive, la spatola cancella, e Orazio consiglia di usare spesso la seconda
+- **la-16** Uno, due, tre a Babilonia: Cunei premuti nell’argilla, i veri numeri babilonesi: chi arriva in fondo sa già leggere il giorno del laboratorio
+- **la-17** Cinque finali: La nun in fine di parola scende sotto la riga e attraversa tutta la striscia: cinque lettere ebraiche cambiano forma quando chiudono
+- **la-18** Eureka: La vasca di Archimede che trabocca con dentro la parola giusta: il perfetto greco, ho trovato e adesso lo so
+- **la-19** Brekekekex: Il verso delle rane di Aristofane riempie lo stagno da riva a riva: il primo greco che si impara gridando
+- **la-20** Marco, al vocativo: Un nome gridato attraverso la strada: in latino chi chiama Marcus cambia la fine, e quella e rossa è già una lezione
+- **la-21** Una V, tre verbi: Una sola V enorme fa da iniziale a venni, vidi e vinsi: tre perfetti latini con la stessa apertura e la stessa fine
+- **la-22** Cavallo di fiume: Un ippopotamo che affiora: il suo nome è fatto di due parole greche, cavallo e fiume, e chi lo smonta ha già capito come funzionano i composti
+- **la-23** Lavabo è un verbo: Un lavandino di ceramica grande come il foglio: il suo nome è un futuro latino, laverò, la prima parola che il prete diceva sciacquandosi le mani
+- **la-24** Magister, minister: Una pila stilo larga quanto il foglio: magister viene da magis, più, e minister da minus, meno, e i due poli sono già scritti sopra
+- **la-25** Calida non calda: L’Appendix Probi, l’elenco di un maestro che correggeva gli errori: a sinistra il latino giusto, a destra quello sbagliato, che poi è diventato l’italiano
+- **la-26** Come si taglia il prato: La scrittura greca più antica andava avanti e indietro, con le lettere girate al ritorno: il tagliaerba fa lo stesso giro e lascia la frase sul prato
+- **la-27** Dag è un pesce: Dalla cuccia del cane esce un pesce: in ebraico dag vuol dire pesce, ed è solo il primo scherzo che la lingua fa a chi sa l’inglese
+- **la-28** S.V.B.E.E.V.: La sigla con cui i Romani aprivano le lettere, sei iniziali al posto di sei parole: è lo stesso gesto di chi oggi scrive tvb
+- **la-29** In girum imus nocte: Le falene attorno alla lampadina e il verso che le racconta: in girum imus nocte et consumimur igni si legge uguale anche da destra
+- **la-30** Pecunia, la pecora: Una pecora salvadanaio con la moneta a mezz’aria: pecunia viene da pecus, il bestiame, perché la prima ricchezza belava
+- **la-31** Cave canem: Il cane fatto di tessere come quello sulla soglia di Pompei: cave è un imperativo, e la prima parola che si imparava entrando in casa altrui
+- **la-32** Quante orecchie: Tre vasi con quattro, tre e nessun manico: le parole di una tavoletta di Pilo contavano le orecchie, i disegni accanto erano d’accordo, e la lineare B fu decifrata davvero
+- **la-33** Incontro al becco: Il pulcino di quaglia dei geroglifici, grande come il foglio: le bestie guardano sempre verso l’inizio della riga, quindi si legge andando incontro al becco
+- **la-34** Nai vuol dire sì: La parola greca che inganna tutti al primo giorno: ναί sembra un no e vuol dire sì, e grande così non si dimentica più
+- **la-35** Candidatus, il fustino: Un fustino di detersivo come quelli della pubblicità: candidatus era chi si presentava alle elezioni con la toga sbiancata con il gesso
+- **la-36** Ubi, quo, unde, qua: Una gallina e il suo pollaio spiegano i quattro complementi di luogo: ci sta, ci va, ne esce, ci passa attraverso
+
+## Stampati coordinati
+
+- **st-01** Segnalibro, fin qui: Una mano che indica la riga: il segnalibro fa una cosa sola, dire dove ci si è fermati, e la dice a voce alta
+- **st-02** La legatrice: Il biglietto è cucito come un libro: il filo rosso gira attorno ai nervi del dorso, sottolinea il nome e finisce nell’ago
+- **st-03** Chiedimi di: Il cartellino da convegno è un fumetto: oltre al nome dice di che cosa attaccare discorso
+- **st-04** Nove giorni in piazza: Una corda di bandierine passa da un’anta all’altra del pieghevole: ogni bandierina è un giorno della festa
+- **st-05** Totem della biblioteca, la pila: Una pila di libri alta quanto una persona: ogni dorso porta un’informazione, e chi si avvicina la legge come davanti a un comodino pieno
+- **st-06** Una lettera di grazie: Il retro di una busta di posta aerea con il lembo ancora chiuso: il ringraziamento arriva per posta, come una volta
+- **st-07** Guardaroba, 47: Il numero sta a cavallo dello strappo: mezza cifra resta al cappotto, mezza va in tasca, e solo insieme fanno quarantasette
+- **st-08** Carta della foresteria: La chiave della camera appesa al bordo della carta intestata, lunga quasi quanto il foglio: la lettera comincia già aprendo
+- **st-09** Guida di pesca, il galleggiante: Il biglietto è tagliato dal pelo dell’acqua e il galleggiante sta fermo a metà: è quello che un pescatore guarda tutto il giorno
+- **st-10** Ci sposiamo, il papillon: Il foglio è lo sposo già vestito: la giacca si chiude verso il basso e la notizia sta sul bianco della camicia, sotto il papillon
+- **st-11** Tavolo dei piselli: Il segnatavolo è un baccello aperto con sei piselli, uno per invitato: chi legge il suo nome sa già accanto a chi si siede
+- **st-12** Seminami, il girasole: Il ricordo del battesimo è una bustina di semi: davanti c’è il girasole com’è a luglio, dentro ci sono cinque semi e il resto tocca a chi la riceve
+- **st-13** L’indirizzo lungo: La busta porta l’indirizzo come lo direbbe un vicino: niente numero civico, ma con queste parole la lettera arriva lo stesso
+- **st-14** Quarto classificato: La coccarda che nessuno consegna mai, quella del quarto: grande come mezzo attestato, con il numero dove di solito c’è l’uno
+- **st-15** Sotto la cloche: Il menu è servito sotto un coprivivande d’argento che riempie mezzo foglio: si legge che cosa c’è, ma la sorpresa resta coperta
+- **st-16** Buono: Una parola che dice due cose: è un buono regalo e il pranzo è buono. Riempie il cartoncino da un bordo all’altro e non serve altro
+- **st-17** La tessera degli attrezzi: Una brugola gira attorno alla tessera: è l’attrezzo che tutti hanno in un cassetto e nessuno trova, e qui si prende in prestito
+- **st-18** Saluti dalla nebbia: Una cartolina in cui non si vede niente, tranne la punta del campanile: chi conosce la pianura a novembre sa che è una veduta fedele
+- **st-19** Segnalibro, la giraffa: Un collo di giraffa lungo quanto il segnalibro: la testa sporge dal libro chiuso e la sala ragazzi ritrova la pagina da lontano
+- **st-20** Raduno dei bassotti: Il bassotto è lungo quanto il pieghevole: chiuso si vede solo il muso, e per arrivare alla coda bisogna aprire tutte e tre le ante
+- **st-21** Non ora, il bradipo: Il cartellino si appende alla maniglia e il bradipo si appende al buco del cartellino: nessuno ha il coraggio di bussare
+- **st-22** Lotteria, primo premio: Sul biglietto della lotteria c’è solo quello che tutti vogliono: il prosciutto del primo premio, appeso e più grande del numero
+- **st-23** Posso?: Il cartoncino sul tavolo del bar fa lui la domanda che nessuno osa fare a uno sconosciuto: la parola occupa tutto, la risposta è già scritta sotto
+- **st-24** Auguri, in ritardo: La lumaca porta la candelina accesa sul guscio: gli auguri sono partiti il giorno giusto, è lei che è andata al suo passo
+- **st-25** Carta dell’orto, il ravanello: Un ravanello coricato in fondo al foglio, con la radice così lunga che diventa la riga sopra l’indirizzo
+- **st-26** Ripeto, il pappagallo: Il foglietto dei messaggi presi al telefono affidato a chi ripete per mestiere: un pappagallo alto quanto il foglio, che riferisce e non commenta
+- **st-27** Il torsolo va fuori il lunedì: Il calendario della raccolta si attacca al frigo e comincia da quello che si ha in mano: un torsolo di mela, e il giorno in cui buttarlo
+- **st-28** No, è la mia: La targhetta della valigia risponde per prima, a voce alta, a chi la sta già tirando giù dal nastro convinto che sia la sua
+
+## Post e storie
+
+- **so-01** Sveglia alle 5.30: La schermata della sveglia di un telefono, con il sole che spunta dietro il tasto: per una volta suona per andare a pregare
+- **so-02** Torniamo subito: Il cartello appeso alla porta del negozio, storto come sempre: l’avviso di chiusura che nessuno scambia per un altro
+- **so-03** Restano sette posti: La pianta del teatro con le poltrone occupate e sette ancora gialle: il numero si conta con gli occhi
+- **so-04** Porta una sedia: L’invito a cena come arriva davvero, in una chiacchierata di messaggi: la battuta finale è l’unica cosa da portare
+- **so-05** Piove: Un ombrello largo quanto il foglio tiene all’asciutto l’avviso: da una parte dove non si va, dall’altra dove si va
+- **so-06** Trecentododici coperte: Il risultato della raccolta come una pila di coperte piegate: il numero sta sopra la pila, come se la schiacciasse
+- **so-07** Organo dal vivo: Undici canne d’organo messe in scala disegnano il triangolo del tasto «play»: concerto e diretta in un segno solo
+- **so-08** La grotta: Il telefono diventa roccia scura e l’icona della Natività si vede solo da un’apertura spezzata: si guarda dentro la grotta
+- **so-09** Sta arrivando lunedì: Una pinna di squalo taglia l’acqua e sotto c’è scritto lunedì: la scadenza delle iscrizioni si avvicina così, senza far rumore
+- **so-10** In pausa, il ghiacciolo doppio: I due stecchi del ghiacciolo doppio hanno la forma del tasto pausa: l’oratorio si ferma d’agosto e si capisce prima di leggere
+- **so-11** Notte bianca, il cornetto: Al posto della luna c’è un cornetto: la notte bianca finisce al forno, quando escono i primi della mattina
+- **so-12** Otto mani, il polpo: Un polpo da solo basterebbe a spostare le sedie: l’appello chiede otto mani, e chi guarda le conta
+- **so-13** Ammonito: Il cartellino giallo dell’arbitro, alzato in faccia a chi rimanda: dietro si vede già spuntare il rosso
+- **so-14** Ping pong: Una racchetta rossa e la pallina appena partita: due tondi di misura diversa bastano a far sentire il rumore del torneo
+- **so-15** Piccante davvero: Un peperoncino solo, più lungo del titolo: per una cena calabrese è l’avviso più onesto che si possa dare
+- **so-16** Uno per cento: La batteria quasi scarica, grande come lo schermo: è la spia che tutti prendono sul serio, e qui parla della persona che ha il telefono in mano
+- **so-17** Uno da leggere: Il bollino rosso della notifica, quello che nessuno riesce a lasciare lì: conta il posto ancora libero nel coro
+- **so-18** L’hai letto: Le due spunte blu dei messaggi, enormi: chi ha organizzato la gita sa che l’avviso è stato letto, e adesso aspetta il sì
+- **so-19** Apri le orecchie: Un cotton fioc attraversa lo schermo da un angolo all’altro: è l’invito più schietto ad ascoltare un podcast
+- **so-20** Boh: La risposta che danno tutti a tredici anni, scritta così grande da diventare una cosa seria: l’incontro sulle scuole comincia da lì
+- **so-21** Ancora tre giorni: Cinque fiammiferi in fila: due sono già bruciati, il terzo è acceso adesso. Il conto dei giorni si fa guardando quelli che restano
+- **so-22** È finita la neve: Del pupazzo di neve restano la pozza, la carota, la sciarpa e i bottoni: il campetto è di nuovo libero
+- **so-23** Lo vedi anche tu: Un quadro appeso storto: chi si ferma con la voglia di raddrizzarlo è la persona che la mostra sta cercando
+- **so-24** Una storia di san Nicola: L’icona sta nel tondo colorato che sui telefoni annuncia una storia nuova: questa ha quasi diciassette secoli e si racconta ancora
+- **so-25** Ah ah ah, basta: La risata riempie il quadrato da un bordo all’altro e continua fuori: in mezzo c’è l’unica parola che si riesce a dire quando si ride così
+- **so-26** Zero negativo: Il gruppo sanguigno che manca, scritto come sull’etichetta della sacca e grande quanto lo schermo: chi ce l’ha si sente chiamato
+- **so-27** Fino a taaaardi: La parola tardi va a capo quattro volte perché non finisce mai: è l’orario della biblioteca nelle settimane degli esami
+- **so-28** Si vede casa mia: Una mongolfiera più grande dello schermo, ancora legata al prato: si sale di trenta metri e tutti cercano il proprio tetto

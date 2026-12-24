@@ -1,0 +1,19 @@
+{
+ "id": "af-12",
+ "nome": "Puntini di sospensione",
+ "area": "af",
+ "idea": "Tre dischi neri sulla stessa linea di base, grandi come tre punti che non finiscono: il testo comincia dopo il terzo, dove Platone ha smesso di scrivere",
+ "formato": "DLo",
+ "colori": {"carta":"#6fcfb4","nero":"#0c1f1b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Puntini"],
+  ["e",32,66,22.5,{"f":"nero","n":"Punto"}],
+  ["e",82,66,22.5,{"f":"nero","n":"Punto"}],
+  ["e",132,66,22.5,{"f":"nero","n":"Punto"}],
+  ["liv","Testi"],
+  ["t",9.5,11,192,"Quello che Platone non scrisse",{"f":"archivo","adatta":1,"max":36,"n":"Titolo"}],
+  ["t",9.5,27,145,"Aristotele parla di «dottrine non scritte» (Fisica IV, 209b). Noi ne discutiamo.",{"f":"plexc","c":12.5}],
+  ["t",161,45,42,"*Tre martedì:*\n9, 16 e 23\nnovembre 2027\nore 17.30\nDipartimento\ndi Filosofia\naula Zeta\nCastelmora",{"f":"plexc","c":13,"il":16.2,"n":"Data"}]
+ ]
+}

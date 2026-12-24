@@ -1,0 +1,21 @@
+{
+ "id": "co-56",
+ "nome": "Rompere il vetro",
+ "area": "co",
+ "idea": "La scatola rossa dell’allarme con il vetrino da rompere, grande come il foglio: a scuola la vedono tutti ogni giorno e nessuno sa che cosa succede dopo",
+ "formato": "A6",
+ "colori": {"carta":"#e2231f","bianco":"#ffffff","nero":"#17110f","vetro":"#dfeeee"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scatola"],
+  ["d","M14,9h77a5,5,0,0,1,5,5v68a5,5,0,0,1,-5,5h-77a5,5,0,0,1,-5,-5v-68a5,5,0,0,1,5,-5z",{"f":"vetro","n":"Vetro"}],
+  ["d","M14,9h77a5,5,0,0,1,5,5v68a5,5,0,0,1,-5,5h-77a5,5,0,0,1,-5,-5v-68a5,5,0,0,1,5,-5z",{"s":"nero","sp":1.6,"n":"Cornice"}],
+  ["e",52.5,61,17,{"f":"nero","n":"Pulsante"}],
+  ["e",52.5,61,13.4,{"s":"vetro","sp":0.8}],
+  ["d","M84 9L70 26L77 33L62 45M70 26L60 27M77 33L95 40",{"s":"nero","sp":0.6,"n":"Crepa"}],
+  ["liv","Testi"],
+  ["t",14,16,60,"Rompere\nil vetro",{"f":"plexc","v":"b","c":31,"il":32,"n":"Titolo"}],
+  ["t",9,95,87,"Convegno sulla sicurezza a scuola,\ncon prova di evacuazione alle 11.17",{"f":"plexc","c":13,"il":17,"col":"bianco","v":"sb"}],
+  ["t",9,114,87,"*Martedì 30 novembre 2027, dalle 9 alle 13*\nScuola media di via Garibaldi, Castelmora\nBidelli, vigili del fuoco, due classi seconde",{"f":"plexc","c":12,"il":16.2,"col":"bianco","n":"Data"}]
+ ]
+}

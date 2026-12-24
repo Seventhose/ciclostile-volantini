@@ -1,0 +1,22 @@
+{
+ "id": "so-01",
+ "nome": "Sveglia alle 5.30",
+ "area": "so",
+ "idea": "La schermata della sveglia di un telefono, con il sole che spunta dietro il tasto: per una volta suona per andare a pregare",
+ "formato": "ST",
+ "colori": {"carta":"#121a33","sole":"#ff9a3c","crema":"#fff3df","nero":"#fff3df","scuro":"#121a33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sole"],
+  ["e",54,196,62,{"f":"sole","n":"Sole che sorge"}],
+  ["liv","Tasto"],
+  ["d","M20.5,156H87.5A8.5,8.5,0,0,1,96,164.5V164.5A8.5,8.5,0,0,1,87.5,173H20.5A8.5,8.5,0,0,1,12,164.5V164.5A8.5,8.5,0,0,1,20.5,156Z",{"f":"scuro","n":"Tasto"}],
+  ["e",20.5,164.5,6.6,{"f":"sole","n":"Cursore"}],
+  ["liv","Testi"],
+  ["t",10,26,88,"mercoledì 22 dicembre 2027",{"f":"jost","c":17,"al":"c","n":"Data"}],
+  ["t",8,40,92,"5.30",{"f":"jost","v":"l","adatta":1,"max":170,"al":"c","n":"Titolo"}],
+  ["t",10,88,88,"Le Lodi nel giorno\npiù corto dell’anno",{"f":"jost","v":"m","c":24,"il":31,"al":"c"}],
+  ["t",10,113,88,"Abbazia di San Girolamo\nDopo, caffè per tutti",{"f":"jost","c":16,"il":23,"al":"c"}],
+  ["t",32,162.3,60,"scorri per alzarti",{"f":"jost","c":16}]
+ ]
+}

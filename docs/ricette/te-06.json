@@ -1,0 +1,24 @@
+{
+ "id": "te-06",
+ "nome": "I tre Cappadoci",
+ "area": "te",
+ "idea": "Tre arcate piene, tre nomi, tre sere: i Padri sono presentati come architettura, senza ritratti inventati",
+ "formato": "A5o",
+ "colori": {"carta":"#ecdcc3","terra":"#9c3f24","polvere":"#3d6474","oliva":"#666327","nero":"#2a1c15"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Arcate"],
+  ["d","M0 120V29.5A29.5 29.5 0 0 1 59 29.5V120Z",{"x":12,"y":36,"f":"terra"}],
+  ["d","M3 120V29.5A26.5 26.5 0 0 1 56 29.5V120",{"x":12,"y":36,"s":"carta","sp":0.5}],
+  ["d","M0 120V29.5A29.5 29.5 0 0 1 59 29.5V120Z",{"x":75.5,"y":36,"f":"polvere"}],
+  ["d","M3 120V29.5A26.5 26.5 0 0 1 56 29.5V120",{"x":75.5,"y":36,"s":"carta","sp":0.5}],
+  ["d","M0 120V29.5A29.5 29.5 0 0 1 59 29.5V120Z",{"x":139,"y":36,"f":"oliva"}],
+  ["d","M3 120V29.5A26.5 26.5 0 0 1 56 29.5V120",{"x":139,"y":36,"s":"carta","sp":0.5}],
+  ["liv","Testi"],
+  ["t",12,12,110,"I tre Cappadoci",{"f":"cardo","v":"b","c":32}],
+  ["t",126,12,72,"Mercoledì di Quaresima 2027, ore 21\nCripta di San Basilio, Castelmora",{"f":"cardo","c":12,"il":16.5,"al":"r"}],
+  ["col",15,57,53,[["Basilio",{"c":24,"v":"b"}],5,["di Cesarea",{"c":16,"v":"i"}],14,["Lo Spirito Santo",{"c":14}],14,["3 marzo",{"c":21,"v":"b"}],7,["lettura e commento\ncon testo a fronte",{"c":12,"il":16}]],{"f":"cardo","al":"c","col":"carta"}],
+  ["col",78.5,57,53,[["Gregorio",{"c":24,"v":"b"}],5,["di Nazianzo",{"c":16,"v":"i"}],14,["I discorsi teologici",{"c":14}],14,["10 marzo",{"c":21,"v":"b"}],7,["lettura e commento\ncon testo a fronte",{"c":12,"il":16}]],{"f":"cardo","al":"c","col":"carta"}],
+  ["col",142,57,53,[["Gregorio",{"c":24,"v":"b"}],5,["di Nissa",{"c":16,"v":"i"}],14,["La vita di Mosè",{"c":14}],14,["17 marzo",{"c":21,"v":"b"}],7,["lettura e commento\ncon testo a fronte",{"c":12,"il":16}]],{"f":"cardo","al":"c","col":"carta"}]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ct-19",
+ "nome": "Da grande",
+ "area": "ct",
+ "idea": "Un’altalena vuota ancora in movimento: la Cresima per chi ha vent’anni, quaranta o sessanta e da piccolo era sceso a metà",
+ "formato": "A5",
+ "colori": {"carta":"#16324f","corda":"#f3e4c4","giallo":"#ffc933","bordo":"#d99a12","nero":"#f9efdb"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Altalena"],
+  ["l",55.34,-26.19,31.56,123.94,{"s":"corda","sp":2.2,"n":"Corda"}],
+  ["l",130.4,-14.3,106.63,135.83,{"s":"corda","sp":2.2,"n":"Corda"}],
+  ["d","M-50 0H50V9H-50Z",{"x":69.72,"y":125.93,"rot":9,"f":"giallo","n":"Sedile"}],
+  ["d","M-50 9H50V12H-50Z",{"x":69.72,"y":125.93,"rot":9,"f":"bordo","n":"Spessore"}],
+  ["e",31.48,124.43,2.2,{"f":"carta","n":"Foro"}],
+  ["e",106.55,136.32,2.2,{"f":"carta","n":"Foro"}],
+  ["liv","Testi"],
+  ["t",53.23,38.27,66,"Da\ngrande",{"f":"alegreya","v":"b","c":52,"il":50,"rot":9,"n":"Titolo"}],
+  ["t",12,156,60,"La Cresima per adulti. Si riparte da dove ci si era fermati, senza esami e senza spiegare perché ci si è messi tanto.",{"f":"alegreya","c":13,"il":17.5}],
+  ["t",80,156,57,"*Ogni lunedì alle 21, dal 10\ngennaio al 27 marzo 2028*\nSala piccola di San Marco\nCastelmora",{"f":"alegreya","c":13,"il":17.5,"n":"Data"}],
+  ["t",12,191,124,"Il primo passo è una telefonata: don Sergio, 000 000 0000",{"f":"alegreya","c":13,"il":17.5,"v":"i","col":"giallo"}]
+ ]
+}

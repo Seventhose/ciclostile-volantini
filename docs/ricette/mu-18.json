@@ -1,0 +1,24 @@
+{
+ "id": "mu-18",
+ "nome": "Tacciono le campane",
+ "area": "mu",
+ "idea": "Una raganella di legno, la voce della Settimana Santa quando le campane sono legate: ruota dentata, linguetta e manico, come la si costruisce al laboratorio",
+ "formato": "A5",
+ "colori": {"carta":"#4a1f3d","legno":"#e2a45c","scuro":"#a86a2c","ruota":"#f6d9a8","nero":"#2a0f22","crema":"#fdeedb"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Raganella"],
+  ["d","M-5 10H5L7 82C7 90 -7 90 -7 82Z",{"x":44,"y":78,"rot":-12,"f":"scuro","n":"Manico"}],
+  ["d","M-18 -22H100V-14H-18ZM-18 14H100V22H-18ZM86 -22H100V22H86Z",{"x":44,"y":78,"rot":-12,"f":"legno","n":"Telaio"}],
+  ["d","M88 -3L88 3L14 1.6V-1.4Z",{"x":44,"y":78,"rot":-12,"f":"crema","n":"Linguetta"}],
+  ["d","M12.61 -3.15L18.9 1.99L12.8 2.26L12.5 3.58L15.37 11.17L9.96 8.36L9.03 9.35L7.73 17.36L4.45 12.22L3.15 12.61L-1.99 18.9L-2.26 12.8L-3.58 12.5L-11.17 15.37L-8.36 9.96L-9.35 9.03L-17.36 7.73L-12.22 4.45L-12.61 3.15L-18.9 -1.99L-12.8 -2.26L-12.5 -3.58L-15.37 -11.17L-9.96 -8.36L-9.03 -9.35L-7.73 -17.36L-4.45 -12.22L-3.15 -12.61L1.99 -18.9L2.26 -12.8L3.58 -12.5L11.17 -15.37L8.36 -9.96L9.35 -9.03L17.36 -7.73L12.22 -4.45Z",{"x":44,"y":78,"rot":-12,"f":"ruota","n":"Ruota dentata"}],
+  ["d","M-4.4,0a4.4,4.4,0,1,1,8.8,0a4.4,4.4,0,1,1,-8.8,0z",{"x":44,"y":78,"rot":-12,"f":"scuro","n":"Perno"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Tacciono\nle campane",{"f":"dmserif","c":47,"il":44,"col":"crema","n":"Titolo"}],
+  ["t",76,99,60,"Tra-tra-tra-tra",{"f":"dmserif","v":"i","c":25,"col":"legno"}],
+  ["t",76,113,60,"Dal Gloria del Giovedì Santo a quello della Veglia le campane restano legate. Al loro posto gira la raganella: ruota, linguetta, polso.",{"f":"atkinson","c":12.5,"il":17.5,"col":"crema"}],
+  ["t",76,154,60,"Sabato 8 aprile 2028\ndalle 15 alle 18",{"f":"atkinson","v":"b","c":16,"il":22,"col":"legno","n":"Data"}],
+  ["t",76,171,60,"Falegnameria sociale\nvia dell’Olmo 3, Castelmora\nDagli otto anni in su, 6 euro",{"f":"atkinson","c":12.5,"il":17.5,"col":"crema","n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "vo-32",
+ "nome": "Candelora, la fiamma",
+ "area": "vo",
+ "idea": "Una fiamma sola, alta quanto il foglio, e nella fiamma le parole di Simeone che si cantano mentre si accendono le candele",
+ "formato": "A5",
+ "colori": {"carta":"#d9481c","giallo":"#ffc93c","luce":"#fff3cf","nero":"#3a1508"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fiamma"],
+  ["d","M0 0C.07 .22 .33 .42 .33 .67A.33 .33 0 0 1 -.33 .67C-.33 .42 -.07 .22 0 0Z",{"x":74,"y":6,"sx":212,"f":"giallo"}],
+  ["d","M0 0C.07 .22 .33 .42 .33 .67A.33 .33 0 0 1 -.33 .67C-.33 .42 -.07 .22 0 0Z",{"x":74,"y":58,"sx":156,"f":"luce"}],
+  ["liv","Testi"],
+  ["t",33,112,82,"Lumen\nad revelatiónem\ngéntium",{"f":"baskerville","v":"i","c":24,"il":32,"al":"c","n":"Titolo"}],
+  ["col",33,156,82,[["Mercoledì 2 febbraio 2028",{"f":"baskerville","c":14}],4.6,["ore 18.30",{"f":"baskerville","c":25}],7,["Benedizione delle candele,\nprocessione e Messa",{"f":"baskerville","c":11.5,"il":16.5}],5,["San Girolamo, Castelmora",{"f":"baskerville","c":11}]],{"al":"c"}]
+ ]
+}

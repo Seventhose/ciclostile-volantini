@@ -1,0 +1,21 @@
+{
+ "id": "pr-42",
+ "nome": "Il muratore, la bolla",
+ "area": "pr",
+ "idea": "Una livella che attraversa il foglio con la bolla fuori dai segni: nelle case vecchie è storto il muro, non lo strumento",
+ "formato": "A5o",
+ "colori": {"carta":"#e85c38","corpo":"#17181b","fiala":"#c8ec3c","bolla":"#f3ffc4","nero":"#17181b","bianco":"#fff6ea"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Livella"],
+  ["d","M-125 -33H125V33H-125Z",{"x":105,"y":52,"rot":-6,"f":"corpo","n":"Livella"}],
+  ["d","M-125 -28H125M-125 28H125",{"x":105,"y":52,"rot":-6,"s":"carta","sp":0.8,"n":"Spigolo"}],
+  ["d","M-56 -17H56A17 17 0 0 1 56 17H-56A17 17 0 0 1 -56 -17Z",{"x":105,"y":52,"rot":-6,"f":"fiala","n":"Fiala"}],
+  ["d","M10 -10H44A10 10 0 0 1 44 10H10A10 10 0 0 1 10 -10Z",{"x":105,"y":52,"rot":-6,"f":"bolla","n":"Bolla"}],
+  ["d","M-27 -17V17M27 -17V17",{"x":105,"y":52,"rot":-6,"s":"corpo","sp":1.5,"n":"Segni"}],
+  ["liv","Testi"],
+  ["t",12,107,96,"Quasi dritto",{"f":"archivo","adatta":1,"max":60,"col":"nero","n":"Titolo"}],
+  ["t",12,124,90,"Muri, tramezzi, intonaci, pavimenti.\nPrima misuro, poi dico quanto è storto.",{"f":"plex","c":12.5,"il":17.5,"col":"nero"}],
+  ["t",124,107,76,"*Ivo Castagna, muratore*\nvia dei Fornaciai 3, Castelmora\nsopralluogo gratis il sabato\n000 000 0000",{"f":"plex","c":12.5,"il":17.5,"col":"nero"}]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "cs-03",
+ "nome": "Manifesto a tutta pagina",
+ "area": "cs",
+ "idea": "Un solo blocco di testo giustificato riempie il foglio; le parole in rosso, lette da sole, formano il titolo",
+ "formato": "A5",
+ "colori": {"carta":"#fbf7ec","nero":"#1a1917","rosso":"#c1291a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Un centro studi non è una scuola e non è un partito. Non dà voti, non rilascia patenti e non ha fretta. È una stanza con un tavolo lungo, dove qualcuno ha pensato di {rosso|*leggere*} un libro difficile e ha chiesto agli altri di farlo {rosso|*insieme.*} Qui il professore ascolta il fabbro e lo studente corregge il professore. Si litiga sulle virgole, si beve il caffè cattivo, si torna a casa {rosso|*senza*} aver concluso nulla e con la testa piena. Chi cerca risposte pronte resterà deluso. Chi ha domande antiche troverà compagnia. La porta è aperta dal lunedì al venerdì, dalle 17 alle 21. {rosso|*Fretta*} esclusa.",{"f":"alegreya","c":21.6,"il":28.4,"al":"j"}],
+  ["liv","Filetti"],
+  ["r",12,183,124,0.6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,189,124,"*Centro studi di Castelmora*, via Lunga 40, secondo piano.",{"f":"alegreya","c":13}]
+ ]
+}

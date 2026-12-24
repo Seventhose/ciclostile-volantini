@@ -1,0 +1,30 @@
+{
+ "id": "te-42",
+ "nome": "Zero a zero",
+ "area": "te",
+ "idea": "Il segnapunti a cartelle dei campetti fermo sullo zero a zero: domenicani e gesuiti discussero dieci anni sulla grazia davanti ai papi, e nel 1607 Paolo V li mandò a casa senza vincitore",
+ "formato": "A4o",
+ "colori": {"carta":"#0a6239","cartella":"#17191b","bianco":"#ffffff","giallo":"#ffe14a","nero":"#0c1f16"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segnapunti"],
+  ["r",14,41,130,101,{"f":"cartella","n":"Cartella"}],
+  ["d","M35,41A5,5,0,0,1 45,41V46M35 41V46",{"s":"bianco","sp":1.8,"tondo":1,"n":"Anello"}],
+  ["d","M113,41A5,5,0,0,1 123,41V46M113 41V46",{"s":"bianco","sp":1.8,"tondo":1,"n":"Anello"}],
+  ["r",153,41,130,101,{"f":"cartella","n":"Cartella"}],
+  ["d","M174,41A5,5,0,0,1 184,41V46M174 41V46",{"s":"bianco","sp":1.8,"tondo":1,"n":"Anello"}],
+  ["d","M252,41A5,5,0,0,1 262,41V46M252 41V46",{"s":"bianco","sp":1.8,"tondo":1,"n":"Anello"}],
+  ["liv","Testi"],
+  ["t",14,54.5,130,"0",{"f":"archivo","c":300,"al":"c","col":"bianco","n":"Zero"}],
+  ["t",153,54.5,130,"0",{"f":"archivo","c":300,"al":"c","col":"bianco","n":"Zero"}],
+  ["liv","Taglio"],
+  ["r",14,91,130,0.9,{"f":"carta","n":"Taglio"}],
+  ["r",153,91,130,0.9,{"f":"carta","n":"Taglio"}],
+  ["liv","Testi"],
+  ["t",14,14,130,"DOMENICANI",{"f":"bebas","c":58,"al":"c","col":"bianco","n":"Titolo"}],
+  ["t",153,14,130,"GESUITI",{"f":"bebas","c":58,"al":"c","col":"giallo","n":"Titolo"}],
+  ["t",14,155,130,"Grazia e libero arbitrio, dal 1597 al 1607: due squadre di teologi, decine di sedute e nessuna sentenza. Paolo V ordinò solo di non insultarsi più.",{"f":"atkinson","c":15.5,"il":21.5,"col":"bianco"}],
+  ["t",153,155,130,"*Martedì 9 novembre 2027, ore 21*\nPolisportiva San Domenico, campo coperto\nviale dello Sport 4, Castelmora",{"f":"atkinson","c":15.5,"il":21.5,"col":"bianco","n":"Data"}],
+  ["t",14,189,269,"Due relatori per parte, un arbitro col cronometro. Il pubblico non vota.",{"f":"atkinson","v":"b","c":15.5,"col":"giallo"}]
+ ]
+}

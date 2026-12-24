@@ -1,0 +1,17 @@
+{
+ "id": "te-12",
+ "nome": "Rosa mystica",
+ "area": "te",
+ "idea": "Rosa araldica a cinque petali grande quasi quanto il foglio, circondata dai titoli delle litanie scritti in tondo",
+ "formato": "A5",
+ "colori": {"carta":"#f4dcd4","rosso":"#ae2a3f","verde":"#2d5037","oro":"#e6b34d","nero":"#3b1220"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Rosa"],
+  ["fig","rosa",74,25,78,{"al":"c","f":"rosso","f2":"oro","f3":"verde","hmax":78}],
+  ["liv","Scritta in tondo"],
+  ["arcoTesto",74,64,49,"ROSA MYSTICA · TURRIS DAVIDICA · DOMUS AUREA · JANUA CÆLI ·",{"f":"cormorant","v":"sb","c":21,"sp":135,"col":"nero"}],
+  ["liv","Testi"],
+  ["col",12,131,124,[["Maria tra Oriente\ne Occidente",{"c":32,"il":35,"v":"sb"}],7.5,["Convegno di mariologia",{"c":18,"v":"sbi","col":"rosso"}],9,["*Sabato 8 maggio 2027, dalle 9.30 alle 17*\nSantuario della Madonna del Roseto, sala dei pellegrini.\nRelazioni sulle litanie, sull’inno Acatisto e sulle feste comuni.",{"c":14,"il":18.5}]],{"f":"cormorant","v":"sb","al":"c"}]
+ ]
+}

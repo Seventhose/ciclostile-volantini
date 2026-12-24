@@ -1,0 +1,27 @@
+{
+ "id": "af-25",
+ "nome": "Un gallo ad Asclepio",
+ "area": "af",
+ "idea": "Le ultime parole di Socrate parlano di un debito, così l’avviso è una ricevuta da cassa: una voce sola, un gallo, ancora da saldare",
+ "formato": "A6",
+ "colori": {"carta":"#ef6a2c","bianco":"#fffdf6","nero":"#1c1512"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ricevuta"],
+  ["d","M12 -3H93V134L88.5,140L84,134L79.5,140L75,134L70.5,140L66,134L61.5,140L57,134L52.5,140L48,134L43.5,140L39,134L34.5,140L30,134L25.5,140L21,134L16.5,140L12,134Z",{"f":"bianco","n":"Ricevuta"}],
+  ["liv","Testi"],
+  ["t",18,10,69,"ATENE, 399 a.C.\ndebitore: Socrate\ncreditore: Asclepio",{"f":"courier","c":10.5,"il":14}],
+  ["t",18,32,69,"1 gallo",{"f":"courier","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["liv","Filetti"],
+  ["d","M18 27H87",{"s":"nero","sp":0.4}],
+  ["d","M18 49.5H87",{"s":"nero","sp":0.4}],
+  ["d","M18 88H87",{"s":"nero","sp":0.4}],
+  ["liv","Testi"],
+  ["t",18,54,40,"da saldare",{"f":"courier","c":10.5,"il":14,"v":"b"}],
+  ["t",57,54,30,"Fedone 118a",{"f":"courier","c":10.5,"il":14,"al":"r"}],
+  ["t",18,63,69,"Perché morendo si ricorda\ndi un gallo? Ventiquattro\nsecoli di risposte, lette\nin una sera.",{"f":"courier","c":10.5,"il":14}],
+  ["t",18,93,69,"Mercoledì 26\ngennaio 2028, ore 21",{"f":"courier","v":"b","c":14,"il":18,"n":"Data"}],
+  ["t",18,110,69,"Dipartimento di Filosofia\naula Zeta, Castelmora\nIngresso: niente.",{"f":"courier","c":10.5,"il":14}]
+ ]
+}

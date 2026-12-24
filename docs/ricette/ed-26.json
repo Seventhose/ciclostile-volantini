@@ -1,0 +1,18 @@
+{
+ "id": "ed-26",
+ "nome": "Lampeggia",
+ "area": "ed",
+ "idea": "Il cursore del programma di scrittura, da solo sulla pagina bianca: acceso, spento, acceso. Chi scrive lo guarda da settimane, e qui trova una stanza per farlo in compagnia",
+ "formato": "A4",
+ "colori": {"carta":"#fdfdfc","nero":"#101114","blu":"#2340ff","grigio":"#5e626b"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cursore"],
+  ["r",14,18,13,168,{"f":"blu","n":"Cursore"}],
+  ["liv","Testi"],
+  ["t",42,146,150,"Sono due mesi\nche lampeggia.",{"f":"plex","v":"sb","c":48,"il":54,"n":"Titolo"}],
+  ["t",42,206,154,"Quattro sere in una stanza con altri dieci che non riescono a cominciare. Si spegne il telefono, si scrive per due ore, nessuno legge niente a nessuno.",{"f":"plex","c":16.5,"il":24}],
+  ["t",42,246,154,"*Ogni lunedì alle 20.30, dal 7 al 28 febbraio 2028*\nBiblioteca comunale, via Garibaldi 12, Castelmora\nGratis, c’è il tè. Marta, 000 000 0000",{"f":"plex","c":16.5,"il":24,"n":"Data"}]
+ ]
+}

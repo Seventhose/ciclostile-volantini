@@ -1,0 +1,28 @@
+{
+ "id": "cs-37",
+ "nome": "Il nome del cane",
+ "area": "cs",
+ "idea": "Otto pallini in una casella: dietro c’è quasi sempre il nome del cane, e il corso comincia proprio da lì",
+ "formato": "A5o",
+ "colori": {"carta":"#3423c4","bianco":"#ffffff","rosa":"#ffb3c7","giallo":"#ffe14d","nero":"#15104a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Casella"],
+  ["d","M18,27h174a6,6,0,0,1,6,6v24a6,6,0,0,1,-6,6h-174a6,6,0,0,1,-6,-6v-24a6,6,0,0,1,6,-6z",{"f":"bianco","n":"Casella"}],
+  ["d","M18,27h174a6,6,0,0,1,6,6v24a6,6,0,0,1,-6,6h-174a6,6,0,0,1,-6,-6v-24a6,6,0,0,1,6,-6z",{"s":"giallo","sp":1.6,"n":"Bordo acceso"}],
+  ["e",29,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",47.6,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",66.2,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",84.8,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",103.4,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",122,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",140.6,45,6,{"f":"nero","n":"Pallino"}],
+  ["e",159.2,45,6,{"f":"nero","n":"Pallino"}],
+  ["r",172,34,1.4,22,{"f":"carta","n":"Cursore"}],
+  ["liv","Testi"],
+  ["t",12,14,100,"La tua password",{"f":"jost","v":"m","c":19,"col":"bianco"}],
+  ["t",12,75,186,"Non era il nome del cane?",{"f":"jost","v":"b","adatta":1,"max":48,"col":"giallo","n":"Titolo"}],
+  ["t",12,101,84,"Tre pomeriggi per mettere in ordine le proprie chiavi digitali, riconoscere un messaggio falso e non avere più il foglietto sotto la tastiera.",{"f":"jost","c":13,"il":18.5,"col":"bianco"}],
+  ["t",110,101,88,"*Mercoledì 10, 17 e 24 novembre 2027*\nore 16, Centro studi, via Lunga 40\nPer chi ha più di sessant’anni, e per i figli\nche rispondono sempre al telefono.",{"f":"jost","c":13,"il":18.5,"col":"bianco","n":"Data"}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "ri-12",
+ "nome": "Nessun servizio",
+ "area": "ri",
+ "idea": "Le quattro tacche del segnale, enormi e tutte vuote: nella valle il telefono non prende, e qui è una buona notizia",
+ "formato": "A4",
+ "colori": {"carta":"#1e4a38","salvia":"#a9c8a4","crema":"#f6f0dc","nero":"#12291f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tacche"],
+  ["d","M18,174v-40q0 -4 4 -4h30q4 0 4 4v40q0 4 -4 4h-30q-4 0 -4 -4z",{"s":"salvia","sp":1.8,"n":"Tacca vuota"}],
+  ["d","M63,174v-76q0 -4 4 -4h30q4 0 4 4v76q0 4 -4 4h-30q-4 0 -4 -4z",{"s":"salvia","sp":1.8,"n":"Tacca vuota"}],
+  ["d","M108,174v-112q0 -4 4 -4h30q4 0 4 4v112q0 4 -4 4h-30q-4 0 -4 -4z",{"s":"salvia","sp":1.8,"n":"Tacca vuota"}],
+  ["d","M153,174v-148q0 -4 4 -4h30q4 0 4 4v148q0 4 -4 4h-30q-4 0 -4 -4z",{"s":"salvia","sp":1.8,"n":"Tacca vuota"}],
+  ["liv","Testi"],
+  ["t",14,20,100,"Nessun\nservizio",{"f":"plex","v":"l","c":60,"il":63,"col":"crema","n":"Titolo"}],
+  ["t",14,200,84,"In fondo alla valle il telefono non prende e la radio nemmeno. C’è un numero fisso in portineria, per le cose serie. Tutto il resto aspetta lunedì.",{"f":"plex","c":15,"il":21.5,"col":"crema"}],
+  ["t",112,200,84,"Da venerdì 4 a domenica\n6 febbraio 2028",{"f":"plex","v":"sb","c":19,"il":26,"col":"salvia","n":"Data"}],
+  ["t",112,221,84,"Casa di Santa Marina\nalta valle del Sorgo\nVenti camere, 95 euro con i pasti",{"f":"plex","c":15,"il":21.5,"col":"crema","n":"Luogo"}],
+  ["t",14,272,182,"Per prenotare si telefona, da casa: 000 000 0000",{"f":"plex","c":15,"col":"salvia"}]
+ ]
+}

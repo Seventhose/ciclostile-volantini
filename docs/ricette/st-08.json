@@ -1,0 +1,24 @@
+{
+ "id": "st-08",
+ "nome": "Carta della foresteria",
+ "area": "st",
+ "idea": "La chiave della camera appesa al bordo della carta intestata, lunga quasi quanto il foglio: la lettera comincia già aprendo",
+ "formato": "A4",
+ "colori": {"carta":"#ffffff","verde":"#1c5a47","nero":"#1e2321"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Chiave"],
+  ["d","M146,34a26,26,0,1,1,52,0a26,26,0,1,1,-52,0zM157,34a15,15,0,1,0,30,0a15,15,0,1,0,-30,0z",{"f":"verde","n":"Anello"}],
+  ["r",158,60,28,5,{"f":"verde","n":"Collare"}],
+  ["r",161,68,22,4,{"f":"verde","n":"Collare"}],
+  ["r",166.5,58,11,202,{"f":"verde","n":"Canna"}],
+  ["d","M168 206H146V218H152V224H146V236H152V242H146V250H168Z",{"f":"verde","n":"Ingegno"}],
+  ["liv","Spago"],
+  ["d","M170 49C166 30 176 14 172 -3",{"s":"nero","sp":0.9,"n":"Spago"}],
+  ["liv","Testi"],
+  ["t",20,20,116,"Foresteria\ndi San Girolamo",{"f":"garamond","v":"b","c":32,"il":34,"col":"verde","n":"Titolo"}],
+  ["t",20,62,112,"Castelmora, lunedì 4 ottobre 2027",{"f":"garamond","c":13,"n":"Data"}],
+  ["t",20,80,112,"Gentile signora Ricasoli,\n \nla camera 6 è sua da venerdì 15 a lunedì 18 ottobre 2027. È quella d’angolo, con la finestra sull’orto: al mattino si sentono le campane, meglio saperlo prima.\n \nLa chiave la trova nella cassetta accanto al portone. Il pranzo è alle 12.30, la cena alle 19.15; chi arriva dopo trova la minestra in caldo. Gli asciugamani ci sono, le ciabatte no.\n \nPer il conto facciamo alla partenza: quaranta euro a notte, oppure quello che può.\n \nA presto,\nfra Ilario, foresterario",{"f":"garamond","c":14,"il":21}],
+  ["t",20,262,120,"Abbazia di San Girolamo, strada dei Pini, Castelmora\n000 000 0000, foresteria@sangirolamo.example",{"f":"garamond","c":11.5,"il":16.5,"col":"verde"}]
+ ]
+}

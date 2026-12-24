@@ -1,0 +1,33 @@
+{
+ "id": "at-14",
+ "nome": "Bibliografia ragionata",
+ "area": "at",
+ "idea": "Un elenco alfabetico fitto da fondo di volume: la relatrice sta al suo posto fra la R e la S, ma è l’unica in rosso e l’unica viva",
+ "formato": "A4",
+ "colori": {"carta":"#fdfbf5","grigio":"#5f5a54","nero":"#1b1917","rosso":"#c3201a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,17,182,"Bibliografia",{"f":"spectral","v":"b","adatta":1,"max":92,"n":"Titolo"}],
+  ["t",14,56,182,"Albani, _Il commento perduto_, Castelmora, 1911.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,64.6,182,"Bressan, _Note sul salterio di Verna_, Castelmora, 1926.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,73.2,182,"Calandri, _Le omelie del vescovo Otto_, Castelmora, 1898.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,81.8,182,"Dossena, _Leggere i profeti minori_, Castelmora, 1934.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,90.4,182,"Ermini, _Studi sulla parola «alleanza»_, Castelmora, 1907.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,99,182,"Fabbroni, _Un lezionario di montagna_, Castelmora, 1919.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,107.6,182,"Galvani, _Il silenzio nei Padri del deserto_, Castelmora, 1941.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,116.2,182,"Isnardi, _Glosse in margine a Rut_, Castelmora, 1903.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,124.8,182,"Lorenzoni, _La cella e la biblioteca_, Castelmora, 1938.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,133.4,182,"Marangoni, _Sette lezioni su Isaia_, Castelmora, 1922.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,142,182,"Orsatti, _Il latino delle monache_, Castelmora, 1915.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,150.6,182,"Pallavera, _Tradurre l’intraducibile_, Castelmora, 1947.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,159.2,182,"Riva, _Che cosa leggeva Monica_, Castelmora, 1929.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,170.8,182,"Sartori, Livia",{"f":"spectral","v":"b","c":54,"col":"rosso","n":"Relatrice"}],
+  ["t",14,192.8,182,"_Una teologia fatta di libri altrui,_ conferenza,\ngiovedì 2 dicembre 2027, ore 17,\nBiblioteca della Facoltà di Teologia, Castelmora.",{"f":"spectral","v":"sb","c":19,"il":26,"col":"rosso","n":"Data"}],
+  ["t",14,223.8,182,"Tebaldi, _Il libro sotto il cuscino_, Castelmora, 1936.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,232.4,182,"Ughi, _Postille a un messale_, Castelmora, 1909.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,241,182,"Vanzetti, _Inventario delle domande_, Castelmora, 1944.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,249.6,182,"Zorzi, _Ultime schede_, Castelmora, 1951.",{"f":"spectral","c":14,"col":"grigio"}],
+  ["t",14,268,182,"I libri dell’elenco sono in mostra sui tavoli della sala fino a sera: si possono\nsfogliare. Ingresso libero da via dei Chierici 2.",{"f":"spectral","c":14,"il":20}]
+ ]
+}

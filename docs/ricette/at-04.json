@@ -1,0 +1,25 @@
+{
+ "id": "at-04",
+ "nome": "Seminario di esegesi",
+ "area": "at",
+ "idea": "La pagina di un’edizione critica: testo greco grande con richiami, filetto, e nell’apparato le notizie pratiche",
+ "formato": "A5",
+ "colori": {"carta":"#fcfaf3","nero":"#171717","blu":"#1c4b8c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,13,80,"ΚΑΤΑ ΜΑΡΚΟΝ",{"f":"garamond","c":12,"sp":120}],
+  ["t",96,13,40,"16, 8",{"f":"garamond","c":13,"al":"r"}],
+  ["liv","Filetti"],
+  ["r",12,20,124,0.3,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,31,8,"8",{"f":"garamond","v":"b","c":14,"col":"blu"}],
+  ["t",21,30,115,"καὶ ἐξελθοῦσαι^1^ ἔφυγον ἀπὸ τοῦ μνημείου, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις^2^· καὶ οὐδενὶ οὐδὲν εἶπαν· {blu|ἐφοβοῦντο γάρ}^3^.",{"f":"garamond","c":28,"il":42}],
+  ["t",12,107,124,"«Avevano paura, infatti»",{"f":"garamond","v":"bi","c":29}],
+  ["t",12,122,124,"Il vangelo più antico finisce davvero così? Seminario sulla chiusa di Marco, le sue varianti e i suoi lettori.",{"f":"garamond","c":15,"il":20}],
+  ["liv","Filetti"],
+  ["r",12,142,40,0.4,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,148,124,"^1^ *Uscite:* lunedì 1, 8, 15 e 22 marzo 2027, dalle 15 alle 17.\n^2^ *Tremore e stupore:* aula 4, primo piano, Facoltà di Teologia. Tiene il seminario la prof.ssa Livia Sartori, con lettura diretta dei manoscritti in riproduzione.\n^3^ *Avevano paura:* non serve averne. Basta un anno di greco; chi non lo ha può seguire con la versione interlineare. Vale tre crediti.",{"f":"garamond","c":12.5,"il":18}]
+ ]
+}

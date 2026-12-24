@@ -1,0 +1,33 @@
+{
+ "id": "ct-14",
+ "nome": "Cercasi padrino",
+ "area": "ct",
+ "idea": "Un paio di braccioli gonfiati che galleggiano: il padrino della Cresima serve a quello, a tenere su qualcuno finché non nuota da solo",
+ "formato": "A5o",
+ "colori": {"carta":"#0c74a6","acqua":"#095d87","arancio":"#ff7a1c","scuro":"#d95a08","bianco":"#ffffff","nero":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Acqua"],
+  ["d","M-24 30q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0",{"s":"acqua","sp":2,"tondo":1,"n":"Onda"}],
+  ["d","M-10 50q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0",{"s":"acqua","sp":2,"tondo":1,"n":"Onda"}],
+  ["d","M-19 70q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0q7 -5 14 0q7 5 14 0",{"s":"acqua","sp":2,"tondo":1,"n":"Onda"}],
+  ["liv","Braccioli"],
+  ["d","M-24 -31C-8 -34 12 -34 26 -30C40 -26 44 -14 44 0C44 14 40 26 26 30C12 34 -8 34 -24 31C-38 28 -44 16 -44 0C-44 -16 -38 -28 -24 -31Z",{"x":56,"y":43,"rot":-13,"f":"arancio","n":"Bracciolo"}],
+  ["d","M-20,1a24,18.5,0,1,1,48,0a24,18.5,0,1,1,-48,0z",{"x":56,"y":43,"rot":-13,"f":"scuro","n":"Apertura"}],
+  ["d","M-11,2.6a19,14.6,0,1,1,38,0a19,14.6,0,1,1,-38,0z",{"x":56,"y":43,"rot":-13,"f":"acqua","n":"Acqua nell’apertura"}],
+  ["d","M-26,0a29,23,0,1,1,58,0a29,23,0,1,1,-58,0z",{"x":56,"y":43,"rot":-13,"s":"scuro","sp":0.7,"n":"Saldatura"}],
+  ["d","M-3 -32V-38H5V-32Z",{"x":56,"y":43,"rot":-13,"f":"bianco","n":"Valvola"}],
+  ["d","M-37 6C-38 -8 -34 -20 -24 -24",{"x":56,"y":43,"rot":-13,"s":"bianco","sp":2.4,"tondo":1,"n":"Lucido"}],
+  ["d","M-24 -31C-8 -34 12 -34 26 -30C40 -26 44 -14 44 0C44 14 40 26 26 30C12 34 -8 34 -24 31C-38 28 -44 16 -44 0C-44 -16 -38 -28 -24 -31Z",{"x":152,"y":47,"rot":11,"f":"arancio","n":"Bracciolo"}],
+  ["d","M-20,1a24,18.5,0,1,1,48,0a24,18.5,0,1,1,-48,0z",{"x":152,"y":47,"rot":11,"f":"scuro","n":"Apertura"}],
+  ["d","M-11,2.6a19,14.6,0,1,1,38,0a19,14.6,0,1,1,-38,0z",{"x":152,"y":47,"rot":11,"f":"acqua","n":"Acqua nell’apertura"}],
+  ["d","M-26,0a29,23,0,1,1,58,0a29,23,0,1,1,-58,0z",{"x":152,"y":47,"rot":11,"s":"scuro","sp":0.7,"n":"Saldatura"}],
+  ["d","M-3 -32V-38H5V-32Z",{"x":152,"y":47,"rot":11,"f":"bianco","n":"Valvola"}],
+  ["d","M-37 6C-38 -8 -34 -20 -24 -24",{"x":152,"y":47,"rot":11,"s":"bianco","sp":2.4,"tondo":1,"n":"Lucido"}],
+  ["liv","Testi"],
+  ["t",12,89,186,"Cercasi padrino",{"f":"jost","v":"b","adatta":1,"max":62,"col":"bianco","n":"Titolo"}],
+  ["t",12,115,86,"Non basta una firma e non serve un regalo. Una serata per capire che cosa si chiede a chi accompagna un ragazzo alla Cresima.",{"f":"jost","v":"m","c":13,"il":18}],
+  ["t",110,115,88,"Venerdì 11 febbraio 2028, ore 20.45\nOratorio di San Marco, via dei Fornai 9\nCastelmora. Per padrini e madrine",{"f":"jost","v":"m","c":13,"il":18,"n":"Data"}]
+ ]
+}

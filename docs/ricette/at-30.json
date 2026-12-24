@@ -1,0 +1,17 @@
+{
+ "id": "at-30",
+ "nome": "Paragrafo",
+ "area": "at",
+ "idea": "Il segno di paragrafo enorme e tagliato dal bordo alto: chi entra in un codice comincia da lì",
+ "formato": "DL",
+ "colori": {"carta":"#0a7a55","crema":"#fff0d2","nero":"#06281d","lime":"#d8f25a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno"],
+  ["t",14,-14,84,"§",{"f":"bodoni","v":"b","c":540,"al":"c","deco":1,"col":"lime","n":"Paragrafo"}],
+  ["liv","Testi"],
+  ["t",9,144,81,"Diritto\ncanonico",{"f":"bodoni","v":"b","c":38,"il":37,"col":"crema","n":"Titolo"}],
+  ["t",9,173,81,"Corso base per chi lavora in parrocchia\ne trova sempre un canone sulla sua strada",{"f":"plex","c":11.5,"il":15.5,"col":"crema"}],
+  ["t",9,188,81,"*Sabato 15, 22 e 29 gennaio 2028*, ore 9-12\nFacoltà di Teologia, Castelmora",{"f":"plex","c":11.5,"il":15.5,"col":"crema","n":"Data"}]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ct-35",
+ "nome": "Arrivo!",
+ "area": "ct",
+ "idea": "La conta del nascondino da uno a venti riempie il foglio e finisce con un grido: nella Bibbia la prima domanda di Dio è di uno che cerca, «Dove sei?»",
+ "formato": "A5",
+ "colori": {"carta":"#b8184f","rosa":"#ffc4d3","giallo":"#ffe04a","bianco":"#ffffff","nero":"#3d0519"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti",{"f":"fraunces","v":"b","c":27,"il":34,"col":"rosa","n":"Conta"}],
+  ["t",12,110,124,"Arrivo!",{"f":"fraunces","v":"bk","adatta":1,"max":130,"col":"giallo","n":"Titolo"}],
+  ["t",12,158,58,"Nella Genesi la prima domanda di Dio è «Dove sei?». La Bibbia letta da genitori e bambini insieme, giocando per tutto l’oratorio.",{"f":"fraunces","c":12,"il":16.6,"col":"bianco"}],
+  ["t",78,158,60,"*Domenica 24 ottobre 2027*\ndalle 15 alle 17.30\nOratorio di San Marco\nvia dei Fornai 9, Castelmora\nCi si può anche nascondere.",{"f":"fraunces","c":12,"il":16.6,"col":"bianco","n":"Data"}]
+ ]
+}

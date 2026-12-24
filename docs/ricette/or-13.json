@@ -1,0 +1,19 @@
+{
+ "id": "or-13",
+ "nome": "Domenica dell’Ortodossia, mosaico",
+ "area": "or",
+ "idea": "Un arco absidale di tessere d’oro, rosse e blu occupa la metà alta; il titolo sta nel vuoto dell’abside",
+ "formato": "A5",
+ "colori": {"carta":"#f2ebdb","nero":"#1f1b18","oro":"#cf9d33","rosso":"#a22a20","blu":"#24406a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Mosaico"],
+  ["fig","tessere",74,14,176,{"al":"c","r1":64,"r2":100,"passo":4.6,"f":"oro","f2":"oro/70","f3":"rosso"}],
+  ["fig","tessere",74,47.08,110,{"al":"c","r1":88,"r2":100,"passo":6,"f":"blu","f2":"blu/70","f3":"oro","seme":9}],
+  ["liv","Filetti"],
+  ["r",-3,103,154,1.2,{"f":"oro"}],
+  ["liv","Testi"],
+  ["col",33,73,82,[["Trionfo\ndell’Ortodossia",{"f":"alegreya","v":"b","c":24,"il":27,"col":"rosso"}]],{"al":"c"}],
+  ["col",14,114,120,[["Prima domenica di Quaresima",{"f":"alegreya","v":"i","c":19}],8,["Domenica 21 marzo 2027",{"f":"alegreya","v":"b","c":19,"col":"blu"}],8,["Divina Liturgia alle 10.30. Al termine processione con le icone portate da casa intorno alla chiesa e lettura del Synodikòn.",{"f":"alegreya","c":13,"il":17.5}],10,["«L’onore reso all’immagine passa al prototipo»",{"f":"alegreya","v":"i","c":14.5,"col":"rosso"}],4.6,["san Basilio il Grande, Lo Spirito Santo 18, 45",{"f":"alegreya","c":10.5}],11,["Parrocchie ortodosse della città\nchiesa di San Nicola, via del Pozzo Antico 7",{"f":"alegreya","c":12,"il":16}]],{"al":"c"}]
+ ]
+}

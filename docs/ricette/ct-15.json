@@ -1,0 +1,23 @@
+{
+ "id": "ct-15",
+ "nome": "Va e torna",
+ "area": "ct",
+ "idea": "Uno yo-yo in fondo al suo filo, un attimo prima di risalire: è la storia del figlio che se ne va e del filo che non si è mai staccato",
+ "formato": "DL",
+ "colori": {"carta":"#c9232f","giallo":"#ffd23c","ombra":"#eaa91e","crema":"#fff4df","nero":"#fff4df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Filo"],
+  ["d","M31 14A6 6 0 1 1 30.9 14.1M31 14C44 40 52 60 53.6 92",{"s":"crema","sp":0.9,"tondo":1,"n":"Filo"}],
+  ["liv","Yo-yo"],
+  ["d","M-3 -5H3V5H-3Z",{"x":54,"y":108,"rot":10,"f":"crema","n":"Perno"}],
+  ["d","M2.6 -7C4 -26 8 -34 15 -34C29 -32 35 -16 35 0C35 16 29 32 15 34C8 34 4 26 2.6 7Z",{"x":54,"y":108,"rot":10,"f":"giallo","n":"Mezzo yo-yo"}],
+  ["d","M15 -34C29 -32 35 -16 35 0C35 16 29 32 15 34C22 24 24 12 24 0C24 -12 22 -24 15 -34Z",{"x":54,"y":108,"rot":10,"f":"ombra","n":"Fianco"}],
+  ["d","M-2.6 -7C-4 -26 -8 -34 -15 -34C-29 -32 -35 -16 -35 0C-35 16 -29 32 -15 34C-8 34 -4 26 -2.6 7Z",{"x":54,"y":108,"rot":10,"f":"giallo","n":"Mezzo yo-yo"}],
+  ["d","M-15 -34C-29 -32 -35 -16 -35 0C-35 16 -29 32 -15 34C-22 24 -24 12 -24 0C-24 -12 -22 -24 -15 -34Z",{"x":54,"y":108,"rot":10,"f":"ombra","n":"Fianco"}],
+  ["liv","Testi"],
+  ["t",52,13,40,"Va\ne torna",{"f":"fraunces","v":"bk","c":32,"il":33,"n":"Titolo"}],
+  ["t",9,154,81,"Il figlio prodigo in cinque pomeriggi, per bambine e bambini di quarta elementare: si gioca, si recita, si discute se il fratello maggiore ha ragione.",{"f":"fraunces","c":11.5,"il":16}],
+  ["t",9,183,81,"*Il mercoledì dalle 16.30 alle 18*\ndal 6 ottobre al 3 novembre 2027\nOratorio di San Marco, Castelmora",{"f":"fraunces","c":11.5,"il":16,"n":"Data"}]
+ ]
+}

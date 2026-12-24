@@ -1,0 +1,21 @@
+{
+ "id": "ec-12",
+ "nome": "Padre nostro in dodici lingue",
+ "area": "ec",
+ "idea": "La prima parola della preghiera comune in dodici lingue, tutte portate alla stessa larghezza: nessuna conta più delle altre",
+ "formato": "A4",
+ "colori": {"carta":"#fbeedd","rosso":"#a63524","oro":"#ffd27a","nero":"#2c120c"},
+ "passi": [
+  ["fondo","rosso"],
+  ["liv","Testi"],
+  ["righe",14,15,116,["Πάτερ ἡμῶν","Pater noster","Отче наш","Tatăl nostru","Vater unser",["Padre nostro",{"col":"oro"}],"Our Father","Notre Père",["Ojcze nasz",{"gap":7.4}],"Padre nuestro","Fader vår","Pai nosso"],{"f":"alegreya","v":"b","col":"carta"},6.4],
+  ["liv","Filetto"],
+  ["r",140,15,0.6,267,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",148,15,50,"Dodici lingue, una preghiera",{"f":"alegreya","v":"b","c":27,"il":30,"col":"oro","n":"Titolo"}],
+  ["t",148,62,48,"Ognuno la dice nella lingua in cui l’ha imparata da bambino. Si comincia insieme e si finisce quando finisce l’ultimo.",{"f":"alegreya","c":16.5,"il":22,"col":"carta"}],
+  ["t",148,196,48,"Venerdì\n21 gennaio 2028\nore 20.30",{"f":"alegreya","v":"b","c":20,"il":26,"col":"oro"}],
+  ["t",148,232,48,"Chiesa\ndi San Marco\npiazza del Grano\nCastelmora",{"f":"alegreya","c":16.5,"il":22,"col":"carta"}],
+  ["t",148,269,48,"C’è posto per\nla tredicesima.",{"f":"alegreya","v":"i","c":15,"il":19,"col":"carta"}]
+ ]
+}

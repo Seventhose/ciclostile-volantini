@@ -1,0 +1,25 @@
+{
+ "id": "mu-27",
+ "nome": "Si bagna, poi canta",
+ "area": "mu",
+ "idea": "L’ancia dell’oboe ingrandita cento volte: due lamelle di canna legate con un filo rosso. Prima di suonare l’oboista la tiene in bocca, e nessuno osa chiedere perché",
+ "formato": "A5",
+ "colori": {"carta":"#a9dccb","canna":"#f0cd78","chiara":"#fbe7b0","ombra":"#cf9f45","filo":"#d92a2a","scuro":"#8f1420","sughero":"#b98350","nero":"#13302a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ancia"],
+  ["d","M78,14C93,10,117,10,132,14C132,52,122,78,118,116H92C88,78,78,52,78,14Z",{"f":"canna","n":"Lamella"}],
+  ["d","M78,14C93,10,117,10,132,14C132,34,129,46,126,60C117,42,93,42,84,60C81,46,78,34,78,14Z",{"f":"chiara","n":"Raschiatura"}],
+  ["d","M90.3,54.9L95.9,114M96.18,51.76L99.54,114M102.06,50.2L103.18,114M107.94,50.2L106.82,114M113.82,51.76L110.46,114M119.7,54.9L114.1,114",{"s":"ombra","sp":0.6,"n":"Fibre"}],
+  ["d","M93,158H117L120,213H90Z",{"f":"sughero","n":"Sughero"}],
+  ["d","M91.5,108H118.5L117.5,160H92.5Z",{"f":"filo","n":"Filo"}],
+  ["d","M91.4 112L118.4 110.4M91.4 114.8L118.4 113.2M91.4 117.6L118.4 116M91.4 120.4L118.4 118.8M91.4 123.2L118.4 121.6M91.4 126L118.4 124.4M91.4 128.8L118.4 127.2M91.4 131.6L118.4 130M91.4 134.4L118.4 132.8M91.4 137.2L118.4 135.6M91.4 140L118.4 138.4M91.4 142.8L118.4 141.2M91.4 145.6L118.4 144M91.4 148.4L118.4 146.8M91.4 151.2L118.4 149.6M91.4 154L118.4 152.4M91.4 156.8L118.4 155.2",{"s":"scuro","sp":0.6,"n":"Giri di filo"}],
+  ["d","M117,150C131,148,125,168,136,172",{"s":"filo","sp":1.4,"tondo":1,"n":"Capo del filo"}],
+  ["liv","Testi"],
+  ["t",12,14,62,"Si bagna,\npoi canta",{"f":"spectral","v":"b","c":39,"il":39,"n":"Titolo"}],
+  ["t",12,52,60,"L’ancia dell’oboe sono due lamelle di canna e un filo. Le fa a mano chi suona, e ne butta via tre su quattro.",{"f":"spectral","c":13,"il":18}],
+  ["t",12,128,66,"Oboi e una bacinella",{"f":"spectral","v":"b","c":18,"il":22}],
+  ["t",12,138,70,"Si costruisce un’ancia, poi\nsi ascolta Telemann con quella\nvenuta meglio.",{"f":"spectral","c":13,"il":18}],
+  ["t",12,163,72,"*Domenica 24 ottobre 2027*\nore 16, sacrestia di Santa Cecilia\nvicolo dei Cantori, Castelmora\nVenti posti: Elena, 000 000 0000",{"f":"spectral","c":13,"il":18,"n":"Data"}]
+ ]
+}

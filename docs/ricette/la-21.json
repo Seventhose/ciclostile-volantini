@@ -1,0 +1,19 @@
+{
+ "id": "la-21",
+ "nome": "Una V, tre verbi",
+ "area": "la",
+ "idea": "Una sola V enorme fa da iniziale a venni, vidi e vinsi: tre perfetti latini con la stessa apertura e la stessa fine",
+ "formato": "Q",
+ "colori": {"carta":"#f0ede2","nero":"#191a1f","rosso":"#c2261b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Iniziale"],
+  ["d","M-3 14H25L45 80L65 14H89L55 112H33L-3 20Z",{"f":"rosso","n":"V"}],
+  ["liv","Testi"],
+  ["t",91,17,60,"eni,",{"f":"bodoni","v":"b","c":74,"n":"Titolo"}],
+  ["t",83,49,60,"idi,",{"f":"bodoni","v":"b","c":74,"n":"Titolo"}],
+  ["t",75,81,60,"ici.",{"f":"bodoni","v":"b","c":74,"n":"Titolo"}],
+  ["t",12,120,60,"Cesare, tre perfetti in tre parole.\nLatino, secondo anno: si leggono\ni generali e chi li prende in giro.",{"f":"ssans","c":11.5,"il":15}],
+  ["t",80,120,58,"*Ogni venerdì alle 17.30*\ndal 1 ottobre al 17 dicembre 2027\nBiblioteca civica, Castelmora",{"f":"ssans","c":11.5,"il":15}]
+ ]
+}

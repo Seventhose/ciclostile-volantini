@@ -1,0 +1,18 @@
+{
+ "id": "so-18",
+ "nome": "L’hai letto",
+ "area": "so",
+ "idea": "Le due spunte blu dei messaggi, enormi: chi ha organizzato la gita sa che l’avviso è stato letto, e adesso aspetta il sì",
+ "formato": "PQ",
+ "colori": {"carta":"#0c3b34","blu":"#3cc0ff","nero":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spunte"],
+  ["d","M12 38L27 53L63 13",{"s":"blu","sp":8,"tondo":1,"n":"Spunta"}],
+  ["d","M52 49L56 53L92 13",{"s":"blu","sp":8,"tondo":1,"n":"Spunta"}],
+  ["liv","Testi"],
+  ["t",8,66,92,"L’hai letto. E allora?",{"f":"ssans","v":"sb","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",8,81,92,"Il pullman parte con venti persone,\nsiamo in sedici. Gita al lago,\ndomenica 14 maggio 2028. Rispondi.",{"f":"ssans","v":"sb","c":13.5,"il":18,"n":"Data"}]
+ ]
+}

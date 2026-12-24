@@ -1,0 +1,20 @@
+{
+ "id": "te-08",
+ "nome": "Notte di fuoco",
+ "area": "te",
+ "idea": "Il Memoriale di Pascal ricomposto come lo piegò lui: una parola enorme al centro, il resto a bassa voce",
+ "formato": "A5",
+ "colori": {"carta":"#f7f2e7","nero":"#1f1a17","fuoco":"#dd3d14"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"L’an de grâce 1654",{"f":"caslon","c":19,"al":"c"}],
+  ["t",12,25,124,"Lundi 23 novembre. Depuis environ dix heures et demie\ndu soir jusques environ minuit et demi",{"f":"caslon","v":"i","c":13.5,"il":19,"al":"c"}],
+  ["t",8,45,132,"FEU",{"f":"caslon","v":"b","adatta":1,"max":230,"al":"c","col":"fuoco"}],
+  ["t",12,105,124,"Dieu d’Abraham, Dieu d’Isaac, Dieu de Jacob,\nnon des philosophes et des savants.\nCertitude. Certitude. Sentiment. Joie. Paix.",{"f":"caslon","v":"i","c":16,"il":24,"al":"c"}],
+  ["liv","Filetti"],
+  ["r",64,137,20,0.8,{"f":"fuoco"}],
+  ["liv","Testi"],
+  ["col",12,146,124,[["La notte di Pascal",{"c":25}],7,["Lettura del Memoriale nell’ora in cui fu scritto",{"c":14,"v":"i"}],8,["*Martedì 23 novembre 2027*\ndalle 22.30 a mezzanotte e mezza, Cappella universitaria",{"c":13,"il":18.5}]],{"f":"caslon","al":"c"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pe-31",
+ "nome": "Non correre",
+ "area": "pe",
+ "idea": "La targhetta magnetica che si teneva sul cruscotto, con le foto di casa: le vecchie automobili salgono al santuario in fila, e nessuna può permettersi di correre",
+ "formato": "Q",
+ "colori": {"carta":"#7fc4b5","targa":"#f3f1ea","orlo":"#b9322a","nero":"#1c2326","foto":"#f2c14e","cielo":"#a9d7ee","verde":"#3f7d4e"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Targhetta"],
+  ["d","M24,12H124A12,12,0,0,1,136,24V88A12,12,0,0,1,124,100H24A12,12,0,0,1,12,88V24A12,12,0,0,1,24,12Z",{"f":"orlo","n":"Bordo"}],
+  ["d","M24.5,15H123.5A9.5,9.5,0,0,1,133,24.5V87.5A9.5,9.5,0,0,1,123.5,97H24.5A9.5,9.5,0,0,1,15,87.5V24.5A9.5,9.5,0,0,1,24.5,15Z",{"f":"targa","n":"Targhetta"}],
+  ["liv","Foto"],
+  ["e",44,72,19,{"f":"orlo","n":"Cornice"}],
+  ["e",44,72,16.5,{"f":"foto","n":"Foto"}],
+  ["e",104,72,19,{"f":"orlo","n":"Cornice"}],
+  ["e",104,72,16.5,{"f":"cielo","n":"Foto"}],
+  ["fig","casa",44,62,19,{"al":"c","f":"nero","f2":"foto","f3":"foto"}],
+  ["d","M119.5,77.64A16.5 16.5 0 0 1 88.5,77.64C96 70 112 70 119.5,77.64Z",{"f":"verde","n":"Colle"}],
+  ["fig","chiesetta",104,59,14,{"al":"c","f":"nero","f2":"cielo","f3":"cielo"}],
+  ["liv","Testi"],
+  ["t",20,22,108,"Non correre",{"f":"oswald","v":"b","adatta":1,"max":62,"al":"c","col":"orlo","n":"Titolo"}],
+  ["t",20,44,108,"a Santa Tecla ci si arriva lo stesso",{"f":"oswald","c":15,"al":"c"}],
+  ["t",12,109,66,"Pellegrinaggio delle automobili con più di quarant’anni. Trentadue chilometri in fila, ai trenta all’ora.",{"f":"jost","v":"m","c":12,"il":16}],
+  ["t",84,109,54,"Domenica 18 giugno 2028\nore 9, piazza del Grano\nCastelmora\nNino, 000 000 0000",{"f":"jost","v":"b","c":12,"il":16,"n":"Data"}]
+ ]
+}

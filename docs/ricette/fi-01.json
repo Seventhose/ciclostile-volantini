@@ -1,0 +1,19 @@
+{
+ "id": "fi-01",
+ "nome": "Eraclito, la natura si nasconde",
+ "area": "fi",
+ "idea": "La parola φύσις enorme è coperta a metà da un blocco pieno: il titolo fa ciò che dice il frammento",
+ "formato": "A5",
+ "colori": {"carta":"#f3efe4","nero":"#1b1b1a","bosco":"#24443a","ocra":"#d9a441"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Parola"],
+  ["t",6,49,136,"φύσις",{"f":"cardo","v":"i","adatta":1,"max":150,"al":"c","deco":1}],
+  ["liv","Blocco"],
+  ["r",-3,74,154,139,{"f":"bosco"}],
+  ["liv","Testi"],
+  ["t",12,14,60,"Diels-Kranz\n22 B 123",{"f":"cardo","c":12,"il":15.5}],
+  ["t",76,14,60,"sei letture\ndai presocratici",{"f":"cardo","v":"i","c":12,"il":15.5,"al":"r"}],
+  ["col",12,88,124,[["κρύπτεσθαι φιλεῖ",{"f":"cardo","v":"i","c":33,"col":"carta"}],8,["La natura ama nascondersi",{"f":"cardo","c":24,"col":"ocra"}],20,["Talete, Anassimandro, Eraclito, Parmenide, Empedocle, Democrito. Un frammento per sera, letto in greco e discusso in italiano.",{"f":"cardo","c":15,"il":21,"col":"carta"}],14,["*Mercoledì alle 21*, dal 6 ottobre 2027\nCircolo dei Lettori, vicolo Stretto 3",{"f":"cardo","c":14.5,"il":20.5,"col":"carta"}]]]
+ ]
+}

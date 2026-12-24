@@ -1,0 +1,27 @@
+{
+ "id": "af-14",
+ "nome": "Frasi mai scritte, errata corrige",
+ "area": "af",
+ "idea": "Una frase famosa stampata grande e cancellata dal correttore: Machiavelli non l’ha mai scritta, e in rosso a margine c’è quello che scrisse",
+ "formato": "A5",
+ "colori": {"carta":"#f4f0e4","nero":"#1c1a18","rosso":"#cf1f1a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Il fine\ngiustifica\ni mezzi",{"f":"crimson","v":"b","c":76,"il":74,"n":"Titolo"}],
+  ["liv","Correzioni"],
+  ["d","M9 24C30 21 52 25 74 21.5",{"s":"rosso","sp":1.5,"tondo":1}],
+  ["d","M9 50C40 46 80 51 124 46C133 45 137 39 131 36.5C125 35 122 43 128 50C131 54 133 60 133 66",{"s":"rosso","sp":1.5,"tondo":1}],
+  ["d","M9 76C36 72 62 77 89 73",{"s":"rosso","sp":1.5,"tondo":1}],
+  ["d","M129.4 62L133 67.5L136 61.5",{"s":"rosso","sp":1.5,"tondo":1}],
+  ["liv","Testi"],
+  ["t",12,97,124,"«si guarda al fine»",{"f":"crimson","v":"i","c":38,"col":"rosso","n":"Correzione"}],
+  ["t",12,113,124,"Il Principe, capitolo XVIII. Non è la stessa cosa.",{"f":"crimson","v":"i","c":15.5,"col":"rosso"}],
+  ["liv","Filetti"],
+  ["r",12,129,124,0.4,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,137,124,"Laboratorio sulle citazioni sbagliate. Ognuno porta una frase che ha sempre sentito attribuire a un filosofo: si cerca la fonte, e di solito non c’è.",{"f":"crimson","c":14.5,"il":19.5}],
+  ["t",12,171,58,"*Giovedì 2 dicembre 2027*\ndalle 15 alle 18",{"f":"crimson","c":14.5,"il":19.5,"n":"Data"}],
+  ["t",76,171,60,"Biblioteca di Filosofia\nvia dei Librai 6, Castelmora\nVenti posti, si prenota",{"f":"crimson","c":14.5,"il":19.5}]
+ ]
+}

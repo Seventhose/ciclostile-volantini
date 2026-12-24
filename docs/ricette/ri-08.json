@@ -1,0 +1,26 @@
+{
+ "id": "ri-08",
+ "nome": "Sette battute d’aspetto",
+ "area": "ri",
+ "idea": "Il segno con cui in partitura si tace per più battute, grande come il foglio: sette battute, sette giorni di pausa",
+ "formato": "A4",
+ "colori": {"carta":"#fbf8f0","nero":"#191817","rosso":"#b8472a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pentagramma"],
+  ["r",-3,96,216,0.9,{"f":"nero","n":"Rigo"}],
+  ["r",-3,111,216,0.9,{"f":"nero","n":"Rigo"}],
+  ["r",-3,126,216,0.9,{"f":"nero","n":"Rigo"}],
+  ["r",-3,141,216,0.9,{"f":"nero","n":"Rigo"}],
+  ["r",-3,156,216,0.9,{"f":"nero","n":"Rigo"}],
+  ["liv","Pausa"],
+  ["r",30,118.9,150,15,{"f":"nero","n":"Pausa"}],
+  ["r",28,111.4,3,30,{"f":"nero","n":"Pausa"}],
+  ["r",179,111.4,3,30,{"f":"nero","n":"Pausa"}],
+  ["liv","Testi"],
+  ["t",65,25,80,"7",{"f":"baskerville","c":230,"al":"c","col":"rosso","n":"Numero"}],
+  ["t",14,177,182,"Sette battute\nd’aspetto",{"f":"baskerville","c":57,"il":62,"n":"Titolo"}],
+  ["t",14,228,86,"Una settimana di riposo per chi\nsuona, canta, dirige o insegna musica.\nGli strumenti restano nella custodia\nfino all’ultima sera.",{"f":"baskerville","c":12,"il":20}],
+  ["t",110,228,88,"*Da sabato 19 a sabato 26 agosto 2028*\nMonastero della Trasfigurazione,\nCastelmora alta. Camere singole,\n320 euro. Iscrizioni entro il 30 giugno:\npausa@monastero.example",{"f":"baskerville","c":12,"il":20,"n":"Data"}]
+ ]
+}

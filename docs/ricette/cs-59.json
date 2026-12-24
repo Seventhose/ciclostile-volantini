@@ -1,0 +1,27 @@
+{
+ "id": "cs-59",
+ "nome": "A memoria",
+ "area": "cs",
+ "idea": "L’angolo di un fazzoletto col nodo, il promemoria di quando non si scriveva niente: qui serve a tenere a mente una poesia intera",
+ "formato": "A5",
+ "colori": {"carta":"#157a8c","stoffa":"#fffaf0","piega":"#d5dfe0","rosso":"#c62a22","nero":"#0f3640"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fazzoletto"],
+  ["d","M66 46L-3 108V213H151V108L82 46Z",{"f":"stoffa","n":"Fazzoletto"}],
+  ["d","M-3 120L68 56.2M151 120L80 56.2",{"s":"rosso","sp":3.4,"n":"Riga larga"}],
+  ["d","M-3 127.4L70 61.8M151 127.4L78 61.8",{"s":"rosso","sp":1,"n":"Riga sottile"}],
+  ["d","M73 58C70 70 66 82 58 95M75 58C76 72 80 84 88 97M74 60C74 70 73 76 73 84",{"s":"piega","sp":1.6,"tondo":1,"n":"Pieghe"}],
+  ["liv","Nodo"],
+  ["d","M70 44C50 40 32 26 25 5C46 6 68 18 77 38Z",{"f":"stoffa","n":"Punta"}],
+  ["d","M79 44C98 39 118 28 130 10C108 6 85 16 73 36Z",{"f":"stoffa","n":"Punta"}],
+  ["d","M32 9.6C48 13 63 23 71 37M122.6 13.4C105 13.6 88 22 79 37",{"s":"rosso","sp":2.4,"tondo":1,"n":"Riga dell’orlo"}],
+  ["d","M59 38C64 29 85 29 91 38C95 47 89 60 76 60C62 60 54 48 59 38Z",{"f":"stoffa","s":"piega","sp":1.4,"n":"Nodo"}],
+  ["d","M63 38C70 43 81 50 88 51M68 33C76 37 85 42 91 43.6",{"s":"piega","sp":1.6,"tondo":1,"n":"Pieghe del nodo"}],
+  ["liv","Testi"],
+  ["t",12,131,124,"A memoria",{"f":"baskerville","adatta":1,"max":62,"n":"Titolo"}],
+  ["t",12,163,59,"Una poesia alla settimana, imparata tutta e detta in piedi, senza foglio. Chi si blocca viene aiutato.",{"f":"baskerville","c":11,"il":17}],
+  ["t",80,163,57,"Ogni giovedì alle 19 dal\n13 gennaio al 2 marzo 2028\nCentro studi, via Lunga 40\nCastelmora",{"f":"baskerville","c":11,"il":17,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pe-14",
+ "nome": "Limite quattro all’ora",
+ "area": "pe",
+ "idea": "Un segnale stradale col limite di quattro chilometri all’ora, il passo di un nonno: è il cammino per chi di solito resta indietro",
+ "formato": "A4",
+ "colori": {"carta":"#2458c6","rosso":"#e02b20","bianco":"#ffffff","nero":"#10131c","palo":"#aeb8c9"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segnale"],
+  ["r",100.5,180,9,120,{"f":"palo","n":"Palo"}],
+  ["e",105,108,94,{"f":"bianco","n":"Bordo"}],
+  ["e",105,108,90.5,{"f":"rosso","n":"Corona"}],
+  ["e",105,108,69,{"f":"bianco","n":"Disco"}],
+  ["liv","Testi"],
+  ["t",45,62,120,"4",{"f":"jost","v":"b","c":372,"al":"c","n":"Titolo"}],
+  ["t",14,214,80,"Il cammino\ndei lenti",{"f":"jost","v":"b","c":37,"il":41,"col":"bianco"}],
+  ["t",14,250,78,"Otto chilometri in due ore,\npiù le soste. Per nonni, bambini,\npasseggini e ginocchia nuove.",{"f":"jost","c":14.5,"il":20.5,"col":"bianco"}],
+  ["t",118,214,78,"Domenica\n14 maggio 2028",{"f":"jost","v":"b","c":24,"il":30,"col":"bianco","n":"Data"}],
+  ["t",118,250,78,"Si parte alle 9.30 dal Duomo,\nsi arriva a San Vito per pranzo.\nChi corre aspetta gli altri.",{"f":"jost","c":14.5,"il":20.5,"col":"bianco"}]
+ ]
+}

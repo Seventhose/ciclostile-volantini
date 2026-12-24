@@ -1,0 +1,22 @@
+{
+ "id": "mu-15",
+ "nome": "Due cantorie",
+ "area": "mu",
+ "idea": "Il foglio ha due versi, uno per cantoria: metà si legge diritto e metà capovolto, come due cori che si rispondono da un lato all’altro della navata",
+ "formato": "A4",
+ "colori": {"carta":"#12403a","lilla":"#c9b6ea","nero":"#101f1d","crema":"#f7f1e2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,-3,216,151.5,{"f":"lilla","n":"Seconda cantoria"}],
+  ["liv","Testi"],
+  ["t",14,162.5,182,"Di qua",{"f":"archivo","adatta":1,"max":160,"col":"crema","n":"Titolo"}],
+  ["t",196,134.5,182,"Di là",{"f":"archivo","adatta":1,"max":160,"col":"carta","n":"Titolo","rot":180}],
+  ["t",14,211.5,84,"Musica per due cori\nche si rispondono da\ndue cantorie opposte",{"f":"atkinson","v":"b","c":17,"il":23,"col":"lilla"}],
+  ["t",112,211.5,84,"*Giovanni Gabrieli*, Sonata pian e forte\n*Heinrich Schütz*, dai Salmi di Davide\n*Andrea Gabrieli*, Magnificat",{"f":"atkinson","c":13,"il":21,"col":"crema"}],
+  ["t",14,252.5,84,"Sabato 5 febbraio 2028\nore 20.45",{"f":"atkinson","v":"b","c":20,"il":27,"col":"crema","n":"Data"}],
+  ["t",112,252.5,84,"Basilica di San Marco Vecchio\npiazza dei Mercanti, Castelmora\nPosto unico 12 euro",{"f":"atkinson","c":14,"il":20,"col":"crema"}],
+  ["t",196,72.5,90,"Se leggi da qui,\nsiedi con il\nsecondo coro.",{"f":"atkinson","v":"b","c":24,"il":31,"col":"carta","rot":180}],
+  ["t",98,72.5,84,"A metà concerto il pubblico si alza\ne cambia lato: lo stesso brano,\nsentito dall’altra parte, è un altro.",{"f":"atkinson","c":14,"il":20,"col":"nero","rot":180}]
+ ]
+}

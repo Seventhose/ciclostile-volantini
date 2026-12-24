@@ -1,0 +1,18 @@
+{
+ "id": "or-82",
+ "nome": "Le due sono le tre",
+ "area": "or",
+ "idea": "Alle due sono già le tre: il numero grigio lascia il posto a quello nero, e chi non cambia l’orologio arriva quando la Liturgia finisce",
+ "formato": "A5",
+ "colori": {"carta":"#d9f04a","nero":"#111411","spento":"#b3c93a","rosso":"#b3221b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,12,76,"2",{"f":"bebas","c":490,"col":"spento","deco":1,"n":"Due"}],
+  ["t",68,12,80,"3",{"f":"bebas","c":490,"col":"nero","n":"Tre"}],
+  ["t",12,143,124,"Si dorme un’ora in meno",{"f":"plexc","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",12,160,60,"*Domenica 26 marzo 2028*\nlancette avanti di un’ora\nprima di andare a letto.",{"f":"plexc","c":14,"il":19}],
+  ["t",78,160,58,"La Liturgia resta alle 10.30.\nChi dimentica l’orologio\narriva per il pane benedetto.",{"f":"plexc","c":14,"il":19}],
+  ["t",12,191,124,"San Nicola di Mira, via del Pozzo Antico 7, Castelmora",{"f":"plexc","c":12.5}]
+ ]
+}

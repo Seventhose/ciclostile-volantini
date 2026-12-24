@@ -1,0 +1,25 @@
+{
+ "id": "or-72",
+ "nome": "La cera sul tappeto",
+ "area": "or",
+ "idea": "Dove si prega con le candele, la cera finisce sul tappeto: il ferro da stiro grande come il foglio è il segreto di chi pulisce la chiesa il venerdì",
+ "formato": "Q",
+ "colori": {"carta":"#8f1d2b","ferro":"#dfe7ea","scuro":"#24323c","carte":"#d8ae72","crema":"#fdf0d8","oro":"#f2bd4a","nero":"#24323c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Carta"],
+  ["d","M-3 74L151 74V84H-3Z",{"f":"carte","n":"Carta da pane"}],
+  ["liv","Ferro"],
+  ["d","M14 74C22 48 46 34 78 32H126C132 32 135 35 135 41V74Z",{"f":"ferro","n":"Corpo"}],
+  ["d","M9 74C10 69 12 66 15 64H135V74Z",{"f":"scuro","n":"Piastra"}],
+  ["d","M58 40C62 16 76 10 92 10H122C130 10 134 14 134 21V36H122V25C122 22 121 21 118 21H94C82 21 76 26 73 38Z",{"f":"scuro","n":"Impugnatura"}],
+  ["e",96,49,8.4,{"f":"oro","n":"Manopola"}],
+  ["r",95.2,41.6,1.6,7.4,{"f":"scuro"}],
+  ["d","M134 20C144 18 142 6 152 4",{"s":"scuro","sp":2.6,"n":"Filo"}],
+  ["liv","Testi"],
+  ["t",11,92,126,"La cera sul tappeto",{"f":"dmserif","adatta":1,"max":42,"col":"oro","n":"Titolo"}],
+  ["t",11,109,62,"1  Si gratta col cucchiaio.\n2  Carta da pane sopra.\n3  Ferro tiepido, piano.\n4  Si cambia carta, da capo.",{"f":"ssans","c":12.5,"il":17,"col":"crema"}],
+  ["t",77,109,61,"*Si pulisce la chiesa insieme*\nogni venerdì alle 17, da venerdì\n10 settembre 2027. Il ferro c’è,\nmancano le mani.",{"f":"ssans","c":12.5,"il":17,"col":"crema"}],
+  ["t",11,136,126,"San Nicola di Mira, via del Pozzo Antico 7, Castelmora",{"f":"ssans","c":10.5,"col":"oro"}]
+ ]
+}

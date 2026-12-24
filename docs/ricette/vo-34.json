@@ -1,0 +1,33 @@
+{
+ "id": "vo-34",
+ "nome": "Antifone maggiori, la grande O",
+ "area": "vo",
+ "idea": "Una O alta quanto il foglio: è la prima lettera delle sette antifone che si cantano nelle sere prima di Natale; le iniziali d’oro, lette dal basso, dicono Ero cras",
+ "formato": "A4",
+ "colori": {"carta":"#f3ecdf","viola":"#46245e","oro":"#e1a93a","nero":"#24142f"},
+ "passi": [
+  ["fondo","viola"],
+  ["liv","Lettera"],
+  ["d","M-44,148a80,140,0,1,1,160,0a80,140,0,1,1,-160,0zM-9,148a45,131,0,1,1,90,0a45,131,0,1,1,-90,0z",{"f":"oro","n":"O"}],
+  ["liv","Testi"],
+  ["t",126,26,72,"{oro|S}apiéntia",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,39.2,72,"venerdì 17 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,55,72,"{oro|A}donái",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,68.2,72,"sabato 18 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,84,72,"{oro|R}adix Iesse",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,97.2,72,"domenica 19 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,113,72,"{oro|C}lavis David",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,126.2,72,"lunedì 20 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,142,72,"{oro|Ó}riens",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,155.2,72,"martedì 21 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,171,72,"{oro|R}ex géntium",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,184.2,72,"mercoledì 22 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",126,200,72,"{oro|E}mmánuel",{"f":"bodoni","v":"b","c":32,"col":"carta"}],
+  ["t",126,213.2,72,"giovedì 23 dicembre",{"f":"garamond","c":14.5,"col":"carta"}],
+  ["t",10,104,62,"Le sette\nantifone\ndell’Avvento",{"f":"bodoni","v":"b","c":27,"il":33,"col":"carta","n":"Titolo"}],
+  ["t",10,147,60,"Vespri cantati, ore 18.30\ndicembre 2027",{"f":"garamond","v":"b","c":14.5,"il":19,"col":"oro"}],
+  ["t",10,163,60,"Dopo il Magníficat, dieci minuti per capire il testo della sera.",{"f":"garamond","c":14.5,"il":19,"col":"carta"}],
+  ["t",126,238,70,"Le iniziali, lette dal basso, dicono _ero cras_: domani ci sarò.",{"f":"garamond","c":14.5,"il":19,"col":"oro"}],
+  ["t",126,262,70,"Collegiata di Sant’Eusebio\npiazza del Duomo Vecchio, Castelmora",{"f":"garamond","c":13,"il":17.5,"col":"carta"}]
+ ]
+}

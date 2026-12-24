@@ -1,0 +1,33 @@
+{
+ "id": "co-21",
+ "nome": "Il fiume in piazza",
+ "area": "co",
+ "idea": "L’acqua color fango occupa due terzi del foglio e ne spuntano solo tetti, lampione e campanile: è la piazza il giorno della piena",
+ "formato": "A5o",
+ "colori": {"carta":"#c9e2e6","fango":"#7c4122","nero":"#2a1710","crema":"#fff1d9","rosso":"#c23a1e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Paese"],
+  ["r",142,16,17,60,{"f":"nero"}],
+  ["d","M140 16L150.5 -1L161 16Z",{"f":"rosso"}],
+  ["d","M147,36V26.5a3.5,3.5,0,0,1,7,0V36Z",{"f":"carta"}],
+  ["d","M9 62L18 49L46 49L55 62Z",{"f":"rosso","n":"Tetto"}],
+  ["r",12,62,40,20,{"f":"nero"}],
+  ["d","M53 65L62 55L80 55L89 65Z",{"f":"rosso","n":"Tetto"}],
+  ["r",56,65,30,20,{"f":"nero"}],
+  ["d","M89 60L98 46L130 46L139 60Z",{"f":"rosso","n":"Tetto"}],
+  ["r",92,60,44,20,{"f":"nero"}],
+  ["d","M163 64L172 52L196 52L205 64Z",{"f":"rosso","n":"Tetto"}],
+  ["r",166,64,36,20,{"f":"nero"}],
+  ["r",103,40,5,9,{"f":"nero"}],
+  ["r",24,43,5,9,{"f":"nero"}],
+  ["r",88,40,1.4,30,{"f":"nero"}],
+  ["e",88.7,38,3.4,{"f":"crema","s":"nero","sp":1}],
+  ["liv","Acqua"],
+  ["d","M-3 67q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0q6 -3.4 12 0q6 3.4 12 0V151H-3Z",{"f":"fango","n":"Acqua"}],
+  ["liv","Testi"],
+  ["t",12,80,186,"Il fiume in piazza",{"f":"abril","adatta":1,"max":64,"col":"crema","n":"Titolo"}],
+  ["t",12,109,92,"Convegno sulle alluvioni di Castelmora: chi aveva avvisato, chi spalò, che cosa abbiamo dimenticato.",{"f":"ssans","c":14,"il":19,"col":"crema"}],
+  ["t",114,109,84,"*Giovedì 4 novembre 2027, dalle 15 alle 19*\nPalazzo Comunale, secondo piano\nIngresso libero. Portate le fotografie di casa.",{"f":"ssans","c":13,"il":19,"col":"crema","n":"Data"}]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "te-57",
+ "nome": "Gloria vuol dire peso",
+ "area": "te",
+ "idea": "Una bilancia pesapersone vista dall’alto con l’ago fuori scala: in ebraico gloria e peso sono la stessa parola, il contrario di un’aureola",
+ "formato": "A5",
+ "colori": {"carta":"#ffd3bd","smalto":"#12857f","gomma":"#0c5f5b","bianco":"#fffaf2","rosso":"#d9301f","nero":"#10302e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Bilancia"],
+  ["d","M25,48H123A13,13,0,0,1,136,61V149A13,13,0,0,1,123,162H25A13,13,0,0,1,12,149V61A13,13,0,0,1,25,48Z",{"f":"smalto","n":"Pedana"}],
+  ["d","M27,98H121A7,7,0,0,1,128,105V147A7,7,0,0,1,121,154H27A7,7,0,0,1,20,147V105A7,7,0,0,1,27,98Z",{"f":"gomma","n":"Gomma"}],
+  ["d","M34 92C34 68 52 56 74 56C96 56 114 68 114 92Z",{"f":"bianco","n":"Quadrante"}],
+  ["d","M36.86 83.85L39.61 85.05M37.91 81.61L40.59 82.97M39.1 79.44L41.69 80.97M40.42 77.35L42.91 79.03M43.43 73.43L45.7 75.4M45.11 71.61L47.25 73.72M46.9 69.9L48.91 72.13M48.79 68.3L50.66 70.65M52.84 65.47L54.41 68.03M54.99 64.24L56.4 66.89M57.2 63.15L58.45 65.88M59.49 62.19L60.56 64.99M64.2 60.7L64.93 63.61M66.62 60.18L67.17 63.13M69.06 59.8L69.43 62.78M71.53 59.58L71.71 62.57M76.47 59.58L76.29 62.57M78.94 59.8L78.57 62.78M81.38 60.18L80.83 63.13M83.8 60.7L83.07 63.61M88.51 62.19L87.44 64.99M90.8 63.15L89.55 65.88M93.01 64.24L91.61 66.89M95.16 65.47L93.59 68.03M99.21 68.3L97.34 70.65M101.1 69.9L99.09 72.13M102.89 71.61L100.75 73.72M104.57 73.43L102.3 75.4M107.58 77.35L105.09 79.03M108.9 79.44L106.31 80.97M110.09 81.61L107.41 82.97M111.14 83.85L108.39 85.05",{"s":"nero","sp":0.4,"n":"Tacche"}],
+  ["d","M35.94 86.15L41.58 88.2M41.87 75.34L46.63 79M50.77 66.82L54.21 71.74M61.82 61.37L63.63 67.1M74 59.5L74 65.5M86.18 61.37L84.37 67.1M97.23 66.82L93.79 71.74M106.13 75.34L101.37 79M112.06 86.15L106.42 88.2",{"s":"nero","sp":1,"n":"Tacche"}],
+  ["d","M73 92L108.5 80.5L75 92Z",{"f":"rosso","s":"rosso","sp":0.8,"n":"Ago"}],
+  ["liv","Testi"],
+  ["t",56,76,36,"kavòd",{"f":"plexs","v":"i","c":17,"al":"c"}],
+  ["t",12,14,124,"Gloria vuol\ndire peso",{"f":"plexs","v":"b","c":38,"il":38,"n":"Titolo"}],
+  ["t",27,111,94,"Un corso sulle parole della Bibbia che abbiamo reso leggere: gloria, anima, vanità, misericordia. In ebraico pesano, respirano, hanno le viscere.",{"f":"plexs","c":14.5,"il":22,"al":"c","col":"bianco"}],
+  ["t",12,173,60,"*Quattro lunedì, ore 20.45*\n4, 11, 18 e 25 ottobre 2027",{"f":"plexs","c":12.5,"il":17.5,"n":"Data"}],
+  ["t",80,173,56,"Farmacia vecchia\npiazza del Grano 6\nCastelmora",{"f":"plexs","c":12,"il":17.5,"n":"Luogo"}]
+ ]
+}

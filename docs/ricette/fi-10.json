@@ -1,0 +1,30 @@
+{
+ "id": "fi-10",
+ "nome": "Voce di dizionario",
+ "area": "fi",
+ "idea": "Pagina di vocabolario ingrandita: parola guida in testa, lemma, etimo, accezioni numerate; le accezioni sono il programma",
+ "formato": "A5",
+ "colori": {"carta":"#fdfbf4","nero":"#161514","rosso":"#b02a1c","grigio":"#77736a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Filetti"],
+  ["l",12,20,136,20,{"sp":0.3}],
+  ["l",12,194,136,194,{"sp":0.3}],
+  ["liv","Testi"],
+  ["t",12,13,60,"meraviglia",{"f":"crimson","v":"b","c":12}],
+  ["t",76,13,60,"meriggio",{"f":"crimson","v":"b","c":12,"al":"r"}],
+  ["t",12,31,124,"meravìglia",{"f":"crimson","v":"b","adatta":1,"max":74,"sp":-15}],
+  ["t",12,56,124,"_s. f._ {grigio|[lat.} mirabilia{grigio|; cfr. gr.} _thaumázein_{grigio|]}",{"f":"crimson","c":15}],
+  ["t",12,69,10,"1.",{"f":"crimson","v":"b","c":16.5,"col":"rosso"}],
+  ["t",22,69,114,"Stato di chi si accorge di non sapere. _Per la meraviglia gli uomini cominciarono a filosofare_ (Aristotele, Metafisica I, 2).",{"f":"crimson","c":16.5,"il":23}],
+  ["t",12,97.06,10,"2.",{"f":"crimson","v":"b","c":16.5,"col":"rosso"}],
+  ["t",22,97.06,114,"Ciclo di quattro conversazioni aperte a tutti. _Le meraviglie della biblioteca, di sabato mattina._",{"f":"crimson","c":16.5,"il":23}],
+  ["t",12,117.02,10,"3.",{"f":"crimson","v":"b","c":16.5,"col":"rosso"}],
+  ["t",22,117.02,114,"Nell’uso locale: sabato 9, 16, 23 e 30 ottobre 2027, ore 10.30, sala dei Globi.",{"f":"crimson","c":16.5,"il":23}],
+  ["t",12,136.97,10,"4.",{"f":"crimson","v":"b","c":16.5,"col":"rosso"}],
+  ["t",22,136.97,114,"_Avere le meraviglie_: arrivare presto, perché i posti sono sessanta.",{"f":"crimson","c":16.5,"il":23}],
+  ["t",12,178,124,"Contrari: _ovvietà, fretta._ Derivati: _meravigliarsi._",{"f":"crimson","c":14,"col":"grigio"}],
+  ["t",12,199,60,"1127",{"f":"crimson","c":12}],
+  ["t",46,199,90,"Biblioteca Capitolare",{"f":"crimson","v":"i","c":12,"al":"r"}]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "te-43",
+ "nome": "Maggiore di",
+ "area": "te",
+ "idea": "Il segno di maggiore prende il foglio da bordo a bordo: è la definizione di Anselmo scritta come una disuguaglianza, e a destra della punta non c’è più posto per niente",
+ "formato": "A4",
+ "colori": {"carta":"#c4ccf5","rosso":"#d2163f","nero":"#14163a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno"],
+  ["d","M-3 -3H44L214 126V162L32 300H-3V262L148 144L-3 26Z",{"f":"rosso","n":"Maggiore di"}],
+  ["liv","Testi"],
+  ["t",14,92,100,"Ciò di cui\nnon si può\npensare nulla\ndi più grande",{"f":"jost","v":"b","c":41,"il":47,"n":"Titolo"}],
+  ["t",14,170,76,"Anselmo d’Aosta, Proslogion, capitolo secondo",{"f":"jost","v":"i","c":17,"il":23}],
+  ["t",122,14,74,"Una sola frase per dire Dio. Gaunilone rispose subito che non funzionava. Ne parliamo da nove secoli.",{"f":"jost","c":15,"il":21,"al":"r"}],
+  ["t",108,246,88,"*Lunedì 7, 14 e 21 febbraio 2028*\nore 18, tre lezioni\nIstituto di San Girolamo\nvia del Pozzo 4, Castelmora\nIngresso libero",{"f":"jost","c":15,"il":21,"al":"r","n":"Data"}]
+ ]
+}

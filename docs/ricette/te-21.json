@@ -1,0 +1,21 @@
+{
+ "id": "te-21",
+ "nome": "Sulla capocchia di uno spillo",
+ "area": "te",
+ "idea": "Uno spillo alto quanto il foglio, con la capocchia enorme e vuota: la domanda più derisa del medioevo presa sul serio",
+ "formato": "DL",
+ "colori": {"carta":"#f6c9cd","rosso":"#c4182c","cupo":"#9c1022","acciaio":"#33404d","nero":"#2a0f16","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spillo"],
+  ["d","M70.8 40H75.2V176L73 203L70.8 176Z",{"f":"acciaio"}],
+  ["e",73,31,24,{"f":"rosso","n":"Capocchia"}],
+  ["e",64,22,4.6,{"f":"bianco","n":"Riflesso"}],
+  ["liv","Testi"],
+  ["t",9,68,60,"Quanti\nangeli\nci stanno?",{"f":"dmserif","c":34,"il":35,"n":"Titolo"}],
+  ["t",9,113,55,"Tommaso d’Aquino non l’ha mai chiesto così. Chiese se due angeli possano stare nello stesso luogo, e rispose di no.",{"f":"ssans","c":12.5,"il":17}],
+  ["t",9,152,55,"Una sera sugli angeli\nper chi non ci crede\ne per chi ci crede troppo",{"f":"ssans","v":"sb","c":12.5,"il":17,"col":"cupo"}],
+  ["t",9,177,58,"Mercoledì\n29 settembre 2027",{"f":"dmserif","c":17,"il":20.5,"n":"Data"}],
+  ["t",9,193.5,58,"ore 21, Circolo della Ruota,\nCastelmora",{"f":"ssans","c":12,"il":15.5}]
+ ]
+}

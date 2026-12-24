@@ -1,0 +1,20 @@
+{
+ "id": "fi-24",
+ "nome": "Anatra o coniglio",
+ "area": "fi",
+ "idea": "La figura che Wittgenstein disegnò per dire che vedere è vedere come: anatra letta diritta, coniglio girando il foglio",
+ "formato": "Q",
+ "colori": {"carta":"#8fd0c8","nero":"#17212b","bianco":"#fbfaf2","rosso":"#c22f1d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Figura"],
+  ["d","M66 50C48 40 28 33 15 35C6 37 7 46 17 49C31 53 46 58 57 64C42 63 25 65 14 71C6 76 9 84 19 84C34 84 50 84 62 88C68 97 72 106 71 118C70 130 66 140 60 151H143C139 134 132 122 129 109C127 101 130 95 130 89C130 85 126 84 126 80C126 76 131 74 131 69C129 45 112 29 93 30C81 31 72 38 66 50Z",{"f":"nero","x":0.5,"y":7.5,"sx":0.95,"n":"Anatra e coniglio"}],
+  ["e",89.8,64.5,5.2,{"f":"bianco"}],
+  ["e",90.8,64.5,2.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,14,70,"Anatra",{"f":"alegreya","v":"b","c":42}],
+  ["t",141,12,100,"Coniglio",{"f":"alegreya","v":"b","c":42,"rot":90,"col":"rosso"}],
+  ["t",12,97,52,"Vedere una cosa come un’altra: seminario con Wittgenstein in mano.",{"f":"alegreya","c":12.5,"il":16.5}],
+  ["t",12,121,52,"*Sabato 20 novembre 2027*\ndalle 15 alle 18\nCircolo dei Lettori\nvicolo Stretto 3",{"f":"alegreya","c":12.5,"il":16.5}]
+ ]
+}

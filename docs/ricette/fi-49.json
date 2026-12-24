@@ -1,0 +1,17 @@
+{
+ "id": "fi-49",
+ "nome": "Dunque",
+ "area": "fi",
+ "idea": "Penso e sono riempiono il foglio, e in mezzo al vuoto resta piccolissimo il dunque: tutto il ragionamento di Cartesio passa da lì",
+ "formato": "A4",
+ "colori": {"carta":"#f3c6d3","nero":"#0d3f35","rosso":"#b3202e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",13,12,184,"Penso,",{"f":"sserif","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",88,97,60,"dunque",{"f":"sserif","v":"i","c":22,"col":"rosso","n":"Dunque"}],
+  ["t",13,128,184,"sono.",{"f":"sserif","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",14,226,84,"*Quattro lunedì su una parola*\nÈ una conclusione o un colpo d’occhio? Nelle Meditazioni quel dunque sparisce. Lo cerchiamo riga per riga.",{"f":"sserif","c":15,"il":21}],
+  ["t",112,226,84,"*Dal 4 al 25 ottobre 2027*\nogni lunedì, ore 18.30\nLiceo Classico, aula 9\nvia degli Studi 1\nCastelmora",{"f":"sserif","c":15,"il":21}]
+ ]
+}

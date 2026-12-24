@@ -1,0 +1,21 @@
+{
+ "id": "ed-10",
+ "nome": "Letture fra virgolette",
+ "area": "ed",
+ "idea": "Due virgolette caporali enormi chiudono il foglio come due mani a megafono: in mezzo c’è posto per chi legge ad alta voce",
+ "formato": "Q",
+ "colori": {"carta":"#ff6f91","nero":"#2b0a18","crema":"#fff3ef"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Virgolette"],
+  ["d","M-26,74L5,14H21L-10,74L21,134H5Z",{"f":"nero","n":"Virgoletta"}],
+  ["d","M-4,74L27,14H43L12,74L43,134H27Z",{"f":"nero","n":"Virgoletta"}],
+  ["d","M174,74L143,14H127L158,74L127,134H143Z",{"f":"nero","n":"Virgoletta"}],
+  ["d","M152,74L121,14H105L136,74L105,134H121Z",{"f":"nero","n":"Virgoletta"}],
+  ["liv","Testi"],
+  ["t",44,25,60,"Leggi\ntu",{"f":"alegreya","v":"b","c":50,"il":45,"al":"c","col":"nero","n":"Titolo"}],
+  ["t",40,63,68,"Una pagina a testa,\nad alta voce, di un libro\nche hai amato",{"f":"alegreya","c":15,"il":20,"al":"c"}],
+  ["t",40,91,68,"Venerdì 8 ottobre 2027\nore 21",{"f":"alegreya","v":"b","c":16,"il":21,"al":"c","n":"Data"}],
+  ["t",40,112,68,"Caffè del Teatro\nvia Garibaldi 3, Castelmora\nleggìo e luce ci sono",{"f":"alegreya","c":13,"il":17.5,"al":"c"}]
+ ]
+}

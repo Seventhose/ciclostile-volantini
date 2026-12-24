@@ -1,0 +1,26 @@
+{
+ "id": "la-33",
+ "nome": "Incontro al becco",
+ "area": "la",
+ "idea": "Il pulcino di quaglia dei geroglifici, grande come il foglio: le bestie guardano sempre verso l’inizio della riga, quindi si legge andando incontro al becco",
+ "formato": "A5",
+ "colori": {"carta":"#24357f","oro":"#f4b731","scuro":"#c7831a","chiaro":"#ffe9b8","nero":"#131b45","turchese":"#3fc1b5"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pulcino"],
+  ["d","M80 124V150M68 151H86",{"s":"scuro","sp":4,"n":"Zampa"}],
+  ["d","M98 124V150M86 151H104",{"s":"scuro","sp":4,"n":"Zampa"}],
+  ["d","M46 78C38 60 50 46 66 46C82 46 91 58 91 71C91 76 96 80 104 84C122 92 134 104 137 121C130 118 125 119 121 122C109 137 78 139 64 124C52 111 57 95 55 87C51 85 48 82 46 78Z",{"f":"oro","n":"Pulcino"}],
+  ["d","M48 61L25 72L48 77Z",{"f":"turchese","n":"Becco"}],
+  ["d","M74 96C92 92 110 100 118 115C100 122 78 116 74 96Z",{"f":"scuro","n":"Ala"}],
+  ["d","M80 100C92 99 102 104 109 112",{"s":"oro","sp":1.8,"tondo":1,"n":"Piuma"}],
+  ["e",63,65,5.5,{"f":"chiaro","n":"Occhio"}],
+  ["e",62,65,2.8,{"f":"nero","n":"Pupilla"}],
+  ["r",12,155,124,2.4,{"f":"turchese","n":"Riga"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Incontro al becco",{"f":"marcellus","adatta":1,"max":60,"col":"chiaro","n":"Titolo"}],
+  ["t",12,168,62,"Nei geroglifici gli animali guardano\nl’inizio della riga: si legge andandogli\nincontro. Questo è un pulcino\ndi quaglia e si pronuncia u.",{"f":"plex","c":10.5,"il":15,"col":"chiaro"}],
+  ["t",84,168,54,"*Sabato 12 febbraio 2028*\nore 15, sala ragazzi\nBiblioteca civica, Castelmora\nDai 9 anni, 5 euro",{"f":"plex","c":10.5,"il":15,"col":"chiaro","n":"Data"}]
+ ]
+}

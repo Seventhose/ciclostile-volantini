@@ -1,0 +1,27 @@
+{
+ "id": "ri-30",
+ "nome": "Ci vuole il suo tempo",
+ "area": "ri",
+ "idea": "Un bozzolo appeso al ramo: da fuori non succede niente, e chi ha vent’anni e deve decidere sa che cosa vuol dire",
+ "formato": "A5",
+ "colori": {"carta":"#1f4a35","ramo":"#8a5d38","seta":"#f3ead2","filo":"#cdbf97","ombra":"#dfd2ad","foglia":"#7fae5a","nero":"#10261b","pesca":"#ffc48a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ramo"],
+  ["d","M-3 20C30 30 70 24 104 32C124 36 140 30 151 24V31C138 38 122 43 102 39C70 32 30 38 -3 28Z",{"f":"ramo","n":"Ramo"}],
+  ["d","M20 29C30.34 39.45 25.32 54.1 14.1 62.48C9.25 51.96 9.37 37.48 20 29Z",{"f":"foglia","n":"Foglia"}],
+  ["d","M40 30C54.12 30.99 58.34 44.03 54.08 56.49C44.31 52.17 36.28 42.17 40 30Z",{"f":"foglia","n":"Foglia"}],
+  ["d","M130 36C138.37 48.09 130.88 61.65 118.37 67.95C115.42 56.75 118.05 42.51 130 36Z",{"f":"foglia","n":"Foglia"}],
+  ["d","M118 38C131.64 37.63 135.41 48.96 131 60.52C121.64 57.51 114.11 49.26 118 38Z",{"f":"foglia","n":"Foglia"}],
+  ["liv","Bozzolo"],
+  ["d","M74 32V44M68 31C70 38 72 42 74 46M81 33C78 39 76 42 74 46",{"s":"filo","sp":1.2,"tondo":1,"n":"Fili"}],
+  ["d","M74 42C94 46 101 66 99 88C97 112 88 128 74 130C60 128 51 112 49 88C47 66 54 46 74 42Z",{"f":"seta","n":"Bozzolo"}],
+  ["d","M57.12,55.2Q74,62.2,90.89,53.2M54.66,60.4Q74,55.4,93.34,62.4M51.54,70.8Q74,65.8,96.46,72.8M50.65,76Q74,83,97.35,74M50,86.4Q74,93.4,98,84.4M50.2,91.6Q74,86.6,97.8,93.6M51.71,102Q74,97,96.29,104M53.09,107.2Q74,114.2,94.91,105.2M57.57,117.6Q74,124.6,90.43,115.6M61.2,122.8Q74,117.8,86.8,124.8",{"s":"filo","sp":0.9,"tondo":1,"n":"Seta"}],
+  ["d","M60.55,52Q74,55,87.45,48M52.84,67.6Q74,58.6,95.16,63.6M50.15,83.2Q74,86.2,97.85,79.2M50.76,98.8Q74,89.8,97.24,94.8M54.99,114.4Q74,117.4,93.01,110.4",{"s":"ombra","sp":2.4,"tondo":1,"n":"Seta"}],
+  ["liv","Testi"],
+  ["t",12,141,124,"Ci vuole il suo tempo",{"f":"crimson","v":"sb","adatta":1,"max":50,"col":"seta","n":"Titolo"}],
+  ["t",12,160,60,"Quattro giorni per chi ha fra i venti e i trent’anni e una scelta che non viene. Nessuno chiede a che punto sei.",{"f":"crimson","c":13.5,"il":17.5,"col":"seta"}],
+  ["t",80,160,58,"*Da giovedì 27 a domenica\n30 aprile 2028*\nEremo di San Bruno\nCastelmora alta, 60 euro\nbruno@eremo.example",{"f":"crimson","c":13.5,"il":17.5,"col":"pesca","n":"Data"}]
+ ]
+}

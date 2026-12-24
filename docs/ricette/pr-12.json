@@ -1,0 +1,25 @@
+{
+ "id": "pr-12",
+ "nome": "Ottica, tavola di lettura",
+ "area": "pr",
+ "idea": "La tavola optometrica che si legge come una frase: riga dopo riga le lettere calano fino al corpo minimo",
+ "formato": "A5",
+ "colori": {"carta":"#ffffff","nero":"#0f0f0f","rosso":"#d02a1c","verde":"#1d8a4c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"SE",{"f":"plexs","v":"b","c":120,"sp":130,"al":"c"}],
+  ["t",12,52.55,124,"LEGGI",{"f":"plexs","v":"b","c":62,"sp":130,"al":"c"}],
+  ["t",12,75.82,124,"FINO IN",{"f":"plexs","v":"b","c":40,"sp":130,"al":"c"}],
+  ["t",12,92.67,124,"FONDO NON",{"f":"plexs","v":"b","c":27,"sp":130,"al":"c"}],
+  ["t",12,105.81,124,"HAI BISOGNO DI",{"f":"plexs","v":"b","c":18.5,"sp":130,"al":"c"}],
+  ["t",12,116.37,124,"NOI, MA PASSA LO STESSO",{"f":"plexs","v":"b","c":13,"sp":130,"al":"c"}],
+  ["t",12,125.07,124,"A PROVARTI UN PAIO DI OCCHIALI NUOVI",{"f":"plexs","v":"b","c":9.5,"sp":130,"al":"c"}],
+  ["liv","Barre"],
+  ["r",12,134.41,60,2.6,{"f":"rosso"}],
+  ["r",76,134.41,60,2.6,{"f":"verde"}],
+  ["liv","Testi"],
+  ["t",12,145.41,124,"Ottica Bellavista",{"f":"plexs","v":"b","c":24,"al":"c"}],
+  ["t",12,158.41,124,"Controllo della vista gratuito per tutto febbraio 2027\nPiazza del Grano 6, Castelmora",{"f":"plexs","c":13,"il":18,"al":"c"}]
+ ]
+}

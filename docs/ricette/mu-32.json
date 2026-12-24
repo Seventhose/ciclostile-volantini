@@ -1,0 +1,20 @@
+{
+ "id": "mu-32",
+ "nome": "Un colpo solo",
+ "area": "mu",
+ "idea": "Il triangolo d’acciaio appeso, grande quanto il foglio: è lo strumento che aspetta più di tutti, e quando tocca a lui non può sbagliare",
+ "formato": "Q",
+ "colori": {"carta":"#ff6b2c","ferro":"#fff6ea","filo":"#2a120a","nero":"#2a120a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Triangolo"],
+  ["d","M74 -3V16",{"s":"filo","sp":1.2,"n":"Cordino"}],
+  ["d","M58 105H18C14 105 12 101 14 97L69 14C72 10 76 10 79 14L134 97C136 101 134 105 130 105H76",{"s":"ferro","sp":6.5,"tondo":1,"n":"Triangolo"}],
+  ["d","M69 16C69 6 79 6 79 16",{"s":"filo","sp":1.6,"n":"Cappio"}],
+  ["d","M100 122L152 80",{"s":"filo","sp":3,"tondo":1,"n":"Battente"}],
+  ["liv","Testi"],
+  ["t",34,58,80,"Un colpo\nsolo",{"f":"jost","v":"b","c":38,"il":37,"al":"c","n":"Titolo"}],
+  ["t",12,118,76,"L’orchestra della parrocchia cerca\nchi suoni il triangolo. Una nota sola,\nma al momento giusto.",{"f":"jost","v":"m","c":12,"il":16.5}],
+  ["t",92,126,46,"Prova giovedì\n7 ottobre 2027, ore 21\nSan Vito, Castelmora",{"f":"jost","v":"b","c":11.5,"il":15,"al":"r","n":"Data"}]
+ ]
+}

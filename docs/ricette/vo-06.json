@@ -1,0 +1,22 @@
+{
+ "id": "vo-06",
+ "nome": "Mese di maggio",
+ "area": "vo",
+ "idea": "Volta blu a stelle d’oro come in una cappella; il testo sta dentro un’arcata chiara, monogramma mariano in chiave",
+ "formato": "A5",
+ "colori": {"carta":"#fbf6e9","nero":"#1d2436","blu":"#1f3a68","oro":"#d3a441"},
+ "passi": [
+  ["fondo","blu"],
+  ["liv","Stelle"],
+  ["motivo","stelle",-4,-4,160,220,8,{"f":"oro/75/blu"}],
+  ["liv","Arcata"],
+  ["d","M16,216V98a58,58,0,0,1,116,0V216Z",{"f":"carta","s":"oro","sp":1.4}],
+  ["d","M19.5,223.5V98a54.5,54.5,0,0,1,109,0V223.5Z",{"s":"oro","sp":0.4}],
+  ["e",74,40,17,{"f":"blu","s":"oro","sp":1.2}],
+  ["liv","Monogramma"],
+  ["t",54,31.5,40,"M",{"f":"cinzel","c":70,"al":"c","col":"oro","deco":1}],
+  ["t",54,29,40,"A",{"f":"cinzel","c":44,"al":"c","col":"carta","deco":1}],
+  ["liv","Testi"],
+  ["col",26,72,96,[["Mese di Maria",{"f":"cormorant","v":"i","adatta":1}],7,{"fig":"fregio","tipo":"foglie","w":52,"f":"oro"},7,["Santo Rosario\ne canto delle Litanie Lauretane",{"f":"cormorant","v":"sb","c":20,"il":24}],11,["ogni sera di maggio 2027",{"c":16,"v":"i"}],5,["ORE 20.45",{"f":"cinzel","v":"b","c":20}],12,["*Lunedì 31 maggio* fiaccolata dal cimitero\nalla chiesa della Madonna della Neve",{"c":13,"il":17}],12,["Sub tuum præsídium confúgimus,\nsancta Dei Génitrix",{"c":13.5,"v":"i","col":"blu","il":17}]],{"al":"c"}]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ca-08",
+ "nome": "Prima la casa",
+ "area": "ca",
+ "idea": "Una chiave che attraversa il foglio con una casa ritagliata nell’anello: chi dorme fuori ha bisogno prima di tutto di una porta sua",
+ "formato": "A5o",
+ "colori": {"carta":"#e9431f","nero":"#1d0f0c","crema":"#fff1e3"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Chiave"],
+  ["d","M12,47a38,38,0,1,1,76,0a38,38,0,1,1,-76,0zM50 23L73 43H67V65H33V43H27Z",{"f":"nero","n":"Anello con la casa"}],
+  ["d","M86 39.5H213V54.5H195V80H184V68H177V80H166V54.5H86Z",{"f":"nero","n":"Canna e denti"}],
+  ["r",94,35.5,6,23,{"f":"nero","n":"Collare"}],
+  ["liv","Testi"],
+  ["t",12,95,186,"Prima la casa",{"f":"archivo","adatta":1,"max":74,"col":"crema","n":"Titolo"}],
+  ["t",12,119.6,66,"Cerchiamo tre appartamenti\nin affitto a canone giusto.\nPaghiamo noi, puntuali.",{"f":"atkinson","c":12.5,"il":17.4}],
+  ["t",80,119.6,62,"*Incontro con i proprietari*\n*mercoledì 26 gennaio 2028*\nore 18, sala civica",{"f":"atkinson","c":12.5,"il":17.4,"n":"Data"}],
+  ["t",146,119.6,52,"Casa Ponte, Castelmora\n000 000 0000\ncasa@ponte.example",{"f":"atkinson","c":12.5,"il":17.4,"al":"r"}]
+ ]
+}

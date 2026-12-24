@@ -1,0 +1,24 @@
+{
+ "id": "vo-47",
+ "nome": "Suona, veniamo",
+ "area": "vo",
+ "idea": "Il pulsante appeso accanto al letto d’ospedale, grande come lo vede chi aspetta: qui risponde il gruppo che visita i malati",
+ "formato": "A5",
+ "colori": {"carta":"#c9e8d6","bianco":"#ffffff","ombra":"#9fc9b3","rosso":"#e0301e","nero":"#11342a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pulsante"],
+  ["d","M106 -3C106 14 101 22 101 40",{"s":"nero","sp":4.2,"n":"Filo"}],
+  ["d","M95 38H107L110 60H92Z",{"f":"nero","n":"Gommino"}],
+  ["d","M101 58C116 58 122 70 126 90C131 114 133 138 125 152C119 162 83 162 77 152C69 138 71 114 76 90C80 70 86 58 101 58Z",{"f":"bianco","n":"Pera"}],
+  ["d","M108 59C119 62 123 74 126 90C131 114 133 138 125 152C122 157 113 159.6 103 159.6C117 140 119 92 108 59Z",{"f":"ombra/60","n":"Lato in ombra"}],
+  ["e",100,122,21,{"f":"nero","n":"Ghiera"}],
+  ["e",100,122,17,{"f":"rosso","n":"Pulsante"}],
+  ["liv","Testi"],
+  ["t",12,14,80,"Suona,\nveniamo",{"f":"atkinson","v":"b","c":46,"il":50,"n":"Titolo"}],
+  ["t",12,58,56,"Ogni settimana qualcuno passa a trovare chi è a letto: a casa, in ospedale, al ricovero.",{"f":"atkinson","c":14,"il":19}],
+  ["t",12,98,52,"Se vuoi una visita, chiama. Se vuoi farla, chiama lo stesso numero.",{"f":"atkinson","c":14,"il":19}],
+  ["t",12,142,58,"000 000\n0000",{"f":"atkinson","v":"b","c":27,"il":31,"col":"nero","n":"Telefono"}],
+  ["t",12,176,124,"*Primo incontro mercoledì 10 novembre 2027, ore 18*\nCasa parrocchiale, via dei Fabbri 10, Castelmora",{"f":"atkinson","c":12.5,"il":18,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "st-13",
+ "nome": "L’indirizzo lungo",
+ "area": "st",
+ "idea": "La busta porta l’indirizzo come lo direbbe un vicino: niente numero civico, ma con queste parole la lettera arriva lo stesso",
+ "formato": "DLo",
+ "colori": {"carta":"#f9a9c0","nero":"#1a2a86","rosso":"#8a0a2b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",10,9,90,"Spedisce il comitato di via Lunga",{"f":"fraunces","v":"b","c":11}],
+  ["t",110,9,90,"Porta a mano Nino, in bicicletta",{"f":"fraunces","v":"b","c":11,"al":"r"}],
+  ["righe",10,20,190,[["Alla signora che dà",{"n":"Titolo"}],["da mangiare ai gatti, portone verde",{}],["dopo il forno, secondo piano. Se non",{}],["risponde, suonare da Piero",{}]],{"f":"fraunces","v":"bk"},5.2],
+  ["t",10,86,190,"Dentro c’è l’invito alla cena di strada di domenica 26 settembre 2027",{"f":"fraunces","v":"b","c":14,"col":"rosso","n":"Data"}]
+ ]
+}

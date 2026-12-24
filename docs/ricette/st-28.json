@@ -1,0 +1,15 @@
+{
+ "id": "st-28",
+ "nome": "No, è la mia",
+ "area": "st",
+ "idea": "La targhetta della valigia risponde per prima, a voce alta, a chi la sta già tirando giù dal nastro convinto che sia la sua",
+ "formato": "TE",
+ "colori": {"carta":"#0a7d5a","nero":"#ffffff","giallo":"#ffe14d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",6,8,45,"No,\nè la\nmia",{"f":"plexs","v":"b","c":58,"il":54,"col":"giallo","n":"Titolo"}],
+  ["t",6,66,45,"La sua è quella uguale,\nsubito dietro.",{"f":"plexs","v":"sb","c":9,"il":12}],
+  ["t",6,75.5,45,"Livia Sartori, 000 000 0000",{"f":"plexs","v":"sb","c":8.5}]
+ ]
+}

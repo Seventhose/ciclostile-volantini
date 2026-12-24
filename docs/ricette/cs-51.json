@@ -1,0 +1,30 @@
+{
+ "id": "cs-51",
+ "nome": "Prima il libro, poi il film",
+ "area": "cs",
+ "idea": "Il chicco e il popcorn: la storia è la stessa, ma il cinema la fa scoppiare",
+ "formato": "Q",
+ "colori": {"carta":"#c81d36","crema":"#fff3d3","ombra":"#f2d79a","grano":"#ffb81f","buccia":"#a8551a","nero":"#fff3d3"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Popcorn"],
+  ["e",98,30,20,{"f":"crema","n":"Popcorn"}],
+  ["e",120,40,17,{"f":"crema","n":"Popcorn"}],
+  ["e",122,62,17,{"f":"crema","n":"Popcorn"}],
+  ["e",104,72,18,{"f":"crema","n":"Popcorn"}],
+  ["e",82,64,17,{"f":"crema","n":"Popcorn"}],
+  ["e",78,42,18,{"f":"crema","n":"Popcorn"}],
+  ["e",100,50,24,{"f":"crema","n":"Popcorn"}],
+  ["d","M92 24C100 20 108 26 108 34M118 34C126 36 128 46 122 50M112 62C120 60 128 66 124 72M94 76C96 68 106 66 112 72M76 56C72 64 80 72 88 68M74 34C68 40 72 50 80 50M96 44C92 52 98 60 106 56",{"s":"ombra","sp":2.4,"tondo":1,"n":"Pieghe"}],
+  ["d","M96 52C100 46 110 48 110 54C108 60 98 60 96 52Z",{"f":"buccia","n":"Buccia"}],
+  ["liv","Chicco"],
+  ["d","M0 -14C7 -12 12 -4 11 3C10 9 5 11 0 11C-5 11 -10 9 -11 3C-12 -4 -7 -12 0 -14Z",{"x":30,"y":72,"rot":-14,"f":"grano","n":"Chicco"}],
+  ["d","M-5 7C-3 3 3 3 5 7",{"x":30,"y":72,"rot":-14,"s":"crema","sp":1.6,"tondo":1}],
+  ["liv","Testi"],
+  ["t",12,14,50,"Prima\nil libro,",{"f":"archivo","c":23,"il":27,"n":"Titolo"}],
+  ["t",12,98,124,"poi il film",{"f":"archivo","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",12,116,60,"Un romanzo al mese: lo si legge a casa, lo si discute, poi si guarda il film e si litiga su chi ha ragione.",{"f":"plexc","c":12,"il":16.5}],
+  ["t",80,116,57,"*L’ultimo venerdì del mese*\nore 20.45, dal 28 gennaio\nal 26 maggio 2028\nCentro studi, via Lunga 40",{"f":"plexc","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

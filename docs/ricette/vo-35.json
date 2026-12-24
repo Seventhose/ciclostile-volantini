@@ -1,0 +1,20 @@
+{
+ "id": "vo-35",
+ "nome": "Settuagesima, l’Alleluia sepolto",
+ "area": "vo",
+ "idea": "La parola Alleluia affonda nella terra viola: da quella sera non si canta più fino alla notte di Pasqua",
+ "formato": "DLo",
+ "colori": {"carta":"#f5e9c8","viola":"#4a2461","oro":"#c98a1e","nero":"#231230"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Parola"],
+  ["t",8,12,194,"Alleluia",{"f":"fraktur","adatta":1,"col":"oro","deco":1}],
+  ["liv","Terra"],
+  ["r",-3,40,216,62,{"f":"viola"}],
+  ["liv","Testi"],
+  ["t",12,50,100,"Settuagesima",{"f":"fell","c":41,"col":"carta"}],
+  ["t",12,71,92,"Ai Vespri si canta l’Alleluia per l’ultima volta,\npoi si depone fino alla notte di Pasqua.",{"f":"fell","v":"i","c":13,"il":18,"col":"carta"}],
+  ["t",120,50,80,"Sabato 12 febbraio 2028\nore 17.30",{"f":"fell","c":17,"il":23,"col":"carta"}],
+  ["t",120,71,80,"Chiesa di San Girolamo\nvia dei Fabbri 12, Castelmora",{"f":"fell","c":13,"il":18,"col":"carta"}]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "te-58",
+ "nome": "Soffia dove vuole",
+ "area": "te",
+ "idea": "Una manica a vento gonfia, larga quanto il foglio: vento e Spirito in ebraico sono la stessa parola, e quel telo a strisce è l’unico modo di vederli",
+ "formato": "A4o",
+ "colori": {"carta":"#16307a","arancio":"#ff6a1f","bianco":"#ffffff","scuro":"#c8480d","palo":"#c9d2e6","cielo":"#8fb4ff","nero":"#0d1c4a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Palo"],
+  ["r",21,10,5,203,{"f":"palo","n":"Palo"}],
+  ["e",23.5,10,4.4,{"f":"palo"}],
+  ["d","M26 23L40 17M26 77L40 89",{"s":"palo","sp":1.4,"n":"Tiranti"}],
+  ["liv","Manica"],
+  ["d","M40 17L44.72 18.61L49.44 20.22L54.16 21.8L58.88 23.36L63.6 24.87L68.32 26.34L73.04 27.75L77.76 29.09L82.48 30.37L87.2 31.56L87.2 97.56L82.48 97.42L77.76 97.19L73.04 96.87L68.32 96.46L63.6 95.98L58.88 95.43L54.16 94.81L49.44 94.14L44.72 93.42L40 92.66Z",{"f":"arancio","n":"Striscia"}],
+  ["d","M87.2 31.56L91.92 32.67L96.64 33.7L101.36 34.63L106.08 35.46L110.8 36.2L115.52 36.84L120.24 37.39L124.96 37.84L129.68 38.19L134.4 38.46L134.4 93.81L129.68 94.57L124.96 95.26L120.24 95.87L115.52 96.39L110.8 96.83L106.08 97.17L101.36 97.41L96.64 97.56L91.92 97.61L87.2 97.56Z",{"f":"bianco","n":"Striscia"}],
+  ["d","M134.4 38.46L139.12 38.64L143.84 38.74L148.56 38.77L153.28 38.73L158 38.64L162.72 38.49L167.44 38.31L172.16 38.09L176.88 37.85L181.6 37.59L181.6 83.93L176.88 84.96L172.16 86.01L167.44 87.06L162.72 88.11L158 89.15L153.28 90.17L148.56 91.15L143.84 92.09L139.12 92.98L134.4 93.81Z",{"f":"arancio","n":"Striscia"}],
+  ["d","M181.6 37.59L186.32 37.34L191.04 37.09L195.76 36.86L200.48 36.66L205.2 36.5L209.92 36.38L214.64 36.32L219.36 36.32L224.08 36.39L228.8 36.54L228.8 76.48L224.08 76.89L219.36 77.38L214.64 77.96L209.92 78.62L205.2 79.35L200.48 80.16L195.76 81.03L191.04 81.95L186.32 82.92L181.6 83.93Z",{"f":"bianco","n":"Striscia"}],
+  ["d","M228.8 36.54L233.52 36.77L238.24 37.09L242.96 37.5L247.68 38L252.4 38.6L257.12 39.3L261.84 40.1L266.56 40.99L271.28 41.97L276 43.05L276 77.65L271.28 77.14L266.56 76.71L261.84 76.36L257.12 76.09L252.4 75.92L247.68 75.84L242.96 75.86L238.24 75.97L233.52 76.18L228.8 76.48Z",{"f":"arancio","n":"Striscia"}],
+  ["e",40,54.83,7,{"ry":37.83,"f":"scuro","s":"palo","sp":1.6,"n":"Bocca"}],
+  ["liv","Testi"],
+  ["t",42,118,241,"Soffia dove vuole",{"f":"plex","v":"b","adatta":1,"max":80,"col":"bianco","n":"Titolo"}],
+  ["t",42,153,112,"Lo Spirito Santo prima di ogni definizione: ruah, pneuma, il fiato, la tempesta. Giovanni 3 letto sul campo di volo.",{"f":"plex","c":17,"il":24,"col":"bianco"}],
+  ["t",171,153,112,"*Domenica 4 giugno 2028, ore 18*\nAviosuperficie di Castelmora\nstrada bassa del Fiume\nSe piove si va nell’hangar.",{"f":"plex","c":17,"il":24,"col":"bianco","n":"Data"}]
+ ]
+}

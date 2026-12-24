@@ -1,0 +1,22 @@
+{
+ "id": "pr-22",
+ "nome": "Traslochi",
+ "area": "pr",
+ "idea": "La parola è stata spostata: metà è rimasta in alto a sinistra, metà è già in basso a destra, dentro lo scatolone",
+ "formato": "A4",
+ "colori": {"carta":"#f2ede2","cartone":"#d9883a","scuro":"#b0641f","nero":"#1a1714","nastro":"#f7d9a8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scatolone"],
+  ["r",62,132,151,104,{"f":"cartone","n":"Scatola"}],
+  ["d","M62 132L48 108H138V132Z",{"f":"scuro","n":"Falda"}],
+  ["d","M213 132V108H146L138 132Z",{"f":"scuro","n":"Falda"}],
+  ["r",130,132,16,34,{"f":"nastro","n":"Nastro"}],
+  ["liv","Testi"],
+  ["t",12,16,150,"Tras",{"f":"archivo","c":150,"n":"Titolo"}],
+  ["t",70,179,128,"lochi",{"f":"archivo","c":128,"al":"r","n":"Titolo"}],
+  ["t",14,74,120,"Voi pensate ai gatti e alle piante,\nal resto pensiamo noi",{"f":"archivo","c":15,"il":21}],
+  ["t",14,249,84,"Smontiamo, imballiamo, portiamo e rimontiamo. Il sopralluogo è gratuito e il prezzo non cambia per strada.",{"f":"plex","c":14.5,"il":20.5}],
+  ["t",112,249,84,"*Fratelli Bassani, Castelmora*\nvia dello Scalo 19\n000 000 0000\npreventivi@bassani.example",{"f":"plex","c":14.5,"il":20.5,"n":"Contatto"}]
+ ]
+}

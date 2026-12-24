@@ -1,0 +1,23 @@
+{
+ "id": "fi-58",
+ "nome": "La levatrice",
+ "area": "fi",
+ "idea": "Una spilla da balia lunga quanto il foglio: Socrate era figlio di una levatrice e diceva di fare lo stesso mestiere con le idee",
+ "formato": "DL",
+ "colori": {"carta":"#f7d3d6","acciaio":"#2a4a86","nero":"#1b2c50","chiaro":"#8ea6d3"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spilla"],
+  ["d","M71 36V184A8.5 8.5 0 1 0 88 184",{"s":"acciaio","sp":3.4,"n":"Filo"}],
+  ["d","M88 184L87 36",{"s":"acciaio","sp":3.4,"n":"Ago"}],
+  ["e",79.5,184,4,{"s":"acciaio","sp":3,"n":"Molla"}],
+  ["d","M64 44V26C64 14 71 8 79.5 8C88 8 95 14 95 26V44C95 48 90 48 89 44H69C68 48 64 48 64 44Z",{"f":"acciaio","n":"Cappuccio"}],
+  ["d","M70 34V26C70 19 74 15 79 14",{"s":"chiaro","sp":2,"tondo":1,"n":"Luce"}],
+  ["liv","Testi"],
+  ["t",9,13,52,"La\nlevatrice",{"f":"cormorant","v":"sb","c":37,"il":36,"n":"Titolo"}],
+  ["t",9,50,51,"Fenarete faceva nascere bambini. Suo figlio Socrate faceva nascere idee, e controllava se erano vive.",{"f":"ssans","c":13,"il":18}],
+  ["t",9,104,51,"*Cinque incontri\nsul Teeteto*\nper chi insegna,\ncresce o assiste",{"f":"ssans","c":13,"il":18}],
+  ["t",9,140,51,"*Ogni giovedì alle 18*\ndal 13 gennaio\nal 10 febbraio 2028",{"f":"ssans","c":13,"il":18}],
+  ["t",9,172,51,"Consultorio familiare\nvia dei Tigli 20\nCastelmora\nIngresso libero",{"f":"ssans","c":13,"il":18}]
+ ]
+}

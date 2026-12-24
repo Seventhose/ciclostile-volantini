@@ -1,0 +1,18 @@
+{
+ "id": "ca-39",
+ "nome": "Di niente",
+ "area": "ca",
+ "idea": "La risposta di chi ha fatto un favore, enorme, sotto quattro grazie piccoli: è la festa dei volontari, che di ringraziamenti si vergognano sempre un po’",
+ "formato": "A5",
+ "colori": {"carta":"#ff7d1f","nero":"#2a1206","bianco":"#fff8ee"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Grazie per il passaggio di giovedì.\nGrazie per la spesa al terzo piano, senza ascensore.\nGrazie per aver perso a carte senza farlo vedere.\nGrazie anche da parte del cane.",{"f":"alegreya","v":"i","c":14,"il":20}],
+  ["t",9,50,134,"Di",{"f":"alegreya","v":"b","c":168,"n":"Titolo"}],
+  ["t",9,107,130,"niente",{"f":"alegreya","v":"b","adatta":1,"max":190,"n":"Titolo"}],
+  ["t",12,165,62,"Festa dei volontari. Nessun discorso, nessuna targa: si mangia, e per una sera i piatti li lavano gli altri.",{"f":"alegreya","c":13.5,"il":18.5}],
+  ["t",80,165,60,"*Venerdì 9 giugno 2028, ore 20*\nChiostro di San Martino\nvicolo San Martino 1\nSi risponde entro il 2 giugno:\n000 000 0000",{"f":"alegreya","c":13.5,"il":18.5,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cs-12",
+ "nome": "Scambio di libri",
+ "area": "cs",
+ "idea": "Due libri visti di taglio si incrociano a X, uno rosso e uno blu: uno arriva e l’altro parte, come in ogni scambio",
+ "formato": "A5",
+ "colori": {"carta":"#f6bf26","rosso":"#c4261d","blu":"#1f3a8a","pagine":"#fff6df","riga":"#d9c79c","nero":"#1c1712"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Libri"],
+  ["d","M-140 -18H56Q70 -18 70 0Q70 18 56 18H-140Z",{"x":74,"y":103,"rot":215,"f":"blu","n":"Copertina"}],
+  ["d","M-140 -13.6H55Q50 0 55 13.6H-140Z",{"x":74,"y":103,"rot":215,"f":"pagine","n":"Pagine"}],
+  ["d","M-140 -10.2H52M-140 -6.8H52M-140 -3.4H52M-140 0H52M-140 3.4H52M-140 6.8H52M-140 10.2H52",{"x":74,"y":103,"rot":215,"s":"riga","sp":0.35,"n":"Fogli"}],
+  ["d","M-140 -18H56Q70 -18 70 0Q70 18 56 18H-140Z",{"x":74,"y":103,"rot":-35,"f":"rosso","n":"Copertina"}],
+  ["d","M-140 -13.6H55Q50 0 55 13.6H-140Z",{"x":74,"y":103,"rot":-35,"f":"pagine","n":"Pagine"}],
+  ["d","M-140 -10.2H52M-140 -6.8H52M-140 -3.4H52M-140 0H52M-140 3.4H52M-140 6.8H52M-140 10.2H52",{"x":74,"y":103,"rot":-35,"s":"riga","sp":0.35,"n":"Fogli"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"Scambio",{"f":"archivo","adatta":1,"max":80,"al":"c","n":"Titolo"}],
+  ["t",24,40,100,"Ne porti uno, ne prendi uno",{"f":"archivo","c":15,"al":"c"}],
+  ["t",34,153,80,"Sabato\n16 ottobre\n2027",{"f":"archivo","c":21,"il":24,"al":"c","col":"blu","n":"Data"}],
+  ["t",12,184,124,"dalle 10 alle 18, cortile del Centro studi\nvia Lunga 40, Castelmora",{"f":"plex","v":"sb","c":13,"il":18,"al":"c"}]
+ ]
+}

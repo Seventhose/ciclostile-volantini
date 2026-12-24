@@ -1,0 +1,18 @@
+{
+ "id": "ca-04",
+ "nome": "Dona il sangue",
+ "area": "ca",
+ "idea": "Una goccia che occupa tutto il foglio, con il testo in negativo: un gesto, un colore, un orario",
+ "formato": "DL",
+ "colori": {"carta":"#fdeeea","rosso":"#bf1f24","nero":"#3a0d10"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Goccia"],
+  ["d","M49.5 6C60 40 92 74 92 118A42.5 42.5 0 0 1 7 118C7 74 39 40 49.5 6Z",{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",20,88,59,"Dieci\nminuti",{"f":"archivo","adatta":1,"max":44,"al":"c","col":"carta"}],
+  ["t",20,124,59,"e una colazione\nofferta",{"f":"atkinson","v":"b","c":15,"il":19,"al":"c","col":"carta"}],
+  ["t",9,170,81,"Dona il sangue\ndomenica 11 aprile 2027",{"f":"atkinson","v":"b","c":15.5,"il":20.5,"al":"c"}],
+  ["t",9,186,81,"ore 8-11.30, piazza del Duomo\nautoemoteca, digiuno leggero",{"f":"atkinson","c":13,"il":18,"al":"c"}]
+ ]
+}

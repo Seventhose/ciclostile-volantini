@@ -1,0 +1,22 @@
+{
+ "id": "at-20",
+ "nome": "Sic et non",
+ "area": "at",
+ "idea": "Come una carta da gioco: una metà dice sì, l’altra capovolta dice no, e per sapere come finisce bisogna girare il foglio",
+ "formato": "A5",
+ "colori": {"carta":"#fbf7ee","nero":"#111111","rosso":"#cf2020","chiaro":"#ff8f80"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Metà"],
+  ["r",-3,105,154,108,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"SIC",{"f":"abril","adatta":1,"max":195,"col":"nero","n":"Titolo"}],
+  ["t",12,68,124,"Il teologo deve dubitare",{"f":"abril","c":21,"col":"rosso"}],
+  ["t",12,81.5,66,"Sostiene il prof. Ruggero Amidei:\nchi non ha domande non ha studiato.",{"f":"ssans","c":12,"il":16.5,"col":"nero"}],
+  ["t",84,81.5,54,"*Venerdì 26 novembre 2027*\nore 17, disputa pubblica\naula magna, Castelmora",{"f":"ssans","c":12,"il":16.5,"col":"nero","n":"Data"}],
+  ["t",136,197,124,"NON",{"f":"abril","adatta":1,"max":195,"col":"carta","n":"Titolo","rot":180}],
+  ["t",136,142,124,"Il teologo deve credere",{"f":"abril","c":21,"col":"chiaro","rot":180}],
+  ["t",136,128.5,66,"Risponde la prof.ssa Agnese Colonna:\nchi ha solo domande studia altro.",{"f":"ssans","c":12,"il":16.5,"col":"carta","rot":180}],
+  ["t",64,128.5,54,"*Venerdì 26 novembre 2027*\nore 17, disputa pubblica\naula magna, Castelmora",{"f":"ssans","c":12,"il":16.5,"col":"carta","n":"Data","rot":180}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ec-54",
+ "nome": "Se nevica",
+ "area": "ec",
+ "idea": "Una pala rossa piantata nella neve alta: ogni Chiesa spala il sagrato di un’altra, così alle sette sono tutti aperti",
+ "formato": "A5",
+ "colori": {"carta":"#18365f","neve":"#ffffff","ombra":"#d3e2ee","rosso":"#e23a28","scuro":"#a82317","legno":"#d79a55","nero":"#14243b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pala"],
+  ["d","M-3 -30V-88H3V-30Z",{"x":112,"y":112,"rot":9,"f":"legno","n":"Manico"}],
+  ["d","M-13 -104H13Q16 -104 15 -100L6 -84H-6L-15 -100Q-16 -104 -13 -104ZM-8 -99L-3.5 -89H3.5L8 -99Z",{"x":112,"y":112,"rot":9,"f":"rosso","n":"Impugnatura"}],
+  ["d","M-26 -34H26V26H-26Z",{"x":112,"y":112,"rot":9,"f":"rosso","n":"Lama"}],
+  ["d","M-26 -34H26V-28H-26ZM-13 -24H-10V26H-13ZM10 -24H13V26H10Z",{"x":112,"y":112,"rot":9,"f":"scuro","n":"Nervature"}],
+  ["liv","Neve"],
+  ["d","M-3 104C20 92 44 98 70 108C92 116 120 110 151 98V213H-3Z",{"f":"neve","n":"Neve"}],
+  ["d","M80 111C96 116 124 112 144 101C136 113 100 122 80 111Z",{"f":"ombra","n":"Solco"}],
+  ["liv","Testi"],
+  ["t",12,17,76,"Se\nnevica",{"f":"archivo","c":48,"il":48,"col":"neve","n":"Titolo"}],
+  ["t",12,57,62,"Dal 1 dicembre 2027\nal 15 marzo 2028\nore 6.30",{"f":"plex","v":"sb","c":14,"il":19,"col":"neve","n":"Data"}],
+  ["t",12,130,124,"I battisti spalano il sagrato di Santa Reparata, i cattolici quello dei luterani, i luterani quello dei battisti. Alle sette sono aperti tutti e tre.",{"f":"plex","c":14.5,"il":20.5}],
+  ["t",12,163,60,"Servono trenta persone.\nLe pale ci sono, il tè caldo anche.",{"f":"plex","c":12,"il":16.5}],
+  ["t",80,163,56,"Per il giro dei messaggi:\nneve@castelmora.example\nCastelmora",{"f":"plex","v":"sb","c":12,"il":16.5,"n":"Contatto"}]
+ ]
+}

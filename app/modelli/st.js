@@ -1,0 +1,1 @@
+/* Stampati coordinati */

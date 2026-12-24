@@ -1,0 +1,19 @@
+{
+ "id": "ed-32",
+ "nome": "A capo",
+ "area": "ed",
+ "idea": "Una delle parole più lunghe dell’italiano spezzata nelle sue sillabe, un trattino per riga: chi impagina passa la vita a decidere dove andare a capo",
+ "formato": "A4",
+ "colori": {"carta":"#103d2e","verde":"#b7f06a","crema":"#f5f3e4","nero":"#0a241b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,17,190,"precipi-",{"f":"sserif","v":"b","c":120,"col":"verde","deco":1,"n":"Titolo"}],
+  ["t",14,63,190,"tevolis-",{"f":"sserif","v":"b","c":120,"col":"verde","deco":1,"n":"Titolo"}],
+  ["t",14,109,190,"simevol-",{"f":"sserif","v":"b","c":120,"col":"verde","deco":1,"n":"Titolo"}],
+  ["t",14,155,190,"mente",{"f":"sserif","v":"b","c":120,"col":"verde","deco":1,"n":"Titolo"}],
+  ["t",14,214,182,"Dove si va a capo",{"f":"sserif","v":"b","c":30,"col":"crema"}],
+  ["t",14,235,86,"Tre sabati per imparare a impaginare un libro: sillabe, trattini, spazi, righe che non devono restare sole.",{"f":"sserif","c":16,"il":22.5,"col":"crema"}],
+  ["t",112,235,86,"*Dal 6 al 20 novembre 2027*\nsabato, dalle 9.30 alle 13\nEdizioni del Pozzo, Castelmora\n90 euro con il quaderno\nacapo@delpozzo.example",{"f":"sserif","c":16,"il":22.5,"col":"crema","n":"Data"}]
+ ]
+}

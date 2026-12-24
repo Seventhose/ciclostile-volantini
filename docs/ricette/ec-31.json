@@ -1,0 +1,27 @@
+{
+ "id": "ec-31",
+ "nome": "Uno spazzolino in più",
+ "area": "ec",
+ "idea": "Il bicchiere del bagno con gli spazzolini di casa e uno nuovo, bianco: ospitare un ragazzo per quattro notti comincia da lì",
+ "formato": "A5",
+ "colori": {"carta":"#fbf4e6","acqua":"#0a5955","vetro":"#7cc9c0","bianco":"#ffffff","rosso":"#e4472f","giallo":"#ffc531","nero":"#0b2f2e"},
+ "passi": [
+  ["fondo","acqua"],
+  ["liv","Spazzolini"],
+  ["d","M-3.4 0L-2.4 -62C-2.2 -70 -4.8 -74 -4.8 -80V-100Q-4.8 -105 0 -105Q4.8 -105 4.8 -100V-80C4.8 -74 2.2 -70 2.4 -62L3.4 0Z",{"x":62,"y":128,"rot":-21,"f":"rosso","n":"Spazzolino"}],
+  ["d","M4.8,-102.5h9v2.9h-9zM4.8,-98.6h9v2.9h-9zM4.8,-94.7h9v2.9h-9zM4.8,-90.8h9v2.9h-9zM4.8,-86.9h9v2.9h-9zM4.8,-83h9v2.9h-9z",{"x":62,"y":128,"rot":-21,"f":"carta","n":"Setole"}],
+  ["d","M-3.4 0L-2.4 -62C-2.2 -70 -4.8 -74 -4.8 -80V-100Q-4.8 -105 0 -105Q4.8 -105 4.8 -100V-80C4.8 -74 2.2 -70 2.4 -62L3.4 0Z",{"x":76,"y":128,"rot":-1,"f":"giallo","n":"Spazzolino"}],
+  ["d","M4.8,-102.5h9v2.9h-9zM4.8,-98.6h9v2.9h-9zM4.8,-94.7h9v2.9h-9zM4.8,-90.8h9v2.9h-9zM4.8,-86.9h9v2.9h-9zM4.8,-83h9v2.9h-9z",{"x":76,"y":128,"rot":-1,"f":"carta","n":"Setole"}],
+  ["d","M-3.4 0L-2.4 -62C-2.2 -70 -4.8 -74 -4.8 -80V-100Q-4.8 -105 0 -105Q4.8 -105 4.8 -100V-80C4.8 -74 2.2 -70 2.4 -62L3.4 0Z",{"x":86,"y":128,"rot":21,"f":"bianco","n":"Spazzolino"}],
+  ["d","M4.8,-102.5h9v2.9h-9zM4.8,-98.6h9v2.9h-9zM4.8,-94.7h9v2.9h-9zM4.8,-90.8h9v2.9h-9zM4.8,-86.9h9v2.9h-9zM4.8,-83h9v2.9h-9z",{"x":86,"y":128,"rot":21,"f":"giallo","n":"Setole"}],
+  ["liv","Bicchiere"],
+  ["d","M43 80H105L98 136Q97.5 140 93 140H55Q50.5 140 50 136Z",{"f":"vetro","n":"Bicchiere"}],
+  ["d","M49.5 89L54 131",{"s":"bianco","sp":1.8,"tondo":1,"n":"Riflesso"}],
+  ["liv","Testi"],
+  ["t",48,101,52,"bianco:\nper chi arriva",{"f":"nunito","v":"bk","c":13.5,"il":18,"al":"c"}],
+  ["t",12,152,60,"Uno\nin più",{"f":"nunito","v":"bk","c":50,"il":47,"col":"carta","n":"Titolo"}],
+  ["t",74,152,62,"Dal 28 dicembre 2027 al 1 gennaio 2028 arrivano duecento ragazzi di nove Chiese. Basta un divano e la colazione.",{"f":"nunito","v":"b","c":11.5,"il":15.5,"col":"carta"}],
+  ["t",74,179,62,"Per chi ospita: riunione\ngiovedì 11 novembre 2027\nore 20.45, sala San Martino\nospiti@castelmora.example",{"f":"nunito","v":"b","c":11.5,"il":15.5,"col":"giallo","n":"Data"}],
+  ["t",12,191,50,"Castelmora",{"f":"nunito","v":"b","c":11.5,"col":"carta"}]
+ ]
+}

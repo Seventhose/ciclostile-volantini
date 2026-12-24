@@ -1,0 +1,24 @@
+{
+ "id": "vo-28",
+ "nome": "Esercizi spirituali, la porta socchiusa",
+ "area": "vo",
+ "idea": "Una stanza buia e una porta appena aperta: la lama di luce sul pavimento è tutto quello che serve per cinque giorni di silenzio",
+ "formato": "A4",
+ "colori": {"carta":"#22383c","muro":"#22383c","porta":"#182a2e","luce":"#f6e2a4","nero":"#1a2426","chiaro":"#eef0e6"},
+ "passi": [
+  ["fondo","muro"],
+  ["liv","Porta"],
+  ["r",132,34,81,176,{"f":"porta","n":"Anta"}],
+  ["r",-3,210,216,90,{"f":"porta/70/muro","n":"Pavimento"}],
+  ["d","M124 34H132V210H124Z",{"f":"luce","n":"Spiraglio"}],
+  ["d","M124 210H132L118 300H12Z",{"f":"luce","n":"Lama di luce"}],
+  ["e",141,128,2.6,{"f":"luce"}],
+  ["liv","Testi"],
+  ["t",14,34,104,"Cinque\ngiorni di\nsilenzio",{"f":"jost","v":"l","c":64,"il":66,"col":"chiaro"}],
+  ["t",14,118,100,"Esercizi spirituali secondo\nil metodo di sant’Ignazio",{"f":"jost","c":19,"il":26,"col":"chiaro"}],
+  ["t",14,146,100,"da lunedì 7 agosto 2028\na venerdì 11 agosto 2028",{"f":"jost","v":"m","c":19,"il":26,"col":"luce"}],
+  ["t",14,174,96,"Quattro meditazioni al giorno, Messa antica al mattino, colloquio con il predicatore. Si mangia in silenzio e il telefono resta in portineria.",{"f":"jost","c":14.5,"il":20,"col":"chiaro"}],
+  ["t",138,226,62,"San Girolamo al Monte\nCastelmora",{"f":"jost","v":"m","c":14.5,"il":20,"col":"chiaro"}],
+  ["t",138,248,62,"Stanza singola e pasti: 240 euro. Venti posti, si prenota entro il 15 luglio.\nesercizi@girolamo.example",{"f":"jost","c":14.5,"il":20,"col":"chiaro"}]
+ ]
+}

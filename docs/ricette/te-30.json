@@ -1,0 +1,21 @@
+{
+ "id": "te-30",
+ "nome": "Non era nel vento",
+ "area": "te",
+ "idea": "Vento, terremoto e fuoco gridano sempre meno; Dio sta nella riga più piccola del foglio, in fondo al nero",
+ "formato": "A4",
+ "colori": {"carta":"#131417","bianco":"#f4f2ec","grigio":"#8f9299","giallo":"#ffd84a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,16,182,"VENTO",{"f":"archivo","adatta":1,"col":"bianco","n":"Titolo"}],
+  ["t",14,67,182,"ma il Signore non era nel vento",{"f":"plex","c":15,"col":"grigio"}],
+  ["t",14,84,182,"TERREMOTO",{"f":"archivo","adatta":1,"col":"bianco","n":"Titolo","max":64}],
+  ["t",14,106,182,"ma il Signore non era nel terremoto",{"f":"plex","c":15,"col":"grigio"}],
+  ["t",14,123,182,"FUOCO",{"f":"archivo","adatta":1,"col":"bianco","n":"Titolo","max":34}],
+  ["t",14,136,182,"ma il Signore non era nel fuoco",{"f":"plex","c":15,"col":"grigio"}],
+  ["t",14,188,182,"e dopo il fuoco, il sussurro di una brezza leggera",{"f":"plex","c":15,"col":"giallo","n":"Il sussurro"}],
+  ["t",14,243,88,"Imparare ad ascoltare\ncon Elia, 1 Re 19",{"f":"plex","v":"b","c":20,"il":26,"col":"bianco"}],
+  ["t",110,243,86,"*Sabato 16 ottobre 2027*, dalle 9 alle 17\nEremo di San Bruno, sopra Castelmora\nUna giornata quasi tutta in silenzio.\nIscrizioni: 000 000 0000",{"f":"plex","c":13.5,"il":19.5,"col":"bianco","n":"Data"}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "at-53",
+ "nome": "Più che una domanda",
+ "area": "at",
+ "idea": "La domanda che non arriva mai, scritta grande quanto il foglio: a un certo punto un riquadro rosa la interrompe, ed è il mestiere di chi modera",
+ "formato": "A3",
+ "colori": {"carta":"#c8f04a","rosa":"#ff4f9a","bianco":"#ffffff","nero":"#101408"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",18,21,270,"Più che una\ndomanda la mia\nè una riflessione,\nanzi due, e parto\nda lontano, da\nquando ero al\nprimo anno e il\nprofessore, che",{"f":"archivo","c":73,"il":82,"n":"Titolo"}],
+  ["liv","Riquadro"],
+  ["r",116,254,184,56,{"f":"rosa","n":"Interruzione"}],
+  ["liv","Testi"],
+  ["t",130,265,160,"Grazie.\nLa domanda?",{"f":"archivo","c":57,"il":62,"col":"nero"}],
+  ["t",18,326,120,"Moderare un dibattito",{"f":"plex","v":"b","c":30}],
+  ["t",18,343,120,"Come si toglie la parola con garbo, come si aiuta chi è timido, come si finisce all’ora giusta. Per chi guida incontri in facoltà e in parrocchia.",{"f":"plex","c":22,"il":31}],
+  ["t",156,326,128,"Sabato 29 gennaio 2028",{"f":"plex","v":"b","c":30,"n":"Data"}],
+  ["t",156,343,124,"dalle 9.30 alle 13, aula magna\nFacoltà di Teologia\nvia dei Chierici 2, Castelmora\nIngresso libero, domande brevi",{"f":"plex","c":22,"il":31,"n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "co-14",
+ "nome": "Oggetti smarriti, cartellino",
+ "area": "co",
+ "idea": "Il cartellino di un deposito legato con uno spago che scende dai due angoli: il convegno parla delle cose che nessuno è tornato a prendere",
+ "formato": "A5",
+ "colori": {"carta":"#0e4f4a","kraft":"#e9b25e","nero":"#1d1a14","rosso":"#ad2318","bianco":"#fdf3dc"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cartellino"],
+  ["d","M44 50H104L128 74V198H20V74Z",{"f":"kraft","n":"Cartellino"}],
+  ["e",74,65,7.5,{"f":"rosso"}],
+  ["e",74,65,3.6,{"f":"carta"}],
+  ["liv","Spago"],
+  ["d","M-4 -4C22 26 46 40 71 64",{"s":"bianco","sp":1.7,"tondo":1}],
+  ["d","M152 -4C126 22 104 42 77 64",{"s":"bianco","sp":1.7,"tondo":1}],
+  ["liv","Testi"],
+  ["t",28,80,92,"Oggetti\nsmarriti",{"f":"dmserif","c":56,"il":52,"n":"Titolo"}],
+  ["liv","Filetti"],
+  ["r",28,118,92,0.4,{"f":"nero"}],
+  ["r",28,141,92,0.4,{"f":"nero"}],
+  ["r",28,165,92,0.4,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",28,123,92,"un ombrello, due guanti spaiati, un violino, una lettera mai spedita",{"f":"atkinson","c":14,"il":19}],
+  ["t",28,146,92,"*Sabato 13 novembre 2027*\ndalle 10 alle 18",{"f":"atkinson","c":16,"il":21,"n":"Data"}],
+  ["t",28,170,92,"Convegno sulla storia delle cose comuni\nEx deposito bagagli, piazza della Stazione\nCastelmora. Chi vuole porta un oggetto\ne ne racconta la storia.",{"f":"atkinson","c":12,"il":16.5}]
+ ]
+}

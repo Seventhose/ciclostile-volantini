@@ -1,0 +1,33 @@
+{
+ "id": "cs-33",
+ "nome": "Qui c’è fresco",
+ "area": "cs",
+ "idea": "Le pale del ventilatore a soffitto viste da chi ha smesso di leggere e guarda in su: d’estate la sala studio si sceglie per quello",
+ "formato": "A4",
+ "colori": {"carta":"#ff6b3d","pala":"#fff1d8","ombra":"#e2522a","nero":"#2a120b"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pale"],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":110,"y":90,"rot":17,"sx":0.86,"f":"ombra","n":"Ombra della pala"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":110,"y":90,"rot":107,"sx":0.86,"f":"ombra","n":"Ombra della pala"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":110,"y":90,"rot":197,"sx":0.86,"f":"ombra","n":"Ombra della pala"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":110,"y":90,"rot":287,"sx":0.86,"f":"ombra","n":"Ombra della pala"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":105,"y":84,"rot":17,"sx":0.86,"f":"pala","n":"Pala"}],
+  ["d","M20 0H36",{"x":105,"y":84,"rot":17,"s":"nero","sp":5,"n":"Attacco"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":105,"y":84,"rot":107,"sx":0.86,"f":"pala","n":"Pala"}],
+  ["d","M20 0H36",{"x":105,"y":84,"rot":107,"s":"nero","sp":5,"n":"Attacco"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":105,"y":84,"rot":197,"sx":0.86,"f":"pala","n":"Pala"}],
+  ["d","M20 0H36",{"x":105,"y":84,"rot":197,"s":"nero","sp":5,"n":"Attacco"}],
+  ["d","M14 -8L118 -19C130 -20 138 -13 138 -1C138 10 131 17 120 16L14 8Z",{"x":105,"y":84,"rot":287,"sx":0.86,"f":"pala","n":"Pala"}],
+  ["d","M20 0H36",{"x":105,"y":84,"rot":287,"s":"nero","sp":5,"n":"Attacco"}],
+  ["d","M110 84C114 110 117 128 126 152",{"s":"nero","sp":0.9,"n":"Cordicella"}],
+  ["e",105,84,21,{"f":"nero","n":"Motore"}],
+  ["e",105,84,9,{"f":"carta","n":"Coppa"}],
+  ["e",126.6,154,3.4,{"f":"nero","n":"Pomello"}],
+  ["liv","Testi"],
+  ["t",14,218,182,"Qui c’è fresco",{"f":"archivo","adatta":1,"max":80,"n":"Titolo"}],
+  ["t",14,247,84,"La sala studio resta aperta tutta l’estate. Tre ventilatori, acqua del frigo, ottanta posti e nessuno che chieda che cosa studi.",{"f":"plex","c":15,"il":21}],
+  ["t",110,247,86,"*Dal 12 giugno al 9 settembre 2028*\ndal lunedì al sabato, dalle 9 alle 23\nCentro studi, via Lunga 40\nCastelmora",{"f":"plex","c":15,"il":21,"n":"Data"}]
+ ]
+}

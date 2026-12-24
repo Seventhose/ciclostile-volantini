@@ -1,0 +1,16 @@
+{
+ "id": "pr-40",
+ "nome": "La logopedista, trentatré trentini",
+ "area": "pr",
+ "idea": "Lo scioglilingua che si dà a chi impara la erre, composto a tutta giustezza: le tr sono accese, cinque ostacoli in quattro righe",
+ "formato": "A5",
+ "colori": {"carta":"#d7c7f7","viola":"#3b1a78","rosso":"#d81e4a","nero":"#24104d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["righe",12,15,124,[["{rosso|Tr}enta{rosso|tr}é",{}],["{rosso|tr}entini",{}],["en{rosso|tr}arono",{}],["a {rosso|Tr}ento",{}]],{"f":"nunito","v":"bk","col":"viola","n":"Titolo"},8.5],
+  ["t",12,143,124,"Tutti e trentatré trotterellando. Ma con calma.",{"f":"nunito","v":"b","c":14.5,"col":"viola"}],
+  ["t",12,165,62,"Erre che scappano, esse che\nfischiano, parole che inciampano.\nBambini dai quattro anni\ne adulti stanchi di girarci intorno.",{"f":"nunito","c":11.5,"il":16}],
+  ["t",80,165,60,"*Dott.ssa Irene Trotta*\nlogopedista, corso Dante 52\nCastelmora, 000 000 0000\nPrima visita 50 euro",{"f":"nunito","c":11.5,"il":16}]
+ ]
+}

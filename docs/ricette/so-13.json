@@ -1,0 +1,20 @@
+{
+ "id": "so-13",
+ "nome": "Ammonito",
+ "area": "so",
+ "idea": "Il cartellino giallo dell’arbitro, alzato in faccia a chi rimanda: dietro si vede già spuntare il rosso",
+ "formato": "PV",
+ "colori": {"carta":"#0f6f3f","giallo":"#ffe11f","rosso":"#e3221c","nero":"#161616","bianco":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cartellini"],
+  ["d","M-30,-44h60a4,4,0,0,1,4,4v80a4,4,0,0,1,-4,4h-60a4,4,0,0,1,-4,-4v-80a4,4,0,0,1,4,-4z",{"x":63,"y":55,"rot":9,"f":"rosso","n":"Cartellino rosso"}],
+  ["d","M-30,-44h60a4,4,0,0,1,4,4v80a4,4,0,0,1,-4,4h-60a4,4,0,0,1,-4,-4v-80a4,4,0,0,1,4,-4z",{"x":50,"y":53,"rot":-8,"f":"giallo","n":"Cartellino giallo"}],
+  ["liv","Testi"],
+  ["t",17.4,22.24,58,"Ammonito",{"f":"archivo","adatta":1,"max":40,"rot":-8,"n":"Titolo"}],
+  ["t",19.77,39.07,58,"chi non ha\nancora iscritto\nla squadra",{"f":"archivo","c":17,"il":22,"rot":-8}],
+  ["t",26.45,86.6,56,"Il prossimo è rosso.",{"f":"archivo","c":12,"rot":-8}],
+  ["t",8,112,92,"Torneo dei cortili, Castelmora\niscrizioni entro venerdì 5 maggio 2028",{"f":"plex","v":"b","c":13,"il":18,"col":"bianco","n":"Data"}]
+ ]
+}

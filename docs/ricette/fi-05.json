@@ -1,0 +1,17 @@
+{
+ "id": "fi-05",
+ "nome": "La caverna",
+ "area": "fi",
+ "idea": "Pagina nera; un fascio di luce obliquo entra dall’angolo e porta il testo, le ombre restano fuori",
+ "formato": "A5",
+ "colori": {"carta":"#0f0f10","nero":"#0f0f10","luce":"#f6e7b8","cenere":"#a7a39a"},
+ "passi": [
+  ["fondo","nero"],
+  ["liv","Luce"],
+  ["d","M151 -3V14L104 213H-3V150L128 -3Z",{"f":"luce"}],
+  ["liv","Testi"],
+  ["t",12,15,80,"Dalle ombre\nalle cose",{"f":"sserif","v":"b","c":31,"il":34,"col":"luce"}],
+  ["t",12,45,52,"lettura integrale del settimo libro della Repubblica",{"f":"sserif","v":"i","c":13,"il":17,"col":"cenere"}],
+  ["col",22,126,76,[["«Immagina uomini in una dimora sotterranea a forma di caverna»",{"f":"sserif","v":"i","c":15.5,"il":19.5}],7,["Sabato 23 ottobre 2027\ndalle 17 a mezzanotte",{"f":"sserif","v":"b","c":15,"il":19}],6,["Grotta delle Anfore, ingresso dal parco. Si legge a turno, alla luce di una sola lampada. Portare una giacca.",{"f":"sserif","c":12,"il":16}]]]
+ ]
+}

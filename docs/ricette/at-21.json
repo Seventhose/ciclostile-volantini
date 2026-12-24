@@ -1,0 +1,26 @@
+{
+ "id": "at-21",
+ "nome": "Palinsesto",
+ "area": "at",
+ "idea": "Sotto l’avviso si vede ancora la scrittura greca raschiata, girata di un quarto come nei codici riusati: il foglio è già un palinsesto",
+ "formato": "A5",
+ "colori": {"carta":"#ecd9b4","antico":"#dcc08e","nero":"#2a190e","rosso":"#8f1f14"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scrittura antica"],
+  ["t",5,216,222,"ΕΝΑΡΧΗΗΝΟΛΟΓΟΣ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",23,216,222,"ΚΑΙΟΛΟΓΟΣΗΝΠΡΟΣ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",41,216,222,"ΤΟΝΘΕΟΝΚΑΙΘΕΟΣ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",59,216,222,"ΗΝΟΛΟΓΟΣΟΥΤΟΣ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",77,216,222,"ΗΝΕΝΑΡΧΗΠΡΟΣΤΟΝ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",95,216,222,"ΘΕΟΝΠΑΝΤΑΔΙΑΥΤΟΥ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",113,216,222,"ΕΓΕΝΕΤΟΚΑΙΧΩΡΙΣ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["t",131,216,222,"ΑΥΤΟΥΕΓΕΝΕΤΟΟΥΔΕ",{"f":"cardo","adatta":1,"max":58,"rot":-90,"deco":1,"col":"antico","n":"Riga raschiata"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Sotto\nil testo",{"f":"cardo","v":"b","c":70,"il":64,"n":"Titolo"}],
+  ["t",12,66,112,"Come si legge una pagina che qualcuno ha raschiato per scriverci sopra un’altra cosa",{"f":"cardo","v":"i","c":19,"il":26,"col":"rosso"}],
+  ["t",12,112,108,"La pergamena costava, e un vangelo vecchio diventava un libro di conti. Con la lampada giusta le lettere tornano su.",{"f":"cardo","v":"b","c":14,"il":20}],
+  ["t",12,145,124,"*Laboratorio di codicologia*\nquattro sabati: 15, 22 e 29 gennaio e 5 febbraio 2028\ndalle 10 alle 13",{"f":"cardo","v":"b","c":14,"il":20,"n":"Data"}],
+  ["t",12,176,124,"Biblioteca della Facoltà di Teologia, sala dei manoscritti\nDodici posti, si prenota al banco o allo 000 000 0000",{"f":"cardo","v":"b","c":13,"il":19}]
+ ]
+}

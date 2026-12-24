@@ -1,0 +1,25 @@
+{
+ "id": "la-13",
+ "nome": "La A è un bue",
+ "area": "la",
+ "idea": "La A capovolta torna a essere quello che era tremila anni fa: la testa di un bue con le corna, la prima lettera dei Fenici",
+ "formato": "A4",
+ "colori": {"carta":"#1c2a24","nero":"#1c2a24","corno":"#f0b84a","chiaro":"#f7eed8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Lettera"],
+  ["d","M18 14H62L77 60H133L148 14H192L130 196H80Z",{"f":"corno","n":"A capovolta"}],
+  ["d","M88 95H122L105 148Z",{"f":"carta","n":"Occhiello"}],
+  ["liv","Bue"],
+  ["d","M50 74C36 60 20 62 10 72C20 84 38 86 54 82Z",{"f":"corno","n":"Orecchio"}],
+  ["d","M160 74C174 60 190 62 200 72C190 84 172 86 156 82Z",{"f":"corno","n":"Orecchio"}],
+  ["e",76,80,5,{"f":"carta","n":"Occhio"}],
+  ["e",134,80,5,{"f":"carta","n":"Occhio"}],
+  ["e",94,180,4,{"ry":5.5,"f":"carta","n":"Narice"}],
+  ["e",116,180,4,{"ry":5.5,"f":"carta","n":"Narice"}],
+  ["liv","Testi"],
+  ["t",14,211,182,"La A è un bue",{"f":"archivo","adatta":1,"col":"chiaro","n":"Titolo"}],
+  ["t",14,241,90,"Girate la lettera e ricompaiono le corna. In fenicio si chiamava alef, il bue; i Greci la voltarono e ne fecero alfa.",{"f":"plex","c":15,"il":20.5,"col":"chiaro"}],
+  ["t",116,241,82,"*Sabato 15 gennaio 2028, ore 15.30*\nStoria dell’alfabeto in un pomeriggio\nBiblioteca civica, sala ragazzi\nCastelmora. Dai 9 ai 99 anni.",{"f":"plex","c":14,"il":20.5,"col":"chiaro"}]
+ ]
+}

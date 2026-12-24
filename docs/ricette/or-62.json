@@ -1,0 +1,20 @@
+{
+ "id": "or-62",
+ "nome": "Grazie in greco",
+ "area": "or",
+ "idea": "La parola greca per dire grazie spezzata in tre righe enormi: dentro ci sono «bene» e «grazia», la stessa radice di Eucaristia",
+ "formato": "A4",
+ "colori": {"carta":"#0b6870","giallo":"#ffd766","bianco":"#ffffff","chiaro":"#9fd3d3","nero":"#062f33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,22,186,"ευ",{"f":"sserif","v":"b","c":214,"col":"giallo","n":"Bene"}],
+  ["t",12,87,186,"χαρι",{"f":"sserif","v":"b","c":214,"col":"bianco","n":"Grazia"}],
+  ["t",12,163,186,"στώ",{"f":"sserif","v":"b","c":214,"col":"chiaro","n":"Fine"}],
+  ["t",134,34,62,"bene",{"f":"sserif","v":"i","c":30,"col":"giallo"}],
+  ["t",134,50,62,"La prima parola\ndi greco è grazie",{"f":"sserif","v":"sb","c":19,"il":25,"col":"bianco"}],
+  ["t",14,243,88,"Greco moderno\nper principianti",{"f":"sserif","v":"b","c":23,"il":28,"col":"giallo"}],
+  ["t",110,243,88,"*Giovedì alle 19, dal 14 ottobre 2027*\nQuindici lezioni per chi va in Grecia,\nha sposato un greco o vuole\ncapire la predica.\nSala di San Nicola, Castelmora",{"f":"sserif","c":13,"il":19,"col":"bianco"}],
+  ["t",14,269,88,"ευχαριστώ si legge efcharistó",{"f":"sserif","v":"i","c":16,"col":"bianco"}]
+ ]
+}

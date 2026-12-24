@@ -1,0 +1,26 @@
+{
+ "id": "af-07",
+ "nome": "Ordine geometrico",
+ "area": "af",
+ "idea": "La geometria a colori di Oliver Byrne applicata a Spinoza: figura in tre tinte primarie, definizione, proposizione, Q.E.D.",
+ "formato": "A5",
+ "colori": {"carta":"#f8f1df","nero":"#161616","rosso":"#c62f1c","giallo":"#efb323","blu":"#1c5aa3"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Figura"],
+  ["e",100,52,38,{"s":"blu","sp":2.6}],
+  ["d","M93.4 14.58L132.91 71L100 52Z",{"f":"giallo"}],
+  ["d","M132.91 71L65.56 68.06L100 52Z",{"f":"nero"}],
+  ["d","M93.4 14.58L65.56 68.06L100 52Z",{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",12,14,50,"Ethica\nordine\ngeome-\ntrico",{"f":"caslon","c":33,"il":37}],
+  ["t",12,72,48,"Seminario di lettura della prima parte",{"f":"caslon","v":"i","c":14,"il":18}],
+  ["t",12,100,124,"DEFINITIO I",{"f":"caslon","c":13,"sp":120,"col":"rosso"}],
+  ["t",12,108,124,"Per causam sui intelligo id cujus essentia\ninvolvit existentiam.",{"f":"caslon","v":"i","c":17,"il":22}],
+  ["t",12,129,124,"PROPOSITIO",{"f":"caslon","c":13,"sp":120,"col":"blu"}],
+  ["t",12,137,124,"Il seminario si tiene di mercoledì, dalle 16 alle 18, a partire dal 3 febbraio 2027, in aula Zeta.",{"f":"caslon","c":14.5,"il":19.5}],
+  ["t",12,157,124,"DEMONSTRATIO",{"f":"caslon","c":13,"sp":120,"col":"blu"}],
+  ["t",12,165,124,"Il mercoledì l’aula è libera (per l’assioma del bidello); i partecipanti sono liberi dopo le 16 (per l’orario); dunque si tiene di mercoledì.",{"f":"caslon","c":14.5,"il":19.5}],
+  ["t",12,190,124,"Q. E. D.",{"f":"caslon","c":17,"al":"r"}]
+ ]
+}

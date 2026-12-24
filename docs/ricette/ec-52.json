@@ -1,0 +1,26 @@
+{
+ "id": "ec-52",
+ "nome": "Ti porto io",
+ "area": "ec",
+ "idea": "Un casco da scooter grande come il foglio, con il cinturino slacciato e nessuno dentro: è quello in più, per chi non ha modo di arrivare",
+ "formato": "A5o",
+ "colori": {"carta":"#d5cdf2","rosso":"#e2412e","scuro":"#a42518","visiera":"#1f2140","bianco":"#ffffff","nero":"#1f1a3a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Casco"],
+  ["d","M112 112C108 124 118 134 130 128C140 123 144 116 142 108",{"s":"visiera","sp":3.4,"tondo":1,"n":"Cinturino"}],
+  ["d","M98 80C98 38 126 11 158 11C186 11 202 29 204 56L174 59C162 61 157 72 158 88L162 112C146 121 118 119 108 109C101 101 98 92 98 80Z",{"f":"rosso","n":"Calotta"}],
+  ["d","M204 56L174 59C162 61 157 72 158 88L162 112C168 110 172 106 173 101C170 84 180 68 204 60Z",{"f":"visiera","n":"Interno"}],
+  ["d","M98 80C98 74 98.6 69 99.6 64C126 46 160 36 200 39C202 43 203 47 203.6 52C164 48 128 58 98.4 78Z",{"f":"bianco","n":"Riga"}],
+  ["d","M108 109C118 119 146 121 162 112L161 104C146 112 120 110 104 100C105 104 106 107 108 109Z",{"f":"scuro","n":"Bordo"}],
+  ["d","M178 30C196 26 213 34 213 34V58C202 52 190 50 180 52C172 46 172 34 178 30Z",{"f":"visiera","n":"Frontino"}],
+  ["e",181,41,2.4,{"f":"bianco","n":"Bottone"}],
+  ["e",140,92,4.4,{"f":"bianco","n":"Perno"}],
+  ["liv","Testi"],
+  ["t",12,16,84,"Ti porto\nio",{"f":"ssans","v":"sb","c":62,"il":60,"n":"Titolo"}],
+  ["t",12,64,78,"I ragazzi delle Chiese si trovano in collina e l’autobus dopo le otto non passa. Chi ha lo scooter prende un casco in più.",{"f":"ssans","c":13.5,"il":18.5}],
+  ["t",12,98,78,"Ogni giovedì alle 20\ndal 7 ottobre 2027",{"f":"ssans","v":"sb","c":17,"il":23,"n":"Data"}],
+  ["t",12,121,86,"Casa Betania, via del Pozzo 11\nCastelmora alta",{"f":"ssans","c":13.5,"il":18.5,"n":"Luogo"}],
+  ["t",148,124,50,"Passaggi e caschi: Davide\n000 000 0000",{"f":"ssans","v":"sb","c":12,"il":17,"al":"r"}]
+ ]
+}

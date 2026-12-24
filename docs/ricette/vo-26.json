@@ -1,0 +1,29 @@
+{
+ "id": "vo-26",
+ "nome": "Corso per ministranti, la risposta",
+ "area": "vo",
+ "idea": "Le prime due battute della Messa antica scritte come un copione: il sacerdote parla piccolo, la risposta del ministrante riempie il foglio, ed è già la prima cosa da imparare",
+ "formato": "A5",
+ "colori": {"carta":"#f7f1e1","rosso":"#c0271d","nero":"#1c1613"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fascia"],
+  ["r",-3,-3,154,39,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,11,12,"S.",{"f":"caslon","c":17,"col":"carta"}],
+  ["t",24,11,112,"Introíbo ad altáre Dei.",{"f":"caslon","v":"i","c":24,"b":0,"col":"carta","n":"Il sacerdote"}],
+  ["t",12,45,12,"M.",{"f":"caslon","c":17,"col":"rosso"}],
+  ["t",26,44,126,"Ad Deum",{"f":"caslon","v":"b","c":56,"col":"rosso","n":"La risposta"}],
+  ["t",12,65,126,"qui lætíficat",{"f":"caslon","v":"b","c":56,"col":"rosso","n":"La risposta"}],
+  ["t",12,86,126,"iuventútem",{"f":"caslon","v":"b","c":56,"col":"rosso","n":"La risposta"}],
+  ["t",12,107,126,"meam.",{"f":"caslon","v":"b","c":56,"col":"rosso","n":"La risposta"}],
+  ["liv","Filetti"],
+  ["r",12,139,124,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,145,58,"Tocca a te\nrispondere",{"f":"caslon","v":"b","c":23,"il":26}],
+  ["t",12,170,56,"Corso per ministranti\ndella Messa antica,\ndai 9 ai 17 anni",{"f":"caslon","c":13,"il":17}],
+  ["t",76,146.5,64,"*Cinque sabati, ore 15.30*\ndal 9 ottobre\nal 6 novembre 2027",{"f":"caslon","c":13,"il":17}],
+  ["t",76,168,64,"Chiesa di San Girolamo\nvia dei Fabbri 12",{"f":"caslon","c":13,"il":17}],
+  ["t",76,183.5,64,"Gratuito, iscrizioni\nal 000 000 0000",{"f":"caslon","c":13,"il":17}]
+ ]
+}

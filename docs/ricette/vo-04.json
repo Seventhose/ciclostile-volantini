@@ -1,0 +1,32 @@
+{
+ "id": "vo-04",
+ "nome": "Quarant’Ore, manifesto in caratteri mobili",
+ "area": "vo",
+ "idea": "Manifesto parrocchiale ottocentesco: ogni riga in un carattere diverso e portata alla stessa giustezza, filetti grossi e fini, turni in tabella",
+ "formato": "A4",
+ "colori": {"carta":"#f3e6bf","nero":"#1a1712","rosso":"#b3261c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cornice"],
+  ["cornice","doppia",9,9,192,279,{"sp":1.6,"sp2":0.4,"gap":2.4}],
+  ["liv","Testi"],
+  ["righe",19,20,172,[["PARROCCHIA DI SAN LORENZO MARTIRE IN BORGO",{"f":"oswald","v":"r","sp":40,"gap":6}],["QUARANT’ORE",{"f":"abril","col":"rosso","gap":6}],["SOLENNE ADORAZIONE",{"f":"oswald","v":"b","gap":5.5}],["del Santissimo",{"f":"bodoni","v":"bi","max":62,"gap":7}],["SACRAMENTO",{"f":"bodoni","v":"b","col":"rosso","gap":7}]]],
+  ["liv","Filetti"],
+  ["r",19,129.64,172,1.6,{"f":"nero"}],
+  ["r",19,132.24,172,0.5,{"f":"nero"}],
+  ["liv","Tabella"],
+  ["t",19,138.64,62,"VENERDÌ",{"f":"oswald","v":"b","c":37,"col":"rosso"}],
+  ["t",19,154.64,62,"19 febbraio 2027",{"f":"bodoni","v":"b","c":17.5}],
+  ["t",87,139.04,104,"Messa di esposizione alle 8.30. Adorazione fino alle 22, turni delle confraternite.",{"f":"caslon","c":18,"il":24.5}],
+  ["l",19,168.64,191,168.64,{"sp":0.4}],
+  ["t",19,175.64,62,"SABATO",{"f":"oswald","v":"b","c":37,"col":"rosso"}],
+  ["t",19,191.64,62,"20 febbraio 2027",{"f":"bodoni","v":"b","c":17.5}],
+  ["t",87,176.04,104,"Adorazione dalle 7 alle 23. Alle 21 ora santa predicata con canti e litanie.",{"f":"caslon","c":18,"il":24.5}],
+  ["l",19,205.64,191,205.64,{"sp":0.4}],
+  ["t",19,212.64,62,"DOMENICA",{"f":"oswald","v":"b","c":37,"col":"rosso"}],
+  ["t",19,228.64,62,"21 febbraio 2027",{"f":"bodoni","v":"b","c":17.5}],
+  ["t",87,213.04,104,"Messa solenne alle 10.30. Alle 17 vespri, processione e benedizione.",{"f":"caslon","c":18,"il":24.5}],
+  ["l",19,242.64,191,242.64,{"sp":0.4}],
+  ["righe",19,250.64,172,[["TANTUM ERGO SACRAMENTUM VENEREMUR CERNUI",{"f":"cinzel","v":"b","gap":4}],["Chi desidera un turno di adorazione segni il proprio nome nel registro in sacrestia",{"f":"caslon","v":"i"}]]]
+ ]
+}

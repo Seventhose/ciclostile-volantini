@@ -1,0 +1,25 @@
+{
+ "id": "te-62",
+ "nome": "Come in uno specchio",
+ "area": "te",
+ "idea": "Lo specchio del bagno appannato, con la passata di una mano: Paolo dice che per ora vediamo così, confusamente, e questa è la mattina di tutti",
+ "formato": "A4",
+ "colori": {"carta":"#f2b8a0","cornice":"#2c3a40","vapore":"#d5dfe1","vetro":"#4f7480","goccia":"#9db4ba","nero":"#1d2b31","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Specchio"],
+  ["d","M32,12H178A20,20,0,0,1,198,32V224A20,20,0,0,1,178,244H32A20,20,0,0,1,12,224V32A20,20,0,0,1,32,12Z",{"f":"cornice","n":"Cornice"}],
+  ["d","M32.5,16H177.5A16.5,16.5,0,0,1,194,32.5V223.5A16.5,16.5,0,0,1,177.5,240H32.5A16.5,16.5,0,0,1,16,223.5V32.5A16.5,16.5,0,0,1,32.5,16Z",{"f":"vapore","n":"Vapore"}],
+  ["liv","Passata"],
+  ["d","M54 150C90 134 126 136 156 144C130 154 90 166 56 182C92 176 126 176 154 180",{"s":"vetro","sp":50,"tondo":1,"n":"Passata di mano"}],
+  ["d","M58 204V214M94 198V226M122 198V211M148 201V231",{"s":"vetro","sp":2.2,"tondo":1,"n":"Gocce"}],
+  ["e",58,215,2,{"f":"vetro","n":"Goccia"}],
+  ["e",94,228,2,{"f":"vetro","n":"Goccia"}],
+  ["e",148,233,2,{"f":"vetro","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",30,33,150,"Come in uno\nspecchio",{"f":"jost","v":"m","c":71,"il":76,"col":"vetro","n":"Titolo"}],
+  ["t",44,141,122,"Prima ai Corinzi, capitolo 13, letto tutto e non solo ai matrimoni. L’inno all’amore finisce davanti a uno specchio: gli antichi li facevano di bronzo, e ci si vedeva poco.",{"f":"jost","v":"m","c":18,"il":27,"col":"bianco"}],
+  ["t",14,255,90,"*Sabato 30 ottobre 2027*\ndalle 15 alle 18.30",{"f":"jost","c":18,"il":26,"n":"Data"}],
+  ["t",110,255,86,"Vetreria Salvi, via dell’Argine 7\nCastelmora. Si prova a lucidare uno\nspecchio di bronzo. 10 euro.",{"f":"jost","c":15,"il":21,"n":"Luogo"}]
+ ]
+}

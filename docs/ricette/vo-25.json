@@ -1,0 +1,29 @@
+{
+ "id": "vo-25",
+ "nome": "Latino dei salmi, le desinenze",
+ "area": "vo",
+ "idea": "Una radice ferma e sei desinenze che cambiano: la declinazione di Dominus è grande come il foglio ed è già la prima lezione",
+ "formato": "A5o",
+ "colori": {"carta":"#f3c52e","nero":"#1a1712","rosso":"#b3200f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,32,100,"Dómin",{"f":"caslon","v":"b","c":78,"b":1}],
+  ["t",109.5,32,56,"us",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,32,34,"nominativo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",109.5,53.9,56,"i",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,53.9,34,"genitivo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",109.5,75.8,56,"o",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,75.8,34,"dativo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",109.5,97.7,56,"um",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,97.7,34,"accusativo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",109.5,119.6,56,"e",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,119.6,34,"vocativo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",109.5,141.5,56,"o",{"f":"caslon","v":"b","c":78,"b":1,"col":"rosso"}],
+  ["t",168,141.5,34,"ablativo",{"f":"caslon","v":"i","c":14,"b":1}],
+  ["t",12,50,86,"Il latino\ndella Messa\ne dei salmi",{"f":"caslon","c":21,"il":25}],
+  ["t",12,81,88,"Dodici lezioni per chi parte da zero.\nSi impara sui testi che si pregano:\nil Pater, il Gloria, il salmo 50.",{"f":"caslon","c":12.5,"il":17.5}],
+  ["t",12,107,88,"Ogni giovedì alle 20.45\ndal 7 ottobre 2027",{"f":"caslon","v":"b","c":15,"il":20}],
+  ["t",12,126,88,"Biblioteca di San Girolamo, Castelmora\nLibro e dispense: 25 euro",{"f":"caslon","c":11,"il":15.5}]
+ ]
+}

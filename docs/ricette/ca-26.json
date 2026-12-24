@@ -1,0 +1,31 @@
+{
+ "id": "ca-26",
+ "nome": "Il posto davanti",
+ "area": "ca",
+ "idea": "Il sedile del passeggero visto di fronte, vuoto, con la cintura già tirata: c’è chi alle visite in ospedale non ha nessuno che lo porti",
+ "formato": "Q",
+ "colori": {"carta":"#f6cfd9","sedile":"#7a1432","scuro":"#560a21","cintura":"#22181c","fibbia":"#d8d3cf","nero":"#3d0b1b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sedile"],
+  ["r",94,26,4,18,{"f":"cintura","n":"Asta"}],
+  ["r",110,26,4,18,{"f":"cintura","n":"Asta"}],
+  ["d","M93,7h22a9,9,0,0,1,9,9v6a9,9,0,0,1,-9,9h-22a9,9,0,0,1,-9,-9v-6a9,9,0,0,1,9,-9z",{"f":"sedile","n":"Poggiatesta"}],
+  ["d","M80 38H128C138 38 141 46 141 56L145 124H63L67 56C67 46 70 38 80 38Z",{"f":"sedile","n":"Schienale"}],
+  ["d","M84 46C82 70 82 96 80 120H128C126 96 126 70 124 46Z",{"f":"scuro","n":"Centro"}],
+  ["r",80.5,58,47,1.6,{"f":"sedile","n":"Cucitura"}],
+  ["r",80.5,71,47,1.6,{"f":"sedile","n":"Cucitura"}],
+  ["r",80.5,84,47,1.6,{"f":"sedile","n":"Cucitura"}],
+  ["r",80.5,97,47,1.6,{"f":"sedile","n":"Cucitura"}],
+  ["r",80.5,110,47,1.6,{"f":"sedile","n":"Cucitura"}],
+  ["d","M62 116H146C152 116 154 124 154 132V152H54V132C54 124 56 116 62 116Z",{"f":"sedile","n":"Seduta"}],
+  ["r",58,115,92,2.4,{"f":"scuro","n":"Piega"}],
+  ["liv","Cintura"],
+  ["d","M136 40L74 121",{"s":"cintura","sp":5.6,"n":"Cintura"}],
+  ["d","M68,116h9a2,2,0,0,1,2,2v6a2,2,0,0,1,-2,2h-9a2,2,0,0,1,-2,-2v-6a2,2,0,0,1,2,-2z",{"f":"fibbia","n":"Fibbia"}],
+  ["liv","Testi"],
+  ["t",12,13,64,"Il posto\ndavanti",{"f":"plex","v":"b","c":35,"il":35,"n":"Titolo"}],
+  ["t",12,46,48,"Analisi, terapie, visite:\nalle otto e mezza c’è chi\nnon ha nessuno che\nlo porti. Servono autisti\ncon la propria macchina,\nuna mattina ogni due\nsettimane.",{"f":"plex","c":11,"il":15.4}],
+  ["t",12,92,42,"*Sabato\n25 settembre 2027\nore 10*, sala di San Vito\nvia dei Tigli 9\nCastelmora\n000 000 0000",{"f":"plex","c":11,"il":15.4,"n":"Data"}]
+ ]
+}

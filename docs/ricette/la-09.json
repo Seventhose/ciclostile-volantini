@@ -1,0 +1,26 @@
+{
+ "id": "la-09",
+ "nome": "Il duale",
+ "area": "la",
+ "idea": "Due theta enormi diventano due occhi: il greco ha un numero apposta per le cose che vanno in coppia",
+ "formato": "DLo",
+ "colori": {"carta":"#ffb7a1","nero":"#2b1238","viola":"#4b1f63","bianco":"#fffaf2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Occhi"],
+  ["e",34,46,26,{"ry":33,"f":"bianco","n":"Occhio"}],
+  ["e",34,46,26,{"s":"viola","sp":7,"ry":33,"n":"Theta"}],
+  ["r",19,42.6,30,6.8,{"f":"viola","n":"Theta"}],
+  ["r",19,38.4,2.6,15.2,{"f":"viola"}],
+  ["r",46.4,38.4,2.6,15.2,{"f":"viola"}],
+  ["e",88,46,26,{"ry":33,"f":"bianco","n":"Occhio"}],
+  ["e",88,46,26,{"s":"viola","sp":7,"ry":33,"n":"Theta"}],
+  ["r",73,42.6,30,6.8,{"f":"viola","n":"Theta"}],
+  ["r",73,38.4,2.6,15.2,{"f":"viola"}],
+  ["r",100.4,38.4,2.6,15.2,{"f":"viola"}],
+  ["liv","Testi"],
+  ["t",126,14,74,"τὼ ὀφθαλμώ",{"f":"display","v":"b","adatta":1,"max":44,"n":"Titolo"}],
+  ["t",126,32,74,"I due occhi. Non uno, non tanti:\ndue. Il greco antico ha un numero\napposta per le coppie.",{"f":"garamond","v":"b","c":13,"il":17}],
+  ["t",126,60,74,"*Sabato 27 novembre 2027, ore 16*\nUna lezione sola, per curiosi.\nLibreria del Chiostro, Castelmora\nIn due si paga per uno.",{"f":"garamond","v":"b","c":13,"il":17,"n":"Data"}]
+ ]
+}

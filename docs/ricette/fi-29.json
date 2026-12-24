@@ -1,0 +1,30 @@
+{
+ "id": "fi-29",
+ "nome": "La linea divisa",
+ "area": "fi",
+ "idea": "La linea di Platone tagliata secondo la sua proporzione: quattro campi sempre più grandi e più chiari, dalle ombre alle idee",
+ "formato": "A5",
+ "colori": {"carta":"#fdf0c4","nero":"#1b1a24","ombra":"#1b1a24","cose":"#5b3550","numeri":"#d9734e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campi"],
+  ["r",-3,93.3,154,46.8,{"f":"numeri"}],
+  ["r",-3,140,154,46.8,{"f":"cose"}],
+  ["r",-3,186.7,154,27,{"f":"ombra"}],
+  ["liv","Linea"],
+  ["r",17.4,-3,1.6,189.7,{"f":"nero"}],
+  ["r",17.4,140,1.6,73,{"f":"carta"}],
+  ["r",11,92.5,14.4,1.6,{"f":"nero"}],
+  ["r",11,139.2,14.4,1.6,{"f":"carta"}],
+  ["r",11,185.9,14.4,1.6,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",32,14,104,"La linea\ndivisa",{"f":"plex","v":"l","c":58,"il":56}],
+  ["t",32,57,104,"Repubblica, libro sesto. Quattro gradi del conoscere, quattro sere di novembre 2027.",{"f":"plex","c":12.5,"il":17}],
+  ["t",32,80,104,"*Le idee*   lunedì 29",{"f":"plex","c":17}],
+  ["t",32,101,104,"*I numeri*   lunedì 22",{"f":"plex","c":17}],
+  ["t",32,111,104,"Con un gessetto e un triangolo.",{"f":"plex","c":12.5}],
+  ["t",32,148,104,"*Le cose*   lunedì 15",{"f":"plex","c":17,"col":"carta"}],
+  ["t",32,158,104,"Sul tavolo: una mela, un vaso, una sedia.\nOre 20.45, Liceo Classico di Castelmora.",{"f":"plex","c":12.5,"il":17,"col":"carta"}],
+  ["t",32,194,104,"*Le ombre*   lunedì 8",{"f":"plex","c":17,"col":"carta"}]
+ ]
+}

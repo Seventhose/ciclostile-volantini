@@ -1,0 +1,22 @@
+{
+ "id": "ec-04",
+ "nome": "Lettura continua di Giovanni",
+ "area": "ec",
+ "idea": "Il prologo in greco, latino e italiano fa da tessuto su tre colonne; sopra, una parola enorme lo attraversa",
+ "formato": "A5",
+ "colori": {"carta":"#f5f1e7","nero":"#22201d","rosso":"#b8321f","grigio":"#8b8375"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tessuto"],
+  ["t",10,12,40,"Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν. πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν ὃ γέγονεν. ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων· καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν. ἐγένετο ἄνθρωπος ἀπεσταλμένος παρὰ θεοῦ, ὄνομα αὐτῷ Ἰωάννης· οὗτος ἦλθεν εἰς μαρτυρίαν, ἵνα μαρτυρήσῃ περὶ τοῦ φωτός, ἵνα πάντες πιστεύσωσιν δι’ αὐτοῦ. οὐκ ἦν ἐκεῖνος τὸ φῶς, ἀλλ’ ἵνα μαρτυρήσῃ περὶ τοῦ φωτός.",{"c":11.5,"il":15.5,"deco":1,"col":"grigio/75"}],
+  ["t",54,12,40,"In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in principio apud Deum. Omnia per ipsum facta sunt, et sine ipso factum est nihil quod factum est. In ipso vita erat, et vita erat lux hominum: et lux in tenebris lucet, et tenebræ eam non comprehenderunt. Fuit homo missus a Deo, cui nomen erat Joannes. Hic venit in testimonium ut testimonium perhiberet de lumine, ut omnes crederent per illum. Non erat ille lux, sed ut testimonium perhiberet de lumine. Erat lux vera, quæ illuminat omnem hominem venientem in hunc mundum.",{"c":11.5,"il":15.5,"deco":1,"col":"grigio/75"}],
+  ["t",98,12,40,"Nel principio la Parola era, e la Parola era appo Dio, e la Parola era Dio. Essa era nel principio appo Dio. Ogni cosa è stata fatta per mezzo di essa; e senz’essa niuna cosa fatta è stata fatta. In lei era la vita, e la vita era la luce degli uomini. E la luce riluce nelle tenebre, e le tenebre non l’hanno compresa. Vi fu un uomo mandato da Dio, il cui nome era Giovanni. Costui venne per testimonianza, affin di testimoniar della Luce, acciocchè tutti credessero per mezzo di lui.",{"c":11.5,"il":15.5,"deco":1,"col":"grigio/75"}],
+  ["liv","Parola"],
+  ["r",-3,60,154,41,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",8,67,132,"λόγος",{"f":"garamond","v":"i","adatta":1,"max":118,"al":"c","col":"carta"}],
+  ["liv","Zona testi"],
+  ["r",-3,136,154,77,{"f":"carta"}],
+  ["col",12,146,124,[["Il Vangelo di Giovanni letto per intero",{"v":"b","c":19}],6,["ventuno capitoli, ventuno voci delle Chiese della città",{"v":"i","c":15}],8,["*Sabato 13 novembre 2027*, dalle 15 alle 18.30. Si entra e si esce quando si vuole. Tempio valdese, via dei Mille 4. Ogni ora un brano d’organo.",{"c":13,"il":17.5}]]]
+ ]
+}

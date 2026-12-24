@@ -1,0 +1,27 @@
+{
+ "id": "fi-57",
+ "nome": "Lo scarabeo nella scatola",
+ "area": "fi",
+ "idea": "Una scatola di fiammiferi chiusa: per Wittgenstein ognuno guarda solo nella sua e tutti chiamano scarabeo ciò che ci trovano",
+ "formato": "A5o",
+ "colori": {"carta":"#0b6664","nero":"#0c2b2e","giallo":"#ffd45c","rosso":"#c8321f","legno":"#f3e2c0","bruno":"#5a2f22"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scatola"],
+  ["r",120,22,21,74,{"f":"legno","n":"Cassetto"}],
+  ["r",120,22,17,74,{"f":"nero/55/legno","n":"Ombra"}],
+  ["r",-3,18,131,82,{"f":"giallo","n":"Scatola"}],
+  ["r",-3,100,131,15,{"f":"bruno","n":"Striscia"}],
+  ["liv","Etichetta"],
+  ["r",12,25,109,68,{"s":"rosso","sp":2.4}],
+  ["r",15.5,28.5,102,61,{"s":"rosso","sp":0.6}],
+  ["liv","Testi"],
+  ["t",20,37,93,"Scarabeo",{"f":"display","v":"b","adatta":1,"col":"rosso","n":"Titolo"}],
+  ["t",20,63,93,"visibile soltanto al proprietario",{"f":"display","v":"i","c":16,"al":"c","col":"nero"}],
+  ["t",20,78,93,"contiene 1 dolore, 1 gioia, 1 colore",{"f":"plexc","c":12.5,"al":"c","col":"nero"}],
+  ["t",150,19,50,"Tutti dicono\ndi averne uno.\nNessuno può\nguardare in\nquello altrui.",{"f":"plexc","v":"b","c":17,"il":22.5,"col":"legno"}],
+  ["t",150,66,50,"Wittgenstein,\nRicerche filosofiche, 293",{"f":"plexc","c":12.5,"il":17,"col":"legno"}],
+  ["t",12,124,92,"*Martedì 16 novembre 2027, ore 20.45*\nCircolo dei Lettori, vicolo Stretto 3, Castelmora",{"f":"plexc","c":12.5,"il":17,"col":"legno"}],
+  ["t",118,124,82,"Ognuno riceve una scatola all’ingresso\ne non la apre davanti agli altri.",{"f":"plexc","c":12.5,"il":17,"col":"legno"}]
+ ]
+}

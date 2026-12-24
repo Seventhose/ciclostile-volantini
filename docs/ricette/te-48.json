@@ -1,0 +1,28 @@
+{
+ "id": "te-48",
+ "nome": "Che frutto era",
+ "area": "te",
+ "idea": "Una mela enorme con il bollino del fruttivendolo, che invece della provenienza porta la rettifica: in Genesi 3 il frutto non ha nome",
+ "formato": "A5",
+ "colori": {"carta":"#f7d9d6","rosso":"#cf1f2b","scuro":"#9c1320","verde":"#4e8f3a","gambo":"#5a3319","giallo":"#ffe04f","nero":"#2b0d10","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Mela"],
+  ["d","M92 62C93 48 97 38 106 30L111 34C104 42 101 50 100 62Z",{"f":"gambo","n":"Picciolo"}],
+  ["d","M103 45C112 30 130 26 146 32C138 48 120 54 103 45Z",{"f":"verde","n":"Foglia"}],
+  ["d","M96 62C112 46 151 48 164 82C178 122 156 178 128 198C114 208 106 198 95 198C84 198 76 208 62 198C34 178 12 122 26 82C39 48 80 46 96 62Z",{"f":"rosso","n":"Mela"}],
+  ["d","M82 60C88 67 104 67 110 60C105 73 87 73 82 60Z",{"f":"scuro","n":"Incavo"}],
+  ["d","M34 92C31 112 34 132 42 150",{"s":"carta","sp":3.4,"tondo":1,"n":"Luce"}],
+  ["liv","Bollino"],
+  ["d","M57.4 121.71C55.09 105.3 71.4 89.44 93.83 86.29C116.25 83.14 136.29 93.89 138.6 110.29C140.91 126.7 124.6 142.56 102.17 145.71C79.75 148.86 59.7 138.11 57.4 121.71Z",{"f":"giallo","n":"Bollino"}],
+  ["d","M60.17 121.32C58.08 106.44 73.32 92 94.21 89.06C115.11 86.13 133.74 95.81 135.83 110.68C137.92 125.56 122.68 140 101.79 142.94C80.89 145.87 62.26 136.19 60.17 121.32Z",{"s":"nero","sp":0.5}],
+  ["liv","Testi"],
+  ["t",66,106,60,"Genesi 3",{"f":"nunito","v":"bk","c":21,"al":"c","rot":-8}],
+  ["t",67,116.5,60,"frutto non precisato",{"f":"nunito","v":"b","c":12.5,"al":"c","rot":-8}],
+  ["t",68,125,60,"categoria: proibita",{"f":"nunito","v":"b","c":12.5,"al":"c","rot":-8}],
+  ["t",12,13,82,"Che frutto\nera?",{"f":"nunito","v":"bk","c":37,"il":37,"n":"Titolo"}],
+  ["t",52,156,86,"Fico, uva, grano: i rabbini non erano\nd’accordo. La mela arriva dopo,\nda un gioco di parole latino.",{"f":"nunito","v":"b","c":12.5,"il":17,"al":"c","col":"bianco"}],
+  ["t",12,178,32,"Domenica\n26 settembre\n2027, ore 11",{"f":"nunito","v":"bk","c":12,"il":16.5,"n":"Data"}],
+  ["t",59,180,72,"Mercato contadino, banco 14\nCastelmora",{"f":"nunito","v":"b","c":12.5,"il":17,"al":"c","col":"bianco","n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ec-42",
+ "nome": "Bussate, il Vangelo in casa",
+ "area": "ec",
+ "idea": "Un batacchio di ottone sulla porta verde: per leggere il Vangelo con i vicini di un’altra Chiesa basta alzarlo e lasciarlo cadere",
+ "formato": "A5",
+ "colori": {"carta":"#1d5b45","scuro":"#154534","ottone":"#e2ab3f","ombra":"#a8761f","crema":"#fbf0d6","luce":"#f7cf78","nero":"#0d2c21"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Porta"],
+  ["r",24.4,-3,1.2,216,{"f":"scuro","n":"Fuga"}],
+  ["r",73.4,-3,1.2,216,{"f":"scuro","n":"Fuga"}],
+  ["r",122.4,-3,1.2,216,{"f":"scuro","n":"Fuga"}],
+  ["liv","Batacchio"],
+  ["d","M74 10L80.31 15.76L88.85 16.15L89.24 24.69L95 31L89.24 37.31L88.85 45.85L80.31 46.24L74 52L67.69 46.24L59.15 45.85L58.76 37.31L53 31L58.76 24.69L59.15 16.15L67.69 15.76Z",{"f":"ombra","n":"Piastra"}],
+  ["e",74,31,14,{"f":"ottone","n":"Borchia"}],
+  ["d","M29,77a45,45,0,1,1,90,0a45,45,0,1,1,-90,0zM40,77a34,34,0,1,0,68,0a34,34,0,1,0,-68,0z",{"f":"ottone","n":"Anello"}],
+  ["d","M37.6,77a36.4,36.4,0,1,1,72.8,0a36.4,36.4,0,1,1,-72.8,0zM40,77a34,34,0,1,0,68,0a34,34,0,1,0,-68,0z",{"f":"ombra","n":"Spessore"}],
+  ["r",65,25,18,17,{"f":"ottone","n":"Occhiello"}],
+  ["r",65,40.4,18,2,{"f":"ombra"}],
+  ["e",74,116.5,9.5,{"f":"ottone","n":"Battente"}],
+  ["r",66,127,16,3,{"f":"ombra","n":"Incudine"}],
+  ["liv","Testi"],
+  ["t",44,66,60,"Luca\nin sei case",{"f":"caslon","v":"b","c":22,"il":28,"al":"c","col":"crema"}],
+  ["t",12,139,124,"Bussate",{"f":"caslon","v":"b","adatta":1,"max":78,"al":"c","col":"crema","n":"Titolo"}],
+  ["t",12,168,60,"I martedì dall’11 gennaio\nal 15 febbraio 2028\nore 20.45",{"f":"caslon","v":"b","c":12,"il":17.5,"col":"luce","n":"Data"}],
+  ["t",80,168,58,"Ogni volta una casa diversa, due di cattolici, due di ortodossi, due di valdesi. Si legge un capitolo e si beve qualcosa.",{"f":"caslon","c":10.5,"il":15,"col":"crema"}],
+  ["t",12,190,62,"Gli indirizzi li dà Miriam:\n000 000 0000, Castelmora",{"f":"caslon","c":10.5,"il":15,"col":"crema"}]
+ ]
+}

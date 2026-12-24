@@ -1,0 +1,32 @@
+{
+ "id": "or-52",
+ "nome": "Aiuti per l’Ucraina, il pacco",
+ "area": "or",
+ "idea": "Il foglio è il coperchio di uno scatolone già chiuso: il nastro adesivo che lo tiene insieme ha i due colori della bandiera ucraina",
+ "formato": "A4o",
+ "colori": {"carta":"#c8975c","buio":"#9a6c36","blu":"#1f5fb8","giallo":"#ffd23c","bianco":"#fffdf6","nero":"#231a10"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scatola"],
+  ["r",-3,77.4,303,1.2,{"f":"buio","n":"Fessura"}],
+  ["liv","Nastro"],
+  ["d","M-4 58L270 58L272.4 60.22L270 62.44L272.4 64.67L270 66.89L272.4 69.11L270 71.33L272.4 73.56L270 75.78L270 78L-4 78Z",{"f":"blu","n":"Nastro blu"}],
+  ["d","M-4 78L270 78L272.4 80.22L270 82.44L272.4 84.67L270 86.89L272.4 89.11L270 91.33L272.4 93.56L270 95.78L270 98L-4 98Z",{"f":"giallo","n":"Nastro giallo"}],
+  ["liv","Stampigliature"],
+  ["d","M232,14l11 14h-6.5v17h-9v-17h-6.5Z",{"f":"nero","n":"Alto"}],
+  ["d","M256,14l11 14h-6.5v17h-9v-17h-6.5Z",{"f":"nero","n":"Alto"}],
+  ["r",224,48,44,1.6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",14,15,196,"Допомога Україні",{"f":"oswald","v":"b","adatta":1,"max":78,"n":"Titolo"}],
+  ["liv","Etichetta"],
+  ["d","M148.5 110.33L281.42 105.69L284.5 193.63L151.58 198.28Z",{"f":"bianco","n":"Etichetta"}],
+  ["liv","Testi"],
+  ["t",160,121,112,"Aiuti per l’Ucraina",{"f":"oswald","v":"b","c":30,"rot":-2}],
+  ["t",160.6,139,112,"Si consegna ogni sabato dalle 9 alle 13,\nda sabato 8 gennaio 2028 a fine marzo.\nParrocchia della Protezione, cortile interno\nvia dei Tigli 3, Castelmora",{"f":"plex","c":16,"il":23,"rot":-2}],
+  ["t",161.8,177,112,"Щосуботи, 9:00-13:00",{"f":"plex","v":"b","c":17,"rot":-2,"col":"blu"}],
+  ["t",14,112,124,"теплий одяг\nліки\nконсерви",{"f":"oswald","c":29,"il":38}],
+  ["t",80,112,60,"vestiti caldi\nmedicine\nscatolame",{"f":"oswald","c":29,"il":38,"col":"#4c2f0e"}],
+  ["t",14,162,130,"Scrivere sul pacco che cosa contiene, in stampatello.\nNiente liquidi. Il furgone parte la domenica.",{"f":"plex","c":15,"il":22}],
+  ["t",14,189,124,"Info 000 000 0000",{"f":"plex","v":"b","c":16}]
+ ]
+}

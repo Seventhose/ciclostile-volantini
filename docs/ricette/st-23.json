@@ -1,0 +1,15 @@
+{
+ "id": "st-23",
+ "nome": "Posso?",
+ "area": "st",
+ "idea": "Il cartoncino sul tavolo del bar fa lui la domanda che nessuno osa fare a uno sconosciuto: la parola occupa tutto, la risposta è già scritta sotto",
+ "formato": "A5o",
+ "colori": {"carta":"#14161f","lime":"#d4fb45","nero":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,28,186,"Posso?",{"f":"dmserif","v":"i","adatta":1,"max":240,"col":"lime","n":"Titolo"}],
+  ["t",12,108,98,"Sì. A questo tavolo ci si siede\nanche accanto a chi non si conosce,\ne si parla di quello che capita.",{"f":"jost","c":16,"il":22}],
+  ["t",122,108,76,"Caffè della stazione, 16-18\nogni giovedì a Castelmora\nda giovedì 7 ottobre 2027",{"f":"jost","c":16,"il":22,"al":"r","n":"Data"}]
+ ]
+}

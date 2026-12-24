@@ -1,0 +1,18 @@
+{
+ "id": "te-05",
+ "nome": "Alfa e Omega",
+ "area": "te",
+ "idea": "Due lettere gigantesche ai due angoli, tagliate dal foglio; il testo vive nello spazio che resta fra il primo e l’ultimo segno",
+ "formato": "A5",
+ "colori": {"carta":"#e4472b","crema":"#fff1dc","nero":"#1c0f0c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Lettere"],
+  ["t",-10,-7,160,"Α",{"f":"garamond","v":"b","c":420,"deco":1,"col":"crema"}],
+  ["t",35,124,160,"Ω",{"f":"garamond","v":"b","c":420,"deco":1,"col":"crema"}],
+  ["liv","Testi"],
+  ["t",100,13,38,"Morte\ngiudizio\ninferno\nparadiso",{"f":"garamond","v":"b","c":19,"il":24,"al":"r"}],
+  ["t",12,101,124,"Le cose ultime",{"f":"garamond","v":"bi","c":46,"col":"nero"}],
+  ["t",9,132,34,"Corso di escatologia in quattro sere\n \nVenerdì\n5, 12, 19 e 26 novembre 2027\n \nore 20.45\nSala del Giudizio, Palazzo dei Canonici",{"f":"garamond","v":"b","c":12.5,"il":16}]
+ ]
+}

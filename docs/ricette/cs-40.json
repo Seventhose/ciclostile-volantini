@@ -1,0 +1,33 @@
+{
+ "id": "cs-40",
+ "nome": "Varie ed eventuali",
+ "area": "cs",
+ "idea": "L’ordine del giorno dell’assemblea, dove tutti aspettano l’ultimo punto: è scritto grande quanto ci si resterà sopra",
+ "formato": "A4",
+ "colori": {"carta":"#d3c3f5","nero":"#1d1235","viola":"#5a22b8"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,15,120,"Assemblea dei soci, ordine del giorno",{"f":"oswald","v":"b","c":16}],
+  ["t",14,29,10,"1.",{"f":"oswald","c":16}],
+  ["t",24,29,110,"Lettura del verbale",{"f":"oswald","c":16}],
+  ["t",14,38.4,10,"2.",{"f":"oswald","c":16}],
+  ["t",24,38.4,110,"Bilancio 2027",{"f":"oswald","c":16}],
+  ["t",14,47.8,10,"3.",{"f":"oswald","c":16}],
+  ["t",24,47.8,110,"Elezione di due revisori",{"f":"oswald","c":16}],
+  ["t",14,57.2,10,"4.",{"f":"oswald","c":16}],
+  ["t",24,57.2,110,"Riparazione della grondaia",{"f":"oswald","c":16}],
+  ["t",14,66.6,10,"5.",{"f":"oswald","c":16}],
+  ["t",24,66.6,110,"Orario estivo",{"f":"oswald","c":16}],
+  ["t",14,82,20,"6.",{"f":"oswald","v":"b","c":40,"col":"viola"}],
+  ["t",14,102,182,"Varie ed",{"f":"oswald","v":"b","adatta":1,"max":170,"n":"Titolo"}],
+  ["t",14,160,182,"eventuali",{"f":"oswald","v":"b","adatta":1,"max":170,"n":"Titolo"}],
+  ["liv","Filetti"],
+  ["r",14,224,182,0.6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",14,234,84,"Sabato 18 marzo 2028\nore 17",{"f":"oswald","v":"b","c":24,"il":31,"n":"Data"}],
+  ["t",110,234,86,"Centro studi, via Lunga 40, Castelmora.\nAl punto sei chiunque può alzarsi e\nproporre qualcosa. Il cineforum, il\nbibliobus e il gatto sono nati così.",{"f":"oswald","c":15,"il":22}],
+  ["t",14,278,84,"Chi non può venire firma la delega in segreteria",{"f":"oswald","c":13}]
+ ]
+}

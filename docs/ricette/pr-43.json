@@ -1,0 +1,25 @@
+{
+ "id": "pr-43",
+ "nome": "L’avvocata, firma qui",
+ "area": "pr",
+ "idea": "Le linguette adesive che spuntano da un contratto: tre dicono «firma qui», la quarta l’ha messa l’avvocata e dice di aspettare",
+ "formato": "A5",
+ "colori": {"carta":"#fbfaf5","giallo":"#ffe04a","verde":"#8fe07a","rosa":"#ff9ec4","rosso":"#d8202f","grigio":"#6d6a63","nero":"#1b1a18"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,60,"Art. 14. Il conduttore rinuncia fin d’ora a ogni eccezione, anche futura, e dichiara di avere letto, compreso e approvato quanto segue, compreso quello che non ha letto.\n \nArt. 15. In caso di ritardo, anche di un solo giorno, la penale è pari al triplo del canone, salvo quanto previsto all’allegato C, che non è allegato.\n \nArt. 16. Il recesso si comunica in un giorno feriale, prima delle ore 11.\n \nArt. 17. Per tutto il resto decide la parte più forte.",{"f":"sserif","c":9.5,"il":13.6,"col":"grigio","n":"Contratto"}],
+  ["liv","Linguette"],
+  ["d","M92 25L101 14H151V36H101Z",{"f":"giallo","n":"Linguetta"}],
+  ["d","M86 52L95 41H151V63H95Z",{"f":"verde","n":"Linguetta"}],
+  ["d","M95 79L104 68H151V90H104Z",{"f":"rosa","n":"Linguetta"}],
+  ["d","M22 126L40 104H151V148H40Z",{"f":"rosso","n":"Linguetta dell’avvocata"}],
+  ["liv","Testi"],
+  ["t",103,22,46,"firma qui",{"f":"plexs","v":"b","c":19,"n":"Linguetta"}],
+  ["t",97,49,46,"firma qui",{"f":"plexs","v":"b","c":19,"n":"Linguetta"}],
+  ["t",106,76,46,"firma qui",{"f":"plexs","v":"b","c":19,"n":"Linguetta"}],
+  ["t",44,116,96,"Aspetta",{"f":"plexs","v":"b","adatta":1,"max":72,"col":"carta","n":"Titolo"}],
+  ["t",12,163,65,"Affitti, lavoro, mutui, palestre.\nLeggo il contratto con te prima\nche diventi un problema. Un’ora,\n60 euro, e si esce sapendo\nche cosa c’è scritto.",{"f":"plexs","c":11.5,"il":16}],
+  ["t",82,163,59,"*Avv. Delia Montresor*\npiazza Vecchia 14, Castelmora\nmartedì e giovedì, 15-19\n000 000 0000\ndelia@montresor.example",{"f":"plexs","c":11.5,"il":16}]
+ ]
+}

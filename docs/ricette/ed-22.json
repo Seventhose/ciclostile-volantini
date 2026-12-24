@@ -1,0 +1,17 @@
+{
+ "id": "ed-22",
+ "nome": "Si comincia dalla fine",
+ "area": "ed",
+ "idea": "La parola con cui si chiudono i romanzi apre il foglio, e in fondo, piccolo, c’è l’inizio: il gruppo legge i libri a rovescio",
+ "formato": "Q",
+ "colori": {"carta":"#4a1238","oro":"#ffcf70","crema":"#ffeef0","nero":"#260a1d"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Fine.",{"f":"playfair","v":"bi","adatta":1,"max":170,"al":"c","col":"oro","n":"Titolo"}],
+  ["t",12,71,60,"Prima l’ultimo capitolo, poi il penultimo, e così indietro fino alla prima riga. Un giallo diventa un’altra cosa.",{"f":"spectral","c":12,"il":16.5,"col":"crema"}],
+  ["t",80,71,56,"*Ogni martedì alle 21*\ndall’11 gennaio 2028\nBiblioteca comunale\nvia Garibaldi 12, Castelmora",{"f":"spectral","c":12,"il":16.5,"col":"crema","n":"Data"}],
+  ["t",12,121,124,"C’era una volta",{"f":"playfair","v":"i","c":24,"al":"c","col":"oro"}]
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "so-08",
+ "nome": "La grotta",
+ "area": "so",
+ "idea": "Il telefono diventa roccia scura e l’icona della Natività si vede solo da un’apertura spezzata: si guarda dentro la grotta",
+ "formato": "ST",
+ "colori": {"carta":"#221712","roccia":"#3d2a1f","oro":"#e8bd5b","nero":"#fbefd8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Roccia"],
+  ["d","M-3 30L16 18L30 -3H111V12L98 26L111 58V130L100 146L70 138L46 150L20 140L-3 148Z",{"f":"roccia","n":"Roccia"}],
+  ["liv","Icona"],
+  ["img","natale-alta",2,8,104,138.7,{"maschera":"M34 20L50 13L67 21L84 18L93 40L101 58L96 84L102 108L90 126L68 122L50 130L28 123L9 127L12 102L6 82L14 60L11 42L26 36Z","n":"Natività"}],
+  ["liv","Testi"],
+  ["t",8,154,92,"Cristo nasce",{"f":"cormorant","v":"sb","adatta":1,"max":50,"al":"c","col":"oro","n":"Titolo"}],
+  ["t",8,172,92,"Veglia venerdì 24 dicembre 2027, ore 23\nChiesa di San Marco, Castelmora",{"f":"cormorant","v":"sb","c":14.5,"il":19,"al":"c","n":"Data"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "ed-14",
+ "nome": "Una notte in biblioteca",
+ "area": "ed",
+ "idea": "Un libro aperto a faccia in giù diventa una tenda da campeggio con la luce accesa dentro: si dorme, o non si dorme, fra le pagine",
+ "formato": "A5",
+ "colori": {"carta":"#14192e","luce":"#ffdf87","rosso":"#d8472f","crema":"#f3e9d2","nero":"#14192e","prato":"#24406b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Terra"],
+  ["r",-3,118,154,95,{"f":"prato","n":"Terra"}],
+  ["liv","Tenda"],
+  ["d","M74 40L126 118H22Z",{"f":"crema","n":"Pagine"}],
+  ["d","M26.4,118L74,46.6L121.6,118",{"s":"carta","sp":0.5,"n":"Pagina"}],
+  ["d","M30.8,118L74,53.2L117.2,118",{"s":"carta","sp":0.5,"n":"Pagina"}],
+  ["d","M35.2,118L74,59.8L112.8,118",{"s":"carta","sp":0.5,"n":"Pagina"}],
+  ["d","M39.6,118L74,66.4L108.4,118",{"s":"carta","sp":0.5,"n":"Pagina"}],
+  ["d","M44,118L74,73L104,118",{"s":"carta","sp":0.5,"n":"Pagina"}],
+  ["d","M74 79.6L99.6 118H48.4Z",{"f":"luce","n":"Luce dentro"}],
+  ["d","M74 20L143 121H130L74 39L18 121H5Z",{"f":"rosso","n":"Copertina"}],
+  ["liv","Testi"],
+  ["t",12,129,124,"Una notte in biblioteca",{"f":"crimson","v":"b","adatta":1,"col":"luce","n":"Titolo"}],
+  ["t",12,149,58,"Le porte chiudono alle 22 e chi vuole resta dentro a leggere. Tè caldo e seimila romanzi. Si esce alle 6, con il pane fresco.",{"f":"crimson","c":14,"il":18.5,"col":"crema"}],
+  ["t",80,149,58,"Sabato 11 dicembre 2027",{"f":"crimson","v":"b","c":15.5,"col":"luce","n":"Data"}],
+  ["t",80,157.5,58,"Biblioteca di Castelmora\nvia Garibaldi 12\nSessanta posti: 000 000 0000",{"f":"crimson","c":13,"il":18,"col":"crema"}],
+  ["t",80,181.5,58,"Il sacco a pelo si può portare.\nIl telefono si lascia all’ingresso.",{"f":"crimson","v":"i","c":13,"il":18,"col":"crema"}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "fi-12",
+ "nome": "Dialogo a due voci",
+ "area": "fi",
+ "idea": "Il volantino è un dialogo: due colori, due allineamenti; le battute rispondono alle domande del pubblico",
+ "formato": "A5",
+ "colori": {"carta":"#fbf6ec","nero":"#22252b","blu":"#1f4e8c","arancio":"#b04210"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Asse"],
+  ["r",73.6,58,0.8,122,{"f":"nero/25"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Fedro",{"f":"caslon","c":58}],
+  ["t",12,36,124,"platonico, letto da due attori e commentato da nessuno",{"f":"caslon","v":"i","c":13.5}],
+  ["t",12,58,56,"Dove vai, caro Fedro, e da dove vieni?",{"f":"caslon","c":14,"il":19,"al":"r","col":"blu"}],
+  ["t",80,74.46,56,"Vado a passeggio fuori dalle mura.",{"f":"caslon","c":14,"il":19,"al":"l","col":"arancio"}],
+  ["t",12,90.93,56,"E quando?",{"f":"caslon","c":14,"il":19,"al":"r","col":"blu"}],
+  ["t",80,100.69,56,"Domenica 20 giugno 2027, alle sette di sera.",{"f":"caslon","c":14,"il":19,"al":"l","col":"arancio"}],
+  ["t",12,117.15,56,"Dove ci sediamo?",{"f":"caslon","c":14,"il":19,"al":"r","col":"blu"}],
+  ["t",80,126.91,56,"Sotto il platano, al parco del Lungofiume.",{"f":"caslon","c":14,"il":19,"al":"l","col":"arancio"}],
+  ["t",12,143.38,56,"Bisogna aver letto qualcosa?",{"f":"caslon","c":14,"il":19,"al":"r","col":"blu"}],
+  ["t",80,159.84,56,"Basta avere un cuscino.",{"f":"caslon","c":14,"il":19,"al":"l","col":"arancio"}],
+  ["t",12,190,124,"Compagnia del Platano. Ingresso libero, offerta al cappello.",{"f":"caslon","v":"i","c":12.5,"al":"c"}]
+ ]
+}

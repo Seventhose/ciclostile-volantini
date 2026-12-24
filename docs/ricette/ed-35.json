@@ -1,0 +1,25 @@
+{
+ "id": "ed-35",
+ "nome": "Gift",
+ "area": "ed",
+ "idea": "Una bottiglia di veleno con il fiocco: la stessa parola in inglese vuol dire regalo e in tedesco veleno, e chi traduce impara presto a non fidarsi",
+ "formato": "Q",
+ "colori": {"carta":"#c9b4f4","vetro":"#0c4a3b","etichetta":"#fff7e2","fiocco":"#e5322d","scuro":"#a3161a","tappo":"#c48a55","nero":"#17122b"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Bottiglia"],
+  ["d","M90 14H104V30H90Z",{"f":"tappo","n":"Tappo"}],
+  ["d","M86 26H108V52C108 60 128 62 130 78V151H64V78C66 62 86 60 86 52Z",{"f":"vetro","n":"Bottiglia"}],
+  ["r",64,84,66,44,{"f":"etichetta","n":"Etichetta"}],
+  ["liv","Fiocco"],
+  ["d","M94 50C84 60 76 72 66 74L74 80L70 88C84 82 96 66 99 52ZM100 50C108 62 118 70 130 71L122 79L128 86C112 82 100 66 96 52Z",{"f":"scuro","n":"Code del fiocco"}],
+  ["d","M97 48C84 32 62 26 60 38C58 52 78 58 97 50ZM97 48C110 32 132 26 134 38C136 52 116 58 97 50Z",{"f":"fiocco","n":"Fiocco"}],
+  ["d","M92 42H102V56H92Z",{"f":"scuro","n":"Nodo"}],
+  ["liv","Testi"],
+  ["t",66,97,62,"Gift",{"f":"fell","c":76,"al":"c","n":"Titolo"}],
+  ["t",12,14,50,"In inglese\nè un regalo.\nIn tedesco\nè veleno.",{"f":"alegreya","v":"b","c":18,"il":21.5}],
+  ["t",12,66,48,"Una serata sui falsi amici:\ncinque traduttori,\ni loro errori peggiori.",{"f":"alegreya","c":12.5,"il":16.5}],
+  ["t",12,101,50,"*Venerdì\n10 marzo 2028*\nore 20.45\nLibreria del Chiostro\nCastelmora\nIngresso libero",{"f":"alegreya","c":12.5,"il":16.5,"n":"Data"}]
+ ]
+}

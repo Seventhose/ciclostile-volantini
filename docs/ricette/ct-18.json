@@ -1,0 +1,20 @@
+{
+ "id": "ct-18",
+ "nome": "Dov’è adesso il nonno?",
+ "area": "ct",
+ "idea": "Un palloncino scappato di mano che sta per uscire dal foglio: è la domanda dei bambini su chi è morto, vista dal basso come la vedono loro",
+ "formato": "A5",
+ "colori": {"carta":"#a9d8ef","rosso":"#d62f33","luce":"#ee6a63","nero":"#15293a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Palloncino"],
+  ["d","M99 74C96 88 108 96 101 110C95 122 104 130 99 144",{"s":"nero","sp":0.7,"tondo":1,"n":"Filo"}],
+  ["d","M99 68L93.6 76.4H104.4Z",{"f":"rosso","n":"Nodo"}],
+  ["d","M99 71C76 62 62 40 62 18C62 -6 78 -22 99 -22C120 -22 136 -6 136 18C136 40 122 62 99 71Z",{"f":"rosso","n":"Palloncino"}],
+  ["d","M72 20C72 6 79 -4 88 -8",{"s":"luce","sp":4.6,"tondo":1,"n":"Lucido"}],
+  ["liv","Testi"],
+  ["t",12,90,84,"Dov’è\nadesso\nil nonno?",{"f":"caslon","v":"b","c":37,"il":42,"n":"Titolo"}],
+  ["t",12,155,59,"Come parlare della morte ai bambini senza dire bugie: che cosa crediamo, che cosa non sappiamo, quando basta stare zitti.",{"f":"caslon","c":12,"il":17.5}],
+  ["t",80,155,57,"*Mercoledì 10\nnovembre 2027, ore 20.45*\nCasa parrocchiale\nvia dei Fornai 11, Castelmora",{"f":"caslon","c":12,"il":17.5,"n":"Data"}]
+ ]
+}

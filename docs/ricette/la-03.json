@@ -1,0 +1,17 @@
+{
+ "id": "la-03",
+ "nome": "Ebraico, si comincia da destra",
+ "area": "la",
+ "idea": "Una alef gigantesca tagliata a destra e tutto il testo allineato a destra: il foglio si legge nel verso della lingua",
+ "formato": "A5",
+ "colori": {"carta":"#e98a2d","nero":"#1c120a","crema":"#fff3e0"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Alef"],
+  ["t",-6,10,160,"א",{"f":"cardo","v":"b","c":470,"deco":1,"al":"c","col":"nero"}],
+  ["liv","Testi"],
+  ["t",12,134,124,"Si comincia\nda destra",{"f":"cardo","v":"b","c":35,"il":39,"al":"r"}],
+  ["t",12,168,124,"Ebraico biblico in trenta lezioni,\ncon un rabbino e una linguista",{"f":"cardo","v":"i","c":16,"il":20.5,"al":"r"}],
+  ["t",12,187,124,"*Giovedì alle 18, dal 7 ottobre 2027*\nIstituto di San Girolamo, aula 2",{"f":"cardo","c":13.5,"il":18.5,"al":"r"}]
+ ]
+}

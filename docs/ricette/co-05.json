@@ -1,0 +1,18 @@
+{
+ "id": "co-05",
+ "nome": "Tre lingue, tre fasce",
+ "area": "co",
+ "idea": "Lo stesso avviso in tre lingue su tre fasce orizzontali: ogni lingua ha il suo allineamento e il suo colore",
+ "formato": "A5",
+ "colori": {"carta":"#fff4e2","rosso":"#c33a2c","blu":"#173f5f","nero":"#1c1c1e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fasce"],
+  ["r",-3,-3,154,73,{"f":"rosso"}],
+  ["r",-3,140,154,73,{"f":"blu"}],
+  ["liv","Testi"],
+  ["col",12,14,124,[["Confini",{"f":"abril","adatta":1,"max":38}],6.5,["Seminario internazionale di storia delle frontiere",{"f":"ssans","c":14,"il":18.5}],6.5,["Trieste, 23-25 settembre 2027\nMagazzino delle Idee",{"f":"ssans","v":"sb","c":13.5,"il":18}]],{"al":"l","col":"carta"}],
+  ["col",12,84,124,[["Borders",{"f":"abril","adatta":1,"max":38}],6.5,["International seminar on the history of frontiers",{"f":"ssans","c":14,"il":18.5}],6.5,["Trieste, 23-25 September 2027\nMagazzino delle Idee",{"f":"ssans","v":"sb","c":13.5,"il":18}]],{"al":"c","col":"nero"}],
+  ["col",12,154,124,[["Grenzen",{"f":"abril","adatta":1,"max":38}],6.5,["Internationales Seminar zur Geschichte der Grenzen",{"f":"ssans","c":14,"il":18.5}],6.5,["Triest, 23.-25. September 2027\nMagazzino delle Idee",{"f":"ssans","v":"sb","c":13.5,"il":18}]],{"al":"r","col":"carta"}]
+ ]
+}

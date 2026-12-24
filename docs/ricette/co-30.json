@@ -1,0 +1,21 @@
+{
+ "id": "co-30",
+ "nome": "Mezzo giorno",
+ "area": "co",
+ "idea": "Una parola tagliata in due come la giornata a mezzogiorno: metà foglio nero e metà giallo, e nel taglio il Sud di cui si discute",
+ "formato": "A3",
+ "colori": {"carta":"#ffcb1f","nero":"#131313"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Metà"],
+  ["r",-3,-3,151.5,426,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",20,402,296,"mezzo",{"f":"bebas","adatta":1,"max":460,"rot":-90,"col":"carta","n":"Titolo"}],
+  ["t",172,402,296,"giorno",{"f":"bebas","adatta":1,"max":460,"rot":-90,"n":"Titolo"}],
+  ["t",20,22,110,"Che cosa scrive\ndel Sud chi ci abita",{"f":"plexc","v":"b","c":34,"il":41,"col":"carta"}],
+  ["t",20,58,112,"Convegno di giornalisti, maestri, sindaci e gente che è rimasta.",{"f":"plexc","c":21,"il":29,"col":"carta"}],
+  ["t",172,22,110,"Venerdì\n26 maggio 2028",{"f":"plexc","v":"b","c":34,"il":41,"n":"Data"}],
+  ["t",172,58,108,"da mezzogiorno a sera, Mercato coperto di Castelmora.",{"f":"plexc","c":21,"il":29}]
+ ]
+}

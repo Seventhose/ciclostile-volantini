@@ -1,0 +1,25 @@
+{
+ "id": "pe-26",
+ "nome": "Centoquattordici curve",
+ "area": "pe",
+ "idea": "Il sacchetto di carta che si trova nella tasca del sedile, aperto e pronto: la strada per il santuario è bellissima e bisogna dirlo prima",
+ "formato": "A4",
+ "colori": {"carta":"#24804c","sacco":"#fffaf0","lato":"#dcd3c0","interno":"#b3a78f","verde":"#0f4a2c","nero":"#0f2a1b","rosso":"#c8281c"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sacchetto"],
+  ["d","M36 66L40 50L170 50L174 66Z",{"f":"interno","n":"Interno"}],
+  ["d","M32 62L38.08 66L44.17 62L50.25 66L56.33 62L62.42 66L68.5 62L74.58 66L80.67 62L86.75 66L92.83 62L98.92 66L105 62L111.08 66L117.17 62L123.25 66L129.33 62L135.42 66L141.5 62L147.58 66L153.67 62L159.75 66L165.83 62L171.92 66L178 62L178 300L32 300Z",{"f":"sacco","n":"Sacchetto"}],
+  ["d","M178 62L190 74L190 300L178 300Z",{"f":"lato","n":"Fianco"}],
+  ["liv","Strada"],
+  ["d","M44 108c0 -13 17.4 -13 17.4 0c0 13 17.4 13 17.4 0c0 -13 17.4 -13 17.4 0c0 13 17.4 13 17.4 0c0 -13 17.4 -13 17.4 0c0 13 17.4 13 17.4 0c0 -13 17.4 -13 17.4 0",{"s":"verde","sp":5,"tondo":1,"n":"Strada"}],
+  ["liv","Testi"],
+  ["t",14,17,182,"Per sicurezza",{"f":"dmserif","adatta":1,"max":76,"col":"sacco","n":"Titolo"}],
+  ["t",42,78,126,"Da qui a Santa Tecla",{"f":"atkinson","v":"b","c":20}],
+  ["t",42,130,126,"114",{"f":"dmserif","c":172,"col":"rosso","n":"Numero"}],
+  ["t",42,180,126,"curve, tutte belle",{"f":"dmserif","c":35,"col":"rosso"}],
+  ["t",42,206,126,"Pellegrinaggio in pullman per la strada vecchia. Chi soffre siede davanti, chi soffre molto accanto all’autista.",{"f":"atkinson","c":15.5,"il":21.5}],
+  ["t",42,243,126,"*Domenica 21 maggio 2028, ore 7*\npiazza del Grano, Castelmora\n26 euro con il pranzo e un sacchetto\nLivia, 000 000 0000",{"f":"atkinson","c":15.5,"il":21.5,"n":"Data"}]
+ ]
+}

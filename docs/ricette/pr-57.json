@@ -1,0 +1,23 @@
+{
+ "id": "pr-57",
+ "nome": "Il carrozziere, il graffio",
+ "area": "pr",
+ "idea": "Una fiancata celeste e un graffio che la attraversa da un bordo all’altro: chi parcheggia sotto casa lo riconosce e gli viene male allo stomaco",
+ "formato": "A5o",
+ "colori": {"carta":"#58b4dd","ombra":"#3d97c2","scura":"#16455c","cromo":"#eef3f5","fondo":"#c9ced0","ruggine":"#a4532a","nero":"#0c2a39"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fiancata"],
+  ["r",-3,88,216,63,{"f":"ombra","n":"Sottoporta"}],
+  ["d","M146 -3V122Q146 136 134 138L96 151",{"s":"scura","sp":1.3,"n":"Taglio della portiera"}],
+  ["d","M112 18H137Q142 18 142 22.5Q142 27 137 27H112Q107 27 107 22.5Q107 18 112 18Z",{"f":"cromo","n":"Maniglia"}],
+  ["e",124.5,34.5,2.6,{"f":"scura","n":"Serratura"}],
+  ["liv","Graffio"],
+  ["d","M-4 68.73L0 68.74L4 70.09L8 70.75L12 69.75L16 70.02L20 68.73L24 70.67L28 70.32L32 69.39L36 68.73L40 68.22L44 67.65L48 65.57L52 66.91L56 65.38L60 64.09L64 62.42L68 61.77L72 61.16L76 58.56L80 56.9L84 56.98L88 54.77L92 54.66L96 54.37L100 52.91L104 52.22L108 51.09L112 52.49L116 50.86L120 50.28L124 50.2L128 49.17L132 50.57L136 50.09L140 50.65L144 49.75L148 50.91L152 52.17L156 49.75L160 51.17L164 50.94L168 51.17L172 50.07L176 49.72L180 49.88L184 48.61L188 47.54L192 49.27L196 47.2L200 45.59L204 44.36L208 43.66L212 42.25L216 41.98L216 46.03L212 48L208 49.17L204 50.45L200 51.37L196 52.96L192 52.86L188 54.13L184 54.96L180 54.73L176 55.9L172 56.18L168 56.35L164 55.67L160 55.21L156 56.34L152 55.48L148 56.37L144 56.28L140 55.21L136 56.35L132 56.34L128 55.72L124 56.35L120 55.22L116 55.97L112 55.2L108 55.85L104 55.53L100 57.97L96 58.78L92 58.1L88 60.19L84 60.67L80 62.66L76 63.61L72 63.77L68 67.39L64 66.57L60 67.34L56 69.39L52 69.59L48 72.48L44 71.58L40 74.16L36 75.02L32 72.76L28 75.12L24 73.47L20 75.09L16 75.42L12 75.9L8 74.61L4 73.33L0 75.31L-4 73.52Z",{"f":"fondo","n":"Graffio"}],
+  ["d","M44 69.5L48 69.22L52 68.5L56 67.19L60 65.92L64 64.79L68 64.38L72 62.39L76 60.89L80 59.75L84 58.72L88 57.34L92 56.33L96 56.38L100 55.39L104 53.59L108 53.56L112 53.9L116 53.31L120 52.48L124 53.47L128 52.49L132 53.54L136 53.44L140 52.68L144 53.23L148 53.46L152 53.61L156 53.01L160 53.24L164 53.52L168 53.55",{"s":"ruggine","sp":0.8,"n":"Ruggine"}],
+  ["liv","Testi"],
+  ["t",12,16,88,"Nessun\nbiglietto",{"f":"oswald","v":"b","c":56,"il":54,"n":"Titolo"}],
+  ["t",12,104,78,"Graffi, bolli, grandine, paraurti.\nLa tinta la rifacciamo a occhio e poi\ncol computer: di solito coincidono.",{"f":"oswald","c":13,"il":19}],
+  ["t",152,104,50,"*Carrozzeria Zuin*\nvia della Ferrovia 80\nCastelmora, 8-12 e 14-18\n000 000 0000",{"f":"oswald","c":13,"il":19}]
+ ]
+}

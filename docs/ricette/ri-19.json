@@ -1,0 +1,25 @@
+{
+ "id": "ri-19",
+ "nome": "L’asterisco dei salmi",
+ "area": "ri",
+ "idea": "Nei salmi l’asterisco a metà verso dice al coro di fermarsi un respiro: qui è grande come il foglio, perché si viene per quello",
+ "formato": "A4",
+ "colori": {"carta":"#f3c9b4","rosso":"#b3261c","nero":"#2b1410"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Asterisco"],
+  ["d","M101 131L94.5 76C93 62 117 62 115.5 76L109 131Z",{"f":"rosso","n":"Asterisco"}],
+  ["d","M103 127.54L147.38 94.41C158.76 86.11 170.76 106.89 157.88 112.59L107 134.46Z",{"f":"rosso","n":"Asterisco"}],
+  ["d","M107 127.54L157.88 149.41C170.76 155.11 158.76 175.89 147.38 167.59L103 134.46Z",{"f":"rosso","n":"Asterisco"}],
+  ["d","M109 131L115.5 186C117 200 93 200 94.5 186L101 131Z",{"f":"rosso","n":"Asterisco"}],
+  ["d","M107 134.46L62.62 167.59C51.24 175.89 39.24 155.11 52.12 149.41L103 127.54Z",{"f":"rosso","n":"Asterisco"}],
+  ["d","M103 134.46L52.12 112.59C39.24 106.89 51.24 86.11 62.62 94.41L107 127.54Z",{"f":"rosso","n":"Asterisco"}],
+  ["liv","Testi"],
+  ["t",14,18,182,"Il Signore è il mio pastore:",{"f":"crimson","v":"sb","adatta":1,"n":"Verso"}],
+  ["t",14,201,182,"non manco di nulla.",{"f":"crimson","v":"sb","c":43.5,"al":"r","n":"Verso"}],
+  ["t",14,41,60,"Salmo 23",{"f":"crimson","v":"i","c":17}],
+  ["t",14,230,84,"All’asterisco tutti smettono di cantare, contano un respiro e ripartono insieme. Si impara in un pomeriggio, si continua per anni.",{"f":"crimson","c":17,"il":22.5}],
+  ["t",112,230,84,"Un respiro a metà verso\nsabato 12 e domenica 13\nfebbraio 2028",{"f":"crimson","v":"b","c":17,"il":22.5,"col":"rosso/85/nero","n":"Data"}],
+  ["t",112,258,84,"Abbazia di San Girolamo\nCastelmora. Trenta posti,\n60 euro con la notte\nsalmi@sangirolamo.example",{"f":"crimson","c":17,"il":22.5,"n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "st-16",
+ "nome": "Buono",
+ "area": "st",
+ "idea": "Una parola che dice due cose: è un buono regalo e il pranzo è buono. Riempie il cartoncino da un bordo all’altro e non serve altro",
+ "formato": "DLo",
+ "colori": {"carta":"#ffd21f","nero":"#1a1408","rosso":"#c4210f"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",8,11,194,"Buono",{"f":"archivo","adatta":1,"max":200,"col":"rosso","n":"Titolo"}],
+  ["t",10,67,96,"anche il pranzo. Vale due coperti,\nvino della casa e il dolce che resta,\nuna domenica a scelta.",{"f":"plex","v":"b","c":15,"il":20}],
+  ["t",120,67,80,"Buono numero 18\nTrattoria del Ponte, Castelmora\nentro domenica 2 luglio 2028",{"f":"plex","v":"b","c":15,"il":20,"al":"r","n":"Data"}]
+ ]
+}

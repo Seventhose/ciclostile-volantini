@@ -1,0 +1,30 @@
+{
+ "id": "pr-19",
+ "nome": "Il forno",
+ "area": "pr",
+ "idea": "Una pagnotta incisa sorge dal piano come un sole, perché il pane si fa prima dell’alba; sotto, le ore a cui esce",
+ "formato": "A5",
+ "colori": {"carta":"#ffd9a0","crosta":"#a4511c","bruno":"#4a2210","farina":"#fff3dc","nero":"#3a1a0c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pagnotta"],
+  ["d","M4 118C4 72 36 44 74 44C112 44 144 72 144 118Z",{"f":"crosta","n":"Pagnotta"}],
+  ["d","M0 -19C7 -7.6 7 7.6 0 19C-5 7.6 -5 -7.6 0 -19Z",{"x":34,"y":87,"rot":-24,"f":"farina","n":"Taglio"}],
+  ["d","M0 -24C7 -9.6 7 9.6 0 24C-5 9.6 -5 -9.6 0 -24Z",{"x":60,"y":77,"rot":-9,"f":"farina","n":"Taglio"}],
+  ["d","M0 -24C7 -9.6 7 9.6 0 24C-5 9.6 -5 -9.6 0 -24Z",{"x":88,"y":77,"rot":9,"f":"farina","n":"Taglio"}],
+  ["d","M0 -19C7 -7.6 7 7.6 0 19C-5 7.6 -5 -7.6 0 -19Z",{"x":114,"y":87,"rot":24,"f":"farina","n":"Taglio"}],
+  ["liv","Piano"],
+  ["r",-3,118,154,95,{"f":"bruno"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"Esce alle cinque",{"f":"abril","adatta":1,"max":50,"col":"nero","n":"Titolo"}],
+  ["t",12,127,30,"5.00",{"f":"abril","c":20,"col":"carta","n":"Ora"}],
+  ["t",44,127.7,92,"pagnotte da un chilo",{"f":"alegreya","c":16.5,"col":"farina"}],
+  ["t",12,138,30,"6.30",{"f":"abril","c":20,"col":"carta","n":"Ora"}],
+  ["t",44,138.7,92,"filoncini, segale, focaccia",{"f":"alegreya","c":16.5,"col":"farina"}],
+  ["t",12,149,30,"8.00",{"f":"abril","c":20,"col":"carta","n":"Ora"}],
+  ["t",44,149.7,92,"panini per la scuola",{"f":"alegreya","c":16.5,"col":"farina"}],
+  ["t",12,160,30,"17.00",{"f":"abril","c":20,"col":"carta","n":"Ora"}],
+  ["t",44,160.7,92,"seconda infornata",{"f":"alegreya","c":16.5,"col":"farina"}],
+  ["t",12,178,124,"*Forno Bettina, via del Mulino 2, Castelmora*\nda lunedì a sabato, 5-13 e 17-19.30. Il pane del giorno prima\ncosta la metà ed è ancora buono.",{"f":"alegreya","c":13,"il":18,"col":"farina","n":"Contatto"}]
+ ]
+}

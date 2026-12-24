@@ -1,0 +1,25 @@
+{
+ "id": "st-22",
+ "nome": "Lotteria, primo premio",
+ "area": "st",
+ "idea": "Sul biglietto della lotteria c’è solo quello che tutti vogliono: il prosciutto del primo premio, appeso e più grande del numero",
+ "formato": "A6",
+ "colori": {"carta":"#12325e","cotenna":"#c56a34","grasso":"#ffe9d6","carne":"#e0433f","osso":"#fff8ea","nero":"#ffffff","giallo":"#ffd23f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Prosciutto"],
+  ["d","M0 12V-20",{"x":78,"y":10,"rot":9,"s":"giallo","sp":1.2,"n":"Spago"}],
+  ["d","M-6 2C-7 -3 7 -3 6 2C7 16 10 24 20 35C33 50 38 72 27 88C18 100 -16 101 -26 88C-38 71 -32 50 -19 35C-10 24 -7 16 -6 2Z",{"x":78,"y":10,"rot":9,"f":"cotenna","n":"Cotenna"}],
+  ["d","M-7 8H7M-7.5 11H7.5",{"x":78,"y":10,"rot":9,"s":"giallo","sp":1.2,"n":"Legatura"}],
+  ["d","M6 40C20 42 30 58 26 76C23 90 2 96 -10 88C-22 79 -20 58 -10 47C-5 42 0 39 6 40Z",{"x":78,"y":10,"rot":9,"f":"grasso","n":"Grasso"}],
+  ["d","M6 45C17 47 25 60 22 74C19 86 3 90 -7 84C-17 76 -15 59 -7 50C-3 46 1 44 6 45Z",{"x":78,"y":10,"rot":9,"f":"carne","n":"Carne"}],
+  ["d","M-9 62C-2 58 2 62 8 56M-8 74C0 72 4 78 14 72",{"x":78,"y":10,"rot":9,"s":"grasso","sp":1.3,"tondo":1,"n":"Venature"}],
+  ["d","M6.8,63a4.2,4.2,0,1,1,8.4,0a4.2,4.2,0,1,1,-8.4,0z",{"x":78,"y":10,"rot":9,"f":"osso","n":"Osso"}],
+  ["liv","Testi"],
+  ["t",9,10,50,"Primo\npremio",{"f":"bebas","c":52,"il":47,"col":"giallo","n":"Titolo"}],
+  ["t",9,48,30,"Secondo premio:\nun altro,\npiù magro.",{"f":"plexc","v":"sb","c":11,"il":15}],
+  ["t",9,116,40,"0238",{"f":"bebas","c":58,"n":"Numero"}],
+  ["t",9,134,40,"un biglietto, un euro",{"f":"plexc","v":"sb","c":11}],
+  ["t",50,119,46,"Lotteria di San Vito\nsi estrae domenica\n19 dicembre 2027, ore 17\nin oratorio, Castelmora",{"f":"plexc","v":"sb","c":11,"il":15,"n":"Data"}]
+ ]
+}

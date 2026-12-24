@@ -1,0 +1,27 @@
+{
+ "id": "af-34",
+ "nome": "Concettografia",
+ "area": "af",
+ "idea": "L’invito è scritto nella notazione di Frege: i tratti dicono che se è martedì e se sono le 17, allora vieni al seminario",
+ "formato": "A4",
+ "colori": {"carta":"#0a5c60","crema":"#fdf3dc","giallo":"#ffcf4a","nero":"#0b2f31"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tratti"],
+  ["r",14,18,6,50,{"f":"crema","n":"Tratto"}],
+  ["r",14,40,88,6,{"f":"crema","n":"Tratto"}],
+  ["r",42,40,6,128,{"f":"crema","n":"Tratto"}],
+  ["r",70,40,6,67,{"f":"crema","n":"Tratto"}],
+  ["r",70,101,32,6,{"f":"crema","n":"Tratto"}],
+  ["r",42,162,60,6,{"f":"crema","n":"Tratto"}],
+  ["liv","Testi"],
+  ["t",108,30.5,90,"vieni al\nseminario",{"f":"plexs","v":"b","c":40,"il":43,"col":"giallo"}],
+  ["t",108,99,90,"sono le 17",{"f":"plexs","v":"b","c":40,"il":43,"col":"crema"}],
+  ["t",108,160,90,"è martedì",{"f":"plexs","v":"b","c":40,"il":43,"col":"crema","n":"Data"}],
+  ["t",108,113,88,"La condizione sta sotto,\nla conseguenza sta in alto.",{"f":"plexs","v":"i","c":15,"il":20,"col":"crema"}],
+  ["t",14,194,182,"Concettografia",{"f":"plexs","v":"b","adatta":1,"max":80,"col":"crema","n":"Titolo"}],
+  ["t",14,226,84,"Nel 1879 Gottlob Frege inventa una scrittura per i pensieri: si legge in due direzioni e quasi nessuno volle impararla. Noi sì, un tratto alla volta.",{"f":"plexs","c":15,"il":21,"col":"crema"}],
+  ["t",108,226,88,"*Dal 5 ottobre al 14 dicembre 2027*\nDipartimento di Filosofia\naula Zeta, via dei Librai 6\nCastelmora",{"f":"plexs","c":15,"il":21,"col":"crema","n":"Luogo"}],
+  ["t",14,274,182,"Aperto a tutti i corsi di laurea. Conduce Ada Morpurgo.",{"f":"plexs","v":"i","c":15,"col":"giallo"}]
+ ]
+}

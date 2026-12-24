@@ -1,0 +1,28 @@
+{
+ "id": "mo-01",
+ "nome": "Mostra di codici, il canone",
+ "area": "mo",
+ "idea": "La costruzione geometrica della pagina medievale disegnata a filo sulle due facciate: i testi cadono dove cadevano quelli degli amanuensi",
+ "formato": "A5o",
+ "colori": {"carta":"#f3e9d2","nero":"#261d14","rosso":"#ab2f1e","seppia":"#b79b6e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Costruzione"],
+  ["l",0,148,210,0,{"s":"seppia","sp":0.25}],
+  ["l",0,0,210,148,{"s":"seppia","sp":0.25}],
+  ["l",0,148,105,0,{"s":"seppia","sp":0.25}],
+  ["l",210,148,105,0,{"s":"seppia","sp":0.25}],
+  ["l",105,0,105,148,{"s":"seppia","sp":0.25}],
+  ["l",70,98.67,70,0,{"s":"seppia","sp":0.25}],
+  ["l",140,98.67,140,0,{"s":"seppia","sp":0.25}],
+  ["l",70,0,140,74,{"s":"seppia","sp":0.25}],
+  ["liv","Specchi"],
+  ["r",23.33,16.44,70,98.67,{"f":"carta","s":"rosso","sp":0.5}],
+  ["r",116.67,16.44,70,98.67,{"f":"carta","s":"rosso","sp":0.5}],
+  ["liv","Testi"],
+  ["t",27.33,22.44,62,"La pagina\nperfetta",{"f":"cardo","c":32,"il":37}],
+  ["t",27.33,54.44,62,"Mostra di trenta codici dell’Archivio capitolare, dal secolo X al XV",{"f":"cardo","v":"i","c":15,"il":20}],
+  ["t",27.33,90.44,62,"In filigrana, la regola con cui gli amanuensi tracciavano i margini.",{"f":"cardo","c":11.5,"il":15.5,"col":"rosso"}],
+  ["t",120.67,22.44,62,"*Dal 10 aprile\nal 27 giugno 2027*\n \nPalazzo dei Canonici,\nsale al primo piano\nda martedì a domenica\ndalle 10 alle 18\n \nIngresso 6 euro, ridotto 3\nVisita guidata il sabato, ore 11",{"f":"cardo","c":13.5,"il":19.6}]
+ ]
+}

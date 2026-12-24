@@ -1,0 +1,23 @@
+{
+ "id": "or-32",
+ "nome": "San Panteleimone, preghiera per i malati",
+ "area": "or",
+ "idea": "L’icona del santo medico prende metà foglio come un’anta aperta; accanto, sul verde calmo di una stanza di casa, l’invito per i malati",
+ "formato": "A5o",
+ "colori": {"carta":"#123b40","oro":"#d9a93f","luce":"#f0c96f","crema":"#f6edda","nero":"#332329"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Icona"],
+  ["r",-3,-3,109,154,{"f":"#d8aa42","n":"Anta"}],
+  ["img","panteleimone",-9,29,122,122,{"n":"Icona","maschera":"M-3,29h109v122h-109z"}],
+  ["r",106,-3,1.4,154,{"f":"luce","n":"Bordo"}],
+  ["liv","Testi"],
+  ["t",118,13,82,"San\nPanteleimone",{"f":"cardo","c":37,"il":41,"col":"luce"}],
+  ["t",118,50,82,"Paraclisi per i malati e unzione\ncon l’olio della lampada",{"f":"cardo","c":14.5,"il":20,"col":"crema"}],
+  ["t",118,73,82,"Giovedì\n27 luglio 2028\nore 19",{"f":"cardo","c":22,"il":27,"col":"luce"}],
+  ["liv","Filetti"],
+  ["r",118,109,82,0.4,{"f":"oro"}],
+  ["liv","Testi"],
+  ["t",118,114,82,"Chiesa ortodossa di San Nicola\nvia del Pozzo Antico 7, Castelmora\nPer chi non può uscire di casa: 000 000 0000",{"f":"cardo","c":11.5,"il":16.5,"col":"crema"}]
+ ]
+}

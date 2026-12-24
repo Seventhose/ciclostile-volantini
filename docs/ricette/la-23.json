@@ -1,0 +1,29 @@
+{
+ "id": "la-23",
+ "nome": "Lavabo è un verbo",
+ "area": "la",
+ "idea": "Un lavandino di ceramica grande come il foglio: il suo nome è un futuro latino, laverò, la prima parola che il prete diceva sciacquandosi le mani",
+ "formato": "A5",
+ "colori": {"carta":"#f7b9c4","bianco":"#ffffff","ombra":"#d9e3ea","ottone":"#c98a1b","nero":"#4a0f26","rosso":"#96102f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Lavandino"],
+  ["d","M56 108H92L99 173H49Z",{"f":"ombra","n":"Colonna"}],
+  ["d","M60 108H84L88 173H56Z",{"f":"bianco","n":"Colonna"}],
+  ["d","M18 76H130C130 104 112 121 90 121H58C36 121 18 104 18 76Z",{"f":"bianco","n":"Catino"}],
+  ["d","M18 82H130C129.6 86 129 89 128 92H20C19 89 18.4 86 18 82Z",{"f":"ombra","n":"Ombra del bordo"}],
+  ["d","M15.5 68H132.5A4.5 4.5 0 0 1 132.5 77H15.5A4.5 4.5 0 0 1 15.5 68Z",{"f":"bianco","n":"Bordo"}],
+  ["liv","Rubinetto"],
+  ["d","M74 68V60C74 50 90 50 90 60V63",{"s":"ottone","sp":5,"n":"Collo"}],
+  ["r",66,64.5,16,4,{"f":"ottone","n":"Base"}],
+  ["r",44.4,60,3.2,8.5,{"f":"ottone","n":"Stelo"}],
+  ["r",39,57,14,4.2,{"f":"ottone","n":"Manopola"}],
+  ["r",100.4,60,3.2,8.5,{"f":"ottone","n":"Stelo"}],
+  ["r",95,57,14,4.2,{"f":"ottone","n":"Manopola"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Lavabo è un verbo",{"f":"caslon","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",12,32.5,124,"Futuro semplice, prima persona: laverò",{"f":"caslon","v":"i","c":15.5,"col":"rosso"}],
+  ["t",12,180,62,"Latino per chi l’ha dimenticato:\nil futuro in otto lezioni, partendo\nda quello che c’è in bagno.",{"f":"caslon","c":11,"il":16}],
+  ["t",84,180,54,"*Giovedì alle 20.45*\ndal 14 ottobre al 2 dicembre\n2027. Liceo Classico, aula 12",{"f":"caslon","c":11,"il":16,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "co-06",
+ "nome": "Dice di sì, dice di no",
+ "area": "co",
+ "idea": "Due virgolette gigantesche, una per angolo, contengono due tesi opposte: il manifesto è già la discussione",
+ "formato": "A5",
+ "colori": {"carta":"#103a56","giallo":"#f4c23f","corallo":"#f08a72","crema":"#fff6e4"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Virgolette"],
+  ["d","M0 0H44V44C44 66 32 80 6 86L2 74C14 70 20 62 21 48H0Z",{"x":12,"y":12,"sx":0.92,"f":"giallo"}],
+  ["d","M0 0H44V44C44 66 32 80 6 86L2 74C14 70 20 62 21 48H0Z",{"x":58,"y":12,"sx":0.92,"f":"giallo"}],
+  ["d","M0 0H44V44C44 66 32 80 6 86L2 74C14 70 20 62 21 48H0Z",{"x":50,"y":112,"sx":0.92,"f":"corallo"}],
+  ["d","M0 0H44V44C44 66 32 80 6 86L2 74C14 70 20 62 21 48H0Z",{"x":96,"y":112,"sx":0.92,"f":"corallo"}],
+  ["liv","Testi"],
+  ["t",12,96,124,"La tecnica ci salverà?",{"f":"abril","adatta":1,"max":40,"col":"crema"}],
+  ["t",108,16,34,"*Dice di sì*\nArturo Venier, ingegnere",{"f":"ssans","c":13.5,"il":18,"col":"giallo"}],
+  ["t",12,116,34,"*Dice di no*\nBianca Lodi, filosofa",{"f":"ssans","c":13.5,"il":18,"col":"corallo"}],
+  ["t",12,153,34,"Lunedì\n8 marzo 2027\nore 18",{"f":"ssans","v":"sb","c":15,"il":20,"col":"crema"}],
+  ["t",12,196,124,"Teatro Comunale. Si vota all’ingresso e si rivota all’uscita.",{"f":"ssans","c":13,"col":"crema"}]
+ ]
+}

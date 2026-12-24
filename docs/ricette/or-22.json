@@ -1,0 +1,31 @@
+{
+ "id": "or-22",
+ "nome": "Disco, San Giorgio",
+ "area": "or",
+ "idea": "L’icona in un medaglione porpora con il tropario scritto in tondo: l’inno gira attorno al santo",
+ "formato": "A5",
+ "colori": {"porpora":"#94212a","fondo":"#6b1721","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#fbf7ee"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Medaglione"],
+  ["e",74,62,53,{"f":"fondo"}],
+  ["e",74,62,51.4,{"s":"filo","sp":0.5}],
+  ["img","giorgio",31,19,86,86,{"maschera":"M31,62a43,43,0,1,1,86,0a43,43,0,1,1,-86,0z","n":"Icona"}],
+  ["e",74,62,43.3,{"s":"filo","sp":0.9}],
+  ["arcoTesto",74,62,45.6,"liberatore dei prigionieri · difensore dei poveri · medico dei malati · ",{"f":"garamond","v":"r","c":14.5,"sp":98,"col":"oro"}],
+  ["liv","Testi"],
+  ["t",12,123,124,"San Giorgio",{"f":"garamond","al":"c","c":46,"col":"porpora"}],
+  ["t",12,141.5,124,"grande martire e vittorioso",{"f":"garamond","al":"c","v":"i","c":17,"col":"porpora"}],
+  ["t",12,152.4,124,"Lunedì di Pasqua, 3 maggio, ore 10",{"f":"garamond","al":"c","c":20}],
+  ["t",12,162,124,"Divina Liturgia e processione con l’icona",{"f":"garamond","al":"c","v":"b","c":14}],
+  ["t",12,173,124,"Chiesa ortodossa di San Nicola di Mira",{"f":"garamond","al":"c","c":17,"col":"porpora"}],
+  ["t",12,181.4,124,"via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":11.5}],
+  ["liv","Firme"],
+  ["fig","bizantina",12,191.5,7.88,{"f":"nero","f2":"carta","hmax":7.5}],
+  ["e",132.25,195.25,3.75,{"s":"nero","sp":0.25}],
+  ["fig","croce",132.25,193,4.5,{"al":"c","tipo":"patente","f":"nero"}],
+  ["liv","Testi"],
+  ["t",21.38,191.8,54.5,"Parrocchia ortodossa\ndi San Nicola di Mira\nCastelmora",{"f":"garamond","c":8.2,"il":9.43,"col":"nero"}],
+  ["t",74,191.8,52.63,"Comunità ortodosse\ndella città e della provincia\nItalia",{"f":"garamond","c":8.2,"il":9.43,"col":"nero","al":"r"}]
+ ]
+}

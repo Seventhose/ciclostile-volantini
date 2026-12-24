@@ -1,0 +1,18 @@
+{
+ "id": "ed-13",
+ "nome": "Trentotto capitoli",
+ "area": "ed",
+ "idea": "Il numero dei capitoli dei Promessi sposi, così grande che esce dal foglio: è anche il numero delle sere per leggerli tutti",
+ "formato": "A3",
+ "colori": {"carta":"#f3ead7","rosso":"#d8321f","nero":"#1b1512"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",-9.5,14,330,"38",{"f":"bebas","c":1120,"col":"rosso","n":"Titolo","deco":1,"intero":1}],
+  ["t",18,304,150,"capitoli,\naltrettante sere",{"f":"bebas","c":66,"il":62}],
+  ["t",18,366,125,"«I promessi sposi» letto ad alta voce\nda trentotto cittadini di Castelmora,\nun capitolo ciascuno.",{"f":"sserif","c":18,"il":26}],
+  ["t",176,307,103,"Ogni sera alle 21\ndal 1° settembre\nall’8 ottobre 2028",{"f":"sserif","v":"b","c":27,"il":37,"n":"Data"}],
+  ["t",176,366,103,"Loggia del Grano, ingresso libero.\nQuaranta minuti a capitolo.\nPer leggere: 000 000 0000",{"f":"sserif","c":17,"il":26}]
+ ]
+}

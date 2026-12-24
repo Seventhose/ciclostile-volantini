@@ -1,0 +1,28 @@
+{
+ "id": "ec-33",
+ "nome": "Uno tu, uno io",
+ "area": "ec",
+ "idea": "Un paio di auricolari divisi: un filo solo che si apre in due, una parte per ciascuno, e la musica degli altri si ascolta così",
+ "formato": "DL",
+ "colori": {"carta":"#f8ecff","viola":"#3a2470","corallo":"#ff7a5c","nero":"#1c1038"},
+ "passi": [
+  ["fondo","viola"],
+  ["liv","Filo"],
+  ["d","M22 44C20 74 30 86 49.5 104",{"s":"corallo","sp":2.6,"tondo":1,"n":"Filo sinistro"}],
+  ["d","M77 62C79 80 66 90 49.5 104",{"s":"corallo","sp":2.6,"tondo":1,"n":"Filo destro"}],
+  ["d","M49.5 104C49.5 124 86 118 84 133C82 146 40 128 28 142C20 152 34 158 50 152C74 143 84 152 102 150",{"s":"corallo","sp":2.6,"tondo":1,"n":"Filo comune"}],
+  ["r",46.4,97,6.2,13,{"f":"carta","n":"Giunto"}],
+  ["liv","Auricolari"],
+  ["r",18.8,26,6.4,24,{"f":"carta","n":"Gambo"}],
+  ["e",22,26,13,{"f":"carta","n":"Auricolare"}],
+  ["d","M24.5,26a5,8.5,0,1,1,10,0a5,8.5,0,1,1,-10,0z",{"f":"corallo","n":"Griglia"}],
+  ["r",73.8,44,6.4,24,{"f":"carta","n":"Gambo"}],
+  ["e",77,44,13,{"f":"carta","n":"Auricolare"}],
+  ["d","M64.5,44a5,8.5,0,1,1,10,0a5,8.5,0,1,1,-10,0z",{"f":"corallo","n":"Griglia"}],
+  ["liv","Testi"],
+  ["t",36,74,28,"metà per uno",{"f":"plex","v":"sb","c":10.5,"al":"c","col":"carta"}],
+  ["t",9,160,82,"Uno tu, uno io",{"f":"plex","v":"b","adatta":1,"col":"carta","n":"Titolo"}],
+  ["t",9,175,82,"Un lettore, due auricolari: canto copto, corali luterani, inni metodisti. Poi se ne parla.",{"f":"plex","c":10.5,"il":14,"col":"carta"}],
+  ["t",9,190.5,82,"I giovedì 13, 20 e 27 gennaio 2028, ore 21\nSala San Martino, Castelmora. Si entra in coppia.",{"f":"plex","v":"sb","c":9.6,"il":13.5,"col":"corallo","n":"Data"}]
+ ]
+}

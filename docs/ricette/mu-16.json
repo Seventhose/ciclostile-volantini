@@ -1,0 +1,23 @@
+{
+ "id": "mu-16",
+ "nome": "Scartatela adesso",
+ "area": "mu",
+ "idea": "Una caramella per la tosse grande quanto il foglio: in chiesa la carta che fruscia si sente fino all’ultimo banco, quindi la si scarta prima, tutti insieme",
+ "formato": "A5o",
+ "colori": {"carta":"#ff9db0","verde":"#0f6b57","chiaro":"#e8fff6","nero":"#2b1118"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Caramella"],
+  ["d","M159 65.5L207 27.8L201 43.4L212 53.8L204 65.5L214 78.5L203 88.9L209 105.8L199 118.8L159 78.5Z",{"f":"chiaro","n":"Carta attorcigliata"}],
+  ["d","M161 68.48L200 44.5M161 69.92L200 55.75M161 71.36L200 67M161 72.96L200 79.5M161 74.4L200 90.75M161 76L200 103.25",{"s":"verde","sp":0.8,"n":"Pieghe"}],
+  ["d","M51 65.5L3 27.8L9 43.4L-2 53.8L6 65.5L-4 78.5L7 88.9L1 105.8L11 118.8L51 78.5Z",{"f":"chiaro","n":"Carta attorcigliata"}],
+  ["d","M49 68.48L10 44.5M49 69.92L10 55.75M49 71.36L10 67M49 72.96L10 79.5M49 74.4L10 90.75M49 76L10 103.25",{"s":"verde","sp":0.8,"n":"Pieghe"}],
+  ["d","M48,72a57,43,0,1,1,114,0a57,43,0,1,1,-114,0z",{"f":"verde","n":"Caramella"}],
+  ["d","M64 50C82 34 128 34 146 50M64 94C82 110 128 110 146 94",{"s":"chiaro","sp":1.6,"tondo":1,"n":"Righe"}],
+  ["liv","Testi"],
+  ["t",55,58,100,"Scartatela\nadesso",{"f":"fraunces","v":"bk","c":44,"il":47,"al":"c","col":"chiaro","n":"Titolo"}],
+  ["t",12,12,186,"Prima si tossisce, poi si suona",{"f":"fraunces","v":"b","c":23,"al":"c"}],
+  ["t",12,124,88,"Le Variazioni canoniche di Bach sono un intreccio sottile, basta una carta a coprirlo. All’ingresso caramelle già scartate.",{"f":"fraunces","c":12.5,"il":17}],
+  ["t",112,124,86,"*Domenica 21 novembre 2027, ore 17*\nDuomo di Castelmora, organo Rinaldi\nIngresso libero, porte chiuse alle 17.05",{"f":"fraunces","c":12.5,"il":17,"al":"r","n":"Data"}]
+ ]
+}

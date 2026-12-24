@@ -1,0 +1,25 @@
+{
+ "id": "ri-09",
+ "nome": "Eremo, due ore e quaranta",
+ "area": "ri",
+ "idea": "I cartelli del sentiero: uno, grande, manda all’eremo; l’altro, piccolo, riporta dove si era partiti",
+ "formato": "DLo",
+ "colori": {"carta":"#7fa082","palo":"#5b3d27","bianco":"#fdfbf3","rosso":"#cf2e20","nero":"#1d221d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Palo"],
+  ["r",148,-3,11,105,{"f":"palo","n":"Palo"}],
+  ["liv","Cartelli"],
+  ["d","M12 10H180L202 28L180 46H12Z",{"f":"bianco","n":"Cartello"}],
+  ["d","M168 10H180L202 28L180 46H168L190 28Z",{"f":"rosso","n":"Punta"}],
+  ["d","M198 53H88L76 63.5L88 74H198Z",{"f":"bianco","n":"Cartello"}],
+  ["d","M95 53H88L76 63.5L88 74H95L83 63.5Z",{"f":"rosso","n":"Punta"}],
+  ["liv","Testi"],
+  ["t",19,17.5,142,"Eremo di San Bruno",{"f":"plexc","v":"b","adatta":1,"max":47,"n":"Titolo"}],
+  ["t",19,35.5,140,"ore 2.40 a piedi, dislivello 620 metri, silenzio dal bivio in su",{"f":"plexc","v":"sb","c":14}],
+  ["t",99,57.5,96,"Telefono, lavoro, notizie",{"f":"plexc","v":"b","c":19}],
+  ["t",99,67,96,"ore 2.10, tutta discesa",{"f":"plexc","v":"sb","c":13}],
+  ["t",12,55,58,"*Sabato 6 e domenica\n7 maggio 2028*",{"f":"plexc","c":18,"il":23,"n":"Data"}],
+  ["t",12,81.5,130,"Si parte alle 8 dalla fontana di Castelmora alta, si dorme in foresteria.\nVenticinque euro. Scarponi, borraccia, torcia. Bruno, 000 000 0000",{"f":"plexc","v":"sb","c":12,"il":16.5}]
+ ]
+}

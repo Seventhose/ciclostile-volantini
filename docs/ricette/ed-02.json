@@ -1,0 +1,25 @@
+{
+ "id": "ed-02",
+ "nome": "Incipit interrotto",
+ "area": "ed",
+ "idea": "La prima frase del romanzo in corpo enorme esce dal foglio a destra e si interrompe: per finirla bisogna venire",
+ "formato": "A5",
+ "colori": {"carta":"#fbf8f0","nero":"#141414","rosso":"#cf2e1c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,124,"Pagina 9",{"f":"crimson","v":"i","c":14,"col":"rosso"}],
+  ["liv","Incipit"],
+  ["t",12,28,400,"La mattina in cui le",{"f":"crimson","c":58,"deco":1,"intero":1}],
+  ["t",12,48.6,400,"campane smisero di",{"f":"crimson","c":58,"deco":1,"intero":1}],
+  ["t",12,69.2,400,"suonare, mio padre stava",{"f":"crimson","c":58,"deco":1,"intero":1}],
+  ["t",12,89.8,400,"contando le galline, e",{"f":"crimson","c":58,"deco":1,"intero":1}],
+  ["t",12,110.4,400,"nessuno di noi capì che",{"f":"crimson","c":58,"deco":1,"intero":1}],
+  ["liv","Filetti"],
+  ["r",12,138,124,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,145,124,"_Il campanaro,_ primo romanzo di Carlo Pini",{"f":"crimson","v":"sb","c":20}],
+  ["t",12,158,124,"La frase continua giovedì 25 marzo 2027 alle 18.30, nella Libreria del Chiostro. L’autore legge le prime venti pagine e risponde a tutto, tranne a come va a finire.",{"f":"crimson","c":15,"il":20}],
+  ["t",12,191,124,"Edizioni del Pozzo, 214 pagine, 16 euro",{"f":"crimson","v":"i","c":13.5,"col":"rosso"}]
+ ]
+}

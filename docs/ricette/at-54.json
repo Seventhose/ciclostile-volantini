@@ -1,0 +1,23 @@
+{
+ "id": "at-54",
+ "nome": "Mancano quattro lettere",
+ "area": "at",
+ "idea": "Dns con la lineetta sopra: gli amanuensi scrivevano così Dominus, e le quattro lettere saltate stanno in piccolo al loro posto",
+ "formato": "Q",
+ "colori": {"carta":"#efe6d2","nero":"#19130d","blu":"#1746b0"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",11.38,36,48.4,"D",{"f":"fell","c":158,"deco":1,"n":"Abbreviazione"}],
+  ["t",72.77,36,31.74,"n",{"f":"fell","c":158,"deco":1,"n":"Abbreviazione"}],
+  ["t",117.52,36,22.11,"s",{"f":"fell","c":158,"deco":1,"n":"Abbreviazione"}],
+  ["liv","Lineetta"],
+  ["d","M65.78,28C80.78,18,113.52,34,140.62,21L140.62,24.5C113.52,39,80.78,23,65.78,31Z",{"f":"blu","n":"Segno di abbreviazione"}],
+  ["liv","Testi"],
+  ["t",53.77,69,22,"omi",{"f":"fell","v":"i","c":30,"al":"c","col":"blu"}],
+  ["t",99.52,69,20,"u",{"f":"fell","v":"i","c":30,"al":"c","col":"blu"}],
+  ["t",12,96,124,"Mancano quattro lettere",{"f":"fell","adatta":1,"max":36,"n":"Titolo"}],
+  ["t",12,115,60,"Leggere le abbreviazioni\ndei codici latini.\nOtto lezioni, tre crediti.",{"f":"fell","c":12.5,"il":17}],
+  ["t",78,115,62,"{blu|Martedì alle 14\ndal 12 ottobre 2027}\nprof.ssa Irina Dobre, aula 2\nFacoltà di Teologia, Castelmora",{"f":"fell","c":12.5,"il":17,"n":"Data"}]
+ ]
+}

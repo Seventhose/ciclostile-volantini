@@ -1,0 +1,32 @@
+{
+ "id": "mu-06",
+ "nome": "Metronomo, cinque tempi",
+ "area": "mu",
+ "idea": "Un metronomo alto due terzi del foglio con l’asta tutta a destra: sulla cassa, al posto dei battiti, ci sono i cinque tempi e le loro date",
+ "formato": "A5",
+ "colori": {"carta":"#0f4f4b","ocra":"#eda93a","nero":"#0b2624","crema":"#fdf3dc","rosso":"#c8371f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Metronomo"],
+  ["d","M54 10H94L128 140H20Z",{"f":"ocra","n":"Cassa"}],
+  ["r",12,134,124,13,{"f":"nero","n":"Base"}],
+  ["liv","Asta"],
+  ["d","M75 133L117.5 5L120.3 6L80 134.5Z",{"f":"nero","n":"Asta"}],
+  ["d","M99.5 37L117 42.8L111.6 57L95.8 51.8Z",{"f":"rosso","n":"Peso"}],
+  ["e",77.5,134,6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",53,21,42,"Largo",{"f":"playfair","v":"b","c":18}],
+  ["t",53,27.8,42,"13 gennaio",{"f":"ssans","v":"sb","c":12}],
+  ["t",47.5,43,42,"Adagio",{"f":"playfair","v":"b","c":18}],
+  ["t",47.5,49.8,42,"20 gennaio",{"f":"ssans","v":"sb","c":12}],
+  ["t",42,65,42,"Andante",{"f":"playfair","v":"b","c":18}],
+  ["t",42,71.8,42,"27 gennaio",{"f":"ssans","v":"sb","c":12}],
+  ["t",36,87,42,"Allegro",{"f":"playfair","v":"b","c":18}],
+  ["t",36,93.8,42,"3 febbraio",{"f":"ssans","v":"sb","c":12}],
+  ["t",30.5,109,42,"Presto",{"f":"playfair","v":"b","c":18}],
+  ["t",30.5,115.8,42,"10 febbraio",{"f":"ssans","v":"sb","c":12}],
+  ["t",12,156,124,"A tempo",{"f":"playfair","v":"bi","c":58,"col":"ocra","n":"Titolo"}],
+  ["t",12,180,62,"Cinque giovedì del 2028\nper chi canta in coro\ne arriva sempre prima",{"f":"ssans","c":13,"il":17.5,"col":"crema"}],
+  ["t",80,180,56,"*ore 20.45, sala prove*\nSanta Cecilia, Castelmora\n10 euro a sera",{"f":"ssans","c":13,"il":17.5,"col":"crema"}]
+ ]
+}

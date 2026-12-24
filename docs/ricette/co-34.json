@@ -1,0 +1,21 @@
+{
+ "id": "co-34",
+ "nome": "Sarò breve",
+ "area": "co",
+ "idea": "Il segno che in metrica sta sopra le sillabe brevi, grande come mezzo foglio: è la promessa di tutti i relatori, e qui qualcuno la fa mantenere",
+ "formato": "A5",
+ "colori": {"carta":"#0b5a48","rosa":"#ffb4cf","crema":"#fff4e4"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno di breve"],
+  ["d","M10 12C12 112 136 112 138 12C126 72 22 72 10 12Z",{"f":"rosa","n":"Segno di breve"}],
+  ["liv","Testi"],
+  ["t",12,101,124,"Sarò breve",{"f":"bodoni","v":"b","adatta":1,"max":80,"al":"c","col":"rosa","n":"Titolo"}],
+  ["t",12,134,60,"Convegno sull’arte di finire. Dodici relatori, sette minuti a testa, una maestra con la campanella.",{"f":"literata","c":13,"il":18.5,"col":"crema"}],
+  ["t",80,134,56,"*Giovedì\n11 novembre 2027*\ndalle 17 alle 18.45\nAula magna del Liceo",{"f":"literata","c":13,"il":18.5,"col":"crema","n":"Data"}],
+  ["liv","Filetti"],
+  ["r",12,169,124,0.4,{"f":"rosa"}],
+  ["liv","Testi"],
+  ["t",12,176,124,"La mezzaluna qui sopra, in metrica, si mette sulle sillabe che durano poco.\nChi supera i sette minuti la porta al collo fino a cena.",{"f":"literata","c":13,"il":18.5,"col":"crema","v":"i"}]
+ ]
+}

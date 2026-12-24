@@ -1,0 +1,24 @@
+{
+ "id": "ed-28",
+ "nome": "Pésca o pèsca",
+ "area": "ed",
+ "idea": "Una pesca presa all’amo: due parole diverse che si scrivono uguali. A leggere ad alta voce si impara da qui, da un accento che non si vede",
+ "formato": "A5",
+ "colori": {"carta":"#0f6f73","pesca":"#ff9a56","guancia":"#f2553d","foglia":"#8fd05a","filo":"#ffffff","nero":"#06282a","crema":"#fff4e2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pesca"],
+  ["d","M74 78C86 62 122 66 126 100C128 134 98 156 74 158C50 156 20 134 22 100C26 66 62 62 74 78Z",{"f":"pesca","n":"Pesca"}],
+  ["d","M74 78C86 62 122 66 126 100C128 134 98 156 74 158C92 136 94 102 74 78Z",{"f":"guancia","n":"Guancia"}],
+  ["d","M74 80C94 102 92 136 74 157",{"s":"nero","sp":1.4,"tondo":1,"n":"Solco"}],
+  ["d","M72 76C56 74 42 66 36 54C52 50 68 58 72 76Z",{"f":"foglia","n":"Foglia"}],
+  ["liv","Lenza"],
+  ["d","M112 -3V88",{"s":"filo","sp":0.9,"n":"Lenza"}],
+  ["d","M112 88V112C112 130 88 130 88 112L94 119",{"s":"filo","sp":3.6,"tondo":1,"n":"Amo"}],
+  ["e",112,87,3,{"s":"filo","sp":1.8,"n":"Occhiello dell’amo"}],
+  ["liv","Testi"],
+  ["t",12,14,94,"Pésca\no pèsca?",{"f":"literata","v":"b","c":42,"il":42,"col":"crema","n":"Titolo"}],
+  ["t",12,168,58,"Corso di lettura ad alta voce: accenti, fiato, pause. Alla fine si legge in piazza.",{"f":"literata","c":13,"il":18,"col":"crema"}],
+  ["t",80,168,58,"*Ogni martedì alle 18.30\ndal 12 ottobre 2027*\nBiblioteca di Castelmora\nsei lezioni, 40 euro",{"f":"literata","c":13,"il":18,"col":"crema","n":"Data"}]
+ ]
+}

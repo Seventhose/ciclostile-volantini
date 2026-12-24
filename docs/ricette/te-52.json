@@ -1,0 +1,28 @@
+{
+ "id": "te-52",
+ "nome": "Marcione, le forbici",
+ "area": "te",
+ "idea": "Un paio di forbici taglia la lista dei libri della Bibbia: è quello che fece Marcione, che buttò l’Antico Testamento e di quattro vangeli ne tenne uno",
+ "formato": "A3",
+ "colori": {"carta":"#49b6a6","lama":"#e8eef0","manico":"#e5392c","nero":"#0d2b28","bianco":"#ffffff","grigio":"#5b6f6c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Striscia"],
+  ["r",30,-3,92,205,{"f":"bianco","n":"Lista"}],
+  ["d","M30 210L122 196V300H30Z",{"x":9,"y":26,"rot":3,"f":"bianco","n":"Lista tagliata"}],
+  ["liv","Testi"],
+  ["t",40,12,78,"Genesi\nEsodo\nLevitico\nDeuteronomio\ni profeti\ni salmi\nMatteo\nMarco\nGiovanni\nAtti",{"f":"crimson","c":25,"il":33,"col":"grigio"}],
+  ["t",33,252,82,"*Luca*, accorciato\ndieci lettere\ndi Paolo",{"f":"crimson","c":30,"il":39,"col":"nero","rot":3}],
+  ["liv","Forbici"],
+  ["d","M-168 34C-120 14 -60 -3 6 -13L12 9C-40 14 -100 24 -168 34Z",{"x":176,"y":178,"f":"lama","s":"nero","sp":1,"n":"Lama"}],
+  ["d","M-164 -58C-112 -48 -52 -26 12 -5L4 14C-60 -4 -118 -34 -164 -58Z",{"x":176,"y":178,"f":"lama","s":"nero","sp":1,"n":"Lama"}],
+  ["d","M-2 -10C26 -14 38 -26 58 -34C86 -45 116 -30 116 -4C116 20 86 30 60 18C40 9 24 4 2 11ZM62 -16C50 -10 50 2 64 6C80 11 96 6 96 -5C96 -18 78 -23 62 -16Z",{"x":176,"y":178,"rot":-24,"f":"manico","n":"Manico"}],
+  ["d","M-2 10C26 14 38 26 58 34C86 45 116 30 116 4C116 -20 86 -30 60 -18C40 -9 24 -4 2 -11ZM62 16C50 10 50 -2 64 -6C80 -11 96 -6 96 5C96 18 78 23 62 16Z",{"x":176,"y":178,"rot":30,"f":"manico","n":"Manico"}],
+  ["e",176,178,6,{"f":"nero","n":"Vite"}],
+  ["liv","Testi"],
+  ["t",140,24,139,"La Bibbia\ndi Marcione",{"f":"crimson","v":"b","c":71,"il":70,"n":"Titolo"}],
+  ["t",140,80,130,"Roma, verso il 144: un armatore ricco e molto serio decide quali libri tenere. La Chiesa gli restituisce l’offerta e comincia a fare la sua lista.",{"f":"crimson","c":22,"il":30}],
+  ["t",140,306,139,"Martedì\n19 ottobre 2027, ore 21",{"f":"crimson","v":"b","c":34,"il":41,"n":"Data"}],
+  ["t",140,342,139,"Sartoria teatrale di Castelmora\nvia dei Tintori 5, primo piano\nLezione di storia del canone, con discussione.\nSi entra gratis e si esce con un dubbio.",{"f":"crimson","c":22,"il":30,"n":"Luogo"}]
+ ]
+}

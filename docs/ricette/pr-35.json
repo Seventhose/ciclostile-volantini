@@ -1,0 +1,30 @@
+{
+ "id": "pr-35",
+ "nome": "Il calzolaio, il tacco",
+ "area": "pr",
+ "idea": "La scarpa rossa della festa e il suo tacco, rimasto per terra: succede sempre la sera in cui serve, e il calzolaio parte da lì",
+ "formato": "A4",
+ "colori": {"carta":"#f6c3cb","rosso":"#c8102e","scuro":"#8d0a20","bianco":"#fff4f2","nero":"#2d0710"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pavimento"],
+  ["r",-3,212,216,88,{"f":"nero"}],
+  ["liv","Scarpa"],
+  ["d","M78 168C96 160 118 140 134 116C146 98 158 87 172 84C158 97 146 116 134 135C118 159 100 177 78 168Z",{"f":"scuro","n":"Interno"}],
+  ["d","M7 207C28 199 54 186 78 168C100 177 118 159 134 135C146 116 158 97 172 84C184 90 191 104 191 119C191 131 186 139 179 142C168 146 158 147 149 151C131 161 113 186 97 200C89 207 79 211 67 212H16C7 212 3 210 7 207Z",{"f":"rosso","n":"Tomaia"}],
+  ["d","M5 208.5C30 209 56 209 68 207C84 204 98 190 112 174C126 158 140 147 152 143C164 139.5 180 138 187.5 133.5C185 138 182 141 179 142C168 146 158 147 149 151C131 161 113 186 97 200C89 207 79 211 67 212H16C9 212 5 211 5 208.5Z",{"f":"nero","n":"Suola"}],
+  ["liv","Tacco"],
+  ["d","M-13 0C-6 -4 8 -4 13 2C10 26 4 52 3 78H-5C-5 52 -9 26 -13 0Z",{"x":122,"y":205,"rot":-81,"f":"rosso","n":"Tacco"}],
+  ["d","M-5 74H3V78H-5Z",{"x":122,"y":205,"rot":-81,"f":"bianco","n":"Soprattacco"}],
+  ["d","M-5 -2V-9",{"x":122,"y":205,"rot":-81,"s":"nero","sp":0.9,"n":"Chiodo"}],
+  ["d","M1 -2V-9",{"x":122,"y":205,"rot":-81,"s":"nero","sp":0.9,"n":"Chiodo"}],
+  ["d","M7 -2V-9",{"x":122,"y":205,"rot":-81,"s":"nero","sp":0.9,"n":"Chiodo"}],
+  ["liv","Testi"],
+  ["t",14,20,130,"Proprio\nstasera",{"f":"playfair","v":"b","c":74,"il":72,"n":"Titolo"}],
+  ["t",14,82,100,"Tacchi, suole, tomaie,\ncerniere di stivali.\nUn tacco lo rimetto in un’ora,\nse non è già mezzanotte.",{"f":"spectral","c":16,"il":23}],
+  ["t",14,232,90,"Nando Ricci, calzolaio",{"f":"playfair","v":"b","c":22,"col":"carta"}],
+  ["t",14,247,86,"vicolo del Cuoio 4, Castelmora\ndietro la chiesa di San Crispino\n000 000 0000",{"f":"spectral","c":15,"il":21,"col":"bianco"}],
+  ["t",116,232,80,"tacchi a spillo 9 euro\nmezze suole 18 euro\nsuole intere in cuoio 45 euro",{"f":"spectral","c":15,"il":21,"col":"bianco"}],
+  ["t",116,261,80,"martedì-sabato, 8.30-13 e 15-19.30",{"f":"spectral","v":"sb","c":14,"col":"carta","n":"Orario"}]
+ ]
+}

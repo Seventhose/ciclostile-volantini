@@ -1,0 +1,29 @@
+{
+ "id": "at-16",
+ "nome": "Timbro postale",
+ "area": "at",
+ "idea": "Un annullo postale gigantesco e storto, con le onde che escono dal foglio: la data del timbro è la scadenza della domanda",
+ "formato": "A5o",
+ "colori": {"carta":"#f4c94c","blu":"#1c2a6b","nero":"#1c2a6b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Timbro"],
+  ["e",62,74,53,{"s":"blu","sp":2.6,"n":"Cerchio"}],
+  ["e",62,74,37,{"s":"blu","sp":1.2,"n":"Cerchio"}],
+  ["d","M118.4,28q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0",{"s":"blu","sp":1.9,"n":"Onda"}],
+  ["d","M120,37q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0",{"s":"blu","sp":1.9,"n":"Onda"}],
+  ["d","M118.4,46q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0",{"s":"blu","sp":1.9,"n":"Onda"}],
+  ["d","M116.8,55q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0",{"s":"blu","sp":1.9,"n":"Onda"}],
+  ["d","M115.2,64q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0q5 -5.4 10 0q5 5.4 10 0",{"s":"blu","sp":1.9,"n":"Onda"}],
+  ["arcoTesto",62,74,41.5,"UN SEMESTRE ALL’ESTERO",{"f":"oswald","v":"b","c":25,"sp":70,"col":"blu","a0":-102}],
+  ["arcoTesto",62,74,49,"CASTELMORA",{"f":"oswald","v":"b","c":25,"sp":70,"col":"blu","a0":78,"verso":-1}],
+  ["d","M-33 -11H33M-33 11.6H33",{"x":62,"y":74,"rot":-12,"s":"blu","sp":1.2}],
+  ["liv","Testi"],
+  ["t",26.54,75.51,70,"28 FEB 2028",{"f":"oswald","v":"b","c":35,"al":"c","rot":-12,"n":"Scadenza"}],
+  ["t",37.66,55.66,40,"entro il",{"f":"oswald","c":15,"al":"c","rot":-12}],
+  ["t",45.97,94.79,40,"lunedì",{"f":"oswald","c":15,"al":"c","rot":-12}],
+  ["t",128,80,70,"Studiare altrove",{"f":"oswald","v":"b","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",128,96,70,"Otto posti per il secondo semestre in quattro facoltà di teologia: due al nord, una in Spagna, una in Grecia. Alloggio pagato, viaggio a metà.",{"f":"ssans","c":12.5,"il":17}],
+  ["t",128,126,70,"Domanda di una pagina, Ufficio scambi,\nstanza 9, il mercoledì dalle 10 alle 12",{"f":"ssans","v":"sb","c":11,"il":15}]
+ ]
+}

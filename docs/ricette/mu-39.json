@@ -1,0 +1,22 @@
+{
+ "id": "mu-39",
+ "nome": "Sordina",
+ "area": "mu",
+ "idea": "Lo sturalavandini, che i trombettisti di New Orleans tenevano davanti alla campana per far parlare lo strumento: la sordina più economica che ci sia, in un concerto di spirituals",
+ "formato": "A4",
+ "colori": {"carta":"#1746c9","gomma":"#ef3b2d","scura":"#b81f17","legno":"#f3c987","ombra":"#d39f57","nero":"#0b1b52","bianco":"#ffffff","giallo":"#ffe15a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sturalavandini"],
+  ["d","M-7 -150H7V6H-7Z",{"x":112,"y":118,"rot":28,"tondo":1,"f":"legno","n":"Manico"}],
+  ["d","M2 -150H7V6H2Z",{"x":112,"y":118,"rot":28,"tondo":1,"f":"ombra","n":"Ombra del manico"}],
+  ["d","M-14 -8H14V8C18 14 34 18 46 30C58 42 60 58 60 70H-60C-60 58 -58 42 -46 30C-34 18 -18 14 -14 8Z",{"x":112,"y":118,"rot":28,"tondo":1,"f":"gomma","n":"Ventosa"}],
+  ["d","M-66 68H66C68 68 69 70 69 73C69 77 68 79 66 79H-66C-68 79 -69 77 -69 73C-69 70 -68 68 -66 68Z",{"x":112,"y":118,"rot":28,"tondo":1,"f":"scura","n":"Labbro"}],
+  ["d","M-46 56C-44 44 -36 34 -24 28",{"x":112,"y":118,"rot":28,"tondo":1,"s":"bianco","sp":3,"n":"Riflesso"}],
+  ["liv","Testi"],
+  ["t",14,17,110,"Ua-ua",{"f":"archivo","c":90,"col":"giallo","n":"Titolo"}],
+  ["t",14,56,84,"Dieci spirituals\ne uno sturalavandini",{"f":"archivo","c":19,"il":26,"col":"bianco"}],
+  ["t",14,232,88,"Davanti alla campana della tromba fa da sordina: lo strumento smette di squillare e comincia a parlare. A New Orleans lo compravano in ferramenta.",{"f":"plex","c":15,"il":21,"col":"bianco"}],
+  ["t",116,232,82,"*Sabato 25 settembre 2027*\nore 21, sagrato di San Vito\nSei voci, tromba e contrabbasso\nIngresso libero. Se piove, dentro.",{"f":"plex","c":15,"il":21,"col":"giallo","n":"Data"}]
+ ]
+}

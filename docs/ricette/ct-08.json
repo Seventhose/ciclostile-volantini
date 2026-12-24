@@ -1,0 +1,24 @@
+{
+ "id": "ct-08",
+ "nome": "La goccia e il fonte",
+ "area": "ct",
+ "idea": "Una goccia tocca l’acqua e gli anelli si allargano fino a uscire dal foglio: chi battezza un figlio muove tutta la parrocchia",
+ "formato": "Q",
+ "colori": {"carta":"#0a3557","a":"#0d4670","b":"#115a8b","c":"#1f86b5","d":"#4fb3d3","e":"#9fdbe6","bianco":"#ffffff","nero":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Anelli"],
+  ["e",103,58,118,{"ry":84.96,"f":"a","n":"Anello"}],
+  ["e",103,58,92,{"ry":66.24,"f":"b","n":"Anello"}],
+  ["e",103,58,66,{"ry":47.52,"f":"c","n":"Anello"}],
+  ["e",103,58,45,{"ry":32.4,"f":"d","n":"Anello"}],
+  ["e",103,58,27,{"ry":19.44,"f":"e","n":"Anello"}],
+  ["e",103,58,12,{"ry":8.64,"f":"bianco","n":"Anello"}],
+  ["liv","Goccia"],
+  ["d","M103 6C109 20 114 27 114 35A11 11 0 0 1 92 35C92 27 97 20 103 6Z",{"f":"carta","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",12,95,80,"Chiedere\nil battesimo",{"f":"marcellus","c":33,"il":35,"n":"Titolo"}],
+  ["t",12,124,60,"Tre serate con i genitori,\ni padrini e chi ha già il\nfonte alle spalle.",{"f":"marcellus","c":12,"il":16.5}],
+  ["t",80,124,58,"Venerdì 14, 21 e 28\ngennaio 2028, ore 20.45\nCasa parrocchiale, Castelmora",{"f":"marcellus","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

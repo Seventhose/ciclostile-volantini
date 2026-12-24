@@ -1,0 +1,17 @@
+{
+ "id": "pe-42",
+ "nome": "E Franca?",
+ "area": "pe",
+ "idea": "L’appello sul pullman prima di ripartire: si conta fino a cinquantuno, ne manca sempre una, e il suo nome riempie il foglio",
+ "formato": "A6o",
+ "colori": {"carta":"#0d6b4a","bianco":"#ffffff","lime":"#ccf25e","nero":"#062c1f"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,13,130,"Quarantanove, cinquanta, cinquantuno.",{"f":"plexc","v":"sb","c":19,"col":"lime","n":"Conta"}],
+  ["t",9,31,130,"E Franca?",{"f":"abril","adatta":1,"col":"bianco","n":"Titolo"}],
+  ["t",9,76,60,"Un giorno al santuario della Fonte.\nSi parte alle 7 precise. A Franca\nabbiamo detto le 6.30.",{"f":"plexc","c":11,"il":15,"col":"bianco"}],
+  ["t",80,76,60,"*Sabato 17 giugno 2028*\npiazza del Duomo, Castelmora\n24 euro. Livia, 000 000 0000",{"f":"plexc","c":11,"il":15,"col":"lime","n":"Data"}]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "st-15",
+ "nome": "Sotto la cloche",
+ "area": "st",
+ "idea": "Il menu è servito sotto un coprivivande d’argento che riempie mezzo foglio: si legge che cosa c’è, ma la sorpresa resta coperta",
+ "formato": "A5",
+ "colori": {"carta":"#6b1020","argento":"#e9e6e1","ombra":"#bdb7b0","nero":"#4a0713","crema":"#fff1df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cloche"],
+  ["e",74,14,6.5,{"f":"argento","n":"Pomello"}],
+  ["r",70.5,19,7,6,{"f":"ombra","n":"Collo"}],
+  ["d","M13 86C13 48 40 24 74 24C108 24 135 48 135 86Z",{"f":"argento","n":"Cupola"}],
+  ["d","M23 76C26 54 38 40 54 34",{"s":"carta","sp":1.4,"tondo":1,"n":"Riflesso"}],
+  ["d","M7.2,87.5h133.6a3.2,3.2,0,0,1,3.2,3.2v0.1a3.2,3.2,0,0,1,-3.2,3.2h-133.6a3.2,3.2,0,0,1,-3.2,-3.2v-0.1a3.2,3.2,0,0,1,3.2,-3.2z",{"f":"ombra","n":"Vassoio"}],
+  ["liv","Testi"],
+  ["t",24,54,100,"Menu",{"f":"bodoni","v":"b","c":74,"al":"c","n":"Titolo"}],
+  ["t",12,105,124,"Tortelli di zucca, senza discussioni\nArrosto della zia Pina con le patate\nInsalata, per chi ci tiene\nZuppa inglese, due giri",{"f":"plexs","c":15,"il":24,"al":"c","col":"crema"}],
+  ["t",12,151,124,"Sotto la cloche: non si dice",{"f":"plexs","v":"i","c":15,"al":"c","col":"crema"}],
+  ["t",12,174,124,"I novant’anni di Elvira",{"f":"plexs","v":"b","c":19,"al":"c","col":"crema"}],
+  ["t",12,185,124,"domenica 10 ottobre 2027, a tavola alle 12.30\nTrattoria del Ponte, Castelmora",{"f":"plexs","c":12,"il":17,"al":"c","col":"crema","n":"Data"}]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "cs-61",
+ "nome": "Slegare",
+ "area": "cs",
+ "idea": "Il fiocco di fettuccia che chiude un faldone, grande quanto il foglio: nessuno lo tira dal 1913, e il laboratorio comincia da quel gesto",
+ "formato": "A4",
+ "colori": {"carta":"#1f3557","nastro":"#f4e9d2","ombra":"#cdb98f","etichetta":"#fdf8ea","nero":"#f7efdc","inchiostro":"#2a2118"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Etichetta"],
+  ["r",60,17,90,50,{"f":"etichetta","n":"Etichetta"}],
+  ["r",63,20,84,44,{"s":"inchiostro","sp":0.4,"f":null}],
+  ["liv","Testi"],
+  ["t",63,28,84,"Busta 212\nCause diverse\n1911-1913",{"f":"elite","c":19,"il":28,"al":"c","col":"inchiostro"}],
+  ["liv","Fettuccia"],
+  ["r",-3,115,216,14,{"f":"ombra","n":"Fettuccia attorno al faldone"}],
+  ["d","M-6 2L10 6L-22 78L-31 68L-42 73Z",{"x":105,"y":122,"f":"nastro","n":"Capo"}],
+  ["d","M6 2L-8 8L30 70L36 59L49 61Z",{"x":105,"y":122,"f":"nastro","n":"Capo"}],
+  ["d","M0 -4C16 -40 66 -58 82 -34C94 -12 50 14 0 8Z",{"x":105,"y":122,"f":"nastro","n":"Asola"}],
+  ["d","M14 -2C26 -24 60 -38 69 -26C76 -12 44 4 14 -2Z",{"x":105,"y":122,"f":"carta","n":"Vuoto dell’asola"}],
+  ["d","M14 -2C36 -4 62 -14 69 -26C78 -16 48 8 12 5Z",{"x":105,"y":122,"f":"ombra","n":"Interno dell’asola"}],
+  ["d","M0 -4C-16 -40 -66 -58 -82 -34C-94 -12 -50 14 0 8Z",{"x":105,"y":122,"f":"nastro","n":"Asola"}],
+  ["d","M-14 -2C-26 -24 -60 -38 -69 -26C-76 -12 -44 4 -14 -2Z",{"x":105,"y":122,"f":"carta","n":"Vuoto dell’asola"}],
+  ["d","M-14 -2C-36 -4 -62 -14 -69 -26C-78 -16 -48 8 -12 5Z",{"x":105,"y":122,"f":"ombra","n":"Interno dell’asola"}],
+  ["d","M-12 -10C-6 -13 6 -13 12 -10C14 -3 14 6 11 12C5 14 -5 14 -11 12C-14 6 -14 -3 -12 -10Z",{"x":105,"y":122,"f":"nastro","s":"ombra","sp":1,"n":"Nodo"}],
+  ["liv","Testi"],
+  ["t",14,206,182,"Slegare",{"f":"spectral","v":"b","c":92,"n":"Titolo"}],
+  ["t",14,243,84,"Laboratorio d’archivio: ogni gruppo apre una busta mai consultata, la legge, la descrive e la richiude con lo stesso fiocco.",{"f":"spectral","c":15,"il":21}],
+  ["t",110,243,86,"*Martedì 3, 10, 17 e 24 ottobre 2028*\ndalle 16 alle 19\nCentro studi, via Lunga 40\nVenti posti, su iscrizione:\narchivio@castelmora.example",{"f":"spectral","c":15,"il":21,"n":"Data"}]
+ ]
+}

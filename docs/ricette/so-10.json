@@ -1,0 +1,24 @@
+{
+ "id": "so-10",
+ "nome": "In pausa, il ghiacciolo doppio",
+ "area": "so",
+ "idea": "I due stecchi del ghiacciolo doppio hanno la forma del tasto pausa: l’oratorio si ferma d’agosto e si capisce prima di leggere",
+ "formato": "ST",
+ "colori": {"carta":"#c9143c","ghiaccio":"#fff06a","lucido":"#fffbd0","stecco":"#e8b981","nero":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ghiacciolo"],
+  ["d","M34.9,104h0.2a4.4,4.4,0,0,1,4.4,4.4v25.2a4.4,4.4,0,0,1,-4.4,4.4h-0.2a4.4,4.4,0,0,1,-4.4,-4.4v-25.2a4.4,4.4,0,0,1,4.4,-4.4z",{"f":"stecco","n":"Stecco"}],
+  ["d","M21,32a14 14 0 0 1 28 0v78h-28z",{"f":"ghiaccio","n":"Barretta"}],
+  ["d","M28,34v52",{"s":"lucido","sp":3,"tondo":1,"n":"Lucido"}],
+  ["d","M72.9,104h0.2a4.4,4.4,0,0,1,4.4,4.4v25.2a4.4,4.4,0,0,1,-4.4,4.4h-0.2a4.4,4.4,0,0,1,-4.4,-4.4v-25.2a4.4,4.4,0,0,1,4.4,-4.4z",{"f":"stecco","n":"Stecco"}],
+  ["d","M59,32a14 14 0 0 1 28 0v78h-28z",{"f":"ghiaccio","n":"Barretta"}],
+  ["d","M66,34v52",{"s":"lucido","sp":3,"tondo":1,"n":"Lucido"}],
+  ["d","M75 109v9a3.5 3.5 0 0 0 7 0v-9zM24 109v4a3 3 0 0 0 6 0v-4z",{"f":"ghiaccio","n":"Goccia"}],
+  ["e",78.5,131,2.6,{"f":"ghiaccio","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",8,147,92,"In pausa",{"f":"nunito","v":"bk","adatta":1,"max":64,"al":"c","n":"Titolo"}],
+  ["t",8,170,92,"L’oratorio di San Vito riapre\nvenerdì 1 settembre 2028",{"f":"nunito","v":"b","c":17,"il":22,"al":"c","n":"Data"}]
+ ]
+}

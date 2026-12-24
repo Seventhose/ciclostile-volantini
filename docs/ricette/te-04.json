@@ -1,0 +1,21 @@
+{
+ "id": "te-04",
+ "nome": "In principio, quattro volte",
+ "area": "te",
+ "idea": "Quattro campi di colore, quattro lingue, lo stesso versetto; ogni lingua tiene il suo verso e il suo allineamento",
+ "formato": "A5",
+ "colori": {"carta":"#f6efdf","blu":"#23466e","rosso":"#ad2f27","ocra":"#e3a93a","nero":"#1b1b1d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campi"],
+  ["r",-3,-3,77,75,{"f":"blu"}],
+  ["r",-3,72,77,72,{"f":"ocra"}],
+  ["r",74,72,77,72,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",8,13,58,"בראשית\nברא אלהים\nאת השמים\nואת הארץ",{"f":"cardo","c":29,"il":40,"al":"r","col":"carta"}],
+  ["t",82,14,60,"Ἐν ἀρχῇ\nἐποίησεν\nὁ θεὸς\nτὸν οὐρανὸν\nκαὶ τὴν γῆν",{"f":"cardo","c":22,"il":31,"col":"blu"}],
+  ["t",8,82,60,"In princípio\ncreávit Deus\ncælum\net terram",{"f":"cardo","c":24,"il":35}],
+  ["t",82,82,58,"In principio\nDio creò\nil cielo\ne la terra",{"f":"cardo","c":24,"il":35,"col":"carta"}],
+  ["col",12,155,124,[["La Bibbia nelle sue lingue",{"f":"cardo","v":"b","c":23}],6,["Corso per principianti assoluti: ebraico, greco e latino insieme, un versetto alla volta",{"f":"cardo","v":"i","c":13.5,"il":17.5}],7,["*Lunedì alle 18.30, dal 4 ottobre 2027*\nTrenta lezioni. Istituto di San Girolamo, aula 2",{"f":"cardo","c":13,"il":18}]]]
+ ]
+}

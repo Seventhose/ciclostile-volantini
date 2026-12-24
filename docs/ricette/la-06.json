@@ -1,0 +1,20 @@
+{
+ "id": "la-06",
+ "nome": "Coccio",
+ "area": "la",
+ "idea": "Un coccio nero con graffiato il nome di Temistocle, come quelli con cui gli ateniesi mandavano qualcuno in esilio: è il primo testo del corso",
+ "formato": "A5",
+ "colori": {"carta":"#e8d9c0","nero":"#1d1815","rosso":"#c14a26","graffio":"#f0a878"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Coccio"],
+  ["d","M-3 30L26 12L58 21L96 9L151 24V92L128 101L117 118L74 111L49 124L22 109L-3 114Z",{"f":"rosso","n":"Spessore"}],
+  ["d","M-3 33L27 15L58 24.5L96 12.5L151 28V88L125 97L114 113.5L74 106.5L49 119L23 104.5L-3 109Z",{"f":"nero","n":"Coccio"}],
+  ["liv","Testi"],
+  ["t",12,41,124,"ΘΕΜΙΣΘΟΚΛΕΣ",{"f":"plex","v":"l","adatta":1,"max":60,"col":"graffio","rot":-3,"n":"Nome graffiato"}],
+  ["t",27,64,100,"ΝΕΟΚΛΕΟΣ",{"f":"plex","v":"l","c":43,"col":"graffio","rot":2,"n":"Nome graffiato"}],
+  ["t",12,133,124,"Fuori uno",{"f":"garamond","v":"b","adatta":1,"max":74,"n":"Titolo"}],
+  ["t",12,160,60,"Greco per chi ha già finito la grammatica: si leggono scritte vere, su cocci, coppe e muri. Si comincia dal voto contro Temistocle, figlio di Neocle.",{"f":"garamond","c":13,"il":17.5}],
+  ["t",80,160,58,"*Lunedì alle 20.45*\ndal 17 gennaio al 27 marzo 2028\nLiceo Classico, aula 12\nCastelmora, ottanta euro\nLe foto dei cocci le diamo noi.",{"f":"garamond","c":13,"il":17.5,"n":"Data"}]
+ ]
+}

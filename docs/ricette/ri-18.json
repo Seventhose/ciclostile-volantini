@@ -1,0 +1,25 @@
+{
+ "id": "ri-18",
+ "nome": "Si dorme",
+ "area": "ri",
+ "idea": "Il gatto del convento acciambellato: nessuno gli chiede di rendere, e per tre giorni nessuno lo chiede agli ospiti",
+ "formato": "Q",
+ "colori": {"carta":"#23504f","gatto":"#ec9440","righe":"#c56a1f","crema":"#fdeccb","nero":"#122a2a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Gatto"],
+  ["d","M96 14C128 14 144 38 143 64C142 92 120 108 92 108C64 108 44 90 44 62C44 34 66 14 96 14Z",{"x":10,"y":-6,"f":"gatto","n":"Corpo"}],
+  ["d","M88 15L90 32L97 14.2ZM104 14.6L106 34L113 17ZM121 21L118 40L128.6 27ZM134 34L127 50L139.4 43Z",{"x":10,"y":-6,"f":"righe","n":"Tigratura"}],
+  ["d","M140 74C136 98 112 108 88 106C70 104 60 96 60 88C60 80 70 78 78 82C94 90 118 88 128 72Z",{"x":10,"y":-6,"f":"righe","n":"Coda"}],
+  ["d","M60 88C60 80 70 78 78 82L74 100C64 97 60 92 60 88Z",{"x":10,"y":-6,"f":"crema","n":"Punta della coda"}],
+  ["d","M52 50L50 29L65 38C71 36 79 36 85 39L98 31L97 53C101 66 92 80 75 80C58 80 47 66 52 50Z",{"x":10,"y":-6,"f":"gatto","s":"carta","sp":1.6,"tondo":1,"n":"Testa"}],
+  ["d","M54 44L53 34L61 39ZM94 45L95 36L88 41Z",{"x":10,"y":-6,"f":"righe","n":"Orecchie"}],
+  ["d","M58 58C61 62 66 62 69 58M80 58C83 62 88 62 91 58M74.5 67.6C73 71 69 71 67 69M74.5 67.6C76 71 80 71 82 69",{"x":10,"y":-6,"s":"nero","sp":1.3,"tondo":1,"n":"Occhi chiusi"}],
+  ["d","M71.8 64H77.2L74.5 67.6Z",{"x":10,"y":-6,"f":"nero","n":"Naso"}],
+  ["d","M72 38L73.6 48L75.4 48L77 38Z",{"x":10,"y":-6,"f":"righe"}],
+  ["liv","Testi"],
+  ["t",12,14,44,"Si\ndorme",{"f":"baskerville","c":34,"il":38,"col":"crema","n":"Titolo"}],
+  ["t",12,117,60,"Ritiro per chi è stanco. Nessuna sveglia, nessun incontro obbligatorio, la colazione resta in caldo fino alle undici.",{"f":"baskerville","c":9.5,"il":14.5,"col":"crema"}],
+  ["t",80,117,60,"Da venerdì 14 a domenica\n16 gennaio 2028\nSuore di Santa Marta\nvia del Pozzo 4, Castelmora",{"f":"baskerville","c":9.5,"il":14.5,"col":"crema","n":"Data"}]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ed-21",
+ "nome": "N.d.T.",
+ "area": "ed",
+ "idea": "La sigla che i traduttori lasciano in fondo alla pagina, qui grande come il foglio: per una sera la nota conta più del testo",
+ "formato": "DL",
+ "colori": {"carta":"#1e4b3a","lilla":"#ffc9b5","crema":"#fff5e6","nero":"#10291f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",5,11,80,"N.",{"f":"bodoni","v":"b","c":172,"col":"lilla","deco":1,"n":"Sigla"}],
+  ["t",31,57,60,"d.",{"f":"bodoni","v":"b","c":172,"col":"lilla","deco":1,"n":"Sigla"}],
+  ["t",37,103,80,"T.",{"f":"bodoni","v":"b","c":172,"col":"lilla","deco":1,"n":"Sigla"}],
+  ["t",9,76,25,"Nota del\ntraduttore",{"f":"bodoni","v":"i","c":14,"il":17.5,"col":"crema"}],
+  ["t",9,122,28,"Quattro voci\nche di solito\nstanno in\nfondo.",{"f":"plexs","c":10.5,"il":15,"col":"crema"}],
+  ["t",9,158,81,"Tradurre: chi c’è\ndietro la nota",{"f":"bodoni","v":"b","c":20,"il":23,"col":"crema","n":"Titolo"}],
+  ["t",9,178,81,"*Giovedì 30 settembre 2027, ore 18.30*\nfesta di san Girolamo, che tradusse la Bibbia\nLibreria del Chiostro, via dei Tigli 3, Castelmora",{"f":"plexs","c":9.5,"il":14,"col":"crema","n":"Data"}]
+ ]
+}

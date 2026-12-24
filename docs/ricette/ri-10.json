@@ -1,0 +1,25 @@
+{
+ "id": "ri-10",
+ "nome": "Spegnere",
+ "area": "ri",
+ "idea": "Un interruttore da muro grande come il foglio, premuto dalla parte dello spento: è l’unica cosa che si chiede di fare",
+ "formato": "A6",
+ "colori": {"carta":"#f3c33c","placca":"#fffdf5","ombra":"#ded6c0","tasto":"#f2ecdc","nero":"#2a2412","rosso":"#c23a22"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Interruttore"],
+  ["d","M27,11H78Q84,11,84,17V87Q84,93,78,93H27Q21,93,21,87V17Q21,11,27,11Z",{"f":"placca","n":"Placca"}],
+  ["d","M37.5,23H67.5Q70,23,70,25.5V78.5Q70,81,67.5,81H37.5Q35,81,35,78.5V25.5Q35,23,37.5,23Z",{"f":"ombra","n":"Tasto"}],
+  ["d","M35 52H70V78.5Q70 81 67.5 81H37.5Q35 81 35 78.5Z",{"f":"nero/22/placca","n":"Parte premuta"}],
+  ["r",35,51.4,35,0.8,{"f":"nero","n":"Snodo"}],
+  ["e",52.5,66.5,5,{"s":"nero","sp":1.4,"n":"Spento"}],
+  ["r",51.8,32,1.4,10,{"f":"nero","n":"Acceso"}],
+  ["e",52.5,17,1.7,{"f":"ombra","n":"Vite"}],
+  ["l",51.5,17.8,53.5,16.2,{"sp":0.4}],
+  ["e",52.5,87,1.7,{"f":"ombra","n":"Vite"}],
+  ["l",51.5,87.8,53.5,86.2,{"sp":0.4}],
+  ["liv","Testi"],
+  ["t",9,102,87,"Spegnere",{"f":"atkinson","v":"b","adatta":1,"max":40,"al":"c","n":"Titolo"}],
+  ["t",9,118,87,"*Venerdì 3 marzo 2028, dalle 19 alle 22*\nTelefoni in un cesto, candele accese,\nzuppa, silenzio. Casa delle suore,\nvia del Pozzo 4, Castelmora",{"f":"atkinson","c":11,"il":15.5,"al":"c","n":"Data"}]
+ ]
+}

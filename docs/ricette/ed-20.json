@@ -1,0 +1,29 @@
+{
+ "id": "ed-20",
+ "nome": "Fuori registro",
+ "area": "ed",
+ "idea": "Le parole stampate con i quattro colori che non combaciano: in tipografia si dice fuori registro, e una visita insegna a rimetterli a posto",
+ "formato": "A5o",
+ "colori": {"carta":"#ffffff","ciano":"#00a9e6","magenta":"#ec1a7d","giallo":"#ffe100","nero":"#141414"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Giallo"],
+  ["t",17.4,19.2,190,"Fuori\nregistro",{"f":"archivo","c":122,"il":112,"col":"giallo","deco":1,"n":"Giallo"}],
+  ["liv","Ciano"],
+  ["t",11.2,17.4,190,"Fuori\nregistro",{"f":"archivo","c":122,"il":112,"col":"ciano","deco":1,"n":"Ciano"}],
+  ["liv","Magenta"],
+  ["t",15.6,13.4,190,"Fuori\nregistro",{"f":"archivo","c":122,"il":112,"col":"magenta","deco":1,"n":"Magenta"}],
+  ["liv","Nero"],
+  ["t",14,16,190,"Fuori\nregistro",{"f":"archivo","c":122,"il":112,"n":"Titolo"}],
+  ["liv","Crocini"],
+  ["e",190,32,3.6,{"s":"nero","sp":0.5}],
+  ["d","M183.5,32H196.5M190,25.5V38.5",{"s":"nero","sp":0.5,"n":"Crocino"}],
+  ["r",160,13,9,9,{"f":"ciano","n":"Scala colore"}],
+  ["r",169,13,9,9,{"f":"magenta","n":"Scala colore"}],
+  ["r",178,13,9,9,{"f":"giallo","n":"Scala colore"}],
+  ["r",187,13,9,9,{"f":"nero","n":"Scala colore"}],
+  ["liv","Testi"],
+  ["t",14,110,84,"Visita alla stamperia mentre la macchina gira: si vede nascere una copertina, un colore alla volta, e si corregge a occhio.",{"f":"ssans","c":14,"il":19}],
+  ["t",112,110,88,"*Venerdì 19 novembre 2027*\nturni alle 15, 16 e 17\nStamperia Naldi, vicolo dei Cantori 7\nCastelmora, gratis: 000 000 0000",{"f":"ssans","c":14,"il":19,"n":"Data"}]
+ ]
+}

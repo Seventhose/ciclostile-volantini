@@ -1,0 +1,33 @@
+{
+ "id": "ec-57",
+ "nome": "Allacciati fino a Ravenna",
+ "area": "ec",
+ "idea": "La cintura del pullman un attimo prima dello scatto: lingua da una parte, fibbia dall’altra, e il posto accanto è sorteggiato",
+ "formato": "A4o",
+ "colori": {"carta":"#d9dcdf","nastro":"#1d2024","trama":"#33383e","acciaio":"#f7f8f8","bordo":"#9aa3aa","rosso":"#d62718","nero":"#1d2024"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cintura"],
+  ["r",-3,32,84,50,{"f":"nastro","n":"Nastro"}],
+  ["r",236,32,64,50,{"f":"nastro","n":"Nastro"}],
+  ["r",-3,38,84,1.4,{"f":"trama","n":"Trama"}],
+  ["r",-3,49.6,84,1.4,{"f":"trama","n":"Trama"}],
+  ["r",-3,61.2,84,1.4,{"f":"trama","n":"Trama"}],
+  ["r",-3,72.8,84,1.4,{"f":"trama","n":"Trama"}],
+  ["r",236,38,64,1.4,{"f":"trama","n":"Trama"}],
+  ["r",236,49.6,64,1.4,{"f":"trama","n":"Trama"}],
+  ["r",236,61.2,64,1.4,{"f":"trama","n":"Trama"}],
+  ["r",236,72.8,64,1.4,{"f":"trama","n":"Trama"}],
+  ["d","M72 26H98Q104 26 104 32V38H146Q150 38 150 42V72Q150 76 146 76H104V82Q104 88 98 88H72Q66 88 66 82V32Q66 26 72 26ZM118 47V67H132V47ZM74 35V79H82V35Z",{"f":"acciaio","s":"bordo","sp":1,"n":"Lingua"}],
+  ["d","M166 20H240Q248 20 248 28V86Q248 94 240 94H166Q158 94 158 86V28Q158 20 166 20Z",{"f":"nastro","n":"Fibbia"}],
+  ["r",158,40,5,34,{"f":"trama","n":"Fessura"}],
+  ["d","M176 30H222Q227 30 227 35V79Q227 84 222 84H176Q171 84 171 79V35Q171 30 176 30Z",{"f":"rosso","n":"Pulsante"}],
+  ["liv","Testi"],
+  ["t",172,53,54,"PREMERE",{"f":"oswald","v":"b","c":21,"sp":60,"al":"c","col":"acciaio"}],
+  ["t",16,110,265,"Allacciati fino a Ravenna",{"f":"oswald","v":"b","adatta":1,"max":78,"n":"Titolo"}],
+  ["t",16,150,84,"Sabato 13 maggio 2028\npartenza alle 6.30",{"f":"oswald","v":"b","c":22,"il":30,"col":"rosso/85/nero","n":"Data"}],
+  ["t",16,176,84,"Piazzale della stazione, Castelmora\nRitorno alle 21",{"f":"oswald","c":14.5,"il":20.5,"n":"Luogo"}],
+  ["t",116,150,76,"Cinquanta posti sullo stesso pullman: cattolici, metodisti, ortodossi. Il vicino di sedile lo decide il sorteggio, al ritorno si cambia.",{"f":"oswald","c":14.5,"il":20.5}],
+  ["t",208,150,73,"Mosaici al mattino, piadina a mezzogiorno. 35 euro con gli ingressi.\nPrenotare entro il 28 aprile:\n000 000 0000",{"f":"oswald","c":14.5,"il":20.5}]
+ ]
+}

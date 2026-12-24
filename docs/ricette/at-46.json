@@ -1,0 +1,22 @@
+{
+ "id": "at-46",
+ "nome": "Ctrl Z",
+ "area": "at",
+ "idea": "I due tasti che annullano l’ultima azione, grandi come mattoni: il seminario comincia da quello che nella vita non si può premere",
+ "formato": "A5o",
+ "colori": {"carta":"#ffb8c9","tasto":"#1d1a20","faccia":"#37323b","bianco":"#ffffff","rosso":"#b3123a","nero":"#1d1a20"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tasti"],
+  ["d","M20,10H108Q116,10,116,18V80Q116,88,108,88H20Q12,88,12,80V18Q12,10,20,10Z",{"f":"tasto","n":"Tasto"}],
+  ["d","M25,13H103Q109,13,109,19V70Q109,76,103,76H25Q19,76,19,70V19Q19,13,25,13Z",{"f":"faccia","n":"Faccia del tasto"}],
+  ["d","M130,10H190Q198,10,198,18V80Q198,88,190,88H130Q122,88,122,80V18Q122,10,130,10Z",{"f":"tasto","n":"Tasto"}],
+  ["d","M135,13H185Q191,13,191,19V70Q191,76,185,76H135Q129,76,129,70V19Q129,13,135,13Z",{"f":"faccia","n":"Faccia del tasto"}],
+  ["liv","Testi"],
+  ["t",26,22,80,"Ctrl",{"f":"nunito","v":"b","c":78,"col":"bianco"}],
+  ["t",136,22,50,"Z",{"f":"nunito","v":"b","c":78,"col":"bianco"}],
+  ["t",12,97,186,"Perdonare non è annullare",{"f":"nunito","v":"bk","adatta":1,"max":44,"n":"Titolo"}],
+  ["t",12,116,92,"Seminario di teologia morale: che cosa resta di un’offesa dopo il perdono, a chi tocca il primo passo, quando non si può.",{"f":"nunito","c":13,"il":18}],
+  ["t",116,116,84,"*Ogni lunedì alle 14.30*\ndall’8 novembre al 13 dicembre 2027\nprof.ssa Agnese Colonna, aula 3\nFacoltà di Teologia, Castelmora",{"f":"nunito","c":13,"il":18,"n":"Data"}]
+ ]
+}

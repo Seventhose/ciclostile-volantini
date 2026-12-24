@@ -1,0 +1,27 @@
+{
+ "id": "co-40",
+ "nome": "La fine del pane",
+ "area": "co",
+ "idea": "L’ultimo pezzo del filone, quello che ogni famiglia chiama a modo suo: tagliato e spostato un poco, aspetta che qualcuno dica il nome giusto",
+ "formato": "A5",
+ "colori": {"carta":"#ffb92e","crosta":"#9c4312","mollica":"#fff0cd","nero":"#38170a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pane"],
+  ["d","M-4 14H66C74 14 78 30 78 47C78 64 74 80 66 80H-4Z",{"f":"crosta","n":"Filone"}],
+  ["d","M53.6,47a12.4,33,0,1,1,24.8,0a12.4,33,0,1,1,-24.8,0z",{"f":"crosta"}],
+  ["d","M57,47a10,29,0,1,1,20,0a10,29,0,1,1,-20,0z",{"f":"mollica","n":"Mollica"}],
+  ["d","M4,24C13,32,15,50,10,62",{"s":"mollica","sp":2.4,"tondo":1,"n":"Taglio"}],
+  ["d","M26,24C35,32,37,50,32,62",{"s":"mollica","sp":2.4,"tondo":1,"n":"Taglio"}],
+  ["d","M46,24C55,32,57,50,52,62",{"s":"mollica","sp":2.4,"tondo":1,"n":"Taglio"}],
+  ["d","M98 17C124 14 141 30 141 48C141 66 124 81 98 79Z",{"f":"crosta","n":"Cantuccio"}],
+  ["d","M86.4,48a11.6,31.4,0,1,1,23.2,0a11.6,31.4,0,1,1,-23.2,0z",{"f":"crosta"}],
+  ["d","M87.4,48a9.6,27.6,0,1,1,19.2,0a9.6,27.6,0,1,1,-19.2,0z",{"f":"mollica","n":"Mollica"}],
+  ["liv","Testi"],
+  ["t",12,92,124,"cantuccio, culetto,\ncozzo, cozzetto",{"f":"fraunces","v":"bk","c":36,"il":38,"n":"Titolo"}],
+  ["t",12,124,124,"E a casa tua?",{"f":"fraunces","v":"bk","c":36,"col":"crosta","n":"Titolo"}],
+  ["t",12,146,60,"Convegno di dialetti\nda tavola: le parole che\nesistono solo in cucina\ne cambiano a ogni ponte.",{"f":"fraunces","c":13,"il":18.5}],
+  ["t",78,146,58,"*Domenica\n26 settembre 2027*\ndalle 10 alle 13\nForno vecchio, via Lunga 8",{"f":"fraunces","c":13,"il":18.5,"n":"Data"}],
+  ["t",12,182,124,"All’ingresso si scrive il proprio nome per l’ultimo pezzo: a mezzogiorno il muro è una carta d’Italia.",{"f":"fraunces","c":13,"il":18.5,"v":"i"}]
+ ]
+}

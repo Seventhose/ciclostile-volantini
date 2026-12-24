@@ -1,0 +1,25 @@
+{
+ "id": "st-02",
+ "nome": "La legatrice",
+ "area": "st",
+ "idea": "Il biglietto è cucito come un libro: il filo rosso gira attorno ai nervi del dorso, sottolinea il nome e finisce nell’ago",
+ "formato": "BV",
+ "colori": {"carta":"#f4ead8","cuoio":"#4a241a","nervo":"#6f3a28","rosso":"#d8321f","nero":"#2a1611"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Dorso"],
+  ["r",-3,-3,25,61,{"f":"cuoio","n":"Dorso"}],
+  ["r",-3,7,25,4.6,{"f":"nervo","n":"Nervo"}],
+  ["r",-3,18.5,25,4.6,{"f":"nervo","n":"Nervo"}],
+  ["r",-3,30,25,4.6,{"f":"nervo","n":"Nervo"}],
+  ["r",-3,41.5,25,4.6,{"f":"nervo","n":"Nervo"}],
+  ["liv","Filo"],
+  ["d","M11 -3V5C11 6 5 6 5 9.3S11 12.6 11 14V16.5C11 17.5 5 17.5 5 20.8S11 24.1 11 25.5V28C11 29 5 29 5 32.3S11 35.6 11 37V39.5",{"s":"rosso","sp":1,"tondo":1,"n":"Filo"}],
+  ["d","M11 39.5C11 41 5 41 5 43.8S12 49 16 44C20 38 20 27.5 30 27.5H62",{"s":"rosso","sp":1,"tondo":1,"n":"Filo"}],
+  ["d","M62 27.5C62 26.2 66 26.2 80 27.5C66 28.8 62 28.8 62 27.5Z",{"f":"nero","n":"Ago"}],
+  ["liv","Testi"],
+  ["t",28,17,51,"Ada Benvenuti",{"f":"crimson","v":"b","c":20,"n":"Titolo"}],
+  ["t",28,9,51,"legatrice, restauro di libri",{"f":"crimson","v":"i","c":10.5}],
+  ["t",28,33.5,51,"via dei Tintori 7, Castelmora\n000 000 0000\nada@legatoria-benvenuti.example",{"f":"crimson","c":9.5,"il":12.5}]
+ ]
+}

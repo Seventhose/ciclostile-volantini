@@ -1,0 +1,23 @@
+{
+ "id": "at-47",
+ "nome": "Suonare una volta sola",
+ "area": "at",
+ "idea": "Il campanello d’ottone del bancone, grande come si sente: la segreteria studenti chiede di premerlo una volta e aspettare",
+ "formato": "A6",
+ "colori": {"carta":"#0f5b48","ottone":"#f0b431","ombra":"#c98a14","legno":"#0a3d31","bianco":"#fff6e2","nero":"#0a3d31"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Banco"],
+  ["r",-3,137,111,14,{"f":"legno","n":"Banco"}],
+  ["liv","Campanello"],
+  ["r",47,78,11,10,{"f":"ombra","n":"Pulsante"}],
+  ["d","M38 78Q38 70 52.5 70Q67 70 67 78Z",{"f":"ottone","n":"Pulsante"}],
+  ["d","M12 126C12 98 28 86 52.5 86C77 86 93 98 93 126Z",{"f":"ottone","n":"Calotta"}],
+  ["d","M22 119C23 105 30 97 42 94",{"s":"bianco","sp":2.4,"tondo":1,"n":"Riflesso"}],
+  ["d","M7 126H98Q100 137 100 137H5Q5 137 7 126Z",{"f":"ombra","n":"Base"}],
+  ["liv","Testi"],
+  ["t",9,11,87,"Suonare\nuna volta sola",{"f":"playfair","v":"b","c":31,"il":34,"col":"bianco","n":"Titolo"}],
+  ["t",9,37,52,"*Segreteria studenti*\nda lunedì a venerdì, 9-12\nmercoledì anche 15-17\n \nIscrizioni 2027-2028\nfino a venerdì 8 ottobre 2027",{"f":"atkinson","c":10.5,"il":14.4,"col":"bianco","n":"Orari"}],
+  ["t",64,37,34,"Facoltà di Teologia\nvia dei Chierici 2\nCastelmora",{"f":"atkinson","c":10.5,"il":14.4,"col":"bianco","n":"Luogo"}]
+ ]
+}

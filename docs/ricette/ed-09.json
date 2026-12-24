@@ -1,0 +1,29 @@
+{
+ "id": "ed-09",
+ "nome": "Amnistia dei libri in ritardo",
+ "area": "ed",
+ "idea": "Il conto della multa fatto per davvero, dal 1974 a oggi, e poi tagliato con un tratto rosso: sotto c’è la risposta della bibliotecaria",
+ "formato": "DL",
+ "colori": {"carta":"#c9e1ee","nero":"#16232e","rosso":"#d3301f"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,12,81,"Preso il 12 marzo 1974\nReso il 29 gennaio 2028",{"f":"courier","v":"b","c":12.5,"il":17}],
+  ["t",9,33,81,"giorni di ritardo",{"f":"courier","c":11}],
+  ["t",9,38,81,"19.681",{"f":"courier","v":"b","c":44,"al":"r"}],
+  ["t",9,58,81,"multa al giorno, in euro",{"f":"courier","c":11}],
+  ["t",9,63,81,"0,05",{"f":"courier","v":"b","c":44,"al":"r"}],
+  ["liv","Filetti"],
+  ["r",9,81,81,1,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",9,86,81,"984,05",{"f":"courier","v":"b","adatta":1,"n":"Multa"}],
+  ["liv","Tratto"],
+  ["l",3,107,96,86,{"s":"rosso","sp":2.4,"tondo":1,"n":"Tratto rosso","deco":1}],
+  ["liv","Testi"],
+  ["t",9,117,81,"Fa niente.",{"f":"fraunces","v":"b","adatta":1,"col":"rosso","n":"Titolo"}],
+  ["t",9,143,81,"Sabato 29 gennaio 2028 si riporta\ntutto, anche il libro delle medie.\nNessuna domanda.",{"f":"courier","v":"b","c":10.4,"il":15}],
+  ["t",9,165,81,"Dalle 9 alle 19\nBiblioteca comunale di Castelmora\nvia Garibaldi 12",{"f":"courier","c":10.4,"il":15}],
+  ["t",9,187,81,"Chi si vergogna usa la buca\nsul cortile, aperta la notte.",{"f":"courier","c":10.4,"il":15}]
+ ]
+}

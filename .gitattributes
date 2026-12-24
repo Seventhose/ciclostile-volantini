@@ -1,0 +1,6 @@
+# Il .bat tiene i fine riga di Windows. Caratteri e immagini sono codificati in una riga sola: niente diff.
+*.bat -text
+app/caratteri/*.js -diff
+app/immagini/*.js -diff
+app/caratteri/catalogo.js diff
+app/immagini/catalogo.js diff

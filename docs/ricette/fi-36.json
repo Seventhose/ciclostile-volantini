@@ -1,0 +1,23 @@
+{
+ "id": "fi-36",
+ "nome": "Due manici",
+ "area": "fi",
+ "idea": "Una tazza con due manici che escono dal foglio: per Epitteto ogni cosa ha due manici, uno per portarla e uno no",
+ "formato": "A4o",
+ "colori": {"carta":"#bfe4d0","rosso":"#c93a22","scuro":"#96240f","nero":"#1c2b26","bianco":"#fff7ea"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Manici"],
+  ["d","M96 34C30 14 -14 40 -12 78C-10 118 52 126 104 106M201 34C267 14 311 40 309 78C307 118 245 126 193 106",{"s":"scuro","sp":17,"n":"Manici"}],
+  ["liv","Tazza"],
+  ["d","M78 18H219C219 86 206 140 176 146H121C91 140 78 86 78 18Z",{"f":"rosso","n":"Tazza"}],
+  ["r",114,146,69,7,{"f":"scuro","n":"Piede"}],
+  ["d","M78,18a70.5,9,0,1,1,141,0a70.5,9,0,1,1,-141,0z",{"f":"scuro","n":"Bocca"}],
+  ["liv","Testi"],
+  ["t",88,48,121,"Ogni cosa\nha due manici",{"f":"dmserif","c":47,"il":52,"al":"c","col":"bianco","n":"Titolo"}],
+  ["t",98,91,101,"Da uno si può portare, dall’altro no.\nEpitteto, Manuale, 43",{"f":"ssans","c":15.5,"il":21,"al":"c","col":"bianco"}],
+  ["t",14,168,84,"Cinque sere con il Manuale: un torto, un lutto, un vicino rumoroso, e il modo di prenderli in mano.",{"f":"ssans","c":15.5,"il":21}],
+  ["t",110,168,80,"*Ogni lunedì alle 20.45*\ndal 10 gennaio\nal 7 febbraio 2028",{"f":"ssans","c":15.5,"il":21}],
+  ["t",202,168,82,"*Laboratorio di ceramica Orsi*\nvia dei Fornaciai 9, Castelmora\n30 euro, il libretto è compreso",{"f":"ssans","c":15.5,"il":21}]
+ ]
+}

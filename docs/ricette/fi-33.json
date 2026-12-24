@@ -1,0 +1,18 @@
+{
+ "id": "fi-33",
+ "nome": "Il mentitore",
+ "area": "fi",
+ "idea": "Due frasi enormi che si smentiscono a vicenda, una per metà del foglio: chi legge resta intrappolato nel paradosso",
+ "formato": "A5",
+ "colori": {"carta":"#f5efe2","ottanio":"#0b5f6b","nero":"#0f2a30"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,105,154,108,{"f":"ottanio"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"La frase\nqui sotto\nè vera.",{"f":"plexs","v":"b","c":56,"il":56,"col":"ottanio"}],
+  ["t",12,117,124,"La frase\nqui sopra\nè falsa.",{"f":"plexs","v":"b","c":56,"il":56,"col":"carta"}],
+  ["t",12,81,124,"Serata di paradossi, dal mentitore cretese a Russell. Si esce con più dubbi e lo stesso cappotto.",{"f":"plexs","c":12.5,"il":17.5}],
+  ["t",12,183,124,"*Mercoledì 24 novembre 2027, ore 21*\nCircolo dei Lettori, vicolo Stretto 3, Castelmora",{"f":"plexs","c":12.5,"il":17.5,"col":"carta"}]
+ ]
+}

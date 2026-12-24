@@ -1,0 +1,17 @@
+{
+ "id": "vo-08",
+ "nome": "Prima Messa, ricordo",
+ "area": "vo",
+ "idea": "Santino di prima Messa: cartoncino A6 chiaro, calice con ostia in oro, un solo filetto e testo da incisione",
+ "formato": "A6",
+ "colori": {"carta":"#fdfaf2","nero":"#33291c","oro":"#a9812f","rosso":"#96222a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cornice"],
+  ["cornice","orecchie",9,9,87,130,{"s":"oro","sp":0.5,"sp2":0.2,"r":4,"gap":1.3}],
+  ["liv","Ornamenti"],
+  ["fig","ostia",52.5,20,25,{"al":"c","f":"oro","f2":"carta"}],
+  ["liv","Testi"],
+  ["col",16,81,73,[["Introíbo ad altáre Dei",{"f":"cormorant","v":"sbi","c":15.5,"col":"rosso"}],5.5,["Prima Santa Messa solenne",{"f":"cormorant","v":"sb","c":14}],4,["di don Pietro Vallarsa",{"f":"cormorant","v":"sb","adatta":1,"max":21}],5.5,{"filo":18,"s":"oro","sp":0.3},4.5,["Sabato 26 giugno 2027 · ore 10",{"f":"cormorant","v":"sb","c":12.5}],3.6,["Collegiata di Sant’Eusebio, Castelmora",{"f":"cormorant","v":"sb","c":11}],5.5,["Dopo la Messa, bacio delle mani\ne rinfresco nel chiostro",{"c":9.5,"v":"i","il":11.5}]],{"al":"c"}]
+ ]
+}

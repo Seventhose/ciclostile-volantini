@@ -1,0 +1,19 @@
+{
+ "id": "te-61",
+ "nome": "Grande come una nocciola",
+ "area": "te",
+ "idea": "Una nocciola sola, ingrandita fino a riempire il cartoncino: Giuliana di Norwich ne vide una nel palmo e capì che era tutto ciò che è stato creato",
+ "formato": "A6",
+ "colori": {"carta":"#17453a","guscio":"#c98242","scuro":"#a5622b","base":"#ecc88f","nero":"#2a160a","crema":"#fdf1da"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Nocciola"],
+  ["d","M52.5 42C58 52 92 58 94 92C95 122 76 139 52.5 139C29 139 10 122 11 92C13 58 47 52 52.5 42Z",{"f":"guscio","n":"Guscio"}],
+  ["d","M15.5 111C22 101 36 97 52.5 97C69 97 83 101 89.5 111C83 130 69 139 52.5 139C36 139 22 130 15.5 111Z",{"f":"base","n":"Base"}],
+  ["d","M52.5 50C50 64 49 80 50 94M44 54C34 64 29 80 30 97M61 54C71 64 76 80 75 97M34 60C23 70 18 84 18 101M71 60C82 70 87 84 87 101",{"s":"scuro","sp":1,"tondo":1,"n":"Venature"}],
+  ["liv","Testi"],
+  ["t",9,11,87,"Grande come\nuna nocciola",{"f":"alegreya","v":"b","c":32,"il":32,"al":"c","col":"crema","n":"Titolo"}],
+  ["t",24,105,57,"*Giuliana di Norwich, 1373*\nLetture ad alta voce, lunedì\n8 maggio 2028, ore 20.45\nCappella di San Vito\nCastelmora",{"f":"alegreya","c":11.5,"il":15,"al":"c","n":"Data"}]
+ ]
+}

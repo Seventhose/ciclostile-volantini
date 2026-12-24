@@ -1,0 +1,32 @@
+{
+ "id": "la-05",
+ "nome": "Tre lettere",
+ "area": "la",
+ "idea": "Una radice ebraica di tre consonanti riempie il foglio, e sotto ogni lettera pendono parole nate da lì: scrivere, lettera, contratto di nozze",
+ "formato": "A4",
+ "colori": {"carta":"#1d2c5c","oro":"#f4bf4f","bianco":"#fbf6e9","nero":"#fbf6e9","cielo":"#a9bce8"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Radice"],
+  ["t",137,19,64,"כ",{"f":"cardo","c":285,"al":"c","deco":1,"col":"oro","n":"Lettera"}],
+  ["t",73,19,64,"ת",{"f":"cardo","c":285,"al":"c","deco":1,"col":"oro","n":"Lettera"}],
+  ["t",9,19,64,"ב",{"f":"cardo","c":285,"al":"c","deco":1,"col":"oro","n":"Lettera"}],
+  ["liv","Fili"],
+  ["l",169,97,169,114,{"s":"oro","sp":0.8}],
+  ["l",105,97,105,132,{"s":"oro","sp":0.8}],
+  ["l",41,97,41,150,{"s":"oro","sp":0.8}],
+  ["liv","Testi"],
+  ["t",137,119,64,"כתב",{"f":"cardo","c":42,"al":"c"}],
+  ["t",137,138,64,"katàv",{"f":"cardo","v":"i","c":17,"al":"c","col":"cielo"}],
+  ["t",137,147,64,"ha scritto",{"f":"cardo","c":15,"al":"c"}],
+  ["t",73,137,64,"מכתב",{"f":"cardo","c":42,"al":"c"}],
+  ["t",73,156,64,"mikhtàv",{"f":"cardo","v":"i","c":17,"al":"c","col":"cielo"}],
+  ["t",73,165,64,"una lettera",{"f":"cardo","c":15,"al":"c"}],
+  ["t",9,155,64,"כתובה",{"f":"cardo","c":42,"al":"c"}],
+  ["t",9,174,64,"ketubbà",{"f":"cardo","v":"i","c":17,"al":"c","col":"cielo"}],
+  ["t",9,183,64,"il contratto di nozze",{"f":"cardo","c":15,"al":"c"}],
+  ["t",14,205,182,"Tre lettere, mille parole",{"f":"cardo","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",14,233,88,"Ebraico biblico, secondo anno. Si parte\ndalle radici: imparata una, se ne leggono\ndieci. Serve conoscere l’alfabeto.",{"f":"cardo","c":14,"il":21}],
+  ["t",112,233,84,"*Il martedì alle 18.30*\ndal 12 ottobre 2027 al 16 maggio 2028\nIstituto di San Girolamo, aula 2\nvia del Pozzo 4, Castelmora",{"f":"cardo","c":14,"il":21,"n":"Data"}]
+ ]
+}

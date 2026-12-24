@@ -1,0 +1,23 @@
+{
+ "id": "co-61",
+ "nome": "L’assente, cavaliere",
+ "area": "co",
+ "idea": "Il cartoncino piegato col nome che aspetta sul tavolo dei relatori: questa volta il posto è di chi non è venuto, ed è di lui che si parla",
+ "formato": "A5",
+ "colori": {"carta":"#6b1d2c","tavolo":"#4d1220","bianco":"#fffaf0","ombra":"#d9cdb8","nero":"#23090f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tavolo"],
+  ["r",-3,104,154,109,{"f":"tavolo","n":"Tavolo"}],
+  ["liv","Cartoncino"],
+  ["d","M22 36L10 118L26 104Z",{"f":"ombra","n":"Retro"}],
+  ["d","M22 36H132L142 122H10Z",{"f":"bianco","n":"Cartoncino"}],
+  ["d","M10 122H142L148 128H22Z",{"f":"nero","n":"Ombra portata"}],
+  ["liv","Testi"],
+  ["t",20,58,112,"L’assente",{"f":"vibes","adatta":1,"max":88,"al":"c","n":"Titolo"}],
+  ["t",20,98,112,"non ha risposto all’invito",{"f":"garamond","v":"i","c":16,"al":"c"}],
+  ["t",12,142,60,"Convegno su chi manca:\nemigrati, dispersi, elettori\nche non votano, padri,\nparrocchiani di Natale.",{"f":"garamond","c":14,"il":19,"col":"bianco"}],
+  ["t",80,142,57,"*Martedì 2 novembre 2027*\ndalle 16 alle 19\nPalazzo Ducale, sala delle\nCarte, Castelmora",{"f":"garamond","c":14,"il":19,"col":"bianco","n":"Data"}],
+  ["t",12,184,124,"Una sedia per tavolo resta vuota. Chi legge può\ndire a chi la tiene.",{"f":"garamond","c":14,"il":19,"col":"bianco"}]
+ ]
+}

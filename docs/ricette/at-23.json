@@ -1,0 +1,31 @@
+{
+ "id": "at-23",
+ "nome": "Ti spiego l’aoristo",
+ "area": "at",
+ "idea": "Un’istantanea con la tazza ferma a mezz’aria: l’aoristo è questo, un fatto preso intero, senza dire quanto è durato",
+ "formato": "A4",
+ "colori": {"carta":"#f0b429","foglio":"#fffdf6","buio":"#27414f","tazza":"#f4f1e8","ombra":"#c9c6b8","caffe":"#7a3f1d","nero":"#1b1a18","rosso":"#c4281f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Istantanea"],
+  ["d","M36 14H174V172H36Z",{"rot":-4,"cx":105,"cy":88,"x":105,"y":88,"f":"foglio","n":"Cornice bianca"}],
+  ["d","M44 22H166V136H44Z",{"rot":-4,"cx":105,"cy":88,"x":105,"y":88,"f":"buio","n":"Fotografia"}],
+  ["liv","Tazza"],
+  ["d","M126 60C143 56 146 80 121 82",{"rot":32,"cx":96,"cy":72,"x":92,"y":66,"s":"tazza","sp":5.4,"tondo":1,"n":"Manico"}],
+  ["d","M66 52H128C128 78 118 92 97 92S66 78 66 52Z",{"rot":32,"cx":96,"cy":72,"x":92,"y":66,"f":"tazza","n":"Tazza"}],
+  ["d","M112 52H128C128 78 118 92 97 92C108 84 112 70 112 52Z",{"rot":32,"cx":96,"cy":72,"x":92,"y":66,"f":"ombra","n":"Ombra"}],
+  ["liv","Caffè"],
+  ["d","M116 78C124 70 128 84 137 78C146 73 150 84 142 90C136 95 141 103 134 107C126 111 124 100 118 97C111 93 108 86 116 78Z",{"f":"caffe","n":"Schizzo"}],
+  ["e",150,101,3.4,{"f":"caffe"}],
+  ["e",143,114,2.2,{"f":"caffe"}],
+  ["e",127,116,2.8,{"f":"caffe"}],
+  ["e",153,76,1.8,{"f":"caffe"}],
+  ["liv","Piattino"],
+  ["d","M58 112C70 124 98 127 112 119C104 132 70 130 58 112Z",{"f":"tazza","n":"Piattino"}],
+  ["liv","Testi"],
+  ["t",52,151,112,"ἔπεσε: è caduta, punto.",{"f":"fell","v":"i","c":25,"rot":-4,"col":"nero","n":"Didascalia"}],
+  ["t",16,189,178,"Ti spiego l’aoristo",{"f":"fell","adatta":1,"n":"Titolo"}],
+  ["t",16,219,84,"Quelli del terzo anno aiutano quelli del primo con il greco del Vangelo. Si porta il versetto che non torna, si beve un caffè, si riprova.",{"f":"fell","c":16,"il":21.5}],
+  ["t",110,219,84,"*Ogni mercoledì dalle 14 alle 16*\ndal 6 ottobre 2027 al 24 maggio 2028\nFacoltà di Teologia, aula studio\nal primo piano, via dei Chierici 2\nCastelmora. Teresa, 000 000 0000",{"f":"fell","c":16,"il":21.5,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "af-42",
+ "nome": "Lo stivale e i corvi",
+ "area": "af",
+ "idea": "Uno stivale di gomma rosso come prova scientifica: se tutti i corvi sono neri, per Hempel lo conferma anche ogni cosa non nera che non è un corvo",
+ "formato": "A5",
+ "colori": {"carta":"#bcd3df","rosso":"#dc2218","scuro":"#8f120c","nero":"#17202a","luce":"#ff8d80"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Stivale"],
+  ["d","M6.4 13.06L77.8 13.06C77.8 63.28 73.6 85.96 79.2 105.4C87.6 124.84 132.4 118.36 140.8 150.76C143.6 163.72 142.2 173.44 140.8 179.92L9.2 179.92C13.4 121.6 12 66.52 6.4 13.06Z",{"f":"rosso","n":"Stivale"}],
+  ["d","M3.6 8.2L80.6 8.2L80.6 30.88L5 30.88Z",{"f":"scuro","n":"Bordo"}],
+  ["d","M7.8 179.92L142.2 179.92L142.2 194.5L62.4 194.5L59.6 188.02L45.6 188.02L45.6 199.36L6.4 199.36Z",{"f":"scuro","n":"Suola"}],
+  ["d","M26 47.08C30.2 85.96 30.2 115.12 27.4 154",{"s":"luce","sp":4.5,"tondo":1,"n":"Lucido"}],
+  ["d","M101.6 139.42C114.2 141.04 124 145.9 128.2 155.62",{"s":"luce","sp":4.5,"tondo":1,"n":"Lucido"}],
+  ["liv","Testi"],
+  ["t",86,14,52,"I corvi\nsono\nneri",{"f":"archivo","c":34,"il":35,"n":"Titolo"}],
+  ["t",86,52,52,"Questo stivale\nlo dimostra",{"f":"archivo","c":15,"il":18.5,"col":"scuro"}],
+  ["t",86,69,52,"*Mercoledì 12\ngennaio 2028, ore 16*\nDipartimento di Filosofia\naula Zeta, Castelmora",{"f":"atkinson","c":11.5,"il":15.5,"n":"Data"}],
+  ["t",86,94,52,"Carl Hempel, 1945",{"f":"atkinson","c":11.5}]
+ ]
+}

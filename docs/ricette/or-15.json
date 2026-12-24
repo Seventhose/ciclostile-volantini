@@ -1,0 +1,29 @@
+{
+ "id": "or-15",
+ "nome": "Cielo aperto, Teofania",
+ "area": "or",
+ "idea": "Il cielo a semicerchi concentrici manda un solo raggio d’oro fino all’icona: il raggio divide le parole in due colonne",
+ "formato": "A5",
+ "colori": {"porpora":"#94212a","fondo":"#6b1721","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#14232b","c1":"#2b5367","c2":"#447389","c3":"#76a1af"},
+ "lingue": {"el":["Τα Άγια\nΘεοφάνεια","Θεία Λειτουργία\nκαι Μέγας Αγιασμός","Τετάρτη\n6 Ιανουαρίου\nώρα 10:00","Ἐν Ἰορδάνῃ βαπτιζομένου\nσου, Κύριε","Ορθόδοξος Ναός","Αγίου Νικολάου Μύρων της Λυκίας","via del Pozzo Antico 7, Castelmora"],"ro":["Botezul\nDomnului","Sfânta Liturghie\nși Aghiasma Mare","Miercuri\n6 ianuarie\nora 10:00","În Iordan botezându-Te\nTu, Doamne","Biserica ortodoxă","„Sfântul Ierarh Nicolae din Mira Lichiei”","via del Pozzo Antico 7, Castelmora"],"uk":["Богоявлення\nГосподнє","Божественна літургія\nі Велике освячення води","Середа\n6 січня\nо 10:00","В Йордані хрестився\nТи, Господи","Православний храм","Святителя Миколая Мирлікійського","via del Pozzo Antico 7, Castelmora"]},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cielo"],
+  ["e",74,-15,54,{"f":"c1","s":"filo","sp":0.8}],
+  ["e",74,-15,43,{"f":"c2","s":null,"sp":0.8}],
+  ["e",74,-15,32,{"f":"c3","s":null,"sp":0.8}],
+  ["e",74,-15,21,{"f":"crema","s":null,"sp":0.8}],
+  ["d","M71.9 26H76.1L74.5 90H73.5Z",{"f":"oro","n":"Raggio"}],
+  ["liv","Icona"],
+  ["r",30.1,89.1,87.8,81.8,{"f":"filo","n":"Filo dell’icona"}],
+  ["img","teofania",31,90,86,80,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",8,48,60,"Santa Teofania\ndel Signore",{"f":"garamond","al":"c","c":24,"il":27.5,"col":"oro"}],
+  ["t",8,72,60,"Divina Liturgia e grande\nbenedizione delle acque",{"f":"garamond","al":"c","v":"b","c":12,"il":14.5,"col":"crema"}],
+  ["t",80,48,60,"Mercoledì\n6 gennaio\nore 10",{"f":"garamond","al":"c","c":21,"il":24.5,"col":"crema"}],
+  ["t",80,75.6,60,"«Battezzato tu, Signore,\nnel Giordano»",{"f":"garamond","al":"c","v":"i","c":11.5,"il":13.6,"col":"oro"}],
+  ["t",8,178,132,"Chiesa ortodossa",{"f":"garamond","al":"c","c":23,"col":"oro"}],
+  ["t",8,187.6,132,"di San Nicola di Mira",{"f":"garamond","al":"c","c":13,"col":"oro"}],
+  ["t",8,194.6,132,"via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":11,"col":"crema"}]
+ ]
+}

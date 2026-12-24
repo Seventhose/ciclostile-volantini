@@ -1,0 +1,21 @@
+{
+ "id": "ec-35",
+ "nome": "Preghiera con i sottotitoli",
+ "area": "ec",
+ "idea": "Un fotogramma quasi vuoto con una riga sola in basso: chi non sa il siriaco segue i sottotitoli e resta fino alla fine",
+ "formato": "A4o",
+ "colori": {"carta":"#0e0d0c","scena":"#b4361f","giallo":"#ffe14d","grigio":"#d6d1c6","nero":"#0e0d0c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scena"],
+  ["r",-3,34,303,128,{"f":"scena","n":"Fotogramma"}],
+  ["liv","Testi"],
+  ["t",16,118,265,"[cantano in siriaco]",{"f":"atkinson","v":"b","c":72,"al":"c","col":"giallo","n":"Titolo"}],
+  ["t",16,146,265,"una lingua sorella di quella che parlava Gesù",{"f":"atkinson","v":"b","c":20,"al":"c","col":"giallo"}],
+  ["t",16,14,160,"Preghiera della sera con i sottotitoli in italiano",{"f":"atkinson","v":"b","c":17,"col":"grigio"}],
+  ["t",200,14,81,"dura 50 minuti",{"f":"atkinson","c":17,"al":"r","col":"grigio"}],
+  ["t",16,173,88,"Domenica 14 novembre 2027\nore 18",{"f":"atkinson","v":"b","c":17,"il":23,"col":"giallo","n":"Data"}],
+  ["t",112,173,76,"Chiesa di San Vito, Castelmora\nOspiti della comunità\nsiro-ortodossa",{"f":"atkinson","c":14,"il":19,"col":"grigio","n":"Luogo"}],
+  ["t",200,173,81,"La traduzione scorre sul muro, riga per riga. Dopo, tè e domande.",{"f":"atkinson","c":14,"il":19,"col":"grigio"}]
+ ]
+}

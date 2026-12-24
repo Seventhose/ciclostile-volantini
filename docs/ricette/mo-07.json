@@ -1,0 +1,25 @@
+{
+ "id": "mo-07",
+ "nome": "Torna a marzo",
+ "area": "mo",
+ "idea": "Un piedistallo vuoto e l’ombra lunga di un’anfora che non c’è: è in prestito, e la mostra racconta la sua assenza",
+ "formato": "A5",
+ "colori": {"carta":"#f4b731","ombra":"#7a3a12","bianco":"#fff8e6","fianco":"#e2d5b4","nero":"#2a160a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ombra"],
+  ["d","M127.68 14.68L124.56 20.56C120.04 21.54 117.48 24.48 111.24 36.24C105 48 122.84 55.84 110.36 79.36C95.8 106.8 69.44 124.44 59.2 136.2L57 146L45 146L33 146L41.2 136.2C43.44 124.44 35.8 106.8 50.36 79.36C62.84 55.84 89 48 95.24 36.24C101.48 24.48 102.04 21.54 98.56 20.56L101.68 14.68Z",{"f":"ombra","n":"Ombra"}],
+  ["d","M115.44 26.44C137.56 20.56 133.16 40.16 112.76 59.76",{"s":"ombra","sp":5,"n":"Manico"}],
+  ["d","M101.44 26.44C85.56 20.56 69.16 40.16 68.76 59.76",{"s":"ombra","sp":5,"n":"Manico"}],
+  ["liv","Piedistallo"],
+  ["d","M12 146H68V213H12Z",{"f":"bianco","n":"Piedistallo"}],
+  ["d","M12 146L20 138H76L68 146Z",{"f":"fianco","n":"Piano"}],
+  ["d","M68 146L76 138V213H68Z",{"f":"fianco","n":"Fianco"}],
+  ["liv","Testi"],
+  ["t",17,156,46,"Anfora da vino,\nsecolo IV",{"f":"plex","v":"sb","c":13,"il":17.5}],
+  ["t",17,172,46,"In prestito.\nCi scusiamo\nper l’attesa.",{"f":"plex","c":13,"il":17.5}],
+  ["t",12,13,80,"Torna\na marzo",{"f":"abril","c":37,"il":38,"n":"Titolo"}],
+  ["t",84,148,54,"Intanto si racconta\nchi l’ha fatta, chi l’ha rotta\ne chi l’ha incollata.",{"f":"plex","c":11.5,"il":16}],
+  ["t",84,170,54,"*Dal 2 ottobre 2027\nal 5 marzo 2028*\nMuseo del Fiume, Castelmora\nda mercoledì a domenica,\n9.30-18, cinque euro",{"f":"plex","c":11.5,"il":16,"n":"Data"}]
+ ]
+}

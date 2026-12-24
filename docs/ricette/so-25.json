@@ -1,0 +1,19 @@
+{
+ "id": "so-25",
+ "nome": "Ah ah ah, basta",
+ "area": "so",
+ "idea": "La risata riempie il quadrato da un bordo all’altro e continua fuori: in mezzo c’è l’unica parola che si riesce a dire quando si ride così",
+ "formato": "PQ",
+ "colori": {"carta":"#ffe14a","viola":"#d3127a","nero":"#2b0a24"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",-6,9,150,"ahahahahahahah",{"f":"nunito","v":"bk","c":45,"col":"viola","deco":1,"n":"Risata"}],
+  ["t",-14,25.5,150,"ahahahahahahah",{"f":"nunito","v":"bk","c":45,"col":"viola","deco":1,"n":"Risata"}],
+  ["t",-2,42,150,"ahahahahahahah",{"f":"nunito","v":"bk","c":45,"col":"viola","deco":1,"n":"Risata"}],
+  ["t",8,58.5,92,"basta, vi prego",{"f":"nunito","v":"bk","c":34,"n":"Titolo"}],
+  ["t",-10,75,150,"ahahahahahahah",{"f":"nunito","v":"bk","c":45,"col":"viola","deco":1,"n":"Risata"}],
+  ["t",8,91,92,"Serata di barzellette, teatro dell’oratorio\nsabato 5 febbraio 2028, ore 21",{"f":"nunito","v":"bk","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

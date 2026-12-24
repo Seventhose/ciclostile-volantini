@@ -1,0 +1,22 @@
+{
+ "id": "af-28",
+ "nome": "La causa della causa",
+ "area": "af",
+ "idea": "La stessa frase si ripete sempre più piccola fino a sparire: il regresso all’infinito si vede, e si capisce perché qualcuno vuole fermarlo",
+ "formato": "Q",
+ "colori": {"carta":"#7a1026","rosa":"#ffc9bd","bianco":"#fff6ee"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",10,12,128,"la causa",{"f":"playfair","v":"b","c":82,"al":"c","col":"bianco","n":"Titolo"}],
+  ["t",10,40.66,128,"della causa",{"f":"playfair","v":"b","c":58,"al":"c","col":"rosa","n":"Eco"}],
+  ["t",10,61.4,128,"della causa",{"f":"playfair","v":"b","c":40,"al":"c","col":"bianco","n":"Eco"}],
+  ["t",10,76.2,128,"della causa",{"f":"playfair","v":"b","c":28,"al":"c","col":"rosa","n":"Eco"}],
+  ["t",10,87.04,128,"della causa",{"f":"playfair","v":"b","c":19.5,"al":"c","col":"bianco","n":"Eco"}],
+  ["t",10,95.08,128,"della causa",{"f":"playfair","v":"b","c":13.5,"al":"c","col":"rosa","n":"Eco"}],
+  ["t",10,101.13,128,"della causa",{"f":"playfair","v":"b","c":9.5,"al":"c","col":"bianco","n":"Eco"}],
+  ["t",12,117,60,"Chi si ferma, e dove:\nAristotele, Avicenna,\nDuns Scoto",{"f":"playfair","c":13.5,"il":18,"col":"rosa"}],
+  ["t",76,117,60,"*Lunedì 8, 15 e 22\nmaggio 2028,* ore 17\naula Zeta, Castelmora",{"f":"playfair","c":13.5,"il":18,"al":"r","col":"bianco","n":"Data"}]
+ ]
+}

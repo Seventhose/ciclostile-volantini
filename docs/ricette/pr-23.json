@@ -1,0 +1,19 @@
+{
+ "id": "pr-23",
+ "nome": "Lo scrivano pubblico",
+ "area": "pr",
+ "idea": "Quattro modi di cominciare una lettera, dal più freddo al più caldo: il corpo cresce con la confidenza",
+ "formato": "A5",
+ "colori": {"carta":"#f3dcd3","nero":"#231a1c","rosso":"#b3202c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,15,124,"Spettabile ufficio,",{"f":"baskerville","c":15}],
+  ["t",12,28,124,"Egregio dottore,",{"f":"baskerville","c":23}],
+  ["t",12,45,124,"Cara Luisa,",{"f":"baskerville","c":43}],
+  ["t",12,71,124,"Amore\nmio,",{"f":"baskerville","v":"i","adatta":1,"max":112,"il":108,"col":"rosso","n":"Titolo"}],
+  ["t",12,154,124,"Tu dici che cosa vuoi dire, io lo scrivo",{"f":"baskerville","c":16.5}],
+  ["t",12,168,60,"Reclami, domande, scuse, condoglianze, dichiarazioni. Dieci euro a pagina, le scuse quindici.",{"f":"baskerville","c":11.5,"il":17}],
+  ["t",80,168,58,"Emilio Carta, scrivano\nsotto i portici del mercato\nCastelmora, il giovedì\n000 000 0000",{"f":"baskerville","c":11.5,"il":17,"n":"Contatto"}]
+ ]
+}

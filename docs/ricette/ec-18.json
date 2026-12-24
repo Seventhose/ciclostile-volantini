@@ -1,0 +1,27 @@
+{
+ "id": "ec-18",
+ "nome": "Dispensa comune, gli ingredienti",
+ "area": "ec",
+ "idea": "Una scatola di latta con l’etichetta degli ingredienti: ogni comunità ha messo il suo, e la scatola è una sola",
+ "formato": "DL",
+ "colori": {"carta":"#155a63","latta":"#d5dcdc","scuro":"#93a3a6","etichetta":"#ffc93c","rosso":"#c62f2b","nero":"#17262a","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Latta"],
+  ["d","M12 24V146C12 151.5 29 156 49.5 156S87 151.5 87 146V24Z",{"f":"latta","n":"Corpo"}],
+  ["d","M12 24V146C12 149 17 151.7 25 153.6V24Z",{"f":"scuro","n":"Ombra"}],
+  ["d","M12 31.5C12 37 29 41.5 49.5 41.5S87 37 87 31.5M12 137C12 142.5 29 147 49.5 147S87 142.5 87 137",{"s":"nero/40/latta","sp":0.7,"n":"Coste"}],
+  ["e",49.5,24,37.5,{"ry":10,"f":"bianco","n":"Coperchio"}],
+  ["e",49.5,24,33,{"ry":7.8,"f":"latta","n":"Coperchio, dentro"}],
+  ["e",49.5,26.6,5.6,{"ry":2.6,"s":"scuro","sp":1.7,"n":"Anello"}],
+  ["d","M49.5 23.6V19.6",{"s":"scuro","sp":3,"tondo":1,"n":"Linguetta"}],
+  ["liv","Etichetta"],
+  ["d","M12 41C12 46.5 29 51 49.5 51S87 46.5 87 41V128C87 133.5 70 138 49.5 138S12 133.5 12 128Z",{"f":"etichetta","n":"Carta"}],
+  ["d","M12 41C12 46.5 29 51 49.5 51S87 46.5 87 41V46C87 51.5 70 56 49.5 56S12 51.5 12 46Z",{"f":"rosso","n":"Fascia"}],
+  ["liv","Testi"],
+  ["t",18,61.5,63,"Dispensa\ncomune",{"f":"oswald","v":"b","c":31,"il":31,"al":"c","n":"Titolo"}],
+  ["t",18,86,63,"*Ingredienti:* pasta di San Marco 40 kg, olio di San Nicola di Mira 18 l, riso del Tempio valdese 35 kg, tonno della Chiesa armena, latte di Tutti i Santi 60 l, pannolini della Chiesa luterana. *Può contenere vicini.*",{"f":"plexc","c":11,"il":14,"al":"c"}],
+  ["t",12,166,75,"Una scatola sola per 62 famiglie, senza chiedere di che Chiesa sono.",{"f":"plexc","c":12,"il":15.5,"col":"bianco"}],
+  ["t",12,182.5,75,"*Prossima raccolta sabato 13 novembre 2027*, dalle 9 alle 18, davanti al mercato coperto. Deposito in via del Mulino 9, Castelmora",{"f":"plexc","c":11,"il":14,"col":"etichetta","n":"Data"}]
+ ]
+}

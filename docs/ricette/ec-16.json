@@ -1,0 +1,21 @@
+{
+ "id": "ec-16",
+ "nome": "Una e commerciale",
+ "area": "ec",
+ "idea": "La e commerciale è il legame più breve che la tipografia conosca: gigante e tagliata dal bordo, unisce due Chiese per sera",
+ "formato": "A5",
+ "colori": {"carta":"#f2a58c","nero":"#33141d","vino":"#6d1730"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno"],
+  ["t",28,4,190,"&",{"f":"baskerville","v":"i","c":560,"col":"vino","deco":1}],
+  ["liv","Testi"],
+  ["t",12,14,60,"Due voci\nper sera",{"f":"baskerville","c":29,"il":34}],
+  ["t",12,44,34,"Lo stesso tema\ndetto da due\nChiese. Poi\nparla la sala.",{"f":"baskerville","c":11.5,"il":17}],
+  ["t",12,166,60,"_Il tempo & l’attesa_\nmartedì 9 novembre 2027",{"f":"baskerville","c":11,"il":16}],
+  ["t",80,166,60,"_Il pane & il digiuno_\nmartedì 16 novembre 2027",{"f":"baskerville","c":11,"il":16}],
+  ["t",12,180,60,"_Il silenzio & il canto_\nmartedì 23 novembre 2027",{"f":"baskerville","c":11,"il":16}],
+  ["t",80,180,60,"_La colpa & il perdono_\nmartedì 30 novembre 2027",{"f":"baskerville","c":11,"il":16}],
+  ["t",12,196.5,124,"Ore 21, Circolo dei Lettori, vicolo Stretto 3, Castelmora",{"f":"baskerville","c":11,"col":"vino"}]
+ ]
+}

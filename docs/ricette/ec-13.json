@@ -1,0 +1,29 @@
+{
+ "id": "ec-13",
+ "nome": "Due candele, una fiamma",
+ "area": "ec",
+ "idea": "Due candele diverse accostate fino a fare una fiamma sola: è la casa di chi si sposa fra due Chiese",
+ "formato": "DL",
+ "colori": {"carta":"#f7ead2","notte":"#1b2238","cera":"#f3dfb8","rosa":"#e39a7c","fuoco":"#f6b73c","cuore":"#fff3cf","nero":"#1b2238"},
+ "passi": [
+  ["fondo","notte"],
+  ["liv","Fiamma"],
+  ["d","M49.5 7C60 24 67 32 67 44A17.5 17.5 0 0 1 32 44C32 32 39 24 49.5 7Z",{"f":"fuoco"}],
+  ["d","M49.5 28C54.5 36.5 58 40 58 47A8.5 8.5 0 0 1 41 47C41 40 44.5 36.5 49.5 28Z",{"f":"cuore"}],
+  ["d","M27 74C28 65 37 61 47 53M72 74C71 65 62 61 52 53",{"s":"carta","sp":1.3,"tondo":1}],
+  ["liv","Candele"],
+  ["d","M7 76C12 70 42 70 48.8 74V213H7Z",{"f":"cera"}],
+  ["d","M50.2 74C57 70 87 70 92 76V213H50.2Z",{"f":"rosa"}],
+  ["liv","Base"],
+  ["r",-3,146,105,67,{"f":"notte"}],
+  ["liv","Testi"],
+  ["t",12,86,34,"Lei è\ncattolica",{"f":"cormorant","v":"sb","c":22,"il":22}],
+  ["t",12,112,34,"La domenica canta\nnel coro.",{"f":"plex","c":10.5,"il":14}],
+  ["t",55,86,34,"Lui è\nluterano",{"f":"cormorant","v":"sb","c":22,"il":22}],
+  ["t",55,112,34,"La domenica suona\nl’organo.",{"f":"plex","c":10.5,"il":14}],
+  ["t",9,153,82,"Una casa sola",{"f":"cormorant","v":"sb","adatta":1,"col":"cera","n":"Titolo"}],
+  ["t",9,170,82,"Quattro sere per coppie di Chiese diverse.\nIl prete e la pastora ascoltano, poi si cena.",{"f":"plex","c":10.5,"il":14.5,"col":"carta"}],
+  ["t",9,184,82,"I venerdì dal 4 al 25 febbraio 2028, ore 20\nCasa Betania, via del Pozzo 11, Castelmora",{"f":"plex","v":"sb","c":10.5,"il":14.5,"col":"fuoco"}],
+  ["t",9,199,82,"Per iscriversi: 000 000 0000",{"f":"plex","c":10.5,"col":"carta"}]
+ ]
+}

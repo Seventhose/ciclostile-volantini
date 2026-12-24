@@ -1,0 +1,31 @@
+{
+ "id": "st-11",
+ "nome": "Tavolo dei piselli",
+ "area": "st",
+ "idea": "Il segnatavolo è un baccello aperto con sei piselli, uno per invitato: chi legge il suo nome sa già accanto a chi si siede",
+ "formato": "A5o",
+ "colori": {"carta":"#ff9e80","buccia":"#1f7a3a","dentro":"#c4e58a","pisello":"#5fb13a","nero":"#12331d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Baccello"],
+  ["d","M4 58C30 34 74 30 108 32C150 34 186 48 199 70C206 71 209 66 213 60L213 66C211 74 206 78 199 77C184 104 146 116 104 114C62 112 24 96 4 58Z",{"f":"buccia","n":"Buccia"}],
+  ["d","M14 62C38 44 74 41 108 42.5C146 44 178 56 191 72C176 94 142 104 104 102.5C66 101 32 88 14 62Z",{"f":"dentro","n":"Interno"}],
+  ["liv","Piselli"],
+  ["e",32,65,10.5,{"f":"pisello","n":"Pisello"}],
+  ["e",55,69.5,13.5,{"f":"pisello","n":"Pisello"}],
+  ["e",84,72.5,16.5,{"f":"pisello","n":"Pisello"}],
+  ["e",116,74,17,{"f":"pisello","n":"Pisello"}],
+  ["e",146,74.5,14.5,{"f":"pisello","n":"Pisello"}],
+  ["e",169.5,74,11,{"f":"pisello","n":"Pisello"}],
+  ["liv","Testi"],
+  ["t",21.5,63.1,21,"Ines",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",41.5,67.6,27,"Ugo",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",67.5,70.6,33,"Carla",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",99,72.1,34,"Piero",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",131.5,72.6,29,"Zoe",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",158.5,72.1,22,"Nino",{"f":"nunito","v":"bk","c":16,"al":"c","n":"Nome"}],
+  ["t",12,12,186,"Tavolo dei piselli",{"f":"nunito","v":"bk","c":43,"n":"Titolo"}],
+  ["t",12,122,100,"Chi non si conosce sta vicino.\nChi si conosce già fa il cameriere.",{"f":"nunito","v":"b","c":14,"il":19}],
+  ["t",118,122,80,"Cena delle famiglie di San Vito\nsabato 16 ottobre 2027, ore 20",{"f":"nunito","v":"b","c":14,"il":19,"al":"r","n":"Data"}]
+ ]
+}

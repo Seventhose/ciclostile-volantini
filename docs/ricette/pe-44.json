@@ -1,0 +1,25 @@
+{
+ "id": "pe-44",
+ "nome": "Peregrini, romei, palmieri",
+ "area": "pe",
+ "idea": "I tre nomi che Dante dà ai pellegrini secondo la meta, messi al loro posto come su una carta: a occidente, a Roma, oltremare",
+ "formato": "A4",
+ "colori": {"carta":"#faf1dc","blu":"#1d4e89","rosso":"#b8261b","verde":"#2b6e3f","nero":"#231c18"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,18,182,"E tu, che cosa sei?",{"f":"garamond","v":"i","c":30}],
+  ["t",14,45,150,"peregrini",{"f":"garamond","v":"b","c":96,"col":"blu","n":"Titolo"}],
+  ["t",14,80,100,"se andate a San Giacomo di Galizia\n*sei giorni a piedi, dal 4 settembre*",{"f":"garamond","c":17,"il":23,"col":"blu"}],
+  ["t",14,104,182,"romei",{"f":"garamond","v":"b","c":96,"al":"c","col":"rosso","n":"Titolo"}],
+  ["t",14,136,182,"se andate a Roma\n*tre giorni in treno, dal 20 ottobre*",{"f":"garamond","c":17,"il":23,"al":"c","col":"rosso"}],
+  ["t",46,160,150,"palmieri",{"f":"garamond","v":"b","c":96,"al":"r","col":"verde","n":"Titolo"}],
+  ["t",66,196,130,"se andate oltremare, e tornate con la palma\n*otto giorni in Terra Santa, dal 7 novembre*",{"f":"garamond","c":17,"il":23,"al":"r","col":"verde"}],
+  ["liv","Filetti"],
+  ["l",14,226,196,226,{"s":"nero","sp":0.6,"n":"Filetto"}],
+  ["liv","Testi"],
+  ["t",14,236,88,"Dante, nella Vita nuova, distingue i pellegrini così. Una sera per presentare i tre viaggi del 2028 e scegliere il proprio nome.",{"f":"garamond","c":16,"il":21.5}],
+  ["t",112,236,84,"*Giovedì 20 gennaio 2028, ore 21*\nOspitalità San Giacomo\nvia del Ponte 12, Castelmora\nPiera, 000 000 0000",{"f":"garamond","c":16,"il":21.5,"n":"Data"}]
+ ]
+}

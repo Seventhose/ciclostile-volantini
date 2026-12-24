@@ -1,0 +1,31 @@
+{
+ "id": "ri-28",
+ "nome": "Prima che fischi",
+ "area": "ri",
+ "idea": "Una pentola a pressione che sfiata dalla valvola: è il rumore di chi non si ferma mai, e il ritiro serve ad aprirla piano",
+ "formato": "A3",
+ "colori": {"carta":"#6a1f3d","acciaio":"#d9e0e4","chiaro":"#f4f7f8","scuro":"#a3b0b8","manico":"#1c0b13","vapore":"#ffd6c2","crema":"#fff0e2","nero":"#1c0b13","giallo":"#ffc04d"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Vapore"],
+  ["d","M124 128C112 108 78 112 72 88C64 58 92 46 84 20C108 34 104 62 100 74C108 70 118 74 122 86C130 76 116 48 130 26C146 46 140 74 138 88C146 78 160 74 168 58C176 84 146 104 132 128Z",{"f":"vapore","n":"Vapore"}],
+  ["liv","Pentola"],
+  ["r",117,128,22,9,{"f":"giallo","n":"Valvola"}],
+  ["r",122,137,12,13,{"f":"manico","n":"Valvola"}],
+  ["d","M36 172C36 154 80 148 128 148S220 154 220 172Z",{"f":"acciaio","n":"Coperchio"}],
+  ["d","M60 164C80 157 104 155 126 155",{"s":"chiaro","sp":4,"tondo":1,"n":"Riflesso"}],
+  ["d","M206 160H303V182H206Z",{"f":"manico","n":"Manico"}],
+  ["d","M216 171H300",{"s":"scuro","sp":1.5,"n":"Taglio del manico"}],
+  ["d","M30 170H226V184H30Z",{"f":"scuro","n":"Bordo"}],
+  ["d","M36 184H220V258C220 268 214 274 204 274H52C42 274 36 268 36 258Z",{"f":"acciaio","n":"Corpo"}],
+  ["r",50,192,10,72,{"f":"chiaro","n":"Riflesso"}],
+  ["d","M36 262H220C219 269 213 274 204 274H52C43 274 37 269 36 262Z",{"f":"scuro","n":"Fondo"}],
+  ["d","M36 200H14V222H36",{"s":"manico","sp":9,"n":"Manico piccolo"}],
+  ["liv","Testi"],
+  ["t",72,216,140,"Aprire piano",{"f":"plexs","v":"sb","c":46,"al":"c","n":"Scritta sulla pentola"}],
+  ["t",18,294,261,"Prima che fischi",{"f":"plexs","v":"b","adatta":1,"max":104,"col":"crema","n":"Titolo"}],
+  ["t",18,342,126,"Tre giorni per infermiere, maestre, madri e capicantiere. Il primo si dorme, il secondo si sta zitti, il terzo si ricomincia a parlare.",{"f":"plexs","c":21,"il":30,"col":"crema"}],
+  ["t",160,342,119,"*Da venerdì 19 a domenica\n21 maggio 2028*\nCasa del Passo, Castelmora alta\n140 euro, 000 000 0000",{"f":"plexs","c":21,"il":30,"col":"giallo","n":"Data"}]
+ ]
+}

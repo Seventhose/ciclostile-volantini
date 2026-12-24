@@ -1,0 +1,26 @@
+{
+ "id": "at-25",
+ "nome": "Cattedra libera",
+ "area": "at",
+ "idea": "Una sedia grande quanto il foglio, vista di fronte e vuota: lo schienale porta il titolo e fra le gambe c’è il bando",
+ "formato": "A5",
+ "colori": {"carta":"#2f55c7","crema":"#fdebc8","ombra":"#d9a968","nero":"#13214f","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sedia"],
+  ["r",24,6,8,100,{"f":"ombra","n":"Montante"}],
+  ["r",116,6,8,100,{"f":"ombra","n":"Montante"}],
+  ["d","M24 16Q74 9 124 16V70Q74 64 24 70Z",{"f":"crema","n":"Schienale"}],
+  ["d","M34 118H40V186H34ZM108 118H114V186H108Z",{"f":"ombra","n":"Gambe dietro"}],
+  ["d","M26 102H122L138 118H10Z",{"f":"crema","n":"Seduta"}],
+  ["r",10,118,128,7,{"f":"ombra","n":"Bordo"}],
+  ["r",12,125,9,90,{"f":"crema","n":"Gamba"}],
+  ["r",127,125,9,90,{"f":"crema","n":"Gamba"}],
+  ["liv","Testi"],
+  ["t",34,23,80,"Cattedra\nlibera",{"f":"dmserif","c":47,"il":46,"al":"c","n":"Titolo"}],
+  ["t",30,108,88,"Diritto canonico, 60 ore l’anno",{"f":"dmserif","c":16,"al":"c"}],
+  ["t",46,134,58,"Serve il dottorato\ne la voglia di spiegare.\nIncarico di tre anni.",{"f":"atkinson","c":12,"il":17,"al":"c","col":"bianco"}],
+  ["t",42,157,64,"entro venerdì\n28 aprile 2028",{"f":"dmserif","c":24,"il":27,"al":"c","col":"crema","n":"Scadenza"}],
+  ["t",42,183,64,"Segreteria di Teologia\nvia dei Chierici 2, Castelmora\nbandi@facolta.example",{"f":"atkinson","c":11.5,"il":16,"al":"c","col":"bianco"}]
+ ]
+}

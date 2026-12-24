@@ -1,0 +1,19 @@
+{
+ "id": "cs-07",
+ "nome": "Biblioteca di notte",
+ "area": "cs",
+ "idea": "La facciata della biblioteca al buio: le finestre accese disegnano un libro aperto",
+ "formato": "A5",
+ "colori": {"carta":"#121d33","muro":"#1d2d4f","spenta":"#2b3f69","luce":"#ffce57","crema":"#fff1d0"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Facciata"],
+  ["r",12,10,124,119,{"f":"muro"}],
+  ["d","M17.6,15.4h6.8v9h-6.8zM28.2,15.4h6.8v9h-6.8zM38.8,15.4h6.8v9h-6.8zM49.4,15.4h6.8v9h-6.8zM60,15.4h6.8v9h-6.8zM70.6,15.4h6.8v9h-6.8zM81.2,15.4h6.8v9h-6.8zM91.8,15.4h6.8v9h-6.8zM102.4,15.4h6.8v9h-6.8zM113,15.4h6.8v9h-6.8zM123.6,15.4h6.8v9h-6.8zM17.6,27.8h6.8v9h-6.8zM60,27.8h6.8v9h-6.8zM70.6,27.8h6.8v9h-6.8zM81.2,27.8h6.8v9h-6.8zM123.6,27.8h6.8v9h-6.8zM28.2,40.2h6.8v9h-6.8zM38.8,40.2h6.8v9h-6.8zM49.4,40.2h6.8v9h-6.8zM70.6,40.2h6.8v9h-6.8zM91.8,40.2h6.8v9h-6.8zM102.4,40.2h6.8v9h-6.8zM113,40.2h6.8v9h-6.8zM28.2,52.6h6.8v9h-6.8zM38.8,52.6h6.8v9h-6.8zM49.4,52.6h6.8v9h-6.8zM60,52.6h6.8v9h-6.8zM81.2,52.6h6.8v9h-6.8zM91.8,52.6h6.8v9h-6.8zM102.4,52.6h6.8v9h-6.8zM113,52.6h6.8v9h-6.8zM28.2,65h6.8v9h-6.8zM38.8,65h6.8v9h-6.8zM49.4,65h6.8v9h-6.8zM60,65h6.8v9h-6.8zM81.2,65h6.8v9h-6.8zM91.8,65h6.8v9h-6.8zM102.4,65h6.8v9h-6.8zM113,65h6.8v9h-6.8zM28.2,77.4h6.8v9h-6.8zM38.8,77.4h6.8v9h-6.8zM49.4,77.4h6.8v9h-6.8zM60,77.4h6.8v9h-6.8zM81.2,77.4h6.8v9h-6.8zM91.8,77.4h6.8v9h-6.8zM102.4,77.4h6.8v9h-6.8zM113,77.4h6.8v9h-6.8zM28.2,89.8h6.8v9h-6.8zM60,89.8h6.8v9h-6.8zM81.2,89.8h6.8v9h-6.8zM113,89.8h6.8v9h-6.8zM38.8,102.2h6.8v9h-6.8zM49.4,102.2h6.8v9h-6.8zM91.8,102.2h6.8v9h-6.8zM102.4,102.2h6.8v9h-6.8zM17.6,114.6h6.8v9h-6.8zM28.2,114.6h6.8v9h-6.8zM38.8,114.6h6.8v9h-6.8zM49.4,114.6h6.8v9h-6.8zM60,114.6h6.8v9h-6.8zM70.6,114.6h6.8v9h-6.8zM81.2,114.6h6.8v9h-6.8zM91.8,114.6h6.8v9h-6.8zM102.4,114.6h6.8v9h-6.8zM113,114.6h6.8v9h-6.8zM123.6,114.6h6.8v9h-6.8z",{"f":"spenta","n":"Finestre spente"}],
+  ["d","M28.2,27.8h6.8v9h-6.8zM38.8,27.8h6.8v9h-6.8zM49.4,27.8h6.8v9h-6.8zM91.8,27.8h6.8v9h-6.8zM102.4,27.8h6.8v9h-6.8zM113,27.8h6.8v9h-6.8zM17.6,40.2h6.8v9h-6.8zM60,40.2h6.8v9h-6.8zM81.2,40.2h6.8v9h-6.8zM123.6,40.2h6.8v9h-6.8zM17.6,52.6h6.8v9h-6.8zM70.6,52.6h6.8v9h-6.8zM123.6,52.6h6.8v9h-6.8zM17.6,65h6.8v9h-6.8zM70.6,65h6.8v9h-6.8zM123.6,65h6.8v9h-6.8zM17.6,77.4h6.8v9h-6.8zM70.6,77.4h6.8v9h-6.8zM123.6,77.4h6.8v9h-6.8zM17.6,89.8h6.8v9h-6.8zM38.8,89.8h6.8v9h-6.8zM49.4,89.8h6.8v9h-6.8zM70.6,89.8h6.8v9h-6.8zM91.8,89.8h6.8v9h-6.8zM102.4,89.8h6.8v9h-6.8zM123.6,89.8h6.8v9h-6.8zM17.6,102.2h6.8v9h-6.8zM28.2,102.2h6.8v9h-6.8zM60,102.2h6.8v9h-6.8zM70.6,102.2h6.8v9h-6.8zM81.2,102.2h6.8v9h-6.8zM113,102.2h6.8v9h-6.8zM123.6,102.2h6.8v9h-6.8z",{"f":"luce","n":"Finestre accese"}],
+  ["liv","Testi"],
+  ["t",12,140,124,"Aperti fino\na mezzanotte",{"f":"plexs","v":"b","c":35,"il":37,"col":"crema"}],
+  ["t",12,174,66,"Dal 31 maggio al 9 luglio 2027, dal lunedì al venerdì, la sala studio resta aperta la sera.",{"f":"plexs","c":12.5,"il":17,"col":"crema"}],
+  ["t",88,174,50,"*Biblioteca civica*\nvia Lunga 38\ntè gratis dopo le 22",{"f":"plexs","c":12.5,"il":17,"col":"luce"}]
+ ]
+}

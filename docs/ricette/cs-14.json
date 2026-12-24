@@ -1,0 +1,19 @@
+{
+ "id": "cs-14",
+ "nome": "Il segnalibro",
+ "area": "cs",
+ "idea": "Un nastro rosso largo scende dal bordo alto e taglia il foglio, fermo alla pagina dove il lettore ha smesso",
+ "formato": "A5",
+ "colori": {"carta":"#0f4a3c","rosso":"#e23b22","crema":"#f7ecd4","nero":"#0b2c24"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Nastro"],
+  ["d","M96 -3H136V176L116 160L96 176Z",{"f":"rosso","n":"Nastro"}],
+  ["liv","Testi"],
+  ["t",12,14,80,"Riprendi\nda dove eri\nrimasto",{"f":"spectral","v":"b","c":45,"il":48,"col":"crema","n":"Titolo"}],
+  ["t",96,137,40,"pagina 47",{"f":"spectral","v":"b","c":17,"al":"c","col":"crema"}],
+  ["t",12,88,76,"Il gruppo di chi non ha finito il romanzo. Proust, Musil, Tolstoj, quello che vuoi: ognuno porta il suo, legge per un’ora in compagnia e racconta dove si era fermato.",{"f":"spectral","c":13.5,"il":19,"col":"crema"}],
+  ["t",12,155,76,"Dieci mercoledì\ndal 6 ottobre 2027\nalle ore 21",{"f":"spectral","v":"b","c":17,"il":22,"col":"crema","n":"Data"}],
+  ["t",12,188,124,"Centro studi di Castelmora, via Lunga 40\nLibero, senza iscrizione e senza interrogazioni",{"f":"spectral","c":13,"il":18,"col":"crema"}]
+ ]
+}

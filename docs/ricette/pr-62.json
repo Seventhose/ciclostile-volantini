@@ -1,0 +1,32 @@
+{
+ "id": "pr-62",
+ "nome": "Il tavolo che balla",
+ "area": "pr",
+ "idea": "La gamba di un tavolo e, sotto, il foglio piegato in quattro che lo tiene fermo: il volantino può fare davvero quel lavoro fino all’arrivo del restauratore",
+ "formato": "A4",
+ "colori": {"carta":"#a9bfa0","legno":"#7b3f1d","luce":"#9c5a30","piano":"#5b2c12","terra":"#d9774b","fuga":"#c0623a","bianco":"#fffdf5","nero":"#23180f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pavimento"],
+  ["r",-3,232,216,68,{"f":"terra"}],
+  ["d","M-3 246H213M24 232L6 246M84 232L74 246M206 232L213 243",{"s":"fuga","sp":1,"n":"Fughe"}],
+  ["liv","Tavolo"],
+  ["d","M-3 26L213 26L213 60L-3 60Z",{"f":"legno","n":"Fascia"}],
+  ["r",-3,-3,216,31,{"f":"piano","n":"Piano"}],
+  ["d","M158 26L180 26L180 72L173 78C173 82 179 84 179 88C179 92 172 94 171 98C182 116 182 136 172 158C169 168 168 178 170 188C176 190 177 195 172 198C178 206 177 216 169 222L169 224L158 224L147 224L147 222C139 216 138 206 144 198C139 195 140 190 146 188C148 178 147 168 144 158C134 136 134 116 145 98C144 94 137 92 137 88C137 84 143 82 143 78L136 72L136 26L158 26Z",{"f":"luce","n":"Gamba tornita"}],
+  ["r",144,78,28,1.2,{"f":"piano","n":"Anello"}],
+  ["r",145.5,96,25,1.2,{"f":"piano","n":"Anello"}],
+  ["r",146.5,188,23,1.2,{"f":"piano","n":"Anello"}],
+  ["r",144.5,198,27,1.2,{"f":"piano","n":"Anello"}],
+  ["liv","Zeppa"],
+  ["d","M136 224.6L176 223.5L178 226.2L138 227.6Z",{"f":"bianco","n":"Foglio piegato"}],
+  ["d","M134 228.2L178 226.9L180 230L136 232Z",{"f":"bianco","n":"Foglio piegato"}],
+  ["d","M136 224.6Q131 228 136 232",{"s":"bianco","sp":2,"n":"Piega"}],
+  ["liv","Testi"],
+  ["t",14,82,120,"Balla?",{"f":"marcellus","c":104,"n":"Titolo"}],
+  ["t",14,124,104,"Pieghi questo foglio in quattro\ne lo metta sotto la gamba più corta.\nTiene fino a venerdì. Poi passo io.",{"f":"alegreya","c":19,"il":27}],
+  ["t",14,170,104,"Tavoli, sedie, cassetti che si incastrano,\nante che non chiudono.",{"f":"alegreya","c":16,"il":23}],
+  ["t",14,258,92,"*Guido Salvadei, mobili riparati*\nvicolo della Pialla 1, Castelmora",{"f":"alegreya","c":17,"il":24}],
+  ["t",120,258,76,"giri a domicilio il venerdì, 14-19\n000 000 0000",{"f":"alegreya","c":17,"il":24}]
+ ]
+}

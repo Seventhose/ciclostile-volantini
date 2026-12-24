@@ -1,0 +1,27 @@
+{
+ "id": "at-38",
+ "nome": "Senza guanti",
+ "area": "at",
+ "idea": "Un guanto bianco di cotone, enorme e vuoto, pende dal bordo alto: i manoscritti si toccano a mani nude, e il guanto resta appeso",
+ "formato": "A5",
+ "colori": {"carta":"#5a1530","bianco":"#fbf6ec","piega":"#cdbfb4","rosa":"#ffc2b0","nero":"#2a0a16"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Guanto"],
+  ["d","M44 -3H104V14C108 24 110 40 110 62V84H40V58C40 40 41 24 44 14Z",{"f":"bianco","n":"Dorso del guanto"}],
+  ["l",48.7,78,46,112,{"s":"bianco","tondo":1,"n":"Dito","sp":17}],
+  ["l",66.2,80,65,124,{"s":"bianco","tondo":1,"n":"Dito","sp":17}],
+  ["l",83.8,80,85,121,{"s":"bianco","tondo":1,"n":"Dito","sp":17}],
+  ["l",101.3,78,105,108,{"s":"bianco","tondo":1,"n":"Dito","sp":17}],
+  ["l",100,44,127,74,{"s":"bianco","tondo":1,"n":"Dito","sp":18}],
+  ["liv","Cuciture"],
+  ["l",56.4,30,54.8,66,{"s":"piega","sp":1.1,"tondo":1}],
+  ["l",74,30,74,66,{"s":"piega","sp":1.1,"tondo":1}],
+  ["l",91.6,30,93.2,66,{"s":"piega","sp":1.1,"tondo":1}],
+  ["r",44,11,60,1.1,{"f":"piega","n":"Orlo"}],
+  ["liv","Testi"],
+  ["t",12,143,124,"Senza guanti",{"f":"dmserif","adatta":1,"max":62,"col":"bianco","n":"Titolo"}],
+  ["t",12,166,60,"Mani lavate e asciutte bastano: il cotone toglie il tatto e strappa le pagine. Un pomeriggio per imparare a sfogliare un codice.",{"f":"sserif","c":12,"il":16.5,"col":"bianco"}],
+  ["t",78,166,62,"*Giovedì 18 novembre 2027*\nore 15, sala manoscritti\nFacoltà di Teologia\nvia dei Chierici 2, Castelmora\nOtto posti: 000 000 0000",{"f":"sserif","c":12,"il":16.5,"col":"rosa","n":"Data"}]
+ ]
+}

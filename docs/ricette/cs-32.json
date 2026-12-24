@@ -1,0 +1,23 @@
+{
+ "id": "cs-32",
+ "nome": "Il pesciolino d’argento",
+ "area": "cs",
+ "idea": "La lepisma che vive dietro gli scaffali, grande come un gatto: mangia la colla delle rilegature, e chi ha libri in casa l’ha già vista scappare",
+ "formato": "A5",
+ "colori": {"carta":"#123b3a","argento":"#cbd6d2","scuro":"#8fa39e","crema":"#fdf3dc","nero":"#fdf3dc"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Lepisma"],
+  ["d","M-5 3C-14 -10 -20 -22 -42 -26M5 3C10 -10 4 -20 22 -34M0 100C1 120 -2 136 2 160M-3 98C-10 116 -26 126 -44 134M3 98C10 116 26 122 42 124",{"x":124,"y":41,"rot":78,"sx":1.2,"s":"argento","sp":1,"tondo":1,"n":"Antenne e code"}],
+  ["d","M-12 18L-25 13L-31 20M12 18L25 13L31 20M-14 29L-28 31L-33 40M14 29L28 31L33 40M-14 40L-26 48L-29 58M14 40L26 48L29 58",{"x":124,"y":41,"rot":78,"sx":1.2,"s":"scuro","sp":1.4,"tondo":1,"n":"Zampe"}],
+  ["d","M0 -1C8 -1 12 4 14 13C17 22 17 32 15 46C12 68 7 88 3.4 102L0 104L-3.4 102C-7 88 -12 68 -15 46C-17 32 -17 22 -14 13C-12 4 -8 -1 0 -1Z",{"x":124,"y":41,"rot":78,"sx":1.2,"f":"argento","n":"Corpo"}],
+  ["d","M-17.4,12Q0 18 17.4,12M-17.4,18.86Q0 24.86 17.4,18.86M-17.4,25.64Q0 31.64 17.4,25.64M-17.4,32.34Q0 38.34 17.4,32.34M-16.16,38.96Q0 44.96 16.16,38.96M-14.92,45.5Q0 51.5 14.92,45.5M-13.68,51.96Q0 57.96 13.68,51.96M-12.44,58.34Q0 64.34 12.44,58.34M-11.2,64.64Q0 70.64 11.2,64.64M-9.96,70.86Q0 76.86 9.96,70.86M-8.72,77Q0 83 8.72,77M-7.48,83.06Q0 89.06 7.48,83.06M-6.24,89.04Q0 95.04 6.24,89.04",{"x":124,"y":41,"rot":78,"sx":1.2,"s":"carta","sp":0.9,"n":"Scaglie"}],
+  ["e",130,36.6,1.3,{"f":"carta","n":"Occhio"}],
+  ["e",127.2,47,1.3,{"f":"carta","n":"Occhio"}],
+  ["liv","Testi"],
+  ["t",12,104,124,"Il pesciolino\nche mangia i libri",{"f":"alegreya","v":"b","c":43,"il":44,"n":"Titolo"}],
+  ["t",12,143,58,"Si chiama lepisma, esce di notte e va matto per la colla delle rilegature. Come tenerlo lontano dai libri di casa senza veleni.",{"f":"alegreya","c":13,"il":18}],
+  ["t",80,143,56,"*Sabato 16 ottobre 2027*\ndalle 15 alle 17.30\nCentro studi, via Lunga 40\nCastelmora",{"f":"alegreya","c":13,"il":18,"n":"Data"}],
+  ["t",12,189,124,"Portate un libro rosicchiato: lo guardiamo insieme alla restauratrice.",{"f":"alegreya","v":"i","c":13}]
+ ]
+}

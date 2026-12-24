@@ -1,0 +1,24 @@
+{
+ "id": "mu-13",
+ "nome": "Crescendo",
+ "area": "mu",
+ "idea": "La parola crescendo cresce davvero, lettera dopo lettera, da un sussurro a una O che riempie il foglio",
+ "formato": "DLo",
+ "colori": {"carta":"#3b0d2c","arancio":"#ff8a4c","nero":"#1c0515","crema":"#ffe9dc"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",11,71.84,4.69,"c",{"f":"dmserif","c":20,"col":"arancio","n":"Titolo"}],
+  ["t",14.48,70.01,5.61,"r",{"f":"dmserif","c":27.88,"col":"arancio","n":"Titolo"}],
+  ["t",18.83,67.45,8.37,"e",{"f":"dmserif","c":38.86,"col":"arancio","n":"Titolo"}],
+  ["t",25.79,63.88,9.84,"s",{"f":"dmserif","c":54.18,"col":"arancio","n":"Titolo"}],
+  ["t",34.13,58.91,14.93,"c",{"f":"dmserif","c":75.52,"col":"arancio","n":"Titolo"}],
+  ["t",47.27,51.99,20.98,"e",{"f":"dmserif","c":105.28,"col":"arancio","n":"Titolo"}],
+  ["t",66.12,42.33,32.74,"n",{"f":"dmserif","c":146.76,"col":"arancio","n":"Titolo"}],
+  ["t",96.05,28.86,44.81,"d",{"f":"dmserif","c":204.58,"col":"arancio","n":"Titolo"}],
+  ["t",137.38,10.09,59.04,"o",{"f":"dmserif","c":285.19,"col":"arancio","n":"Titolo"}],
+  ["t",12,11,100,"Dodici cori di bambini, uno dopo l’altro.\nAlla fine cantano tutti insieme:\nduecentosei voci.",{"f":"atkinson","c":13,"il":18,"col":"crema"}],
+  ["t",12,34.5,56,"Domenica 7 maggio\n2028, ore 16",{"f":"atkinson","v":"b","c":16,"il":20,"col":"arancio","n":"Data"}],
+  ["t",12,87,186,"Teatro Comunale di Castelmora, via Garibaldi 1. Ingresso libero, i nonni davanti.",{"f":"atkinson","c":12,"col":"crema"}]
+ ]
+}

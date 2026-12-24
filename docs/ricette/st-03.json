@@ -1,0 +1,21 @@
+{
+ "id": "st-03",
+ "nome": "Chiedimi di",
+ "area": "st",
+ "idea": "Il cartellino da convegno è un fumetto: oltre al nome dice di che cosa attaccare discorso",
+ "formato": "TE",
+ "colori": {"carta":"#ff7a59","bianco":"#ffffff","nero":"#1d1a2b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Foro"],
+  ["d","M22,5H33A1.5,1.5,0,0,1,34.5,6.5V6.5A1.5,1.5,0,0,1,33,8H22A1.5,1.5,0,0,1,20.5,6.5V6.5A1.5,1.5,0,0,1,22,5Z",{"f":"bianco","n":"Foro"}],
+  ["liv","Fumetto"],
+  ["d","M10,13H45A5,5,0,0,1,50,18V47A5,5,0,0,1,45,52H10A5,5,0,0,1,5,47V18A5,5,0,0,1,10,13Z",{"f":"bianco","n":"Fumetto"}],
+  ["d","M12 50H25L12 61Z",{"f":"bianco","n":"Coda"}],
+  ["liv","Testi"],
+  ["t",9,18,37,"chiedimi di",{"f":"plex","c":10}],
+  ["t",9,25.5,38,"codici\nminiati",{"f":"plex","v":"b","c":27,"il":30,"n":"Titolo"}],
+  ["t",7,64.5,43,"Livia Sartori",{"f":"plex","v":"b","c":17,"n":"Nome"}],
+  ["t",7,73,43,"Istituto di San Girolamo\nXII Giornate del libro antico",{"f":"plex","v":"sb","c":8.5,"il":11.5}]
+ ]
+}

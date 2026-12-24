@@ -1,0 +1,20 @@
+{
+ "id": "af-57",
+ "nome": "La linea che piace",
+ "area": "af",
+ "idea": "La linea a esse che Hogarth chiuse in una piramide di vetro sul frontespizio della sua Analisi della bellezza: né dritta né troppo curva",
+ "formato": "A6",
+ "colori": {"carta":"#b51f35","crema":"#ffeccd","rosa":"#f08c8c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Piramide"],
+  ["d","M52.5 8L95 92H10Z",{"s":"rosa","sp":1,"n":"Piramide"}],
+  ["d","M52.5 8L70 92",{"s":"rosa","sp":1,"n":"Spigolo"}],
+  ["liv","Linea"],
+  ["d","M36.89 85.49L40.38 86.31L43.71 86.91L46.86 87.29L49.85 87.47L52.65 87.45L55.28 87.24L57.73 86.84L60 86.25L62.08 85.48L63.97 84.53L65.66 83.38L67.13 82.04L68.36 80.51L69.31 78.8L69.97 76.93L70.31 74.93L70.32 72.85L70 70.7L69.35 68.53L68.38 66.33L67.11 64.14L65.52 61.95L63.62 59.77L61.41 57.62L58.89 55.49L56.05 53.4L51.95 59.8L54.56 61.43L56.86 63.06L58.86 64.68L60.56 66.29L61.98 67.85L63.12 69.37L64 70.84L64.64 72.23L65.05 73.56L65.25 74.82L65.25 76.02L65.05 77.19L64.64 78.34L64.01 79.46L63.13 80.55L62 81.59L60.6 82.55L58.94 83.41L57.02 84.15L54.86 84.75L52.45 85.19L49.81 85.46L46.95 85.53L43.88 85.41L40.59 85.07L37.11 84.51ZM56.05 53.4L53.96 52.13L52.08 50.84L50.4 49.53L48.92 48.22L47.63 46.91L46.52 45.61L45.6 44.34L44.85 43.09L44.27 41.89L43.84 40.73L43.56 39.62L43.43 38.56L43.43 37.55L43.57 36.6L43.84 35.69L44.26 34.82L44.83 34L45.58 33.24L46.49 32.56L47.6 31.96L48.88 31.48L50.35 31.13L51.99 30.93L53.8 30.9L55.77 31.05L57.9 31.39L58.1 30.61L55.97 30L53.93 29.58L52.01 29.34L50.18 29.29L48.46 29.41L46.84 29.72L45.33 30.2L43.94 30.86L42.68 31.7L41.57 32.71L40.63 33.9L39.87 35.23L39.32 36.7L38.98 38.27L38.85 39.93L38.94 41.66L39.26 43.44L39.79 45.26L40.53 47.1L41.5 48.95L42.69 50.81L44.09 52.66L45.72 54.49L47.57 56.3L49.65 58.07L51.95 59.8Z",{"f":"crema","s":"crema","sp":0.8,"tondo":1,"n":"Linea della bellezza"}],
+  ["liv","Testi"],
+  ["t",9,99,87,"La linea che piace",{"f":"baskerville","adatta":1,"max":40,"al":"c","col":"crema","n":"Titolo"}],
+  ["t",9,111,87,"William Hogarth, 1753: la bellezza\nè una curva che cambia idea una volta sola.",{"f":"baskerville","v":"i","c":10,"il":14,"al":"c","col":"crema"}],
+  ["t",9,125,87,"Seminario di estetica con matita\nmartedì 9 novembre 2027, ore 15\naula Zeta, Castelmora",{"f":"baskerville","c":10.5,"il":14.5,"al":"c","col":"crema","n":"Data"}]
+ ]
+}

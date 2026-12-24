@@ -1,0 +1,21 @@
+{
+ "id": "at-49",
+ "nome": "Torno a studiare",
+ "area": "at",
+ "idea": "Un paio di occhiali da lettura largo quanto il foglio: è attraverso quelle lenti che si riaprono i libri dopo i sessanta",
+ "formato": "A5o",
+ "colori": {"carta":"#f4a7a0","montatura":"#5b1a2b","lente":"#fff8ef","nero":"#4a1424"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Occhiali"],
+  ["d","M12 46L-3 38M198 46L213 38",{"s":"montatura","sp":9,"n":"Stanghetta"}],
+  ["d","M92 47Q105 35 118 47",{"s":"montatura","sp":7,"n":"Ponte"}],
+  ["d","M12 34Q12,16,33,16H73Q94,16,94,34V50Q94,86,53,86Q12,86,12,50Z",{"f":"lente","s":"montatura","sp":7,"n":"Lente"}],
+  ["d","M116 34Q116,16,137,16H177Q198,16,198,34V50Q198,86,157,86Q116,86,116,50Z",{"f":"lente","s":"montatura","sp":7,"n":"Lente"}],
+  ["liv","Testi"],
+  ["t",18,40,70,"Torno",{"f":"fraunces","v":"b","c":50,"al":"c","n":"Titolo"}],
+  ["t",125,41.4,64,"a studiare",{"f":"fraunces","v":"b","adatta":1,"max":50,"al":"c","n":"Titolo"}],
+  ["t",12,101,90,"Corsi di teologia per chi ha più di sessant’anni e finalmente ha tempo. Niente esami, caratteri grandi, si può interrompere per fare domande.",{"f":"fraunces","c":14,"il":20}],
+  ["t",116,101,84,"*Ogni giovedì, dalle 10 alle 11.30*\ndal 7 ottobre 2027 al 25 maggio 2028\nFacoltà di Teologia, aula 1\nvia dei Chierici 2, Castelmora\n90 euro l’anno",{"f":"fraunces","c":13,"il":19,"n":"Data"}]
+ ]
+}

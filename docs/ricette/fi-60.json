@@ -1,0 +1,27 @@
+{
+ "id": "fi-60",
+ "nome": "L’anello di Gige",
+ "area": "fi",
+ "idea": "Una telecamera di sorveglianza che guarda dall’altra parte: è l’anello di Gige oggi, che cosa faresti se nessuno ti vedesse",
+ "formato": "A4",
+ "colori": {"carta":"#332c93","nero":"#15113f","bianco":"#f4f2ff","grigio":"#a8a3dd","rosso":"#ff5a3d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Staffa"],
+  ["r",186,8,27,62,{"f":"grigio","n":"Piastra"}],
+  ["d","M190 39H150V66",{"s":"grigio","sp":11,"n":"Braccio"}],
+  ["liv","Telecamera"],
+  ["d","M30.25 79.33L160.98 41.84C166.11 40.37 169.41 42.2 170.88 47.33L180.8 81.93C182.27 87.06 180.44 90.36 175.32 91.83L44.58 129.31Z",{"f":"bianco","n":"Corpo"}],
+  ["d","M14.59 75.5L145.32 38.01L148.08 47.62L17.34 85.11Z",{"f":"grigio","n":"Tettuccio"}],
+  ["d","M19.27 84.56L42.34 77.94L55.57 124.08L32.5 130.7Z",{"f":"nero","n":"Frontale"}],
+  ["d","M19.15 109.56C16.57 100.53 17.48 92.35 21.2 91.29C24.91 90.22 30.02 96.67 32.61 105.7C35.2 114.72 34.28 122.9 30.57 123.97C26.85 125.03 21.74 118.58 19.15 109.56Z",{"f":"grigio","n":"Obiettivo"}],
+  ["d","M20.11 109.28C18.59 103.97 19.08 99.17 21.2 98.57C23.33 97.96 26.28 101.77 27.8 107.08C29.33 112.39 28.84 117.18 26.72 117.79C24.59 118.4 21.64 114.59 20.11 109.28Z",{"f":"nero","n":"Lente"}],
+  ["d","M58.96 112.71C58.42 110.79 59.52 108.8 61.43 108.25C63.34 107.7 65.34 108.81 65.89 110.72C66.43 112.63 65.33 114.63 63.42 115.17C61.51 115.72 59.51 114.62 58.96 112.71Z",{"f":"rosso","n":"Spia"}],
+  ["d","M128.88 82.25L163.48 72.33M130.53 88.02L165.14 78.1M132.19 93.79L166.79 83.87",{"s":"grigio","sp":1.6,"n":"Feritoie"}],
+  ["liv","Testi"],
+  ["t",14,142,182,"Adesso non\nti vede nessuno",{"f":"oswald","v":"b","adatta":1,"max":82,"il":1.14,"col":"bianco","n":"Titolo"}],
+  ["t",14,212,182,"E tu, che cosa fai?",{"f":"oswald","c":30,"col":"rosso"}],
+  ["t",14,238,88,"Nella Repubblica un pastore trova un anello che rende invisibili, e in poco tempo si prende un regno. Platone chiede se noi faremmo meglio.",{"f":"oswald","c":14.5,"il":21,"col":"bianco"}],
+  ["t",116,238,80,"*Giovedì 9 marzo 2028, ore 18*\nParcheggio coperto Porta Nuova, piano -2\nviale delle Mura 1, Castelmora\nTelefoni spenti, luci anche",{"f":"oswald","c":14.5,"il":21,"col":"bianco"}]
+ ]
+}

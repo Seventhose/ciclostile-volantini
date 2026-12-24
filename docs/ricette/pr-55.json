@@ -1,0 +1,19 @@
+{
+ "id": "pr-55",
+ "nome": "Apparecchi acustici, eh?",
+ "area": "pr",
+ "idea": "Una frase detta normale, piccola, e la risposta enorme: è la scena di tutte le case in cui qualcuno sente poco e non lo dice",
+ "formato": "A5",
+ "colori": {"carta":"#ffffff","verde":"#00795a","nero":"#122620"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,15,124,"Nonno, è pronto in tavola.",{"f":"plexs","c":15,"n":"Battuta"}],
+  ["t",8,47,132,"Eh?",{"f":"plexs","v":"b","adatta":1,"col":"verde","sp":-30,"n":"Titolo"}],
+  ["t",12,126,124,"Di solito se ne accorgono prima gli altri",{"f":"plexs","v":"sb","c":16.5}],
+  ["t",12,145,67,"La prova dell’udito dura\nventi minuti e non costa niente.\nSe serve un apparecchio, lo si tiene\nun mese e poi si decide.",{"f":"plexs","c":11.5,"il":16.5}],
+  ["t",84,145,56,"*Centro acustico Lodigiani*\nviale della Stazione 20\nCastelmora\nda lunedì a venerdì, 9-12.30",{"f":"plexs","c":11.5,"il":16.5,"n":"Luogo"}],
+  ["t",12,183,124,"000 000 0000",{"f":"plexs","v":"b","c":25,"col":"verde","n":"Telefono"}],
+  ["t",12,194.5,124,"Rispondiamo parlando piano, ma forte.",{"f":"plexs","c":11.5}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "cs-50",
+ "nome": "Turno di notte",
+ "area": "cs",
+ "idea": "Un pipistrello largo quanto il foglio: a Coimbra vive nella biblioteca antica e di notte mangia gli insetti che mangiano i libri",
+ "formato": "A5",
+ "colori": {"carta":"#ff9b85","nero":"#1c1230","giallo":"#ffe27a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pipistrello"],
+  ["d","M0 6L3.4 6C4.4 0 6 -5 9 -10C12 -3 12 4 11 10C11 13 12 16 14 19C24 8 34 4 45 -9C46 -12 49 -12 50 -8C62 0 74 16 82 40C74 35 65 36 60 47C53 38 43 39 37 51C31 45 22 47 17 58C13 68 6 74 0 79C-6 74 -13 68 -17 58C-22 47 -31 45 -37 51C-43 39 -53 38 -60 47C-65 36 -74 35 -82 40C-74 16 -62 0 -50 -8C-49 -12 -46 -12 -45 -9C-34 4 -24 8 -14 19C-12 16 -11 13 -11 10C-12 4 -12 -3 -9 -10C-6 -5 -4.4 0 -3.4 6L0 6Z",{"x":74,"y":24,"f":"nero","n":"Pipistrello"}],
+  ["d","M-48,-6C-54,10,-58,28,-60,44M-48,-6C-44,14,-40,34,-37,48M48,-6C54,10,58,28,60,44M48,-6C44,14,40,34,37,48",{"x":74,"y":24,"s":"carta","sp":0.8,"n":"Dita"}],
+  ["e",69.8,38,1.5,{"f":"giallo","n":"Occhio"}],
+  ["e",78.2,38,1.5,{"f":"giallo","n":"Occhio"}],
+  ["liv","Testi"],
+  ["t",12,113,124,"Turno di notte",{"f":"dmserif","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",12,138,59,"Nella biblioteca Joanina di Coimbra i pipistrelli mangiano tarli e farfalline, e la sera i tavoli si coprono con teli di cuoio. Ne parla un naturalista.",{"f":"spectral","v":"sb","c":12.5,"il":17.5}],
+  ["t",80,138,57,"Sabato 13 maggio 2028\nore 21, Centro studi\nvia Lunga 40, Castelmora",{"f":"spectral","v":"sb","c":12.5,"il":17.5,"n":"Data"}],
+  ["t",80,163,57,"Alle 22.30 tutti in giardino\nad ascoltarli.",{"f":"spectral","v":"sb","c":12.5,"il":17.5}]
+ ]
+}

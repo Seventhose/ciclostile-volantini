@@ -1,0 +1,26 @@
+{
+ "id": "la-24",
+ "nome": "Magister, minister",
+ "area": "la",
+ "idea": "Una pila stilo larga quanto il foglio: magister viene da magis, più, e minister da minus, meno, e i due poli sono già scritti sopra",
+ "formato": "DLo",
+ "colori": {"carta":"#19b3a6","rame":"#e58a3c","nero":"#17181c","bianco":"#fff8ea","metallo":"#d5dadd"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pila"],
+  ["r",192,24,9,18,{"f":"metallo","n":"Polo positivo"}],
+  ["r",10,9,4,48,{"f":"metallo","n":"Polo negativo"}],
+  ["r",13,9,180,48,{"f":"nero","n":"Pila"}],
+  ["r",112,9,81,48,{"f":"rame","n":"Fascia di rame"}],
+  ["liv","Segni"],
+  ["r",20,31,13,4,{"f":"bianco","n":"Meno"}],
+  ["r",173,31,13,4,{"f":"nero","n":"Più"}],
+  ["r",177.5,26.5,4,13,{"f":"nero","n":"Più"}],
+  ["liv","Testi"],
+  ["t",39,26,70,"minister",{"f":"jost","v":"b","adatta":1,"max":46,"col":"bianco","n":"Titolo"}],
+  ["t",118,26,52,"magister",{"f":"jost","v":"b","adatta":1,"max":46,"n":"Titolo"}],
+  ["t",9,65,84,"Magis vuol dire più, minus vuol dire meno.\nPer i Romani il maestro stava sopra e il ministro\nserviva a tavola. Lezione unica di parole latine.",{"f":"jost","v":"m","c":11,"il":15.5}],
+  ["t",118,65,82,"*Lunedì 17 gennaio 2028, ore 21*\nSala consiliare, piazza del Grano 1\nCastelmora. Sono invitati i ministri.",{"f":"jost","v":"m","c":11,"il":15.5,"n":"Data"}]
+ ]
+}

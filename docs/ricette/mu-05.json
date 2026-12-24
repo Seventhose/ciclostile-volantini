@@ -1,0 +1,28 @@
+{
+ "id": "mu-05",
+ "nome": "Concerto di campane",
+ "area": "mu",
+ "idea": "Una campana sola, grande, e le onde del suono che escono dal foglio: il suono si vede da lontano",
+ "formato": "A5",
+ "colori": {"carta":"#a9cbd6","bronzo":"#6b4a1e","nero":"#16272e","crema":"#fbf6e6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Onde"],
+  ["e",74,74,42,{"s":"crema","sp":2.6}],
+  ["e",74,74,55,{"s":"crema","sp":2.38}],
+  ["e",74,74,68,{"s":"crema","sp":2.16}],
+  ["e",74,74,81,{"s":"crema","sp":1.94}],
+  ["e",74,74,94,{"s":"crema","sp":1.72}],
+  ["e",74,74,107,{"s":"crema","sp":1.5}],
+  ["e",74,74,120,{"s":"crema","sp":1.28}],
+  ["e",74,74,133,{"s":"crema","sp":1.06}],
+  ["liv","Campana"],
+  ["fig","campana",74,34,66,{"al":"c","f":"bronzo","f2":"carta","f3":"nero"}],
+  ["liv","Riquadro"],
+  ["r",-3,134,154,79,{"f":"crema"}],
+  ["liv","Testi"],
+  ["t",12,143,124,"Tutte insieme",{"f":"dmserif","c":40,"al":"c"}],
+  ["t",12,160,124,"Concerto a distesa dai sette campanili della città",{"f":"dmserif","v":"i","c":16,"al":"c"}],
+  ["t",12,173,124,"Sabato santo, 27 marzo 2027, a mezzanotte\nIl posto migliore è il ponte vecchio.\nDurata: undici minuti",{"f":"atkinson","c":13,"il":19,"al":"c"}]
+ ]
+}

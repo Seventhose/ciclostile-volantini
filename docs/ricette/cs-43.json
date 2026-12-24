@@ -1,0 +1,19 @@
+{
+ "id": "cs-43",
+ "nome": "Di chi sono questi baffi?",
+ "area": "cs",
+ "idea": "Un paio di baffi enormi e nessun volto: l’archivio ha centinaia di ritratti senza nome, e a volte il nipote li riconosce solo da lì",
+ "formato": "A5",
+ "colori": {"carta":"#f3a63b","nero":"#1f130a","crema":"#fff3da","filo":"#5b3a18"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Baffi"],
+  ["d","M0 2C6 -12 24 -17 36 -5C45 4 54 6 59 -3C62 -9 58 -14 53 -11C55 -20 68 -19 70 -7C72 12 56 27 36 25C20 24 8 16 0 10C-8 16 -20 24 -36 25C-56 27 -72 12 -70 -7C-68 -19 -55 -20 -53 -11C-58 -14 -62 -9 -59 -3C-54 6 -45 4 -36 -5C-24 -17 -6 -12 0 2Z",{"x":74,"y":44,"f":"nero","n":"Baffi"}],
+  ["d","M-6,-3C-18,-10,-32,2,-46,8M-8,-0.6C-19,-5,-32,5.6,-47,10.4M-10,1.8C-20,0,-32,9.2,-48,12.8M-12,4.2C-21,5,-32,12.8,-49,15.2M-14,6.6C-22,10,-32,16.4,-50,17.6M-16,9C-23,15,-32,20,-51,20M6,-3C18,-10,32,2,46,8M8,-0.6C19,-5,32,5.6,47,10.4M10,1.8C20,0,32,9.2,48,12.8M12,4.2C21,5,32,12.8,49,15.2M14,6.6C22,10,32,16.4,50,17.6M16,9C23,15,32,20,51,20",{"x":74,"y":44,"s":"filo","sp":0.7,"tondo":1,"n":"Peli"}],
+  ["liv","Testi"],
+  ["t",12,91,124,"Di chi sono\nquesti baffi?",{"f":"abril","adatta":1,"max":64,"il":56,"n":"Titolo"}],
+  ["t",12,139,58,"In archivio ci sono 640 ritratti senza nome. Li proiettiamo uno alla volta: chi riconosce qualcuno alza la voce.",{"f":"caslon","c":12,"il":18}],
+  ["t",80,139,57,"*Giovedì 18 novembre\n2027, ore 17*\nCentro studi\nvia Lunga 40, Castelmora",{"f":"caslon","c":12,"il":18,"n":"Data"}],
+  ["t",12,188,124,"Portate chi ha più di ottant’anni: lo veniamo a prendere noi.",{"f":"caslon","c":12,"il":18,"v":"i"}]
+ ]
+}

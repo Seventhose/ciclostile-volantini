@@ -1,0 +1,22 @@
+{
+ "id": "ed-08",
+ "nome": "Copertina muta",
+ "area": "ed",
+ "idea": "Il foglio è la copertina in tela di un libro che non dice niente: titolo, giorno e luogo stanno tutti sulla fascetta gialla",
+ "formato": "A5",
+ "colori": {"carta":"#1f5a8c","dorso":"#164168","giallo":"#f7d33d","nero":"#0c1f33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Dorso"],
+  ["r",-3,-3,17,216,{"f":"dorso","n":"Dorso"}],
+  ["r",17,-3,0.8,216,{"f":"dorso","n":"Piega"}],
+  ["liv","Fascetta"],
+  ["r",-3,124,154,62,{"f":"giallo","n":"Fascetta"}],
+  ["r",14,124,0.5,62,{"f":"nero/30/giallo"}],
+  ["liv","Testi"],
+  ["t",22,132,116,"Non ha ancora un titolo",{"f":"garamond","v":"b","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",22,146.5,116,"L’autore legge tre capitoli, voi proponete il nome.",{"f":"garamond","v":"i","c":15}],
+  ["t",22,160,56,"*Giovedì 20 gennaio 2028*\nore 18.30\ningresso libero",{"f":"garamond","c":13.5,"il":18,"n":"Data"}],
+  ["t",82,160,56,"*Carlo Pini*, secondo romanzo\nLibreria del Chiostro\nvia dei Tigli 3, Castelmora",{"f":"garamond","c":13.5,"il":18,"al":"r"}]
+ ]
+}

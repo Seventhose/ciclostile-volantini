@@ -1,0 +1,23 @@
+{
+ "id": "ed-04",
+ "nome": "Poesia che piove",
+ "area": "ed",
+ "idea": "I versi cadono in diagonale come pioggia, all’uso dei calligrammi; il titolo resta asciutto in basso",
+ "formato": "A5",
+ "colori": {"carta":"#dfe5e3","nero":"#1d2b33","azzurro":"#3d6f88"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pioggia"],
+  ["t",44,8,132,"piove sui tetti e sulle lettere non spedite",{"f":"elite","c":15.5,"sp":40,"rot":100,"deco":1,"col":"nero","intero":1}],
+  ["t",67,15,132,"piove sul nome di chi non ricordo",{"f":"elite","c":15.5,"sp":40,"rot":100,"deco":1,"col":"azzurro","intero":1}],
+  ["t",90,8,132,"piove piano come quando si legge in due",{"f":"elite","c":15.5,"sp":40,"rot":100,"deco":1,"col":"nero","intero":1}],
+  ["t",113,15,132,"piove e nessuno chiude la finestra",{"f":"elite","c":15.5,"sp":40,"rot":100,"deco":1,"col":"azzurro","intero":1}],
+  ["t",136,8,132,"piove dentro le parole",{"f":"elite","c":15.5,"sp":40,"rot":100,"deco":1,"col":"nero","intero":1}],
+  ["liv","Terra"],
+  ["r",-3,146,154,67,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,155,124,"Poeti sotto i portici",{"f":"elite","c":24,"col":"carta"}],
+  ["t",12,169,124,"Lettura aperta: chi ha una poesia la porta, sua o di altri. Tre minuti a testa, senza introduzioni.",{"f":"elite","c":12.5,"il":17.5,"col":"carta"}],
+  ["t",12,189,124,"Mercoledì 17 novembre 2027, ore 18, piazza del Grano",{"f":"elite","c":12.5,"col":"carta"}]
+ ]
+}

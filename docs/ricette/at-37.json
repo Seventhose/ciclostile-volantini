@@ -1,0 +1,22 @@
+{
+ "id": "at-37",
+ "nome": "Nessun segnale",
+ "area": "at",
+ "idea": "Lo schermo blu del proiettore scollegato, con la scritta che rimbalza da un bordo all’altro: per una sera si fa lezione senza diapositive",
+ "formato": "A4o",
+ "colori": {"carta":"#0a22c9","filo":"#4f66ee","grigio":"#e6e8ef","bianco":"#ffffff","nero":"#0b1020"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Rimbalzo"],
+  ["r",47,43,197,84,{"f":"carta","s":"filo","sp":1,"n":"Posizione di prima"}],
+  ["r",60,34,197,84,{"f":"carta","s":"filo","sp":1,"n":"Posizione di prima"}],
+  ["r",73,25,197,84,{"f":"carta","s":"filo","sp":1,"n":"Posizione di prima"}],
+  ["liv","Scritta"],
+  ["r",86,16,197,84,{"f":"grigio","n":"Riquadro"}],
+  ["liv","Testi"],
+  ["t",92,28,185,"Nessun\nsegnale",{"f":"plex","v":"b","c":92,"il":88,"al":"c","n":"Titolo"}],
+  ["t",14,142,122,"Una lezione\nsenza diapositive",{"f":"plex","v":"b","c":32,"il":38,"col":"bianco"}],
+  ["t",14,173,116,"Il prof. Ilario Venturi tiene in mano un libro solo, le Confessioni, e parla per un’ora. Chi vuole prende appunti.",{"f":"plex","c":16,"il":23,"col":"bianco"}],
+  ["t",164,142.8,119,"*Lunedì 25 ottobre 2027\nore 18*\nFacoltà di Teologia, aula magna\nvia dei Chierici 2, Castelmora\nIngresso libero",{"f":"plex","c":20,"il":28,"col":"bianco","n":"Data"}]
+ ]
+}

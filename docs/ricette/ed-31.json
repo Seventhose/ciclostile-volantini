@@ -1,0 +1,27 @@
+{
+ "id": "ed-31",
+ "nome": "Portate il phon",
+ "area": "ed",
+ "idea": "Un asciugacapelli grande quanto il foglio: la biblioteca si è allagata e i libri si salvano così, una pagina alla volta e con l’aria fredda",
+ "formato": "A4",
+ "colori": {"carta":"#f04e7a","corpo":"#fff0d9","scuro":"#2a1030","griglia":"#b9adc0","aria":"#ffd0dc","nero":"#2a1030"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Aria"],
+  ["d","M58 78C40 69 34 61 18 69C8 74 4 73 -3 71M58 96C40 93 34 85 18 93C8 98 4 97 -3 95M58 114C40 117 34 109 18 117C8 122 4 121 -3 119M58 132C40 141 34 133 18 141C8 146 4 145 -3 143",{"s":"aria","sp":4.4,"tondo":1,"n":"Aria"}],
+  ["liv","Asciugacapelli"],
+  ["d","M138 132L176 126L186 200C187 210 180 216 170 217L160 218C151 218 147 213 146 205Z",{"f":"corpo","n":"Manico"}],
+  ["d","M164 217C164 236 196 226 213 240",{"s":"scuro","sp":5,"n":"Filo"}],
+  ["d","M92 72C112 60 134 54 150 54C178 54 198 76 198 104C198 132 178 154 150 154C134 154 112 148 92 136Z",{"f":"corpo","n":"Corpo"}],
+  ["d","M66 68L94 71V137L66 142Z",{"f":"scuro","n":"Bocchetta"}],
+  ["e",152,104,31,{"f":"scuro","n":"Presa d’aria"}],
+  ["d","M136.63 81.8L167.37 81.8M129.42 89.2L174.58 89.2M126.03 96.6L177.97 96.6M125 104L179 104M126.03 111.4L177.97 111.4M129.42 118.8L174.58 118.8M136.63 126.2L167.37 126.2",{"s":"griglia","sp":2.4,"tondo":1,"n":"Griglia"}],
+  ["d","M152 164H166V186H155Z",{"f":"scuro","n":"Interruttore"}],
+  ["r",156,168,7,6,{"f":"aria","n":"Tasto"}],
+  ["liv","Testi"],
+  ["t",14,17,182,"Portate il phon",{"f":"jost","v":"b","adatta":1,"max":78,"n":"Titolo"}],
+  ["t",14,174,118,"Novecento libri bagnati,\nuno alla volta.",{"f":"jost","v":"b","c":26,"il":33}],
+  ["t",14,247,86,"Si è rotto un tubo sopra la sala ragazzi. Aria fredda, e un foglio di carta ogni venti pagine.",{"f":"jost","v":"m","c":16,"il":22}],
+  ["t",110,247,88,"*Da lunedì 8 novembre 2027*\ndalle 9 alle 20, per sei giorni\nBiblioteca comunale, Castelmora\nLe prolunghe le mettiamo noi",{"f":"jost","v":"m","c":16,"il":22,"n":"Data"}]
+ ]
+}

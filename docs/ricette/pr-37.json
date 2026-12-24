@@ -1,0 +1,31 @@
+{
+ "id": "pr-37",
+ "nome": "La cintura, un buco in più",
+ "area": "pr",
+ "idea": "Una cintura che attraversa la striscia con i suoi cinque buchi e un sesto, appena fatto: il lavoro più piccolo della pellettiera è anche il più richiesto",
+ "formato": "DLo",
+ "colori": {"carta":"#bfe3e6","cuoio":"#8a4218","filo":"#f3d9a8","scuro":"#4d210a","ottone":"#e0a92e","nero":"#2d1408"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cintura"],
+  ["d","M-3 12H176C192 12 200 20 203 29C200 38 192 46 176 46H-3Z",{"f":"cuoio","n":"Cintura"}],
+  ["d","M-3 15.4H175C188 15.4 195 22 198.6 29C195 36 188 42.6 175 42.6H-3",{"s":"filo","sp":0.5,"n":"Bordo"}],
+  ["liv","Fibbia"],
+  ["d","M12 6H44V52H12ZM19 13V45H37V13Z",{"f":"ottone","n":"Fibbia"}],
+  ["d","M15 26.4H45C48 26.4 48 31.6 45 31.6H15Z",{"f":"ottone","n":"Ardiglione"}],
+  ["r",56,8,11,42,{"f":"scuro","n":"Passante"}],
+  ["liv","Buchi"],
+  ["e",180,29,2.5,{"f":"carta","n":"Buco"}],
+  ["e",165,29,2.5,{"f":"carta","n":"Buco"}],
+  ["e",150,29,2.5,{"f":"carta","n":"Buco"}],
+  ["e",135,29,2.5,{"f":"carta","n":"Buco"}],
+  ["e",120,29,2.5,{"f":"carta","n":"Buco"}],
+  ["e",94,29,2.5,{"f":"carta","n":"Buco nuovo"}],
+  ["e",94,29,6.4,{"s":"ottone","sp":1.2,"n":"Segno"}],
+  ["e",94,53.4,2.5,{"f":"cuoio","n":"Dischetto di cuoio"}],
+  ["liv","Testi"],
+  ["t",12,62,92,"Un buco\nin più",{"f":"alegreya","v":"b","c":41,"il":37,"n":"Titolo"}],
+  ["t",100,62,44,"Si fa subito, in piedi,\ne costa un euro.\nBorse, manici, cinghie\ne cartelle: due giorni.",{"f":"alegreya","c":12,"il":16.2}],
+  ["t",150,62,50,"*Ersilia Manca, pellettiera*\nvia del Cuoio 12, Castelmora\nmartedì-sabato, 9-13\n000 000 0000",{"f":"alegreya","c":12,"il":16.2}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ec-55",
+ "nome": "Si dorme in chiesa",
+ "area": "ec",
+ "idea": "Un sacco a pelo arancione disteso di traverso sulle lastre del pavimento: per una notte la navata è una camera da venti",
+ "formato": "A5",
+ "colori": {"carta":"#20264f","fuga":"#38417a","arancio":"#ff8a2b","scuro":"#d9650f","dentro":"#ffe0b0","cuscino":"#fffaf0","nero":"#12162f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pavimento"],
+  ["d","M-156 -3L-246 213M-3 -196L151 -132M-130 -3L-220 213M-3 -170L151 -106M-104 -3L-194 213M-3 -144L151 -80M-78 -3L-168 213M-3 -118L151 -54M-52 -3L-142 213M-3 -92L151 -28M-26 -3L-116 213M-3 -66L151 -2M0 -3L-90 213M-3 -40L151 24M26 -3L-64 213M-3 -14L151 50M52 -3L-38 213M-3 12L151 76M78 -3L-12 213M-3 38L151 102M104 -3L14 213M-3 64L151 128M130 -3L40 213M-3 90L151 154M156 -3L66 213M-3 116L151 180M182 -3L92 213M-3 142L151 206M208 -3L118 213M-3 168L151 232M234 -3L144 213M-3 194L151 258M260 -3L170 213M-3 220L151 284M286 -3L196 213M-3 246L151 310M312 -3L222 213M-3 272L151 336M338 -3L248 213M-3 298L151 362",{"s":"fuga","sp":0.8,"n":"Fughe"}],
+  ["r",-3,-3,154,50,{"f":"carta","n":"Ombra"}],
+  ["r",-3,150,154,63,{"f":"carta","n":"Ombra"}],
+  ["liv","Sacco a pelo"],
+  ["d","M-104 -13C-108 -5 -108 7 -104 15C-60 26 10 34 44 32C66 30 80 18 80 0C80 -18 66 -30 44 -32C10 -34 -60 -26 -104 -13Z",{"x":78,"y":96,"rot":-24,"f":"arancio","n":"Sacco"}],
+  ["d","M-86,-18C-80,-9,-80,9,-86,19M-66,-20.4C-60,-10.2,-60,10.2,-66,21.4M-46,-22.8C-40,-11.4,-40,11.4,-46,23.8M-26,-25.2C-20,-12.6,-20,12.6,-26,26.2M-6,-27.6C0,-13.8,0,13.8,-6,28.6M14,-30C20,-15,20,15,14,31",{"x":78,"y":96,"rot":-24,"s":"scuro","sp":1.5,"n":"Trapunta"}],
+  ["d","M30 -23C52 -25 71 -17 71 0C71 17 52 25 30 23C38 10 38 -10 30 -23Z",{"x":78,"y":96,"rot":-24,"f":"dentro","n":"Interno"}],
+  ["d","M46 -15H60Q65 -15 65 -10V10Q65 15 60 15H46Q42 15 43 10C45 3 45 -3 43 -10Q42 -15 46 -15Z",{"x":78,"y":96,"rot":-24,"f":"cuscino","n":"Cuscino"}],
+  ["liv","Testi"],
+  ["t",12,15,90,"Si dorme\nin chiesa",{"f":"nunito","v":"bk","c":41,"il":41,"col":"cuscino","n":"Titolo"}],
+  ["t",12,157,58,"Da venerdì 18 a sabato\n19 febbraio 2028\ndalle 19 alle 9",{"f":"nunito","v":"bk","c":14,"il":19,"col":"arancio","n":"Data"}],
+  ["t",12,183,58,"Santa Reparata, Castelmora\nTerza cappella: dormono gli adulti.",{"f":"nunito","v":"b","c":11,"il":15.5,"col":"cuscino","n":"Luogo"}],
+  ["t",80,157,56,"Ragazzi dai 14 ai 18 anni, di sei Chiese. Si cena, si canta piano, si gira la chiesa con le torce. Portare sacco a pelo e calze pesanti. Il modulo per i genitori si ritira in parrocchia.",{"f":"nunito","v":"b","c":11,"il":15.5,"col":"cuscino"}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "fi-25",
+ "nome": "Da capo, eterno ritorno",
+ "area": "fi",
+ "idea": "Il segno musicale del ritornello occupa il foglio: la stessa serata si ripete tre volte con le stesse parole, come vuole Nietzsche",
+ "formato": "A5",
+ "colori": {"carta":"#f8ecd8","rosso":"#c9301c","nero":"#1a1212"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","rosso"],
+  ["liv","Ritornello"],
+  ["r",117,-3,34,216,{"f":"nero"}],
+  ["r",103,-3,6,216,{"f":"nero"}],
+  ["e",85,83,11,{"f":"nero"}],
+  ["e",85,127,11,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",12,16,80,"Da capo",{"f":"bodoni","v":"bi","adatta":1,"col":"carta"}],
+  ["t",12,42,82,"Nietzsche e l’eterno ritorno",{"f":"jost","v":"m","c":13.5,"col":"carta"}],
+  ["t",12,78,56,"Giovedì 13 gennaio 2028\nore 21, con le stesse parole",{"f":"jost","c":12,"il":17,"col":"carta"}],
+  ["t",12,100,56,"Giovedì 20 gennaio 2028\nore 21, con le stesse parole",{"f":"jost","c":12,"il":17,"col":"carta"}],
+  ["t",12,122,56,"Giovedì 27 gennaio 2028\nore 21, con le stesse parole",{"f":"jost","c":12,"il":17,"col":"carta"}],
+  ["t",12,163,84,"E se questa sera\ndovesse tornare identica\nper sempre?",{"f":"bodoni","v":"bi","c":17,"il":22,"col":"carta"}],
+  ["t",12,188,82,"Teatro delle Muse, foyer\nCastelmora. Si può venire tre volte.",{"f":"jost","c":12,"il":17,"col":"carta"}]
+ ]
+}

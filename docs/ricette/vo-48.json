@@ -1,0 +1,28 @@
+{
+ "id": "vo-48",
+ "nome": "Le persone moleste, la mosca",
+ "area": "vo",
+ "idea": "Una mosca enorme cammina sul titolo e non se ne va: la sesta opera di misericordia spirituale si capisce subito, e viene il dubbio di essere noi la mosca",
+ "formato": "A5",
+ "colori": {"carta":"#e6ea6a","nero":"#181a12","ala":"#8fa3a0","rosso":"#b3261a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Mosca"],
+  ["d","M-9 -12L-24 -22L-30 -38M9 -12L24 -22L30 -38M-11 -3L-30 -4L-43 6M11 -3L30 -4L43 6M-9 6L-24 20L-27 42M9 6L24 20L27 42",{"x":92,"y":72,"rot":28,"sx":1.25,"s":"nero","sp":2.1,"tondo":1,"n":"Zampe"}],
+  ["d","M-12.5,20a12.5,20,0,1,1,25,0a12.5,20,0,1,1,-25,0z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"nero","n":"Addome"}],
+  ["d","M-11 12.5H11M-12 20.5H12M-11 28.5H11",{"x":92,"y":72,"rot":28,"sx":1.25,"s":"carta","sp":1}],
+  ["d","M-11.5,-5a11.5,12.5,0,1,1,23,0a11.5,12.5,0,1,1,-23,0z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"nero","n":"Torace"}],
+  ["d","M-4 -9C-16 -10 -34 14 -37 38C-38 48 -27 50 -20 42C-11 31 -4 10 -4 -9Z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"ala","n":"Ala"}],
+  ["d","M-5 -7C-14 6 -24 24 -29 44M-5 -7C-18 2 -30 20 -36 38M-20 13L-15 25M-28 21L-24 34",{"x":92,"y":72,"rot":28,"sx":1.25,"s":"nero","sp":0.6}],
+  ["d","M4 -9C16 -10 34 14 37 38C38 48 27 50 20 42C11 31 4 10 4 -9Z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"ala","n":"Ala"}],
+  ["d","M5 -7C14 6 24 24 29 44M5 -7C18 2 30 20 36 38M20 13L15 25M28 21L24 34",{"x":92,"y":72,"rot":28,"sx":1.25,"s":"nero","sp":0.6}],
+  ["d","M-9,-21a9,6.5,0,1,1,18,0a9,6.5,0,1,1,-18,0z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"nero","n":"Testa"}],
+  ["d","M-12,-22a5,6,0,1,1,10,0a5,6,0,1,1,-10,0zM2,-22a5,6,0,1,1,10,0a5,6,0,1,1,-10,0z",{"x":92,"y":72,"rot":28,"sx":1.25,"f":"rosso","n":"Occhi"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Sopportare\npazientemente",{"f":"playfair","v":"b","c":33,"il":35,"n":"Titolo"}],
+  ["t",12,130,124,"le persone\nmoleste",{"f":"playfair","v":"b","c":56,"il":53,"n":"Titolo"}],
+  ["t",12,174,56,"È la sesta opera di misericordia spirituale. Una serata per parlarne, sapendo che ognuno è la mosca di qualcun altro.",{"f":"spectral","c":12,"il":16}],
+  ["t",78,174,60,"*Venerdì 25 febbraio 2028*\n*ore 20.45*\nSala di San Girolamo, Castelmora\nParla don Ottavio Renda",{"f":"spectral","c":12,"il":16,"n":"Data"}]
+ ]
+}

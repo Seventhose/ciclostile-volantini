@@ -1,0 +1,17 @@
+{
+ "id": "la-08",
+ "nome": "Parli già latino",
+ "area": "la",
+ "idea": "Un muro di parole che usiamo tutti i giorni e che sono latino intatto: il corso è già cominciato senza dirlo",
+ "formato": "A3",
+ "colori": {"carta":"#f0452c","nero":"#22100c","bianco":"#fff6ea"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["righe",18,24,261,[["album {bianco|bonus} iter",{}],["{bianco|referendum}",{}],["gratis {bianco|video} idem",{}],["{bianco|agenda} forum",{}],["ultimatum {bianco|alibi}",{}],["{bianco|virus} lapsus {bianco|extra}",{}],["{bianco|curriculum}",{}]],{"f":"archivo","al":"l"},11],
+  ["t",18,307,261,"Parli già latino",{"f":"archivo","adatta":1,"max":96,"n":"Titolo"}],
+  ["t",18,352,120,"Mancano solo i verbi. Trenta lezioni\nper adulti, da zero a Fedro.",{"f":"plex","v":"b","c":20,"il":28}],
+  ["t",154,352,125,"Il giovedì alle 20.30\ndal 14 ottobre 2027 al 25 maggio 2028",{"f":"plex","v":"b","c":18,"il":28,"n":"Data"}],
+  ["t",18,384,261,"Biblioteca civica di Castelmora, sala grande. Novanta euro, il libro si prende in prestito.",{"f":"plex","v":"b","c":17}]
+ ]
+}

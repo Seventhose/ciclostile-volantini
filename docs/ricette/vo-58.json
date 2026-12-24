@@ -1,0 +1,26 @@
+{
+ "id": "vo-58",
+ "nome": "Voci bianche, la finestrella",
+ "area": "vo",
+ "idea": "Una bocca aperta con un dente che manca: è l’età giusta per cantare, e chi ha la finestrella la riconosce subito",
+ "formato": "Q",
+ "colori": {"carta":"#fffaf0","rosso":"#c92a24","bocca":"#4d0b17","gengiva":"#f58f8c","nero":"#3a0911","lingua":"#f2636a"},
+ "passi": [
+  ["fondo","rosso"],
+  ["liv","Bocca"],
+  ["d","M-3 -3H151V58C151 82 122 94 74 94C26 94 -3 82 -3 58Z",{"f":"bocca","n":"Bocca"}],
+  ["d","M30 88C34 70 54 64 74 70C94 64 114 70 118 88C106 92 92 94 74 94C56 94 42 92 30 88Z",{"f":"lingua","n":"Lingua"}],
+  ["liv","Denti"],
+  ["d","M-12,4H13V26Q13,34,5,34H-4Q-12,34,-12,26Z",{"f":"carta","n":"Dente"}],
+  ["d","M14,4H41V34Q41,42,33,42H22Q14,42,14,34Z",{"f":"carta","n":"Dente"}],
+  ["d","M42.5,4H73.5V42Q73.5,50,65.5,50H50.5Q42.5,50,42.5,42Z",{"f":"carta","n":"Dente"}],
+  ["d","M106,4H133V34Q133,42,125,42H114Q106,42,106,34Z",{"f":"carta","n":"Dente"}],
+  ["d","M134,4H159V26Q159,34,151,34H142Q134,34,134,26Z",{"f":"carta","n":"Dente"}],
+  ["d","M79 10H101V17Q101 20 97 20L94 18L90 20.5L86 18L83 20Q79 20 79 17Z",{"f":"carta","n":"Dente nuovo"}],
+  ["d","M-3 -3H151V8L151 12Q142.5,3,134,12L133 12Q119.5,3,106,12L105 12Q90,3,75,12L73.5 12Q58,3,42.5,12L41 12Q27.5,3,14,12L13 12Q5,3,-3,12L-3 8Z",{"f":"gengiva","n":"Gengiva"}],
+  ["liv","Testi"],
+  ["t",12,101,124,"Voci bianche",{"f":"nunito","v":"bk","adatta":1,"col":"carta","n":"Titolo"}],
+  ["t",12,121,58,"Coro dai 6 agli 11 anni.\nLa finestrella fra i denti\nnon è un problema.",{"f":"nunito","v":"b","c":12.5,"il":16,"col":"carta","deco":0}],
+  ["t",77,121,60,"Prima prova giovedì\n16 settembre 2027, ore 17\nSan Girolamo, Castelmora",{"f":"nunito","v":"b","c":12.5,"il":16,"col":"carta","n":"Data"}]
+ ]
+}

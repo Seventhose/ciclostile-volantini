@@ -1,0 +1,18 @@
+{
+ "id": "ed-25",
+ "nome": "Purtroppo",
+ "area": "ed",
+ "idea": "La parola che ogni scrittore cerca per prima nella lettera dell’editore: quando c’è lei, il resto non serve leggerlo. Una sera si leggono ad alta voce tutte le altre righe",
+ "formato": "A4o",
+ "colori": {"carta":"#f1efe9","grigio":"#77736b","nero":"#16161a","rosso":"#cf2a1b"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",14,17,200,"Gentile autore,\nla ringraziamo per averci inviato il suo manoscritto,\nche abbiamo letto con interesse.",{"f":"plexs","c":18,"il":27,"col":"grigio"}],
+  ["t",12,64,273,"Purtroppo",{"f":"plexs","v":"b","adatta":1,"max":190,"col":"rosso","n":"Titolo"}],
+  ["t",14,132,128,"Serata delle lettere di rifiuto. Si porta la propria, la si legge al microfono, si riceve un applauso. Vince chi ne ha di più.",{"f":"plexs","c":18,"il":27}],
+  ["t",156,132,127,"*Venerdì 21 gennaio 2028, ore 21*\nLibreria del Chiostro, via dei Tigli 3\nCastelmora, ingresso libero\nLeggono anche due editori, pentiti",{"f":"plexs","c":18,"il":27,"n":"Data"}],
+  ["t",14,187,269,"Con i più cordiali saluti",{"f":"plexs","c":18,"col":"grigio"}]
+ ]
+}

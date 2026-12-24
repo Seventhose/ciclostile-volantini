@@ -1,0 +1,22 @@
+{
+ "id": "cs-49",
+ "nome": "Manca la prima lettera",
+ "area": "cs",
+ "idea": "Nei primi libri a stampa l’iniziale si lasciava bianca, con una letterina per dire quale disegnare: il quadrato vuoto è rimasto vuoto per cinque secoli",
+ "formato": "A4",
+ "colori": {"carta":"#f5ecd6","nero":"#1d1710","rosso":"#b5231a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",94,20,102,"uesto libro è uscito dalla\nstamperia nel 1487 senza la\nprima lettera. Il torchio\nstampava il nero; l’iniziale la\ndipingeva poi un miniatore,\ne per non sbagliare trovava",{"f":"fell","c":26,"il":35.5}],
+  ["t",14,95.14,182,"una letterina nel bianco. Qui il miniatore non è\nmai arrivato. Ne abbiamo contati quarantuno, di\nquadrati vuoti come questo, e per quattro sabati li\nriempiamo noi: su copie, con pennelli, gomma\narabica e rosso di cinabro finto.",{"f":"fell","c":26,"il":35.5}],
+  ["liv","Quadrato"],
+  ["r",14,20,71,68,{"s":"nero/45","sp":0.3,"f":null,"n":"Riquadro a piombo"}],
+  ["liv","Testi"],
+  ["t",45,50,10,"q",{"f":"fell","c":20,"col":"nero","n":"Letterina guida"}],
+  ["t",14,196,182,"Disegnala tu",{"f":"fell","adatta":1,"max":104,"col":"rosso","n":"Titolo"}],
+  ["t",14,242,84,"Quattro sabati dal 6 al 27\nnovembre 2027, dalle 15 alle 18",{"f":"fell","c":16,"il":22,"n":"Data"}],
+  ["t",110,242,86,"Centro studi, via Lunga 40\nCinquanta euro, colori compresi",{"f":"fell","c":16,"il":22}],
+  ["t",14,268,182,"Dodici posti, dai quattordici anni in su. Iscrizioni in segreteria: 000 000 0000.",{"f":"fell","v":"i","c":16}]
+ ]
+}

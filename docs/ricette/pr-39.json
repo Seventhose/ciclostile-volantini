@@ -1,0 +1,18 @@
+{
+ "id": "pr-39",
+ "nome": "Il meccanico, la spia",
+ "area": "pr",
+ "idea": "La spia arancione del motore accesa nel buio del cruscotto: è il momento in cui uno alza il volume della radio, invece di telefonare",
+ "formato": "Q",
+ "colori": {"carta":"#0e0f12","ambra":"#ffa400","grigio":"#c9c6bd","nero":"#0e0f12"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spia"],
+  ["d","M52 32H100M76 32V43M44 43H98L108 54H117V46H127V84H117V76H109L98 88H59L47 76H39V62H44ZM39 58V80M29 69H39M29 56V82",{"s":"ambra","sp":5.4,"tondo":1,"n":"Spia del motore"}],
+  ["liv","Testi"],
+  ["t",55,57,50,"da ieri?",{"f":"oswald","v":"b","c":31,"al":"c","col":"ambra","n":"Battuta"}],
+  ["t",12,102,124,"Non si spegne da sola",{"f":"oswald","v":"b","adatta":1,"max":48,"col":"ambra","n":"Titolo"}],
+  ["t",12,120,64,"Lettura della centralina 20 euro,\nscalati se poi si ripara qui.\nAuto di cortesia, anche vecchia.",{"f":"plex","c":11,"il":15.2,"col":"grigio"}],
+  ["t",80,120,62,"*Officina Taddei, Castelmora*\nvia della Ferrovia 31, 8-12 e 14-18\n000 000 0000",{"f":"plex","c":11,"il":15.2,"col":"grigio"}]
+ ]
+}

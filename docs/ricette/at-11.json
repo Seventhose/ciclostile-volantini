@@ -1,0 +1,31 @@
+{
+ "id": "at-11",
+ "nome": "Premio di tesi",
+ "area": "at",
+ "idea": "Il foglio è la copertina in tela di una tesi rilegata: dorso, titolo impresso in oro, etichetta incollata con il bando",
+ "formato": "A5",
+ "colori": {"carta":"#1d3160","cupo":"#142347","filo":"#2b437b","oro":"#e0b45a","etichetta":"#f8f0dc","nero":"#1a1c26"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tela"],
+  ["motivo","tratteggio",-3,-3,154,216,2.4,{"f":"filo","sp":0.3}],
+  ["liv","Dorso"],
+  ["r",-3,-3,20,216,{"f":"cupo"}],
+  ["r",18.4,-3,0.8,216,{"f":"cupo"}],
+  ["r",-3,24,20,1.1,{"f":"oro","n":"Nervo"}],
+  ["r",-3,30,20,1.1,{"f":"oro","n":"Nervo"}],
+  ["r",-3,176,20,1.1,{"f":"oro","n":"Nervo"}],
+  ["r",-3,182,20,1.1,{"f":"oro","n":"Nervo"}],
+  ["liv","Etichetta"],
+  ["r",30,104,106,90,{"f":"etichetta"}],
+  ["r",33,107,100,84,{"s":"oro","sp":0.6}],
+  ["liv","Testi"],
+  ["t",30,24,106,"La tua tesi",{"f":"baskerville","adatta":1,"max":58,"col":"oro","n":"Titolo"}],
+  ["t",30,48,106,"Premio San Girolamo per una tesi\ndi licenza o di dottorato in teologia",{"f":"baskerville","c":14,"il":20,"col":"oro"}],
+  ["t",30,70,106,"3.000 euro e la stampa",{"f":"baskerville","c":21,"col":"oro"}],
+  ["t",41,114,84,"si consegna entro",{"f":"baskerville","v":"i","c":12,"al":"c"}],
+  ["t",38,122,90,"lunedì\n31 gennaio 2028",{"f":"baskerville","c":23,"il":28,"al":"c","n":"Scadenza"}],
+  ["t",41,145,84,"Tesi discusse dopo il 1° gennaio 2026,\nin italiano, latino, inglese o francese.\nDue copie su carta e un riassunto\ndi una pagina.",{"f":"baskerville","c":10.5,"il":15.5,"al":"c"}],
+  ["t",41,172,84,"Segreteria della Facoltà di Teologia\nvia dei Chierici 2, Castelmora\npremio@facolta-teologia.example",{"f":"baskerville","c":10.5,"il":15.5,"al":"c"}]
+ ]
+}

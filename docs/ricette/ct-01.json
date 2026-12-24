@@ -1,0 +1,18 @@
+{
+ "id": "ct-01",
+ "nome": "Prima comunione",
+ "area": "ct",
+ "idea": "Calice, uva e spighe in tre tinte piatte e molto bianco: un invito che i nonni conservano nel messale",
+ "formato": "A6",
+ "colori": {"carta":"#fdfaf1","oro":"#c0923a","verde":"#5f7a4a","vino":"#7c2b48","nero":"#3a2f22"},
+ "passi": [
+  ["fondo","carta"],
+  ["cornice","concava",7,7,91,134,{"s":"oro","sp":0.5,"sp2":0.25,"r":7}],
+  ["liv","Figure"],
+  ["fig","calice",52.5,19,24,{"al":"c","f":"oro","f2":"carta","f3":"vino"}],
+  ["fig","grano",27,26,9,{"al":"c","f":"oro","f2":"verde","rot":-14}],
+  ["fig","uva",77,28,15,{"al":"c","f":"vino","f2":"verde"}],
+  ["liv","Testi"],
+  ["col",14,69,77,[["Agnese",{"f":"vibes","c":45,"col":"vino"}],7,["riceve per la prima volta\nil Corpo del Signore",{"f":"garamond","v":"i","c":14,"il":18.5}],8,["domenica 9 maggio 2027, ore 10",{"f":"garamond","v":"b","c":13}],5,["Parrocchia di San Marco, Castelmora",{"f":"garamond","c":12}]],{"al":"c"}]
+ ]
+}

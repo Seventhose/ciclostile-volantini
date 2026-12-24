@@ -1,0 +1,20 @@
+{
+ "id": "fi-43",
+ "nome": "Non sono un robot",
+ "area": "fi",
+ "idea": "La casella da spuntare che tutti incontrano in rete, grande come il foglio: è la domanda di Turing rivolta a chi legge",
+ "formato": "A5o",
+ "colori": {"carta":"#cfd6e4","nero":"#1b2233","bianco":"#ffffff","blu":"#2450d6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Riquadro"],
+  ["r",12,13,186,78,{"f":"bianco","s":"nero","sp":0.7,"n":"Riquadro"}],
+  ["r",23,28,48,48,{"f":"bianco","s":"blu","sp":3,"n":"Casella"}],
+  ["liv","Cursore"],
+  ["d","M52 50V91L61.5 82.5L68 97L75.5 93.6L69 79.4H81.5Z",{"f":"nero","s":"bianco","sp":1.6,"n":"Cursore"}],
+  ["liv","Testi"],
+  ["t",88,31,104,"Non sono\nun robot",{"f":"plex","v":"b","c":57,"il":62,"n":"Titolo"}],
+  ["t",12,104,86,"Nel 1950 Alan Turing propose un gioco: si scrive a qualcuno in un’altra stanza e si prova a capire se è una persona. Lo rifacciamo dal vero.",{"f":"plex","c":12.5,"il":17}],
+  ["t",110,104,88,"*Venerdì 5 novembre 2027, dalle 18 alle 22*\nIstituto Tecnico, laboratorio 2\nvia degli Studi 7, Castelmora\nDieci minuti a testa, senza prenotare",{"f":"plex","c":12.5,"il":17}]
+ ]
+}

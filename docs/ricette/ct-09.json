@@ -1,0 +1,21 @@
+{
+ "id": "ct-09",
+ "nome": "Perché, perché, perché",
+ "area": "ct",
+ "idea": "La stessa domanda sei volte, sempre più grande: è il modo in cui la fanno i bambini, finché qualcuno risponde",
+ "formato": "A5",
+ "colori": {"carta":"#ffd02e","nero":"#1f1a12","rosso":"#cf2a1b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,13,124,"perché?",{"f":"fraunces","v":"bk","c":12}],
+  ["t",12,20,124,"perché?",{"f":"fraunces","v":"bk","c":18}],
+  ["t",12,30,124,"perché?",{"f":"fraunces","v":"bk","c":27}],
+  ["t",12,43.5,124,"perché?",{"f":"fraunces","v":"bk","c":41}],
+  ["t",12,63.5,124,"perché?",{"f":"fraunces","v":"bk","c":62}],
+  ["t",12,95,124,"perché?",{"f":"fraunces","v":"bk","adatta":1,"max":110,"col":"rosso","n":"Titolo"}],
+  ["t",12,141,124,"Rispondere ai bambini\nquando chiedono di Dio",{"f":"fraunces","v":"b","c":23,"il":28}],
+  ["t",12,169,60,"Dove va il nonno, chi ha fatto\ni cattivi, se Dio dorme. Per\ngenitori, nonni e maestre.",{"f":"fraunces","c":11.5,"il":16.5}],
+  ["t",80,169,57,"*Mercoledì 10, 17 e 24\nnovembre 2027, ore 18*\nScuola materna Sant’Anna\nvia del Pozzo 4, Castelmora",{"f":"fraunces","c":11.5,"il":16.5,"n":"Data"}]
+ ]
+}

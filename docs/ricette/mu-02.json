@@ -1,0 +1,29 @@
+{
+ "id": "mu-02",
+ "nome": "Sicut cervus, quattro voci",
+ "area": "mu",
+ "idea": "Le quattro voci della polifonia come quattro nastri di colore che entrano una dopo l’altra e si intrecciano",
+ "formato": "A5",
+ "colori": {"carta":"#f6f0e2","a":"#c23b2a","b":"#dc9a2c","c":"#2f6b5b","d":"#27446f","nero":"#1c1a18"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Voci"],
+  ["d","M30 104C52 104 58 72 82 74S112 106 154 96",{"s":"carta","sp":11.4}],
+  ["d","M30 104C52 104 58 72 82 74S112 106 154 96",{"s":"d","sp":9}],
+  ["d","M16 88C46 88 50 56 76 58S116 84 154 70",{"s":"carta","sp":11.4}],
+  ["d","M16 88C46 88 50 56 76 58S116 84 154 70",{"s":"c","sp":9}],
+  ["d","M8 72C36 72 44 98 70 92S116 48 154 52",{"s":"carta","sp":11.4}],
+  ["d","M8 72C36 72 44 98 70 92S116 48 154 52",{"s":"b","sp":9}],
+  ["d","M-6 56C30 56 40 40 66 46S112 70 154 34",{"s":"carta","sp":11.4}],
+  ["d","M-6 56C30 56 40 40 66 46S112 70 154 34",{"s":"a","sp":9}],
+  ["liv","Testi"],
+  ["t",12,41.6,40,"cantus",{"f":"spectral","v":"i","c":14,"col":"a"}],
+  ["t",12,62,40,"altus",{"f":"spectral","v":"i","c":14,"col":"b/52/nero"}],
+  ["t",18,94.6,40,"tenor",{"f":"spectral","v":"i","c":14,"col":"c"}],
+  ["t",32,111,40,"bassus",{"f":"spectral","v":"i","c":14,"col":"d"}],
+  ["t",12,14,124,"Sicut cervus",{"f":"spectral","v":"sb","c":40}],
+  ["t",12,130,124,"desíderat ad fontes aquárum",{"f":"spectral","v":"i","c":21}],
+  ["t",12,146,124,"Palestrina e la scuola romana. Ensemble vocale «Arsi e Tesi», otto cantori, senza strumenti e senza microfoni.",{"f":"spectral","c":14,"il":19.5}],
+  ["t",12,170,124,"*Sabato 27 novembre 2027, ore 21*\nChiesa di Santa Cecilia, vicolo dei Cantori\nPosto unico 10 euro, gratis fino a 18 anni",{"f":"spectral","c":14,"il":20}]
+ ]
+}

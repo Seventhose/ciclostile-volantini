@@ -1,0 +1,32 @@
+{
+ "id": "or-27",
+ "nome": "Vespro del sabato, la lampada",
+ "area": "or",
+ "idea": "La lampada rossa dell’iconostasi pende dal bordo alto e riempie il foglio: è la luce gioiosa che si canta al Vespro",
+ "formato": "A4",
+ "colori": {"carta":"#3d0f1b","oro":"#e0ac45","rubino":"#c3202b","brace":"#8f1721","crema":"#f6edda","nero":"#332329"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Catene"],
+  ["l",105,26,53,112,{"s":"oro","sp":1.1}],
+  ["l",105,26,157,112,{"s":"oro","sp":1.1}],
+  ["l",105,26,105,112,{"s":"oro","sp":1.1}],
+  ["e",105,-4,1.9,{"ry":4,"s":"oro","sp":1.1}],
+  ["e",105,3,1.9,{"ry":4,"s":"oro","sp":1.1}],
+  ["e",105,10,1.9,{"ry":4,"s":"oro","sp":1.1}],
+  ["e",105,17,1.9,{"ry":4,"s":"oro","sp":1.1}],
+  ["e",105,26,5,{"f":"oro"}],
+  ["liv","Fiamma"],
+  ["d","M0 0C.07 .22 .33 .42 .33 .67A.33 .33 0 0 1 -.33 .67C-.33 .42 -.07 .22 0 0Z",{"x":105,"y":62,"sx":52,"f":"oro"}],
+  ["d","M0 0C.07 .22 .33 .42 .33 .67A.33 .33 0 0 1 -.33 .67C-.33 .42 -.07 .22 0 0Z",{"x":105,"y":82,"sx":32,"f":"crema"}],
+  ["liv","Lampada"],
+  ["d","M51 117C51 158 76 184 105 186C134 184 159 158 159 117Z",{"f":"rubino","n":"Vetro"}],
+  ["d","M140 117H159C159 158 134 184 105 186C128 176 141 150 140 117Z",{"f":"brace","n":"Ombra del vetro"}],
+  ["r",44,109,122,10,{"f":"oro","n":"Orlo"}],
+  ["d","M88 180H122L113 191H97Z",{"f":"oro"}],
+  ["d","M99 191H111L105 205Z",{"f":"oro"}],
+  ["fig","croce",95,128,24,{"al":"c","tipo":"patente","f":"oro"}],
+  ["liv","Testi"],
+  ["col",14,219,182,[["Vespro del sabato",{"f":"garamond","adatta":1,"max":60,"col":"oro"}],8,["Φῶς ἱλαρὸν ἁγίας δόξης",{"f":"garamond","v":"i","c":20,"col":"crema"}],8.5,["ogni sabato alle 18, confessioni dalle 17",{"f":"garamond","c":21,"col":"crema"}],10,["Chiesa ortodossa di San Nicola di Mira",{"f":"garamond","c":18,"col":"oro"}],4.6,["via del Pozzo Antico 7, Castelmora",{"f":"garamond","c":14.5,"col":"crema"}]],{"al":"c"}]
+ ]
+}

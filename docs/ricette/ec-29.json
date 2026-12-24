@@ -1,0 +1,29 @@
+{
+ "id": "ec-29",
+ "nome": "Il caffè dopo",
+ "area": "ec",
+ "idea": "Una moka enorme al centro della piazza: tre chiese finiscono quasi alla stessa ora e la domenica continua attorno alla stessa caffettiera",
+ "formato": "A4",
+ "colori": {"carta":"#fff1dc","rosso":"#c4331e","chiaro":"#f6e3c8","medio":"#d9bd9c","ombra":"#a98468","nero":"#2a1512"},
+ "passi": [
+  ["fondo","rosso"],
+  ["liv","Moka"],
+  ["d","M150 56H190L178 124H166L174 71H148Z",{"f":"nero","n":"Manico"}],
+  ["d","M58 60L85 60L90 124L72 124Z",{"f":"medio","n":"Bricco"}],
+  ["d","M85 60L125 60L120 124L90 124Z",{"f":"chiaro","n":"Bricco"}],
+  ["d","M125 60L148 60L140 124L120 124Z",{"f":"ombra","n":"Bricco"}],
+  ["d","M58 60L40 52L46 60L60 76Z",{"f":"medio","n":"Beccuccio"}],
+  ["d","M56 60L90 43H120L152 60Z",{"f":"nero","n":"Coperchio"}],
+  ["d","M97 43V36L93 24H117L113 36V43Z",{"f":"nero","n":"Pomello"}],
+  ["r",66,124,78,8,{"f":"nero","n":"Ghiera"}],
+  ["d","M68 132L90 132L84 192L57 192Z",{"f":"medio","n":"Caldaia"}],
+  ["d","M90 132L120 132L126 192L84 192Z",{"f":"chiaro","n":"Caldaia"}],
+  ["d","M120 132L142 132L153 192L126 192Z",{"f":"ombra","n":"Caldaia"}],
+  ["e",105,152,4.2,{"f":"nero","n":"Valvola"}],
+  ["liv","Testi"],
+  ["t",14,211,100,"Il caffè\ndopo",{"f":"abril","c":76,"il":74,"col":"carta","n":"Titolo"}],
+  ["t",118,211,78,"Ogni domenica alle 11.30\ndal 3 ottobre 2027",{"f":"atkinson","v":"b","c":17,"il":23,"col":"carta","n":"Data"}],
+  ["t",118,231,78,"San Marco, il Tempio valdese e San Nicola di Mira si affacciano sulla stessa piazza e finiscono quasi insieme. La moka è da diciotto, i biscotti si portano.",{"f":"atkinson","c":14,"il":19,"col":"carta"}],
+  ["t",118,268,78,"Portico di piazza del Grano\nCastelmora",{"f":"atkinson","v":"b","c":14,"il":19,"col":"carta","n":"Luogo"}]
+ ]
+}

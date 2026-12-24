@@ -1,0 +1,30 @@
+{
+ "id": "fi-47",
+ "nome": "La teiera di Russell",
+ "area": "fi",
+ "idea": "Una teiera di porcellana in orbita fra i pianeti: Russell la immaginò per chiedere a chi tocca provare quello che non si vede",
+ "formato": "A5",
+ "colori": {"carta":"#10143a","nero":"#10143a","avorio":"#f7f1e1","blu":"#3f63c4","oro":"#efb93c","marte":"#dc5233"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Orbita dietro"],
+  ["d","M-14 104C-20 60 70 22 160 34",{"s":"oro","sp":0.9,"n":"Orbita"}],
+  ["e",128,29.5,6,{"f":"marte","n":"Marte"}],
+  ["liv","Teiera"],
+  ["d","M106 66C132 56 136 98 101 101",{"s":"avorio","sp":7,"n":"Manico"}],
+  ["d","M44 96C26 94 26 70 12 62L20 56C36 60 38 76 50 78Z",{"f":"avorio","n":"Beccuccio"}],
+  ["d","M52 58H96C110 66 114 80 110 92C106 104 98 110 90 112H58C50 110 42 104 38 92C34 80 38 66 52 58Z",{"f":"avorio","n":"Corpo"}],
+  ["d","M37.2 82H110.8C111 86 111 89 110 92H38C37 89 37 86 37.2 82Z",{"f":"blu","n":"Fascia"}],
+  ["d","M41.1,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM50,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM58.9,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM67.8,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM76.7,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM85.6,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM94.5,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0zM103.4,87a1.9,1.9,0,1,1,3.8,0a1.9,1.9,0,1,1,-3.8,0z",{"f":"avorio","n":"Perle"}],
+  ["d","M50 56C54 44 94 44 98 56Z",{"f":"avorio","n":"Coperchio"}],
+  ["r",49,56,50,2,{"f":"blu"}],
+  ["e",74,43,4.2,{"f":"blu","n":"Pomello"}],
+  ["r",60,112,28,3,{"f":"blu"}],
+  ["liv","Orbita davanti"],
+  ["d","M-14 104C-6 146 100 132 160 92",{"s":"oro","sp":0.9,"n":"Orbita"}],
+  ["liv","Testi"],
+  ["t",12,140,124,"Prova che non c’è",{"f":"baskerville","adatta":1,"col":"oro","n":"Titolo"}],
+  ["t",12,159,60,"Se dico che una teiera gira fra la Terra e Marte, chi deve portare le prove? Una sera su Bertrand Russell.",{"f":"baskerville","c":11,"il":16,"col":"avorio"}],
+  ["t",80,159,58,"Mercoledì 15 dicembre 2027\nore 21, Osservatorio\nastronomico, via della\nSpecola 3, Castelmora\nTè caldo per tutti.",{"f":"baskerville","c":11,"il":16,"col":"avorio"}]
+ ]
+}

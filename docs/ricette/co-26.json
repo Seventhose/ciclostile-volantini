@@ -1,0 +1,28 @@
+{
+ "id": "co-26",
+ "nome": "Venerdì 17",
+ "area": "co",
+ "idea": "Un foglietto del calendario a blocco fermo su venerdì 17, con il giorno dopo che spunta dall’angolo: il convegno sulla scaramanzia si tiene quel giorno apposta",
+ "formato": "A5",
+ "colori": {"carta":"#d8232a","bianco":"#fffdf6","nero":"#161314","ombra":"#8e1218","grigio":"#d9d3c6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Blocco"],
+  ["r",16,22,124,180,{"f":"ombra"}],
+  ["r",12,18,124,180,{"f":"grigio","n":"Il giorno dopo"}],
+  ["d","M12 18H136V166L104 198H12Z",{"f":"bianco","n":"Foglietto"}],
+  ["d","M136 166L104 198L107 171Z",{"f":"nero","n":"Angolo piegato"}],
+  ["r",12,10,124,14,{"f":"nero","n":"Costa"}],
+  ["e",40,17,2.6,{"f":"carta"}],
+  ["e",108,17,2.6,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",20,32,108,"venerdì",{"f":"bodoni","v":"b","c":30,"al":"c"}],
+  ["t",12,47,124,"17",{"f":"bodoni","v":"b","c":268,"al":"c","col":"carta","n":"Titolo"}],
+  ["t",20,125,108,"settembre 2027",{"f":"bodoni","v":"b","c":30,"al":"c","n":"Data"}],
+  ["liv","Filetti"],
+  ["r",20,138,108,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",20,144,108,"*Non è vero ma ci credo*\nConvegno sulla scaramanzia, dalle 17 alle 19.17",{"f":"atkinson","c":13,"il":18}],
+  ["t",20,162,80,"Teatro Comunale, Castelmora\nPosto 17 riservato a chi ha\nil coraggio di chiederlo.\nIngresso libero.",{"f":"atkinson","c":13,"il":18}]
+ ]
+}

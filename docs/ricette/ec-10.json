@@ -1,0 +1,24 @@
+{
+ "id": "ec-10",
+ "nome": "Due date per la Pasqua",
+ "area": "ec",
+ "idea": "Le due date della Pasqua del 2027, enormi, una per campo di colore: la distanza fra i due numeri è l’argomento della serata",
+ "formato": "A3",
+ "colori": {"carta":"#f8efdc","blu":"#1c4a78","rosso":"#c2402a","nero":"#14202c","chiaro":"#f5c65a"},
+ "passi": [
+  ["fondo","blu"],
+  ["liv","Campi"],
+  ["r",-3,210,303,213,{"f":"rosso"}],
+  ["liv","Numeri"],
+  ["t",12,20,230,"28",{"f":"bebas","c":690,"col":"carta","deco":1}],
+  ["t",170,230,115,"2",{"f":"bebas","c":690,"al":"r","col":"chiaro","deco":1}],
+  ["liv","Testi"],
+  ["t",214,24,68,"marzo",{"f":"bebas","adatta":1,"col":"carta","n":"Mese"}],
+  ["t",214,58,68,"Pasqua 2027 per cattolici, evangelici e anglicani",{"f":"jost","v":"m","c":21,"il":27,"col":"carta"}],
+  ["t",18,234,100,"maggio",{"f":"bebas","c":103,"col":"chiaro","n":"Mese"}],
+  ["t",18,271,110,"Pasqua 2027 per gli ortodossi",{"f":"jost","v":"m","c":21,"col":"carta"}],
+  ["t",18,298,160,"Perché la Pasqua\nha due date",{"f":"jost","v":"b","c":50,"il":54,"col":"carta","n":"Titolo"}],
+  ["t",18,345,160,"Un astronomo, un parroco e un pastore spiegano la luna, i calendari e l’anno in cui le date coincidono: il 16 aprile 2028.",{"f":"jost","c":21,"il":28,"col":"carta"}],
+  ["t",18,386,165,"*Giovedì 10 febbraio 2028, ore 20.45*\nSala dei Globi, via della Specola 3, Castelmora",{"f":"jost","c":21,"il":28,"col":"carta","n":"Data"}]
+ ]
+}

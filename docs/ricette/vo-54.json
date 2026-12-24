@@ -1,0 +1,26 @@
+{
+ "id": "vo-54",
+ "nome": "Sta in tasca",
+ "area": "vo",
+ "idea": "Un libretto che spunta dal taschino di una giacca: l’Imitazione di Cristo si è sempre letta così, un capitolo in piedi alla fermata",
+ "formato": "A6",
+ "colori": {"carta":"#f3e7cc","panno":"#1f2c44","filo":"#6d83a8","rosso":"#b92d25","oro":"#e6b45a","nero":"#141d2e"},
+ "passi": [
+  ["fondo","panno"],
+  ["liv","Panno"],
+  ["d","M-129 -3L25 151M-120 -3L34 151M-111 -3L43 151M-102 -3L52 151M-93 -3L61 151M-84 -3L70 151M-75 -3L79 151M-66 -3L88 151M-57 -3L97 151M-48 -3L106 151M-39 -3L115 151M-30 -3L124 151M-21 -3L133 151M-12 -3L142 151M-3 -3L151 151M6 -3L160 151M15 -3L169 151M24 -3L178 151M33 -3L187 151M42 -3L196 151M51 -3L205 151M60 -3L214 151M69 -3L223 151M78 -3L232 151M87 -3L241 151M96 -3L250 151M105 -3L259 151M114 -3L268 151",{"s":"filo/22/panno","sp":0.5,"n":"Spina"}],
+  ["liv","Libro"],
+  ["d","M24,11h54v80h-54z",{"x":3,"y":1,"f":"carta","n":"Pagine"}],
+  ["r",22,9,54,80,{"f":"rosso","n":"Copertina"}],
+  ["r",25.5,12.5,47,80,{"s":"oro","sp":0.6}],
+  ["liv","Tasca"],
+  ["d","M12 66H93V146Q93 151 88 151H17Q12 151 12 146Z",{"f":"panno","n":"Tasca"}],
+  ["r",12,66,81,12,{"f":"filo/45/panno","n":"Bordo"}],
+  ["d","M15,80L15,82.4M15,84L15,86.4M15,88L15,90.4M15,92L15,94.4M15,96L15,98.4M15,100L15,102.4M15,104L15,106.4M15,108L15,110.4M15,112L15,114.4M15,116L15,118.4M15,120L15,122.4M15,124L15,126.4M15,128L15,130.4M15,132L15,134.4M15,136L15,138.4M15,140L15,142.4M15,144L15,146.4M90,80L90,82.4M90,84L90,86.4M90,88L90,90.4M90,92L90,94.4M90,96L90,98.4M90,100L90,102.4M90,104L90,106.4M90,108L90,110.4M90,112L90,114.4M90,116L90,118.4M90,120L90,122.4M90,124L90,126.4M90,128L90,130.4M90,132L90,134.4M90,136L90,138.4M90,140L90,142.4M90,144L90,146.4M14,75.4L16.4,75.4M18,75.4L20.4,75.4M22,75.4L24.4,75.4M26,75.4L28.4,75.4M30,75.4L32.4,75.4M34,75.4L36.4,75.4M38,75.4L40.4,75.4M42,75.4L44.4,75.4M46,75.4L48.4,75.4M50,75.4L52.4,75.4M54,75.4L56.4,75.4M58,75.4L60.4,75.4M62,75.4L64.4,75.4M66,75.4L68.4,75.4M70,75.4L72.4,75.4M74,75.4L76.4,75.4M78,75.4L80.4,75.4M82,75.4L84.4,75.4M86,75.4L88.4,75.4M90,75.4L91,75.4",{"s":"oro","sp":0.5,"n":"Impuntura"}],
+  ["liv","Testi"],
+  ["t",29,20,40,"L’Imitazione\ndi Cristo",{"f":"spectral","v":"sb","c":18,"il":22,"al":"c","col":"oro","n":"Libro"}],
+  ["t",20,88,66,"Sta in tasca",{"f":"spectral","v":"b","adatta":1,"max":36,"col":"carta","n":"Titolo"}],
+  ["t",20,101,66,"Un capitolo al giorno, da soli. Una volta al mese se ne parla insieme.",{"f":"spectral","c":11,"il":14.5,"col":"carta"}],
+  ["t",20,121,66,"*Primo lunedì del mese, ore 21*\nda lunedì 4 ottobre 2027\nBiblioteca di San Girolamo",{"f":"spectral","c":11,"il":14.5,"col":"oro","n":"Data"}]
+ ]
+}

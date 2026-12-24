@@ -1,0 +1,32 @@
+{
+ "id": "la-27",
+ "nome": "Dag è un pesce",
+ "area": "la",
+ "idea": "Dalla cuccia del cane esce un pesce: in ebraico dag vuol dire pesce, ed è solo il primo scherzo che la lingua fa a chi sa l’inglese",
+ "formato": "Q",
+ "colori": {"carta":"#8ed0ea","rosso":"#c8321f","tetto":"#5a1a12","prato":"#2f7d4a","pesce":"#ff8a1e","scuro":"#d9620a","bianco":"#fffdf2","nero":"#182338"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Prato"],
+  ["r",-3,101,154,50,{"f":"prato","n":"Prato"}],
+  ["liv","Cuccia"],
+  ["d","M22 60L56 33L90 60V108H22Z",{"f":"rosso","n":"Cuccia"}],
+  ["d","M35 108V80A21 21 0 0 1 77 80V108Z",{"f":"nero","n":"Porta"}],
+  ["d","M56 25L98 59L93 65L56 35L19 65L14 59Z",{"f":"tetto","n":"Tetto"}],
+  ["liv","Pesce"],
+  ["d","M42 98C46 76 74 68 100 72C120 75 132 84 136 91C130 102 114 109 94 109C70 110 48 108 42 98Z",{"f":"pesce","n":"Pesce"}],
+  ["d","M70 73C76 62 94 62 104 72.6C92 76 80 76 70 73Z",{"f":"scuro","n":"Pinna"}],
+  ["d","M110 74C103 84 103 98 109 107",{"s":"scuro","sp":1.8,"n":"Branchia"}],
+  ["d","M58 86Q64 90 58 95M70 82Q76 87 70 92M70 96Q76 100 70 104M84 82Q90 87 84 92M84 96Q90 100 84 104",{"s":"scuro","sp":1.4,"tondo":1,"n":"Squame"}],
+  ["e",121,85,4.6,{"f":"bianco","n":"Occhio"}],
+  ["e",122,85,2.3,{"f":"nero","n":"Pupilla"}],
+  ["d","M136 91C131 93 127 93 124 95",{"s":"nero","sp":1.2,"tondo":1,"n":"Bocca"}],
+  ["r",44,47,24,10,{"f":"bianco","n":"Targhetta"}],
+  ["liv","Testi"],
+  ["t",44,49.2,24,"דג",{"f":"cardo","v":"b","c":19,"al":"c","n":"Nome"}],
+  ["t",100,13,40,"Dag è\nun pesce",{"f":"fraunces","v":"bk","c":26,"il":29,"n":"Titolo"}],
+  ["t",12,119,62,"E poi hu vuol dire lui, hi vuol dire\nlei, mi vuol dire chi. Ebraico\nper chi ha già pasticciato con l’inglese.",{"f":"fraunces","c":10,"il":14.5,"col":"bianco"}],
+  ["t",84,119,54,"*Ogni mercoledì alle 19*\ndal 12 gennaio al 29 marzo 2028\nIstituto di San Girolamo, Castelmora",{"f":"fraunces","c":10,"il":14.5,"col":"bianco","n":"Data"}]
+ ]
+}

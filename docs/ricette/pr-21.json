@@ -1,0 +1,18 @@
+{
+ "id": "pr-21",
+ "nome": "L’elettricista",
+ "area": "pr",
+ "idea": "La parola luce attraversa il foglio: metà è spenta sul nero, metà è accesa sul giallo. In mezzo c’è il lavoro dell’elettricista",
+ "formato": "DLo",
+ "colori": {"carta":"#15161a","giallo":"#ffdf2b","spento":"#6e6f78","chiaro":"#f3f1ea","nero":"#15161a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Luce"],
+  ["r",105,-3,108,105,{"f":"giallo","n":"Metà accesa"}],
+  ["liv","Testi"],
+  ["t",9,9,94,"lu",{"f":"nunito","v":"bk","c":212,"al":"r","col":"spento","n":"Titolo"}],
+  ["t",107,9,97,"ce",{"f":"nunito","v":"bk","c":212,"n":"Titolo"}],
+  ["t",10,72,86,"*Salta sempre?*\nQuadri vecchi, prese che scaldano, lampade che\ntremano. Il controllo costa 30 euro.",{"f":"nunito","c":11,"il":15.5,"col":"chiaro"}],
+  ["t",113,72,88,"*Katia Lumi, elettricista*\nvia dei Tigli 30, Castelmora, 000 000 0000\nImpianti, riparazioni, certificati",{"f":"nunito","c":11,"il":15.5,"n":"Contatto"}]
+ ]
+}

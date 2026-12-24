@@ -1,0 +1,18 @@
+{
+ "id": "ed-19",
+ "nome": "La riga vedova",
+ "area": "ed",
+ "idea": "Una parola sola in cima a una pagina vuota: è la riga vedova, l’errore che chi impagina impara a vedere per primo",
+ "formato": "A4",
+ "colori": {"carta":"#d5dcf0","blu":"#1c2f9c","nero":"#12162b"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,22,190,"sola.",{"f":"garamond","c":225,"n":"Titolo","col":"blu"}],
+  ["t",14,170,182,"Si chiama riga vedova.\nIn un libro fatto bene non c’è.",{"f":"garamond","c":32,"il":38}],
+  ["t",14,214,84,"Corso di impaginazione: margini, gabbia, righe, sillabe a capo. Si porta un testo vero e dopo sei sere è un libro da stampare.",{"f":"garamond","c":16,"il":22}],
+  ["t",112,214,84,"*Ogni lunedì alle 20.30*\ndal 17 gennaio al 21 febbraio 2028\nEdizioni del Pozzo, via Lunga 22\nCastelmora. 120 euro, otto posti\nimpaginare@delpozzo.example",{"f":"garamond","c":16,"il":22,"n":"Data"}],
+  ["t",14,276,182,"143",{"f":"garamond","c":16,"al":"c","n":"Numero di pagina"}]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ec-02",
+ "nome": "Tre cerchi, un battesimo",
+ "area": "ec",
+ "idea": "Tre cerchi a solo filo, uguali e intrecciati, ognuno col versetto in una lingua; nell’intersezione la parola comune",
+ "formato": "A5",
+ "colori": {"carta":"#fbf9f3","nero":"#1f2a36","blu":"#2a5d8f","ocra":"#c08a2b","mattone":"#a8402c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cerchi"],
+  ["e",74,49,38,{"s":"blu","sp":2.6}],
+  ["e",52,88,38,{"s":"ocra","sp":2.6}],
+  ["e",96,88,38,{"s":"mattone","sp":2.6}],
+  ["liv","Testi"],
+  ["t",50,27,48,"εἷς Κύριος,\nμία πίστις",{"f":"garamond","v":"i","c":17,"il":21,"al":"c","col":"blu"}],
+  ["t",17,92,40,"unus Dóminus,\nuna fides",{"f":"garamond","v":"i","c":16,"il":20,"al":"c","col":"ocra/66/nero"}],
+  ["t",91,92,40,"ein Herr,\nein Glaube",{"f":"garamond","v":"i","c":16,"il":20,"al":"c","col":"mattone"}],
+  ["t",60,69.5,28,"un solo\nbattesimo",{"f":"garamond","v":"b","c":14,"il":16,"al":"c"}],
+  ["col",12,142,124,[["Memoria del battesimo",{"f":"garamond","v":"r","c":32}],7,["Celebrazione comune con cattolici, ortodossi ed evangelici",{"f":"garamond","v":"i","c":15.5}],9,["*Domenica 10 gennaio 2027, ore 16*\nBattistero di San Giovanni in Fonte, piazza del Duomo.\nLettera agli Efesini 4, 5",{"f":"garamond","c":13,"il":18}]]]
+ ]
+}

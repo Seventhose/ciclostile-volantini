@@ -1,0 +1,22 @@
+{
+ "id": "or-56",
+ "nome": "Senza organo, il diapason",
+ "area": "or",
+ "idea": "Un diapason che vibra attraversa tutto il foglio: nelle chiese ortodosse slave il coro canta senza strumenti e l’unico metallo che suona è questo",
+ "formato": "A5",
+ "colori": {"carta":"#17141f","lilla":"#c9b8ff","viola":"#5b4a94","bianco":"#f7f3ff","nero":"#17141f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Vibrazione"],
+  ["d","M-16.4,0C-22,-30,-22,-70,-22.7,-84M16.4,0C22,-30,22,-70,22.7,-84",{"x":84,"y":84,"rot":38,"s":"viola","sp":1.44,"n":"Vibrazione"}],
+  ["d","M-17.4,0C-27,-30,-27,-70,-28.2,-84M17.4,0C27,-30,27,-70,28.2,-84",{"x":84,"y":84,"rot":38,"s":"viola","sp":0.88,"n":"Vibrazione"}],
+  ["liv","Diapason"],
+  ["d","M-20 -86H-10V14C-10 26 10 26 10 14V-86H20V16C20 30 12 35 5 38V96H-5V38C-12 35 -20 30 -20 16Z",{"x":84,"y":84,"rot":38,"f":"lilla","n":"Diapason"}],
+  ["e",21.82,163.59,8,{"f":"lilla","n":"Pomello"}],
+  ["liv","Testi"],
+  ["t",12,14,60,"Senza\norgano",{"f":"display","v":"b","c":40,"il":42,"col":"bianco","n":"Titolo"}],
+  ["t",76,132,62,"Un colpetto sul ginocchio,\nil la all’orecchio, e si parte.\nIl coro slavo canta così.",{"f":"plexs","c":12.5,"il":17.5,"col":"bianco"}],
+  ["t",76,157,62,"*Prove il martedì alle 20.30*\ndal 21 settembre 2027.\nServono soprattutto bassi.",{"f":"plexs","c":12.5,"il":17.5,"col":"lilla"}],
+  ["t",76,183,62,"Santi Cirillo e Metodio\nsalita del Forno 2\nCastelmora",{"f":"plexs","c":11,"il":15,"col":"bianco"}]
+ ]
+}

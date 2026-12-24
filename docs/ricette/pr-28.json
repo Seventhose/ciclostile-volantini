@@ -1,0 +1,30 @@
+{
+ "id": "pr-28",
+ "nome": "Fototessere",
+ "area": "pr",
+ "idea": "La striscia della macchinetta con i suoi quattro scatti: al posto della faccia ci sono gli ordini del fotografo",
+ "formato": "DL",
+ "colori": {"carta":"#ffffff","rosso":"#e2362a","blu":"#2456c7","giallo":"#ffcb2e","verde":"#127a58","nero":"#151515"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scatti"],
+  ["r",8,8,83,42,{"f":"rosso","n":"Scatto"}],
+  ["liv","Testi"],
+  ["t",14,26,71,"Dritto.",{"f":"archivo","adatta":1,"max":60,"col":"carta","n":"Titolo"}],
+  ["liv","Scatti"],
+  ["r",8,53,83,42,{"f":"giallo","n":"Scatto"}],
+  ["liv","Testi"],
+  ["t",14,71,71,"Fermo.",{"f":"archivo","adatta":1,"max":60,"col":"nero","n":"Titolo"}],
+  ["liv","Scatti"],
+  ["r",8,98,83,42,{"f":"blu","n":"Scatto"}],
+  ["liv","Testi"],
+  ["t",14,121.5,71,"Non ridere.",{"f":"archivo","adatta":1,"max":60,"col":"carta","n":"Titolo"}],
+  ["liv","Scatti"],
+  ["r",8,143,83,42,{"f":"verde","n":"Scatto"}],
+  ["liv","Testi"],
+  ["t",14,150,71,"Fatta.",{"f":"archivo","c":37,"col":"carta","n":"Titolo"}],
+  ["t",14,167,71,"Quattro foto, 6 euro.\nPronte in cinque minuti.",{"f":"archivo","c":12.5,"il":17.5,"col":"carta"}],
+  ["liv","Testi"],
+  ["t",8,191.5,83,"*Foto Lampo*, corso Dante 3, Castelmora\ndocumenti, tessere, passaporti; anche neonati",{"f":"plexc","c":11,"il":15.5,"n":"Contatto"}]
+ ]
+}

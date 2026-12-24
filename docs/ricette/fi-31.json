@@ -1,0 +1,24 @@
+{
+ "id": "fi-31",
+ "nome": "Aut aut, due sale",
+ "area": "fi",
+ "idea": "La stessa parola due volte, una in positivo e una in negativo: due conferenze alla stessa ora e bisogna scegliere",
+ "formato": "A5o",
+ "colori": {"carta":"#ffc3b0","nero":"#1c1620"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,-3,108,154,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",10,20,86,"aut",{"f":"baskerville","c":152,"sp":-20,"col":"carta"}],
+  ["t",12,78,82,"La vita estetica",{"f":"baskerville","c":19,"col":"carta"}],
+  ["t",12,89,80,"Vivere l’attimo, non legarsi, ricominciare sempre.\nParla Bianca Lodi.",{"f":"baskerville","c":11.5,"il":17,"col":"carta"}],
+  ["t",12,112,82,"Sala grande, ore 21",{"f":"baskerville","v":"i","c":14,"col":"carta"}],
+  ["t",114,20,86,"aut",{"f":"baskerville","c":152,"sp":-20,"col":"nero"}],
+  ["t",116,78,82,"La vita etica",{"f":"baskerville","c":19,"col":"nero"}],
+  ["t",116,89,80,"Scegliere, restare, dare la parola.\nParla Arturo Venier.",{"f":"baskerville","c":11.5,"il":17,"col":"nero"}],
+  ["t",116,112,82,"Sala piccola, ore 21",{"f":"baskerville","v":"i","c":14,"col":"nero"}],
+  ["t",12,124,84,"Giovedì 11 novembre 2027\nCasa della Cultura",{"f":"baskerville","c":11.5,"il":17,"col":"carta"}],
+  ["t",116,124,84,"Kierkegaard, due volte insieme\nvia Garibaldi 5, Castelmora",{"f":"baskerville","c":11.5,"il":17}]
+ ]
+}

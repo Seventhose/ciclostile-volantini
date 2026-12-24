@@ -1,0 +1,27 @@
+{
+ "id": "ed-36",
+ "nome": "La lettera g",
+ "area": "ed",
+ "idea": "La g minuscola con le sue parti chiamate per nome, come in una tavola di anatomia: è la lettera più difficile da disegnare e quasi nessuno la sa rifare a memoria",
+ "formato": "A4",
+ "colori": {"carta":"#ff8a5c","nero":"#1f0f0a","crema":"#fff4e6"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",20,-18,170,"g",{"f":"baskerville","c":590,"al":"c","deco":1,"n":"Lettera"}],
+  ["liv","Richiami"],
+  ["l",39,74,60,74,{"s":"nero","sp":0.6}],
+  ["l",171,47,183,62,{"s":"nero","sp":0.6}],
+  ["l",49,137,74,137,{"s":"nero","sp":0.6}],
+  ["l",159,178,171,178,{"s":"nero","sp":0.6}],
+  ["liv","Testi"],
+  ["t",14,72,40,"occhiello\nsuperiore",{"f":"ssans","v":"sb","c":16,"il":20}],
+  ["t",140,66,56,"orecchio",{"f":"ssans","v":"sb","c":16,"al":"r"}],
+  ["t",14,135,40,"collegamento",{"f":"ssans","v":"sb","c":16}],
+  ["t",156,176,40,"occhiello\ninferiore",{"f":"ssans","v":"sb","c":16,"il":20,"al":"r"}],
+  ["t",14,214,182,"Provate a rifarla a memoria",{"f":"baskerville","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",14,240,88,"Disegnare un alfabeto, dalla matita al file. Si comincia dalla lettera più difficile, le altre poi sembrano facili.",{"f":"ssans","c":16,"il":22}],
+  ["t",112,240,86,"*Ogni giovedì alle 20.30\ndal 13 gennaio al 16 marzo 2028*\nStamperia Naldi, Castelmora\n180 euro, dodici posti\n000 000 0000",{"f":"ssans","c":16,"il":22,"n":"Data"}]
+ ]
+}

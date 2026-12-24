@@ -1,0 +1,29 @@
+{
+ "id": "ed-33",
+ "nome": "Si alza da solo",
+ "area": "ed",
+ "idea": "Un libro pop-up nel momento in cui si apre: dal piatto della pagina si alza in piedi un paese intero, con le linguette di carta che lo tirano su",
+ "formato": "A5o",
+ "colori": {"carta":"#6b3fa0","pagina":"#fff8ea","ombra":"#e4d8c2","uno":"#ff7a59","due":"#ffc83d","tre":"#3cc8b4","finestra":"#2c1650","nero":"#2c1650","crema":"#fff8ea"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Libro"],
+  ["d","M12 118L38 74H105V118Z",{"f":"pagina","n":"Pagina"}],
+  ["d","M198 118L172 74H105V118Z",{"f":"ombra","n":"Pagina"}],
+  ["d","M12 118H198V123H12Z",{"f":"finestra","n":"Copertina"}],
+  ["liv","Paese dietro"],
+  ["d","M52 82V44H64V34L73 24L82 34V44H94V30L105 6L116 30V46H130V36H150V82Z",{"f":"tre","n":"Paese"}],
+  ["liv","Paese in mezzo"],
+  ["d","M44 95V62L56 52L68 62V68H84V50H88V44H92V50H96V44H100V50H104V68H120V58L134 46L148 58V95Z",{"f":"due","n":"Paese"}],
+  ["liv","Paese davanti"],
+  ["d","M36 108V82L48 72L60 82V88H76V76H100V88H112V78L125 66L138 78V88H150V80H168V108Z",{"f":"uno","n":"Paese"}],
+  ["d","M102,32h6v9h-6zM136,42h4v6h-4zM143,42h4v6h-4zM70,38h6v8h-6zM53,62h6v8h-6zM91,56h5v8h-5zM131,56h6v8h-6z",{"f":"finestra","n":"Finestre"}],
+  ["d","M83,108V97a5,5,0,0,1,10,0V108ZM45,84h6v8h-6zM122,80h6v8h-6zM155,88h6v7h-6zM44,97h8v11h-8zM121,96h8v12h-8z",{"f":"finestra","n":"Porte e finestre"}],
+  ["liv","Testi"],
+  ["t",12,13,50,"Si alza\nda solo",{"f":"nunito","v":"bk","c":32,"il":32,"col":"crema","n":"Titolo"}],
+  ["t",160,14,38,"Libri pop-up\nda costruire,\ndai 9 anni",{"f":"nunito","v":"b","c":14,"il":18,"al":"r","col":"due"}],
+  ["t",12,129,94,"Forbici, colla, quattro pieghe: ognuno esce\ncon il suo paese in tasca. 12 euro.",{"f":"nunito","v":"b","c":11.5,"il":15.5,"col":"crema"}],
+  ["t",108,129,90,"Sabato 12 febbraio 2028, dalle 15 alle 18\nLibreria del Chiostro, Castelmora",{"f":"nunito","v":"b","c":11.5,"il":15.5,"al":"r","col":"crema","n":"Data"}]
+ ]
+}

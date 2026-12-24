@@ -1,0 +1,33 @@
+{
+ "id": "cs-02",
+ "nome": "Diventa socio, la tessera",
+ "area": "cs",
+ "idea": "La tessera stessa, posata storta sul foglio, è l’immagine; accanto le tre quote",
+ "formato": "DLo",
+ "colori": {"carta":"#e7e1d1","verde":"#17473a","oro":"#e0b965","nero":"#1b211e","crema":"#faf5e6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tessera"],
+  ["d","M4 0H82A4 4 0 0 1 86 4V50A4 4 0 0 1 82 54H4A4 4 0 0 1 0 50V4A4 4 0 0 1 4 0Z",{"x":15.4,"y":28.6,"rot":-7,"f":"verde/35"}],
+  ["d","M4 0H82A4 4 0 0 1 86 4V50A4 4 0 0 1 82 54H4A4 4 0 0 1 0 50V4A4 4 0 0 1 4 0Z",{"x":14,"y":27,"rot":-7,"f":"verde"}],
+  ["d","M74,54A12,12,0,0,1 86,42",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M70.4,54A15.6,15.6,0,0,1 86,38.4",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M66.8,54A19.2,19.2,0,0,1 86,34.8",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M63.2,54A22.8,22.8,0,0,1 86,31.2",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M59.6,54A26.4,26.4,0,0,1 86,27.6",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M56,54A30,30,0,0,1 86,24",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M52.4,54A33.6,33.6,0,0,1 86,20.4",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M48.8,54A37.2,37.2,0,0,1 86,16.8",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["d","M45.2,54A40.8,40.8,0,0,1 86,13.2",{"x":14,"y":27,"rot":-7,"s":"oro","sp":0.5}],
+  ["liv","Testi"],
+  ["t",21.8,33.09,70,"Centro studi\ndi Castelmora",{"f":"fraunces","v":"b","c":15,"il":17.5,"rot":-7,"col":"crema"}],
+  ["t",24.97,58.9,40,"socio ordinario",{"f":"fraunces","v":"i","c":12,"rot":-7,"col":"oro"}],
+  ["t",26.07,67.83,40,"N. 27/0193",{"f":"fraunces","c":13,"rot":-7,"col":"crema"}],
+  ["t",114,13,86,"Una tessera, trecento libri",{"f":"fraunces","v":"bk","c":25,"il":28}],
+  ["t",114,38,86,"Prestito a casa, sala studio aperta la sera, sconto sui corsi, voto in assemblea.",{"f":"fraunces","c":12.5,"il":17}],
+  ["t",114,63,28,"*20 €*\nstudenti",{"f":"fraunces","c":14,"il":18,"col":"verde"}],
+  ["t",144,63,28,"*40 €*\nordinari",{"f":"fraunces","c":14,"il":18,"col":"verde"}],
+  ["t",174,63,28,"*100 €*\nsostenitori",{"f":"fraunces","c":14,"il":18,"col":"verde"}],
+  ["t",114,82,86,"In sede il martedì e il venerdì, ore 17-20",{"f":"fraunces","v":"i","c":12}]
+ ]
+}

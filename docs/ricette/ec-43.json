@@ -1,0 +1,33 @@
+{
+ "id": "ec-43",
+ "nome": "Come si chiude un raviolo",
+ "area": "ec",
+ "idea": "Quattro paste ripiene ingrandite: cambia solo il modo di chiuderle, a rotella, a pizzico, a barchetta, a rettangolo, e ognuno difende il suo",
+ "formato": "A4o",
+ "colori": {"carta":"#1f56a8","pasta":"#f8e2ab","bordo":"#e6c277","segno":"#b98939","bianco":"#fffaf0","nero":"#122a50"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Paste"],
+  ["d","M18 21L20.45 18.4L22.91 21L25.36 18.4L27.82 21L30.27 18.4L32.73 21L35.18 18.4L37.64 21L40.09 18.4L42.55 21L45 18.4L47.45 21L49.91 18.4L52.36 21L54.82 18.4L57.27 21L59.73 18.4L62.18 21L64.64 18.4L67.09 21L69.55 18.4L72 21L74.6 23.45L72 25.91L74.6 28.36L72 30.82L74.6 33.27L72 35.73L74.6 38.18L72 40.64L74.6 43.09L72 45.55L74.6 48L72 50.45L74.6 52.91L72 55.36L74.6 57.82L72 60.27L74.6 62.73L72 65.18L74.6 67.64L72 70.09L74.6 72.55L72 75L69.55 77.6L67.09 75L64.64 77.6L62.18 75L59.73 77.6L57.27 75L54.82 77.6L52.36 75L49.91 77.6L47.45 75L45 77.6L42.55 75L40.09 77.6L37.64 75L35.18 77.6L32.73 75L30.27 77.6L27.82 75L25.36 77.6L22.91 75L20.45 77.6L18 75L15.4 72.55L18 70.09L15.4 67.64L18 65.18L15.4 62.73L18 60.27L15.4 57.82L18 55.36L15.4 52.91L18 50.45L15.4 48L18 45.55L15.4 43.09L18 40.64L15.4 38.18L18 35.73L15.4 33.27L18 30.82L15.4 28.36L18 25.91L15.4 23.45Z",{"f":"pasta","n":"Raviolo"}],
+  ["e",46,48,17.5,{"f":"bordo","n":"Ripieno"}],
+  ["d","M33.2,45.74A13,13,0,0,1 43.74,35.2",{"s":"pasta","sp":2,"tondo":1}],
+  ["d","M77,70a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM78.16,61.2a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM81.56,53a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM86.96,45.96a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM94,40.55a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM102.2,37.16a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM111,36a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM119.8,37.16a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM128,40.55a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM135.04,45.96a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM140.44,53a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM143.84,61.2a5,5,0,1,1,10,0a5,5,0,1,1,-10,0zM145,70a5,5,0,1,1,10,0a5,5,0,1,1,-10,0z",{"f":"bordo","n":"Pizzichi"}],
+  ["d","M82 70A34 34 0 0 1 150 70Q150 75 145 75H87Q82 75 82 70Z",{"f":"pasta","n":"Pierogi"}],
+  ["d","M95.16,62.28A23,23,0,0,1 136.84,62.28",{"s":"segno","sp":1.3,"tondo":1}],
+  ["d","M162 64C160 52 166 44 172 36C176 46 182 48 189 48C196 48 202 46 206 36C212 44 218 52 216 64C214 74 204 76 189 76C174 76 164 74 162 64Z",{"f":"pasta","n":"Manti"}],
+  ["d","M172 37C177 50 184 53 189 53C194 53 201 50 206 37C203 52 197 60 189 60C181 60 175 52 172 37Z",{"f":"segno","n":"Ripieno"}],
+  ["r",228,30,53,45,{"f":"pasta","n":"Maultasche"}],
+  ["r",228,30,53,5,{"f":"bordo"}],
+  ["r",228,70,53,5,{"f":"bordo"}],
+  ["d","M228 45L281 45M228 60L281 60",{"s":"segno","sp":1.1,"n":"Pieghe"}],
+  ["liv","Testi"],
+  ["t",19,84,54,"*raviolo*\nItalia",{"f":"literata","c":17,"il":22,"al":"c","col":"bianco"}],
+  ["t",89,84,54,"*pieróg*\nPolonia",{"f":"literata","c":17,"il":22,"al":"c","col":"bianco"}],
+  ["t",162,84,54,"*manti*\nArmenia",{"f":"literata","c":17,"il":22,"al":"c","col":"bianco"}],
+  ["t",228,84,54,"*Maultasche*\nSvevia",{"f":"literata","c":17,"il":22,"al":"c","col":"bianco"}],
+  ["t",16,112,265,"Come si chiude un raviolo",{"f":"dmserif","adatta":1,"col":"pasta","n":"Titolo"}],
+  ["t",16,157,94,"Quattro nonne di quattro Chiese,\nun tavolo infarinato, trenta persone\nattorno. Poi si lessa e si vota.",{"f":"literata","c":14.5,"il":21,"col":"bianco"}],
+  ["t",118,157,74,"Sabato 6 novembre 2027\ndalle 16 alle 20",{"f":"literata","v":"b","c":17,"il":24,"col":"pasta","n":"Data"}],
+  ["t",207,157,74,"Oratorio di San Martino, Castelmora\nPortare un grembiule e un mattarello. Quota 8 euro.",{"f":"literata","c":14.5,"il":21,"col":"bianco","n":"Luogo"}]
+ ]
+}

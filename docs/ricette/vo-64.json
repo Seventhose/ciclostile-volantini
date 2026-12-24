@@ -1,0 +1,23 @@
+{
+ "id": "vo-64",
+ "nome": "Via la cravatta",
+ "area": "vo",
+ "idea": "Una cravatta allentata il venerdì sera scende per tutta la striscia: il ritiro degli uomini comincia da quel gesto",
+ "formato": "DL",
+ "colori": {"carta":"#ece7da","rosso":"#a81e2c","scuro":"#75101c","riga":"#f0c35a","nero":"#1f1a1a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cravatta"],
+  ["d","M2 -3H13L34 46L25 54Z",{"f":"scuro","n":"Giro"}],
+  ["d","M66 -3H55L28 46L37 54Z",{"f":"scuro","n":"Giro"}],
+  ["d","M25 64H36L42 172L33 180L25 172Z",{"f":"scuro","n":"Coda stretta"}],
+  ["d","M23 62H37L46 186L27 204L9 186Z",{"f":"rosso","n":"Coda larga"}],
+  ["d","M20.18 87L37.94 75L38.16 78L19.84 90ZM17.92 107L39.4 95L39.61 98L17.58 110ZM15.66 127L40.85 115L41.06 118L15.32 130ZM13.4 147L42.3 135L42.52 138L13.06 150ZM11.14 167L43.75 155L43.97 158L10.81 170Z",{"f":"riga","n":"Righe"}],
+  ["d","M18 44L42 44L38 64H22Z",{"f":"rosso","n":"Nodo"}],
+  ["liv","Testi"],
+  ["t",51,60,41,"Via la\ncravatta",{"f":"playfair","v":"b","c":27,"il":31,"n":"Titolo"}],
+  ["t",51,88,40,"Ritiro per padri\ndi famiglia.\nDue notti, un prete,\nnessuna riunione.",{"f":"spectral","c":12,"il":16.5}],
+  ["t",51,121,40,"da venerdì\n22 ottobre 2027, ore 20\na domenica\n24 ottobre 2027, ore 14",{"f":"spectral","v":"sb","c":10.5,"il":15.5,"n":"Data"}],
+  ["t",51,153,40,"San Girolamo al Monte\nStanza e pasti, 95 euro\n000 000 0000",{"f":"spectral","c":10.5,"il":15.5}]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "fi-45",
+ "nome": "Perché ridiamo",
+ "area": "fi",
+ "idea": "Una buccia di banana grande come il foglio: Bergson comincia il suo libro sul riso da un uomo che inciampa e cade per strada",
+ "formato": "A4",
+ "colori": {"carta":"#2545c9","giallo":"#ffd52e","ombra":"#dba514","polpa":"#fff3c0","nero":"#101c52"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Buccia"],
+  ["d","M100 66C62 58 26 92 6 166C36 146 62 142 84 138C98 130 106 100 106 80Z",{"f":"giallo","n":"Lembo"}],
+  ["d","M6 166C36 146 62 142 84 138C94 132 100 118 103 104C74 116 36 128 6 166Z",{"f":"polpa","n":"Interno"}],
+  ["d","M112 66C150 58 186 92 204 158C176 142 152 140 130 138C114 130 106 100 106 80Z",{"f":"ombra","n":"Lembo"}],
+  ["d","M204 158C176 142 152 140 130 138C120 132 113 118 109 104C138 114 174 126 204 158Z",{"f":"polpa","n":"Interno"}],
+  ["d","M91 70C78 112 80 156 100 194C126 164 134 114 121 70Z",{"f":"giallo","n":"Lembo davanti"}],
+  ["d","M106 74C108 110 107 150 100 192",{"s":"ombra","sp":2.2,"n":"Costa"}],
+  ["d","M91 74C95 56 97 42 95 22L111 18C112 40 116 56 121 74C112 82 100 82 91 74Z",{"f":"giallo","n":"Picciolo"}],
+  ["d","M95 26L94.4 15L111 11L111.2 22Z",{"f":"nero","n":"Punta"}],
+  ["liv","Testi"],
+  ["t",14,208,182,"Perché ridiamo?",{"f":"fraunces","v":"bk","adatta":1,"col":"giallo","n":"Titolo"}],
+  ["t",14,240,88,"Un uomo corre, inciampa, cade, e i passanti ridono. Bergson parte da qui, nel 1900. Noi ci mettiamo in mezzo sei comiche mute.",{"f":"fraunces","c":14.5,"il":20,"col":"polpa"}],
+  ["t",114,240,82,"*Sabato 12 febbraio 2028*\nore 20.45, Cinema Lux\nvia Garibaldi 30, Castelmora\nIngresso 4 euro, pianista in sala",{"f":"fraunces","c":14.5,"il":20,"col":"polpa"}]
+ ]
+}

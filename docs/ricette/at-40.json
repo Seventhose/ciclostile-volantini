@@ -1,0 +1,31 @@
+{
+ "id": "at-40",
+ "nome": "Il copista si è addormentato",
+ "area": "at",
+ "idea": "La riga del Genesi va avanti ordinata finché la penna scivola giù per tutto il foglio: gli errori dei manoscritti cominciano da uomini stanchi",
+ "formato": "A4",
+ "colori": {"carta":"#efdfb8","riga":"#cbb27c","nero":"#1f150d","rosso":"#b3261a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Rigatura"],
+  ["r",-3,40.5,216,0.3,{"f":"riga","n":"Riga a secco"}],
+  ["r",-3,66.5,216,0.3,{"f":"riga","n":"Riga a secco"}],
+  ["r",-3,92.5,216,0.3,{"f":"riga","n":"Riga a secco"}],
+  ["r",-3,118.5,216,0.3,{"f":"riga","n":"Riga a secco"}],
+  ["r",-3,144.5,216,0.3,{"f":"riga","n":"Riga a secco"}],
+  ["r",14,-3,0.3,303,{"f":"riga"}],
+  ["r",196,-3,0.3,303,{"f":"riga"}],
+  ["liv","Testi"],
+  ["t",18,25,190,"{rosso|I}n principio creavit",{"f":"fraktur","c":62,"n":"Testo del codice"}],
+  ["t",18,51,190,"Deus caelum et",{"f":"fraktur","c":62,"n":"Testo del codice"}],
+  ["t",18,77,190,"terram. terra autem",{"f":"fraktur","c":62,"n":"Testo del codice"}],
+  ["t",18,103,190,"erat inanis et va",{"f":"fraktur","c":62,"n":"Testo del codice"}],
+  ["liv","Penna"],
+  ["d","M156.72 117C162.72,120,167.72,113,172.72,116,179.72,121,184.72,126,177.72,138,167.72,152,186,158,190,170,194,184,168,176,164,190,160,206,186,210,180,226,174,242,140,226,138,246C137 262 158 262 160 303",{"s":"nero","sp":1.9,"tondo":1,"n":"Penna che scivola"}],
+  ["liv","Testi"],
+  ["t",18,150,140,"Qui il copista\nsi è addormentato",{"f":"fell","c":46,"il":50,"n":"Titolo"}],
+  ["t",18,194,112,"Righe saltate, parole doppie, margini pieni di lamentele. Sei incontri sugli errori dei manoscritti e su come si torna al testo.",{"f":"fell","c":17,"il":23}],
+  ["t",18,230,112,"{rosso|Ogni giovedì alle 16}\ndal 4 novembre al 9 dicembre 2027",{"f":"fell","c":21,"il":28,"n":"Data"}],
+  ["t",18,257,112,"prof.ssa Irina Dobre, sala manoscritti\nFacoltà di Teologia, Castelmora\nTre crediti, aperto a tutti",{"f":"fell","c":15,"il":21,"n":"Luogo"}]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "ca-18",
+ "nome": "Sei centimetri, il gradino",
+ "area": "ca",
+ "idea": "Un gradino a grandezza vera e la ruota di una carrozzina che ci si ferma contro, vera anche lei: sul foglio si misura quello che chi cammina non vede",
+ "formato": "A5o",
+ "colori": {"carta":"#ffe9df","nero":"#1b1b2a","gradino":"#c92d17","cerchio":"#9aa3ad","bianco":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ruota"],
+  ["e",-60,-172,287,{"s":"nero","sp":25,"n":"Copertone, raggio 30 cm"}],
+  ["e",-60,-172,269,{"s":"cerchio","sp":5,"n":"Cerchione"}],
+  ["liv","Gradino"],
+  ["d","M-3 128H120V68H213V151H-3Z",{"f":"gradino","n":"Gradino, 6 cm"}],
+  ["liv","Quota"],
+  ["r",112,68,6,0.7,{"f":"nero"}],
+  ["d","M106 128V98L103.8 103M106 98L108.2 103M106 128L103.8 123M106 128L108.2 123",{"s":"nero","sp":0.7,"n":"Quota"}],
+  ["liv","Testi"],
+  ["t",12,13,104,"Sei\ncentimetri",{"f":"atkinson","v":"b","c":47,"il":43,"n":"Titolo"}],
+  ["t",12,49,66,"Questo gradino è a grandezza\nvera. La ruota anche.",{"f":"atkinson","c":13,"il":18}],
+  ["t",127,75,74,"*Costruiamo venti rampe*",{"f":"atkinson","c":14.5,"il":17,"col":"bianco"}],
+  ["t",127,83,74,"Per le botteghe di via Garibaldi.\nServono assi, viti e chi sa segare.",{"f":"atkinson","c":12.5,"il":17,"col":"bianco"}],
+  ["t",127,99,74,"*Sabato 6 maggio 2028, dalle 9*\nFalegnameria della scuola\nvia Garibaldi 14, Castelmora",{"f":"atkinson","c":12.5,"il":17,"col":"bianco","n":"Data"}],
+  ["t",127,121,74,"Il tuo negozio ha un gradino?\nMisuralo e telefona: 000 000 0000",{"f":"atkinson","c":12.5,"il":17,"col":"bianco"}]
+ ]
+}

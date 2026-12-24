@@ -1,0 +1,24 @@
+{
+ "id": "ri-05",
+ "nome": "Tre rintocchi",
+ "area": "ri",
+ "idea": "Tre tondi sempre più larghi scendono nel buio come tre colpi di campana: mattino, mezzogiorno e sera; nell’ultimo ci si sta dentro",
+ "formato": "A4",
+ "colori": {"carta":"#17352f","ocra":"#e7b04c","nero":"#17241f","crema":"#f7ecd2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Rintocchi"],
+  ["e",33,36,13,{"f":"ocra","n":"Primo"}],
+  ["e",62,98,31,{"f":"ocra","n":"Secondo"}],
+  ["e",124,208,90,{"f":"ocra","n":"Terzo"}],
+  ["liv","Testi"],
+  ["t",18,32.6,30,"6",{"f":"marcellus","al":"c","c":28}],
+  ["t",32,90,60,"12",{"f":"marcellus","al":"c","c":66}],
+  ["t",74,133,100,"18",{"f":"marcellus","al":"c","c":124}],
+  ["t",100,24,96,"Tre\nrintocchi",{"f":"marcellus","c":57,"il":60,"al":"r","col":"crema","n":"Titolo"}],
+  ["t",104,72,92,"Un giorno in abbazia\ndalla prima all’ultima campana",{"f":"marcellus","c":17,"il":24,"al":"r","col":"crema"}],
+  ["t",59,178,130,"Sabato 11 marzo 2028",{"f":"marcellus","al":"c","c":29,"n":"Data"}],
+  ["t",59,196,130,"Si arriva al buio, si resta fino al buio.\nIn mezzo: tre preghiere, due pasti, un’ora di lavoro\ne sette di silenzio. Niente da preparare.",{"f":"marcellus","al":"c","c":15,"il":22.5}],
+  ["t",69,228,110,"Abbazia di San Girolamo, Castelmora\nVentiquattro posti, venti euro\nforesteria@sangirolamo.example",{"f":"marcellus","al":"c","c":15,"il":22.5}]
+ ]
+}

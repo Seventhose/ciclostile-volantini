@@ -1,0 +1,29 @@
+{
+ "id": "pr-59",
+ "nome": "Computer, sta pensando",
+ "area": "pr",
+ "idea": "La rotellina che gira mentre il computer non risponde, grande quanto il foglio: è il momento in cui molti spengono tutto e chiamano il nipote",
+ "formato": "A5",
+ "colori": {"carta":"#232a6b","a":"#ffffff","b":"#ccd1f2","c":"#9fa7de","d":"#7881c4","e":"#555ea6","f":"#3b4488","rosa":"#ff9ba6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Rotellina"],
+  ["d","M74,42L74,17",{"s":"a","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M60.5,45.62L48,23.97",{"s":"a","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M50.62,55.5L28.97,43",{"s":"b","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M47,69L22,69",{"s":"b","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M50.62,82.5L28.97,95",{"s":"c","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M60.5,92.38L48,114.03",{"s":"c","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M74,96L74,121",{"s":"d","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M87.5,92.38L100,114.03",{"s":"d","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M97.38,82.5L119.03,95",{"s":"e","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M101,69L126,69",{"s":"e","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M97.38,55.5L119.03,43",{"s":"f","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["d","M87.5,45.62L100,23.97",{"s":"f","sp":9.5,"tondo":1,"n":"Raggio"}],
+  ["liv","Testi"],
+  ["t",12,134,124,"Sta pensando",{"f":"plex","v":"b","adatta":1,"max":60,"col":"a","n":"Titolo"}],
+  ["t",12,155,124,"O si è piantato. Le insegno a capirlo, senza spegnere tutto.",{"f":"plex","c":12.5,"col":"rosa"}],
+  ["t",12,170,62,"Lezioni di computer e telefono per chi non è nato col computer: una persona alla volta, a casa sua, con un quaderno.",{"f":"plex","c":12,"il":16.5,"col":"b"}],
+  ["t",82,170,55,"*Samuele Ferretti*\nCastelmora, 18 euro l’ora\ntutti i pomeriggi dalle 14\n000 000 0000",{"f":"plex","c":12,"il":16.5,"col":"b","n":"Contatti"}]
+ ]
+}

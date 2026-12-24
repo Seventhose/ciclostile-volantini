@@ -1,0 +1,20 @@
+{
+ "id": "vo-50",
+ "nome": "Uèèè",
+ "area": "vo",
+ "idea": "Il pianto di un bambino scritto com’è, così forte che esce dal foglio: alla Messa delle famiglie nessuno si volta",
+ "formato": "A5o",
+ "colori": {"carta":"#fff1dc","rosso":"#c93317","nero":"#3a0f0a","giallo":"#ffd24a"},
+ "passi": [
+  ["fondo","rosso"],
+  ["liv","Pianto"],
+  ["t",8,52,90,"U",{"f":"archivo","c":150,"col":"giallo","deco":1,"n":"Pianto"}],
+  ["t",57,40,90,"è",{"f":"archivo","c":170,"col":"giallo","deco":1,"n":"Pianto"}],
+  ["t",102,26,90,"è",{"f":"archivo","c":200,"col":"giallo","deco":1,"n":"Pianto"}],
+  ["t",153,10,90,"è",{"f":"archivo","c":240,"col":"giallo","deco":1,"n":"Pianto"}],
+  ["liv","Testi"],
+  ["t",12,14,100,"A Messa si può\nanche piangere",{"f":"archivo","c":21,"il":25,"col":"carta","n":"Titolo"}],
+  ["t",12,112,92,"In fondo alla chiesa c’è una stanza con il vetro, l’altoparlante e il fasciatoio. Ma si può restare nei banchi: nessuno si volta.",{"f":"plex","c":12.5,"il":17,"col":"carta"}],
+  ["t",116,112,82,"*Messa cantata delle famiglie*\nogni domenica, ore 10.30\nda domenica 3 ottobre 2027\nSan Girolamo, Castelmora",{"f":"plex","c":12.5,"il":17,"col":"carta","n":"Data"}]
+ ]
+}

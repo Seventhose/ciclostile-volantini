@@ -1,0 +1,26 @@
+{
+ "id": "ct-25",
+ "nome": "Contro Golia",
+ "area": "ct",
+ "idea": "Una fionda tesa verso chi guarda, alta quanto il foglio: per un ragazzo di dodici anni la storia di Davide comincia da qui, non dal gigante",
+ "formato": "A5",
+ "colori": {"carta":"#6646c8","legno":"#f0b583","scuro":"#c98652","elastico":"#ff5a4d","pietra":"#e9e6f4","ombra":"#b8b1d6","bianco":"#ffffff","nero":"#1c1145"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fionda"],
+  ["d","M66 216V140C66 122 26 108 22 70V44H38V68C42 96 68 98 74 112C80 98 106 96 110 68V44H126V70C122 108 82 122 82 140V216Z",{"f":"legno","n":"Forcella"}],
+  ["d","M76 216V140C76 124 116 108 120 70V44H126V70C122 108 82 122 82 140V216Z",{"f":"scuro","n":"Ombra"}],
+  ["d","M22,50h16a2,2,0,0,1,2,2v4a2,2,0,0,1,-2,2h-16a2,2,0,0,1,-2,-2v-4a2,2,0,0,1,2,-2z",{"f":"elastico","n":"Legatura"}],
+  ["d","M110,50h16a2,2,0,0,1,2,2v4a2,2,0,0,1,-2,2h-16a2,2,0,0,1,-2,-2v-4a2,2,0,0,1,2,-2z",{"f":"elastico","n":"Legatura"}],
+  ["liv","Elastico"],
+  ["d","M22 50H38L66 78L58 90Z",{"f":"elastico","n":"Elastico"}],
+  ["d","M126 50H110L82 78L90 90Z",{"f":"elastico","n":"Elastico"}],
+  ["d","M54 74H94L98 96H50Z",{"f":"nero","n":"Toppa"}],
+  ["e",74,82,17,{"f":"pietra","n":"Sasso"}],
+  ["d","M58.6 89C64 98 84 100 90 87C94 72 86 66 82 67C88 78 76 92 58.6 89Z",{"f":"ombra","n":"Ombra del sasso"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Contro Golia",{"f":"bebas","adatta":1,"max":100,"col":"bianco","n":"Titolo"}],
+  ["t",12,142,50,"Sei sabati con la storia di Davide, per chi fa la prima media. La fionda la costruiamo noi. La sua era diversa: una striscia di cuoio, e bisognava saperla girare.",{"f":"ssans","c":12,"il":16.5,"col":"bianco"}],
+  ["t",90,142,48,"*Ogni sabato alle 15*\ndal 16 ottobre\nal 20 novembre 2027\nCortile di San Marco\nvia dei Fornai 9\nCastelmora\n000 000 0000",{"f":"ssans","c":12,"il":16.5,"col":"bianco","n":"Data"}]
+ ]
+}

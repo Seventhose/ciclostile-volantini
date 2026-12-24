@@ -1,0 +1,28 @@
+{
+ "id": "mu-25",
+ "nome": "Le effe",
+ "area": "mu",
+ "idea": "La tavola di un violoncello vista da vicinissimo: le due effe e quattro corde. È il primo repertorio scritto per lui solo, quando nessuno credeva che bastasse",
+ "formato": "A4o",
+ "colori": {"carta":"#6e1d1a","scuro":"#1a0d07","corda":"#f3e3c2","ponte":"#e3b36c","nero":"#1a0d07","crema":"#fff2da"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tavola"],
+  ["d","M15 -57C6 -69 -13 -64 -14 -42C-15 -20 1 8 1 34C1 50 -7 56 -16 51C-10 65 10 62 12 40C14 14 -3 -16 -2 -40C-1 -54 7 -58 15 -57ZM6,-52a6,6,0,1,1,12,0a6,6,0,1,1,-12,0zM-21.4,47a7.4,7.4,0,1,1,14.8,0a7.4,7.4,0,1,1,-14.8,0zM-10 -4L4 -9L4.6 -6.4L-9.4 -1.4Z",{"x":166,"y":104,"sx":1.32,"f":"scuro","n":"Effe"}],
+  ["d","M-15 -57C-6 -69 13 -64 14 -42C15 -20 -1 8 -1 34C-1 50 7 56 16 51C10 65 -10 62 -12 40C-14 14 3 -16 2 -40C1 -54 -7 -58 -15 -57ZM-6 -52C-6 -55.31 -8.69 -58 -12 -58C-15.31 -58 -18 -55.31 -18 -52C-18 -48.69 -15.31 -46 -12 -46C-8.69 -46 -6 -48.69 -6 -52ZM21.4 47C21.4 42.91 18.09 39.6 14 39.6C9.91 39.6 6.6 42.91 6.6 47C6.6 51.09 9.91 54.4 14 54.4C18.09 54.4 21.4 51.09 21.4 47ZM10 -4L-4 -9L-4.6 -6.4L9.4 -1.4Z",{"x":262,"y":104,"sx":1.32,"f":"scuro","n":"Effe"}],
+  ["liv","Ponticello"],
+  ["d","M188 128C190 118 200 113 214 113C228 113 238 118 240 128L244 146H232C232 138 226 134 214 134C202 134 196 138 196 146H184Z",{"f":"ponte","n":"Ponticello"}],
+  ["liv","Corde"],
+  ["d","M203 -3L200 114L203.6 213",{"s":"corda","sp":2,"n":"Corda"}],
+  ["d","M210.4 -3L209.4 114L210.6 213",{"s":"corda","sp":1.6,"n":"Corda"}],
+  ["d","M217.8 -3L218.8 114L217.6 213",{"s":"corda","sp":1.2,"n":"Corda"}],
+  ["d","M225 -3L228 114L224.4 213",{"s":"corda","sp":0.8,"n":"Corda"}],
+  ["liv","Testi"],
+  ["t",14,17,124,"Da solo",{"f":"baskerville","adatta":1,"max":90,"col":"crema","n":"Titolo"}],
+  ["t",14,50,120,"Quando il violoncello smise\ndi accompagnare gli altri",{"f":"baskerville","v":"i","c":20,"il":28,"col":"crema"}],
+  ["t",14,92,118,"Giovanni Battista Degli Antoni\n_Ricercate_, 1687\nDomenico Gabrielli\n_Ricercari_, 1689",{"f":"baskerville","c":16,"il":24,"col":"crema"}],
+  ["t",14,142,118,"*Sabato 13 maggio 2028, ore 20.45*\nSagrestia grande di San Girolamo\npiazza dei Mercanti, Castelmora\nSuona Ines Marongiu",{"f":"baskerville","c":16,"il":24,"col":"crema","n":"Data"}],
+  ["t",14,185,118,"Quaranta posti attorno allo strumento, 10 euro.",{"f":"baskerville","c":13.5,"col":"crema"}]
+ ]
+}

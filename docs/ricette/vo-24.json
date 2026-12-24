@@ -1,0 +1,25 @@
+{
+ "id": "vo-24",
+ "nome": "Compieta, si fa notte",
+ "area": "vo",
+ "idea": "Il foglio si fa notte: strisce dal grigio dell’ultima luce al nero, sempre più larghe, ognuna con un verso dell’inno di Compieta",
+ "formato": "A6o",
+ "colori": {"carta":"#c3cfd6","nero":"#10151f","a":"#8ea5b4","b":"#456077","c":"#2f4761","d":"#1a2b45","e":"#0b1222","luce":"#f2e6c2"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Strisce"],
+  ["r",-3,8.5,154,102.5,{"f":"a"}],
+  ["r",-3,19,154,92,{"f":"b"}],
+  ["r",-3,31.5,154,79.5,{"f":"c"}],
+  ["r",-3,46,154,65,{"f":"d"}],
+  ["r",-3,63,154,48,{"f":"e"}],
+  ["liv","Testi"],
+  ["t",9,11.5,66,"Te lucis ante términum,",{"f":"spectral","v":"i","c":13,"col":"nero"}],
+  ["t",31,23,66,"rerum Creátor, póscimus,",{"f":"spectral","v":"i","c":13,"col":"luce"}],
+  ["t",53,36.8,66,"ut pro tua cleméntia",{"f":"spectral","v":"i","c":13,"col":"luce"}],
+  ["t",75,52.4,66,"sis præsul et custódia.",{"f":"spectral","v":"i","c":13,"col":"luce"}],
+  ["t",9,72,74,"Compieta",{"f":"spectral","adatta":1,"col":"luce"}],
+  ["t",94,72.6,46,"Ogni sera, ore 21.15\nda lunedì 4 settembre 2028",{"f":"spectral","v":"sb","c":10.5,"il":14,"col":"luce"}],
+  ["t",94,84.4,46,"Monastero di San Girolamo\nIn coro, senza luci accese",{"f":"spectral","c":10.5,"il":14,"col":"luce"}]
+ ]
+}

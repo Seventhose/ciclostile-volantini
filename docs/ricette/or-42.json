@@ -1,0 +1,21 @@
+{
+ "id": "or-42",
+ "nome": "Domande, serata per i giovani",
+ "area": "or",
+ "idea": "In greco il punto interrogativo è il nostro punto e virgola: un segno enorme, che per chi legge i Vangeli in lingua è già una domanda",
+ "formato": "A5",
+ "colori": {"carta":"#2438c9","corallo":"#ff7a59","bianco":"#ffffff","nero":"#10184f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segno"],
+  ["e",104,43,31,{"f":"corallo","n":"Punto"}],
+  ["d","M104 92A31 31 0 0 1 135 123C135 158 112 184 76 196L71 184C90 174 101 164 103 154A31 31 0 0 1 104 92Z",{"f":"corallo","n":"Virgola"}],
+  ["liv","Testi"],
+  ["t",11,14,58,"In greco\nquesto\nè un punto\ndi domanda",{"f":"archivo","c":23,"il":28,"col":"bianco","n":"Titolo"}],
+  ["t",11,72,58,"Una sera al mese\nper chi ha fra\ni 18 e i 30 anni.\nSi mangia, poi\nsi chiede quello\nche non si è mai\nosato chiedere\nsulla fede.",{"f":"plex","c":14,"il":19.5,"col":"bianco"}],
+  ["t",11,142,54,"Primo venerdì\ndel mese, ore 20",{"f":"plex","v":"b","c":15,"il":20,"col":"bianco"}],
+  ["t",11,158,54,"da venerdì 1 ottobre\n2027 a giugno",{"f":"plex","c":14,"il":19.5,"col":"bianco"}],
+  ["t",11,186,60,"Sala di San Nicola\nvia del Pozzo Antico 7\nCastelmora",{"f":"plex","c":11,"il":15,"col":"bianco"}],
+  ["t",98,192,40,"domande@\nsannicola.example",{"f":"plex","c":11,"il":15,"al":"r","col":"bianco"}]
+ ]
+}

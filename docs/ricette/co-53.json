@@ -1,0 +1,21 @@
+{
+ "id": "co-53",
+ "nome": "Usa e getta",
+ "area": "co",
+ "idea": "Una forchetta di plastica bianca con un dente rotto, come succede sempre alla prima insalata: è servita undici minuti e durerà secoli",
+ "formato": "DL",
+ "colori": {"carta":"#0a7556","bianco":"#ffffff","grigio":"#cfe3db","nero":"#06281d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Forchetta"],
+  ["d","M55 -4C54.6 20 54.8 30 55.4 40C56 58 62 66 68 72L66 213H80L78 72C84 66 90 58 90.6 40C91.2 30 91.4 20 91 -4H85.6L85 38H80.4L79.8 -4H74.4L73.8 38H69.6L69 14L66.4 17L63.8 11L63.4 38H60.6L60.4 -4Z",{"f":"bianco","n":"Forchetta"}],
+  ["d","M70.4 78H75.6L77.2 213H68.8Z",{"f":"grigio","n":"Nervatura"}],
+  ["d","M0 0L2.6 -3L5.2 3L4.6 24H.8Z",{"x":38,"y":92,"rot":68,"f":"bianco","n":"Dente rotto"}],
+  ["liv","Testi"],
+  ["t",9,14,46,"Usa\ne getta",{"f":"plex","v":"b","c":36,"il":37,"col":"bianco","n":"Titolo"}],
+  ["t",9,48,42,"Convegno sulle\ncose che durano\nun pranzo",{"f":"plex","c":13,"il":17.5,"col":"bianco"}],
+  ["t",9,116,54,"*Venerdì\n12 novembre 2027*\ndalle 9 alle 16",{"f":"plex","c":15,"il":20,"col":"bianco","n":"Data"}],
+  ["t",9,144,54,"Centro del riuso\nstrada bassa 11\nCastelmora",{"f":"plex","c":12,"il":16.5,"col":"bianco"}],
+  ["t",9,170,54,"Si pranza anche qui.\nLa forchetta portatela\nda casa.",{"f":"plex","c":12,"il":16.5,"col":"bianco"}]
+ ]
+}

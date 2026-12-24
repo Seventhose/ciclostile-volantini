@@ -1,0 +1,25 @@
+{
+ "id": "co-09",
+ "nome": "Simposio, vaso attico",
+ "area": "co",
+ "idea": "I due colori della ceramica greca: fondo nero, figure e scritte in terracotta, greca sopra e sotto",
+ "formato": "A5",
+ "colori": {"carta":"#14110f","terra":"#d2703a","crema":"#f3dcc0"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Greche"],
+  ["r",-3,14,154,1,{"f":"terra"}],
+  ["banda","greca",-3,17,154,10,{"f":"terra","f2":"carta"}],
+  ["r",-3,29,154,1,{"f":"terra"}],
+  ["r",-3,180,154,1,{"f":"terra"}],
+  ["banda","greca",-3,183,154,10,{"f":"terra","f2":"carta"}],
+  ["r",-3,195,154,1,{"f":"terra"}],
+  ["liv","Coppa"],
+  ["d","M-38 0H38C38 15 20 23 5 24L3.4 35L16 40V42.5H-16V40L-3.4 35L-5 24C-20 23 -38 15 -38 0Z",{"x":74,"y":44,"f":"terra"}],
+  ["d","M-37 4C-50 -4 -56 6 -31 12",{"x":74,"y":44,"s":"terra","sp":2.4,"tondo":1}],
+  ["d","M37 4C50 -4 56 6 31 12",{"x":74,"y":44,"s":"terra","sp":2.4,"tondo":1}],
+  ["d","M-34 4.6H34",{"x":74,"y":44,"s":"carta","sp":0.7}],
+  ["liv","Testi"],
+  ["col",12,97,124,[["Simposio",{"f":"marcellus","c":54,"col":"terra"}],7,["Amore, vino e discorsi in cinque brindisi",{"f":"marcellus","c":15}],11,["Convegno conviviale su Platone, Senofonte e Ateneo.\nFra una relazione e l’altra si mangia.",{"f":"marcellus","c":13.5,"il":19}],10,["Sabato 5 giugno 2027, ore 18",{"f":"marcellus","c":18,"col":"terra"}],5.5,["Cortile del Museo Archeologico. Posti a sedere: 50",{"f":"marcellus","c":13}]],{"al":"c","col":"crema"}]
+ ]
+}

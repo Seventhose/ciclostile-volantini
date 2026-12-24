@@ -1,0 +1,20 @@
+{
+ "id": "so-16",
+ "nome": "Uno per cento",
+ "area": "so",
+ "idea": "La batteria quasi scarica, grande come lo schermo: è la spia che tutti prendono sul serio, e qui parla della persona che ha il telefono in mano",
+ "formato": "ST",
+ "colori": {"carta":"#0d1016","bianco":"#ffffff","rosso":"#ff3b30","nero":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Batteria"],
+  ["d","M45,14h18a3,3,0,0,1,3,3v3a3,3,0,0,1,-3,3h-18a3,3,0,0,1,-3,-3v-3a3,3,0,0,1,3,-3z",{"f":"bianco","n":"Polo"}],
+  ["d","M32,23h44a10,10,0,0,1,10,10v80a10,10,0,0,1,-10,10h-44a10,10,0,0,1,-10,-10v-80a10,10,0,0,1,10,-10z",{"s":"bianco","sp":4,"n":"Batteria"}],
+  ["d","M30,111h48a3,3,0,0,1,3,3v1a3,3,0,0,1,-3,3h-48a3,3,0,0,1,-3,-3v-1a3,3,0,0,1,3,-3z",{"f":"rosso","n":"Carica"}],
+  ["liv","Testi"],
+  ["t",27,57,54,"1%",{"f":"plexm","v":"b","c":96,"al":"c","col":"rosso","n":"Percentuale"}],
+  ["t",8,135,92,"Ricaricati tu",{"f":"plexm","v":"b","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",8,150,92,"Un’ora seduti in silenzio,\npoi una tisana. Il telefono\nresta spento all’ingresso.",{"f":"plexm","c":14,"il":19.5}],
+  ["t",8,174,92,"venerdì 26 novembre 2027\nore 21, San Girolamo",{"f":"plexm","v":"b","c":14,"il":19.5,"n":"Data"}]
+ ]
+}

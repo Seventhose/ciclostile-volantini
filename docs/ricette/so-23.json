@@ -1,0 +1,22 @@
+{
+ "id": "so-23",
+ "nome": "Lo vedi anche tu",
+ "area": "so",
+ "idea": "Un quadro appeso storto: chi si ferma con la voglia di raddrizzarlo è la persona che la mostra sta cercando",
+ "formato": "PV",
+ "colori": {"carta":"#b5402f","oro":"#f0b84a","cielo":"#cfe6ee","colle":"#3d6b52","colle2":"#6f9a5d","nero":"#fff3e4","chiodo":"#2a1512"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Quadro"],
+  ["d","M55 9L25 21M55 9L88 30",{"s":"chiodo","sp":0.9,"n":"Filo"}],
+  ["e",55,9,2,{"f":"chiodo","n":"Chiodo"}],
+  ["d","M-39,-27h78v54h-78z",{"x":56,"y":52,"rot":8,"f":"oro","n":"Cornice"}],
+  ["d","M-32,-20h64v40h-64z",{"x":56,"y":52,"rot":8,"f":"cielo","n":"Cielo"}],
+  ["d","M-32 6C-18 -8 -4 -6 6 2C16 -4 24 -6 32 -2V20H-32Z",{"x":56,"y":52,"rot":8,"f":"colle2","n":"Colline"}],
+  ["d","M-32 14C-14 4 10 10 32 8V20H-32Z",{"x":56,"y":52,"rot":8,"f":"colle","n":"Colline"}],
+  ["liv","Testi"],
+  ["t",8,91,92,"Lo vedi anche tu?",{"f":"spectral","v":"b","adatta":1,"max":40,"n":"Titolo"}],
+  ["t",8,105,92,"Allora fai il custode con noi: otto domeniche,\nla mostra apre sabato 1 aprile 2028.\nMuseo di Castelmora, 000 000 0000",{"f":"spectral","v":"sb","c":12,"il":17,"n":"Data"}]
+ ]
+}

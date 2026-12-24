@@ -1,0 +1,18 @@
+{
+ "id": "ec-07",
+ "nome": "Tempo del creato",
+ "area": "ec",
+ "idea": "Anelli di accrescimento di un tronco, tagliati dal bordo destro, a un solo inchiostro verde; testo a bandiera sulla sinistra",
+ "formato": "A5",
+ "colori": {"carta":"#eef0e2","nero":"#22301f","verde":"#4d6b34","foglia":"#a9b978"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Anelli"],
+  ["fig","curve",78,0,190,{"n":24,"seme":21,"f":"verde","sp":1.5}],
+  ["liv","Testi"],
+  ["col",12,18,78,[["Tempo\ndel creato",{"f":"spectral","v":"b","c":38,"il":38}],7,["dal 1 settembre\nal 4 ottobre 2027",{"f":"spectral","v":"i","c":18,"il":22,"col":"verde"}]]],
+  ["liv","Cartiglio"],
+  ["r",-3,134,154,79,{"f":"verde"}],
+  ["col",12,143,124,[["Quattro mattine nei boschi delle Chiese",{"f":"spectral","v":"b","c":17,"col":"carta"}],7,["*4 settembre* castagneto della parrocchia, taglio e cura\n*11 settembre* orto della comunità evangelica\n*18 settembre* sorgente del monastero ortodosso\n*25 settembre* semina comune e vespro all’aperto",{"f":"spectral","c":12.5,"il":18.5,"col":"carta"}],8,["Sempre di sabato alle 8.30. Scarponi e guanti. Ritrovo: piazzale della stazione.",{"f":"spectral","v":"i","c":12,"col":"foglia/20/carta"}]]]
+ ]
+}

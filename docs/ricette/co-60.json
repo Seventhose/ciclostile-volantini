@@ -1,0 +1,31 @@
+{
+ "id": "co-60",
+ "nome": "Troppo forte",
+ "area": "co",
+ "idea": "Un manico di scopa che batte sul soffitto: è il modo in cui dal piano di sotto si chiede silenzio, e l’intonaco ne porta i segni",
+ "formato": "DLo",
+ "colori": {"carta":"#cfe6f2","soffitto":"#f4502c","manico":"#1d2a63","punta":"#ffffff","nero":"#12162c"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Soffitto"],
+  ["r",-3,-3,216,21,{"f":"soffitto","n":"Soffitto"}],
+  ["liv","Colpi"],
+  ["e",136,18,3.2,{"f":"carta","n":"Ammaccatura"}],
+  ["e",153,18,2.4,{"f":"carta","n":"Ammaccatura"}],
+  ["e",191,18,2.8,{"f":"carta","n":"Ammaccatura"}],
+  ["d","M168 25L158 21.5M171 31L160 33M184 25L194 21.5M181 31L192 33",{"s":"soffitto","sp":1.7,"tondo":1,"n":"Colpo"}],
+  ["d","M-2.4 -1L1 -1.8L2.6 .8L-1 1.8Z",{"x":151,"y":45,"rot":20,"f":"soffitto","n":"Intonaco"}],
+  ["d","M-2.4 -1L1 -1.8L2.6 .8L-1 1.8Z",{"x":160,"y":60,"rot":50,"f":"soffitto","n":"Intonaco"}],
+  ["d","M-2.4 -1L1 -1.8L2.6 .8L-1 1.8Z",{"x":193,"y":48,"rot":-20,"f":"soffitto","n":"Intonaco"}],
+  ["d","M-2.4 -1L1 -1.8L2.6 .8L-1 1.8Z",{"x":199,"y":66,"rot":35,"f":"soffitto","n":"Intonaco"}],
+  ["d","M-2.4 -1L1 -1.8L2.6 .8L-1 1.8Z",{"x":146,"y":72,"rot":10,"f":"soffitto","n":"Intonaco"}],
+  ["liv","Scopa"],
+  ["d","M171.6 22H180.4L184.4 105H175Z",{"f":"manico","n":"Manico"}],
+  ["d","M171.6 25V21.5A4.4 4.4 0 0 1 180.4 21.5V25Z",{"f":"punta","n":"Punta"}],
+  ["liv","Testi"],
+  ["t",10,28,124,"Troppo forte",{"f":"archivo","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",10,57,62,"Convegno sul rumore in città: movida, cantieri, campane, il cane del terzo piano. Si parla piano.",{"f":"atkinson","c":12,"il":16.5}],
+  ["t",82,57,62,"*Giovedì 27 gennaio 2028*\ndalle 17 alle 20\nBiblioteca civica, Castelmora\nLa sala è insonorizzata.",{"f":"atkinson","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

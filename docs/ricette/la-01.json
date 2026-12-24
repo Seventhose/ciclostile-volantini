@@ -1,0 +1,30 @@
+{
+ "id": "la-01",
+ "nome": "Latino, rosa rosae",
+ "area": "la",
+ "idea": "La prima declinazione composta grande su due colonne, la radice chiara e le desinenze accese: la grammatica è l’illustrazione",
+ "formato": "A5",
+ "colori": {"carta":"#7d1f3a","rosa":"#f3b9bd","crema":"#fff1e6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,13,74,"ros{crema|*a*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,13,74,"ros{crema|*æ*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",12,31.6,74,"ros{crema|*æ*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,31.6,74,"ros{crema|*árum*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",12,50.2,74,"ros{crema|*æ*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,50.2,74,"ros{crema|*is*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",12,68.8,74,"ros{crema|*am*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,68.8,74,"ros{crema|*as*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",12,87.4,74,"ros{crema|*a*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,87.4,74,"ros{crema|*æ*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",12,106,74,"ros{crema|*a*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["t",70,106,74,"ros{crema|*is*}",{"f":"garamond","c":45,"col":"rosa"}],
+  ["liv","Filetti"],
+  ["r",12,126,124,0.5,{"f":"rosa"}],
+  ["liv","Testi"],
+  ["t",12,134,124,"Latino da zero",{"f":"garamond","v":"bi","c":37,"col":"crema"}],
+  ["t",12,151,124,"Corso serale per adulti che a scuola non l’hanno fatto, o l’hanno fatto e se ne sono pentiti.",{"f":"garamond","c":15.5,"il":20.5,"col":"crema"}],
+  ["t",12,176,124,"*Il lunedì alle 20.45, dal 4 ottobre 2027 al 30 maggio 2028*\nLiceo Classico, aula 12. Sessanta euro, dizionari in prestito",{"f":"garamond","c":13.5,"il":19,"col":"rosa"}]
+ ]
+}

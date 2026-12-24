@@ -1,0 +1,20 @@
+{
+ "id": "at-01",
+ "nome": "Lectio magistralis",
+ "area": "at",
+ "idea": "Bodoni e bianco: due filetti, contrasto massimo, nessun ornamento. La solennità viene solo dai margini",
+ "formato": "A5",
+ "colori": {"carta":"#ffffff","nero":"#0e0e0e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Filetti"],
+  ["cornice","doppia",9,9,130,192,{"s":"nero","sp":1.1,"sp2":0.25,"gap":2}],
+  ["r",59,74,30,0.3,{"f":"nero"}],
+  ["r",59,143,30,0.3,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",24,27,100,"LECTIO",{"f":"bodoni","v":"b","adatta":1,"max":66,"al":"c"}],
+  ["t",24,53,100,"MAGISTRALIS",{"f":"bodoni","adatta":1,"max":46,"al":"c"}],
+  ["col",20,85,108,[["La grazia\ne la forma",{"v":"i","c":37,"il":43}],11,["prof. Ilario Venturi",{"c":19}]],{"f":"bodoni","al":"c"}],
+  ["col",20,153,108,[["Facoltà di Teologia, aula magna",{"c":15.5}],6,["giovedì 14 ottobre 2027",{"v":"b","c":17}],6,["alle ore 17",{"v":"i","c":16}]],{"f":"bodoni","al":"c"}]
+ ]
+}

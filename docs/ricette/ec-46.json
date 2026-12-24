@@ -1,0 +1,29 @@
+{
+ "id": "ec-46",
+ "nome": "Un mestolo a testa",
+ "area": "ec",
+ "idea": "Un mestolo appeso, lungo quanto la striscia, con la minestra dentro: cinque Chiese, cinque giorni, uno passa il manico all’altra",
+ "formato": "DL",
+ "colori": {"carta":"#f7cfc4","ferro":"#22404a","zuppa":"#e06a1f","verde":"#7f9a34","nero":"#1a2f36"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Mestolo"],
+  ["d","M88 128V20A8 8 0 0 0 72 20V26",{"s":"ferro","sp":5,"tondo":1,"n":"Manico"}],
+  ["d","M17 124H90.5C90.5 148 76 162 54 162C32 162 17 148 17 124Z",{"f":"ferro","n":"Coppa"}],
+  ["d","M22 124H85.5Q84 118 72 118H36Q24 118 22 124Z",{"f":"zuppa","n":"Minestra"}],
+  ["e",36,120.6,2.1,{"f":"verde","n":"Pisello"}],
+  ["e",49,119.8,2.1,{"f":"verde","n":"Pisello"}],
+  ["e",61,121,2.1,{"f":"verde","n":"Pisello"}],
+  ["e",73,120.4,2.1,{"f":"verde","n":"Pisello"}],
+  ["d","M17 136C11 146 9 149 9 153A5.4 5.4 0 0 0 19.8 153C19.8 149 19 144 17 136Z",{"f":"zuppa","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",9,14,58,"*lunedì*\nSan Marco, cattolici",{"f":"nunito","c":11.5,"il":15}],
+  ["t",9,27.4,58,"*martedì*\nChiesa luterana",{"f":"nunito","c":11.5,"il":15}],
+  ["t",9,40.8,58,"*mercoledì*\nortodossi romeni",{"f":"nunito","c":11.5,"il":15}],
+  ["t",9,54.2,58,"*giovedì*\nChiesa battista",{"f":"nunito","c":11.5,"il":15}],
+  ["t",9,67.6,58,"*venerdì*\nTempio valdese",{"f":"nunito","c":11.5,"il":15}],
+  ["t",9,87,58,"Mensa di via del Mulino\ncinquanta coperti\nogni sera alle 19",{"f":"nunito","v":"b","c":11.5,"il":15.5,"n":"Luogo"}],
+  ["t",9,170,82,"Un mestolo a testa",{"f":"nunito","v":"bk","adatta":1,"n":"Titolo"}],
+  ["t",9,181,82,"Mancano due persone per turno, dalle 17 alle 21.\nSi comincia lunedì 4 ottobre 2027.\nCastelmora, 000 000 0000",{"f":"nunito","v":"b","c":10,"il":14,"n":"Data"}]
+ ]
+}

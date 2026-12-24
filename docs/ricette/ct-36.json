@@ -1,0 +1,26 @@
+{
+ "id": "ct-36",
+ "nome": "Vendette tutto",
+ "area": "ct",
+ "idea": "Un’ostrica aperta e la perla: nella parabola il mercante vende quello che ha per comprarne una sola, e gli adulti vogliono sapere se ha fatto bene i conti",
+ "formato": "Q",
+ "colori": {"carta":"#ffb199","guscio":"#3a3350","costa":"#5d5478","madre":"#efe9f3","piega":"#c6bcd6","perla":"#ffffff","luce":"#f7d9e6","nero":"#2a2140"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Guscio"],
+  ["d","M60 98C46 84 48 58 66 40C78 24 104 12 126 18C146 20 162 36 160 58C162 84 150 104 128 112C108 124 76 116 60 98Z",{"f":"guscio","n":"Guscio"}],
+  ["d","M55 88C62 104 84 114 106 112C130 108 150 92 154 68M53 78C60 96 84 107 106 104C128 100 144 86 148 64",{"s":"costa","sp":1.6,"tondo":1,"n":"Coste"}],
+  ["liv","Madreperla"],
+  ["d","M66 86C56 74 62 54 76 42C88 30 108 22 124 27C140 30 150 42 148 58C148 76 138 90 120 96C100 104 78 100 66 86Z",{"f":"madre","n":"Madreperla"}],
+  ["d","M74 82C66 72 72 56 84 48C94 40 108 36 118 42C130 48 134 60 128 72C122 84 106 90 94 90C86 90 79 88 74 82Z",{"f":"piega","n":"Conca"}],
+  ["d","M112 88C124 82 134 72 136 58M120 91C134 84 143 72 143 56",{"s":"piega","sp":1.2,"tondo":1,"n":"Riflessi"}],
+  ["e",100,66,15,{"f":"perla","n":"Perla"}],
+  ["d","M88.5 72C92 80 104 82 111 74C108 78 96 80 88.5 72Z",{"f":"luce","n":"Ombra"}],
+  ["d","M112 60C116 70 108 80 98 79C108 76 113 69 112 60Z",{"f":"luce","n":"Ombra"}],
+  ["liv","Testi"],
+  ["t",12,14,60,"Vendette\ntutto",{"f":"cardo","v":"b","c":35,"il":33,"n":"Titolo"}],
+  ["t",12,122,62,"Sette parabole per adulti che le\nhanno sentite cento volte e non\nsono ancora d’accordo.",{"f":"cardo","c":11.5,"il":15.6}],
+  ["t",80,122,60,"*Lunedì dal 10 gennaio\nal 21 febbraio 2028, ore 21*\nCasa parrocchiale di San Marco",{"f":"cardo","c":11.5,"il":15.6,"n":"Data"}]
+ ]
+}

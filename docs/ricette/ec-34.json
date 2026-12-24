@@ -1,0 +1,24 @@
+{
+ "id": "ec-34",
+ "nome": "Una melanzana, sei paesi",
+ "area": "ec",
+ "idea": "Una melanzana sola, enorme: nei giorni senza carne passa dalle cucine di sei paesi e cambia nome sei volte",
+ "formato": "Q",
+ "colori": {"carta":"#f9c524","viola":"#3f1a4d","verde":"#4b7a35","crema":"#fff4d6","nero":"#2a1031"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Melanzana"],
+  ["d","M94 26C78 34 78 52 70 72C60 98 68 132 101 134C134 135 146 104 136 76C130 56 128 36 112 26Z",{"f":"viola","n":"Melanzana"}],
+  ["d","M98 8L108 5L110 22C118 24 124 32 128 42C120 40 116 38 112 34C110 40 107 46 101 52C98 46 97 40 96 35C90 39 86 42 79 44C82 34 88 25 98 22Z",{"f":"verde","n":"Calice"}],
+  ["liv","Testi"],
+  ["t",74,61,59,"*Egitto*\nmessa’a",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",74,71.6,59,"*Libano*\nbaba ghanuj",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",74,82.2,59,"*Romania*\nsalată de vinete",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",74,92.8,59,"*Georgia*\nbadrijani",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",74,103.4,59,"*Turchia*\nimam bayıldı",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",74,114,59,"*Sicilia*\ncaponata",{"f":"fraunces","c":11,"il":14,"al":"c","col":"crema"}],
+  ["t",12,14,62,"Una\nmelanzana,\nsei paesi",{"f":"fraunces","v":"bk","c":28,"il":29,"n":"Titolo"}],
+  ["t",12,54,50,"In Quaresima molte Chiese tolgono la carne, alcune anche uova e latte. Resta parecchio da cucinare.",{"f":"fraunces","c":11,"il":15}],
+  ["t",12,103,54,"*Sabato 4 marzo 2028*\nore 17, poi si mangia\nCucina di San Martino\nvicolo San Martino 1\nCastelmora",{"f":"fraunces","c":11.5,"il":16,"n":"Data"}]
+ ]
+}

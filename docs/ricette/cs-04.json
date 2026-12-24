@@ -1,0 +1,33 @@
+{
+ "id": "cs-04",
+ "nome": "Scheda di catalogo",
+ "area": "cs",
+ "idea": "La scheda bibliografica in formato vero, battuta a macchina, col foro per l’asta: descrive il centro come se fosse un libro",
+ "formato": "A6o",
+ "colori": {"carta":"#f6efda","nero":"#26221d","rosso":"#c0392b","azzurro":"#a9c5cf","foro":"#6d6455"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Righe"],
+  ["r",-3,22,154,0.2,{"f":"azzurro"}],
+  ["r",-3,29.06,154,0.2,{"f":"azzurro"}],
+  ["r",-3,36.12,154,0.2,{"f":"azzurro"}],
+  ["r",-3,43.18,154,0.2,{"f":"azzurro"}],
+  ["r",-3,50.24,154,0.2,{"f":"azzurro"}],
+  ["r",-3,57.3,154,0.2,{"f":"azzurro"}],
+  ["r",-3,64.36,154,0.2,{"f":"azzurro"}],
+  ["r",-3,71.42,154,0.2,{"f":"azzurro"}],
+  ["r",-3,78.48,154,0.2,{"f":"azzurro"}],
+  ["r",-3,85.54,154,0.2,{"f":"azzurro"}],
+  ["r",-3,92.6,154,0.2,{"f":"azzurro"}],
+  ["r",-3,14.6,154,0.35,{"f":"rosso"}],
+  ["r",26,-3,0.35,111,{"f":"rosso"}],
+  ["liv","Foro"],
+  ["e",74,95,3.6,{"f":"foro"}],
+  ["liv","Testi"],
+  ["t",7,17.6,18,"CS\n27.1",{"f":"elite","c":12,"il":20}],
+  ["t",29,17.6,112,"CENTRO STUDI di Castelmora",{"f":"elite","c":13.5,"il":20}],
+  ["t",35,24.8,106,"Archivio e biblioteca / a cura dei soci.\nCastelmora : via Lunga 40, 1974-\n9000 v., 212 periodici ; 3 stanze.",{"f":"elite","c":12,"il":20}],
+  ["t",35,53,106,"Consultazione: lunedì-venerdì, ore 17-21.\nPrestito: ai soci, trenta giorni.\nFotografie: libere, senza flash.",{"f":"elite","c":12,"il":20}],
+  ["t",29,78.5,112,"1. Lettura.  2. Silenzio.  I. Tit.",{"f":"elite","c":12,"il":20}]
+ ]
+}

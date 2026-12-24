@@ -1,0 +1,31 @@
+{
+ "id": "or-41",
+ "nome": "La prosfora, due dischi",
+ "area": "or",
+ "idea": "Il pane dell’altare smontato come un pezzo di officina: il disco di sopra con il sigillo e quello di sotto, le due nature di Cristo in un solo pane",
+ "formato": "Q",
+ "colori": {"carta":"#d9e3e4","crosta":"#b87430","pane":"#edc585","nero":"#2b2119","rosso":"#a3321f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pane"],
+  ["d","M10,56V69A50,14,0,0,0,110,69V56Z",{"f":"crosta","n":"Fianco"}],
+  ["e",60,56,50,{"ry":14,"f":"pane","n":"Faccia"}],
+  ["l",17,36,17,56,{"s":"rosso","sp":0.5}],
+  ["l",103,36,103,56,{"s":"rosso","sp":0.5}],
+  ["d","M17,23V35A43,12.5,0,0,0,103,35V23Z",{"f":"crosta","n":"Fianco"}],
+  ["e",60,23,43,{"ry":12.5,"f":"pane","n":"Faccia"}],
+  ["d","M35 23C35 19 46.19 15.75 60 15.75C73.81 15.75 85 19 85 23C85 27 73.81 30.25 60 30.25C46.19 30.25 35 27 35 23ZM37.6 23C37.6 26.59 47.63 29.5 60 29.5C72.37 29.5 82.4 26.59 82.4 23C82.4 19.41 72.37 16.5 60 16.5C47.63 16.5 37.6 19.41 37.6 23ZM57.4 16.62L62.6 16.62L62.6 29.38L57.4 29.38ZM38 22.25L57.4 22.25L57.4 23.75L38 23.75ZM62.6 22.25L82 22.25L82 23.75L62.6 23.75Z",{"f":"crosta","n":"Sigillo"}],
+  ["liv","Filetti"],
+  ["l",78,19,117,19,{"s":"rosso","sp":0.5}],
+  ["l",103,31,117,31,{"s":"rosso","sp":0.5}],
+  ["l",110,65,117,65,{"s":"rosso","sp":0.5}],
+  ["liv","Testi"],
+  ["t",119,17.4,24,"il sigillo",{"f":"fraunces","c":13,"col":"rosso"}],
+  ["t",119,29.4,24,"il cielo",{"f":"fraunces","c":13,"col":"rosso"}],
+  ["t",119,63.4,24,"la terra",{"f":"fraunces","c":13,"col":"rosso"}],
+  ["t",10,92,128,"Due dischi, un solo pane",{"f":"fraunces","v":"b","adatta":1}],
+  ["t",10,109,64,"Farina, acqua, lievito, sale.\nSi impasta in silenzio, si segna\ncon il sigillo, si cuoce piano.",{"f":"fraunces","c":12,"il":16.5}],
+  ["t",80,109,58,"*Sabato 6 novembre 2027*\nore 15, cucina di San Nicola\nDodici posti: 000 000 0000",{"f":"fraunces","c":12,"il":16.5}],
+  ["t",10,131,128,"Laboratorio di prosfora. Si torna a casa con un pane da portare la domenica.",{"f":"fraunces","c":10,"col":"rosso"}]
+ ]
+}

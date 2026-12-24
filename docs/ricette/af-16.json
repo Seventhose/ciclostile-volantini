@@ -1,0 +1,19 @@
+{
+ "id": "af-16",
+ "nome": "Zero, sul nulla",
+ "area": "af",
+ "idea": "Una O gigantesca, che è anche uno zero: intorno c’è il segno, dentro c’è il niente di cui si parla, e il testo ci sta comodo",
+ "formato": "A5",
+ "colori": {"carta":"#f59fb0","nero":"#1b0b10"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Zero"],
+  ["d","M3,105a71,101,0,1,1,142,0a71,101,0,1,1,-142,0z",{"f":"nero","n":"Zero"}],
+  ["d","M35,105a39,90,0,1,1,78,0a39,90,0,1,1,-78,0z",{"f":"carta","n":"Vuoto"}],
+  ["liv","Testi"],
+  ["t",39,58,70,"Nulla",{"f":"bodoni","v":"b","al":"c","c":62,"n":"Titolo"}],
+  ["t",41,82,66,"Fredegiso di Tours,\nintorno all’anno 800,\nscrive a Carlo Magno\nche il nulla è qualcosa",{"f":"bodoni","v":"b","al":"c","c":15,"il":20}],
+  ["t",41,120,66,"venerdì\n17 dicembre\n2027, ore 18",{"f":"bodoni","v":"b","al":"c","c":22,"il":25,"n":"Data"}],
+  ["t",44,154,60,"Aula Zeta\nvia dei Librai 6\nCastelmora",{"f":"bodoni","v":"b","al":"c","c":14,"il":18.5}]
+ ]
+}

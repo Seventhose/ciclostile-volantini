@@ -1,0 +1,21 @@
+{
+ "id": "fi-11",
+ "nome": "Col martello",
+ "area": "fi",
+ "idea": "Manifesto costruttivista: fascia rossa e testo inclinati di quattordici gradi, bastoni nerissimo, due soli inchiostri",
+ "formato": "A5",
+ "colori": {"carta":"#ece5d6","nero":"#141210","rosso":"#d1281b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Forme"],
+  ["d","M-140 -23H190V23H-140Z",{"x":70,"y":96,"rot":-14,"f":"rosso"}],
+  ["d","M-6 -110H6V110H-6Z",{"x":118,"y":80,"rot":-14,"f":"nero"}],
+  ["d","M-34 -13H34V13H-34Z",{"x":100,"y":28,"rot":-14,"f":"nero"}],
+  ["liv","Testi"],
+  ["t",10.3,104.7,104,"COL MARTELLO",{"f":"archivo","adatta":1,"col":"carta","rot":-14}],
+  ["t",10.6,72.7,92,"Filosofare",{"f":"archivo","c":36,"rot":-14,"adatta":1,"max":36}],
+  ["t",16.4,137.6,100,"Nietzsche letto ad alta voce",{"f":"oswald","v":"b","c":17,"rot":-14}],
+  ["t",12,158,124,"Venerdì 12 novembre 2027",{"f":"archivo","c":20}],
+  ["t",12,169,124,"ore 22, officina meccanica Righi, via del Lavoro 11. Quaranta aforismi, sei lettori, un’incudine vera. Ingresso 5 euro, tappi per le orecchie compresi.",{"f":"oswald","c":14.5,"il":20}]
+ ]
+}

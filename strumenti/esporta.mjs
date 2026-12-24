@@ -1,0 +1,8 @@
+// node esporta.mjs <cartella> <formati,separati,da,virgole> id id vo- tutti …   scrive i file veri usciti dagli esportatori
+// un id può avere lingua e misura: or-14/el/A5 (greco, A5), co-01//A3 (A3). Un formato può avere i punti per pollice: png:150
+import { apri } from './chrome.mjs'; import { fileURLToPath } from 'node:url'; import { dirname } from 'node:path'; import { writeFileSync, mkdirSync } from 'node:fs';
+const qui = dirname(fileURLToPath(import.meta.url)), [dir, fm, ...ids] = process.argv.slice(2); mkdirSync(dir, { recursive: true });
+const b = await apri('file://' + qui + '/banco.html'); try {
+  const e = b.errori(); if (e.length) console.log('ERRORI', e.join('\n')); const tutti = await b.valuta('MODELLI.map(m=>m.id)'), sc = ids.flatMap(i => i.endsWith('-') ? tutti.filter(t => t.startsWith(i)) : i === 'tutti' ? tutti : [i]);
+  for (const q of sc) for (const f of fm.split(',')) { const [ff, op] = f.split(':'), [id, lingua, misura] = q.split('/'); try { const t0 = Date.now(), r = await b.valuta('(async()=>{const F=await prepara(MODELLI.find(m=>m.id===' + JSON.stringify(id) + '),' + JSON.stringify({ lingua: lingua || undefined, misura: misura || undefined }) + ');return b64(await fai(F,' + JSON.stringify(ff) + ',' + (op ? '{dpi:' + op + '}' : '{}') + '))})()'); const u = Buffer.from(r, 'base64'); writeFileSync(dir + '/' + [id, lingua, misura].filter(Boolean).join('-') + '.' + ff, u); if (process.env.TEMPI) console.log(q, ff, (u.length / 1024 | 0) + ' KB', Date.now() - t0 + ' ms'); } catch (x) { console.log('ERRORE', q, f, String(x.message || x).slice(0, 400)); } }
+} finally { await b.chiudi(); }

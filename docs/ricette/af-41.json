@@ -1,0 +1,24 @@
+{
+ "id": "af-41",
+ "nome": "Dieci minuti a Cambridge",
+ "area": "af",
+ "idea": "Un attizzatoio da camino di traverso sul foglio: nel 1946 Wittgenstein lo agitò davanti a Popper e chi era nella stanza non fu mai d’accordo su come andò",
+ "formato": "A5o",
+ "colori": {"carta":"#ee5a2a","ferro":"#1b1714","ottone":"#ffd166","nero":"#1b1714","crema":"#fff1dc"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Attizzatoio"],
+  ["d","M-66 -3H62C70 -3 74 -6 77 -13C79 -18 88 -17 87 -11C86 -7 84 -5 84 -3L108 -1.5L118 1L106 4H-66Z",{"x":106,"y":78,"rot":-8,"sx":0.8,"f":"ferro","n":"Ferro"}],
+  ["d","M-104 -4.5H-66V5.5H-104Z",{"x":106,"y":78,"rot":-8,"sx":0.8,"f":"ottone","n":"Manico"}],
+  ["d","M-118.5,0.5a8.5,8.5,0,1,1,17,0a8.5,8.5,0,1,1,-17,0z",{"x":106,"y":78,"rot":-8,"sx":0.8,"f":"ottone","n":"Pomo"}],
+  ["d","M-97 -4.5V5.5",{"x":106,"y":78,"rot":-8,"sx":0.8,"s":"ferro","sp":1,"n":"Anello"}],
+  ["d","M-89 -4.5V5.5",{"x":106,"y":78,"rot":-8,"sx":0.8,"s":"ferro","sp":1,"n":"Anello"}],
+  ["d","M-81 -4.5V5.5",{"x":106,"y":78,"rot":-8,"sx":0.8,"s":"ferro","sp":1,"n":"Anello"}],
+  ["d","M-73 -4.5V5.5",{"x":106,"y":78,"rot":-8,"sx":0.8,"s":"ferro","sp":1,"n":"Anello"}],
+  ["d","M-68 -6.5H-62V7.5H-68Z",{"x":106,"y":78,"rot":-8,"sx":0.8,"f":"ferro"}],
+  ["liv","Testi"],
+  ["t",12,13,186,"Dieci minuti",{"f":"oswald","v":"b","c":104,"col":"crema","n":"Titolo"}],
+  ["t",12,109,90,"Cambridge, 25 ottobre 1946: Wittgenstein agita un attizzatoio, Popper ribatte, la porta sbatte. Ogni testimone lo racconta a modo suo.",{"f":"plexc","v":"sb","c":13,"il":18}],
+  ["t",114,109,84,"Rileggiamo le testimonianze a confronto\n*Lunedì 25 ottobre 2027, ore 20.30*\nSala del camino, via dei Librai 6\nCastelmora. L’attizzatoio resta appeso.",{"f":"plexc","v":"sb","c":13,"il":18,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pr-50",
+ "nome": "Derattizzazione, il buco",
+ "area": "pr",
+ "idea": "Il battiscopa visto da terra e un buco ad arco con due occhi in fondo: è quello che si immagina di notte, quando si sente grattare",
+ "formato": "A5o",
+ "colori": {"carta":"#e0a43a","legno":"#f7efdf","riga":"#cdbf9f","piano":"#3a2415","nero":"#120d0a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Battiscopa"],
+  ["r",-3,40,216,76,{"f":"legno","n":"Battiscopa"}],
+  ["r",-3,40,216,1.2,{"f":"riga"}],
+  ["r",-3,47,216,0.9,{"f":"riga"}],
+  ["liv","Buco"],
+  ["d","M136 116.4V88C136 68 148 57 163 57C179 57 190 69 189 88L190 116.4Z",{"f":"nero","n":"Buco"}],
+  ["e",157,96,1.9,{"f":"legno","n":"Occhio"}],
+  ["e",167.5,96,1.9,{"f":"legno","n":"Occhio"}],
+  ["liv","Pavimento"],
+  ["r",-3,116,216,35,{"f":"piano","n":"Pavimento"}],
+  ["d","M125.5,119.4a1.5,0.8,0,1,1,3,0a1.5,0.8,0,1,1,-3,0z",{"f":"carta","n":"Briciola"}],
+  ["d","M131.5,121a1.5,0.8,0,1,1,3,0a1.5,0.8,0,1,1,-3,0z",{"f":"carta","n":"Briciola"}],
+  ["d","M194.5,119.8a1.5,0.8,0,1,1,3,0a1.5,0.8,0,1,1,-3,0z",{"f":"carta","n":"Briciola"}],
+  ["liv","Testi"],
+  ["t",12,15,186,"Si sente di notte, dietro la cucina, e di giorno non c’è mai nessuno.",{"f":"plexm","v":"b","c":12.5}],
+  ["t",12,60,116,"Non siete\nsoli",{"f":"spectral","v":"b","c":58,"il":56,"n":"Titolo"}],
+  ["t",12,127,92,"Topi, tarme, formiche, vespe\nSopralluogo entro domani, 30 euro",{"f":"plexm","c":11.5,"il":16.5,"col":"legno"}],
+  ["t",116,127,86,"Ditta Oreste Gatti, Castelmora\n000 000 0000, il cognome è vero",{"f":"plexm","c":11.5,"il":16.5,"col":"legno"}]
+ ]
+}

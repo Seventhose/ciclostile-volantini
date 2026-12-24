@@ -1,0 +1,22 @@
+{
+ "id": "fi-52",
+ "nome": "La gatta di Montaigne",
+ "area": "fi",
+ "idea": "Una gatta di spalle e un filo rosso: Montaigne si chiedeva se fosse lui a giocare con lei o lei con lui",
+ "formato": "A5",
+ "colori": {"carta":"#eea22c","nero":"#1c130d","rosso":"#b8261a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Gatta"],
+  ["d","M112 124C140 126 146 104 134 84",{"s":"nero","sp":9,"tondo":1,"n":"Coda"}],
+  ["d","M90 21C94 21 97 21.5 100 23L108 10C111 19 112 26 111 33C110 42 107 46 103 49C118 60 125 84 125 106C125 122 114 128 90 128C66 128 55 122 55 106C55 84 62 60 77 49C73 46 70 42 69 33C68 26 69 19 72 10L80 23C83 21.5 86 21 90 21Z",{"f":"nero","n":"Gatta"}],
+  ["liv","Filo"],
+  ["d","M36 108C44 86 10 78 20 58C28 42 52 56 44 70C36 82 14 66 -3 74",{"s":"rosso","sp":1.6,"n":"Filo"}],
+  ["e",34,113,15,{"f":"rosso","n":"Gomitolo"}],
+  ["d","M22 106C30 104 40 110 45 122M27 100C36 100 46 106 49 114M20 114C26 114 34 120 37 127",{"s":"carta","sp":1.1,"n":"Giri"}],
+  ["liv","Testi"],
+  ["t",12,143,124,"Chi gioca con chi?",{"f":"caslon","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",12,163,60,"Montaigne lo chiede della sua gatta, nel secondo libro dei Saggi. Una sera sugli animali e su noi due.",{"f":"caslon","c":11.5,"il":16.5}],
+  ["t",80,163,58,"*Giovedì 17 febbraio 2028*\nore 21, Libreria del Ponte\nvia dei Tintori 2, Castelmora\nC’è anche la gatta di casa.",{"f":"caslon","c":11.5,"il":16.5}]
+ ]
+}

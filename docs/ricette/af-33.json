@@ -1,0 +1,22 @@
+{
+ "id": "af-33",
+ "nome": "Sono uguali",
+ "area": "af",
+ "idea": "Due segmenti lunghi uguali che nessuno riesce a vedere uguali: è l’illusione di Müller-Lyer, e misurarla non basta a farla passare",
+ "formato": "Q",
+ "colori": {"carta":"#ff8b1f","nero":"#1d1108","bianco":"#fff7ea"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Segmenti"],
+  ["l",30,29,118,29,{"s":"nero","sp":4.6,"n":"Segmento"}],
+  ["d","M15 15L30 29L15 43",{"s":"bianco","sp":4.6,"n":"Punta"}],
+  ["d","M133 15L118 29L133 43",{"s":"bianco","sp":4.6,"n":"Punta"}],
+  ["l",30,64,118,64,{"s":"nero","sp":4.6,"n":"Segmento"}],
+  ["d","M45 50L30 64L45 78",{"s":"bianco","sp":4.6,"n":"Punta"}],
+  ["d","M103 50L118 64L103 78",{"s":"bianco","sp":4.6,"n":"Punta"}],
+  ["liv","Testi"],
+  ["t",12,91,124,"Sono uguali",{"f":"jost","v":"b","adatta":1,"max":62,"n":"Titolo"}],
+  ["t",12,116,58,"Misurateli, poi guardateli\nancora: non cambia niente.\nLaboratorio sulla percezione,\nda Müller-Lyer (1889)\na Merleau-Ponty.",{"f":"jost","c":12,"il":16}],
+  ["t",78,116,58,"*Mercoledì 6 ottobre 2027*\ndalle 14.30 alle 17.30\nDipartimento di Filosofia\naula Zeta, Castelmora",{"f":"jost","c":12,"il":16,"n":"Data"}]
+ ]
+}

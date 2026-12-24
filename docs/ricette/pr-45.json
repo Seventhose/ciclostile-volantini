@@ -1,0 +1,25 @@
+{
+ "id": "pr-45",
+ "nome": "L’accordatore",
+ "area": "pr",
+ "idea": "La parola scordato con ogni lettera un po’ sopra o un po’ sotto la nota giusta; la riga sottile dice dove dovrebbero stare tutte",
+ "formato": "DLo",
+ "colori": {"carta":"#0f5a45","crema":"#ffedcf","oro":"#f3b84b","nero":"#0b3327"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Riga"],
+  ["r",-3,51,216,0.5,{"f":"oro","n":"Nota giusta"}],
+  ["liv","Testi"],
+  ["t",8,22.64,23.25,"s",{"f":"bodoni","v":"b","c":127,"rot":-4,"col":"crema","n":"Lettera","deco":1}],
+  ["t",29.45,14.64,26.5,"c",{"f":"bodoni","v":"b","c":127,"rot":5,"col":"crema","n":"Lettera","deco":1}],
+  ["t",54.15,21.64,28.18,"o",{"f":"bodoni","v":"b","c":127,"rot":0,"col":"crema","n":"Lettera","deco":1}],
+  ["t",80.53,12.64,24.91,"r",{"f":"bodoni","v":"b","c":127,"rot":-7,"col":"crema","n":"Lettera","deco":1}],
+  ["t",103.64,23.64,31.34,"d",{"f":"bodoni","v":"b","c":127,"rot":4,"col":"crema","n":"Lettera","deco":1}],
+  ["t",133.18,16.64,28.99,"a",{"f":"bodoni","v":"b","c":127,"rot":-5,"col":"crema","n":"Lettera","deco":1}],
+  ["t",160.36,25.64,19.53,"t",{"f":"bodoni","v":"b","c":127,"rot":6,"col":"crema","n":"Lettera","deco":1}],
+  ["t",178.1,15.64,28.18,"o",{"f":"bodoni","v":"b","c":127,"rot":0,"col":"crema","n":"Lettera","deco":1}],
+  ["t",12,69,76,"Il pianoforte\nva accordato ogni anno",{"f":"jost","v":"m","c":17,"il":22,"col":"oro","n":"Titolo"}],
+  ["t",98,69,46,"anche se non lo suona\nnessuno. Due ore, a casa\nvostra, 80 euro.",{"f":"jost","c":12,"il":16,"col":"crema"}],
+  ["t",150,69,50,"Tito Bergamin, accordatore\nCastelmora e provincia\n000 000 0000",{"f":"jost","c":12,"il":16,"col":"crema"}]
+ ]
+}

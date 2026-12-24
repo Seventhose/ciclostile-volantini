@@ -1,0 +1,29 @@
+{
+ "id": "so-24",
+ "nome": "Una storia di san Nicola",
+ "area": "so",
+ "idea": "L’icona sta nel tondo colorato che sui telefoni annuncia una storia nuova: questa ha quasi diciassette secoli e si racconta ancora",
+ "formato": "ST",
+ "colori": {"carta":"#fff6e6","rosso":"#c22a1c","arancio":"#ef8a1d","oro":"#e0b03a","grigio":"#d9c9ae","nero":"#4a1410"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Barre"],
+  ["d","M8.9,9h20a0.9,0.9,0,0,1,0.9,0.9v0a0.9,0.9,0,0,1,-0.9,0.9h-20a0.9,0.9,0,0,1,-0.9,-0.9v0a0.9,0.9,0,0,1,0.9,-0.9z",{"f":"rosso","n":"Avanzamento"}],
+  ["d","M32.3,9h20a0.9,0.9,0,0,1,0.9,0.9v0a0.9,0.9,0,0,1,-0.9,0.9h-20a0.9,0.9,0,0,1,-0.9,-0.9v0a0.9,0.9,0,0,1,0.9,-0.9z",{"f":"grigio","n":"Avanzamento"}],
+  ["d","M55.7,9h20a0.9,0.9,0,0,1,0.9,0.9v0a0.9,0.9,0,0,1,-0.9,0.9h-20a0.9,0.9,0,0,1,-0.9,-0.9v0a0.9,0.9,0,0,1,0.9,-0.9z",{"f":"grigio","n":"Avanzamento"}],
+  ["d","M79.1,9h20a0.9,0.9,0,0,1,0.9,0.9v0a0.9,0.9,0,0,1,-0.9,0.9h-20a0.9,0.9,0,0,1,-0.9,-0.9v0a0.9,0.9,0,0,1,0.9,-0.9z",{"f":"grigio","n":"Avanzamento"}],
+  ["liv","Cerchio"],
+  ["d","M55.57,23.03A45,45,0,0,1 92.16,44.15",{"s":"rosso","sp":4,"n":"Cerchio della storia"}],
+  ["d","M93.73,46.87A45,45,0,0,1 93.73,89.13",{"s":"arancio","sp":4,"n":"Cerchio della storia"}],
+  ["d","M92.16,91.85A45,45,0,0,1 55.57,112.97",{"s":"oro","sp":4,"n":"Cerchio della storia"}],
+  ["d","M52.43,112.97A45,45,0,0,1 15.84,91.85",{"s":"rosso","sp":4,"n":"Cerchio della storia"}],
+  ["d","M14.27,89.13A45,45,0,0,1 14.27,46.87",{"s":"arancio","sp":4,"n":"Cerchio della storia"}],
+  ["d","M15.84,44.15A45,45,0,0,1 52.43,23.03",{"s":"oro","sp":4,"n":"Cerchio della storia"}],
+  ["liv","Icona"],
+  ["img","nicola",14,28,80,80,{"maschera":"M14,68a40,40,0,1,1,80,0a40,40,0,1,1,-80,0z","n":"San Nicola"}],
+  ["liv","Testi"],
+  ["t",8,126,92,"Una storia nuova",{"f":"garamond","v":"b","adatta":1,"max":60,"al":"c","n":"Titolo"}],
+  ["t",8,140,92,"anzi, di quasi diciassette secoli fa",{"f":"garamond","v":"i","c":17.5,"al":"c"}],
+  ["t",8,156,92,"San Nicola, il vescovo di Mira\n*lunedì 6 dicembre 2027, ore 17.30*\nsi racconta ai bambini, in chiesa\na Castelmora",{"f":"garamond","c":15,"il":20,"al":"c","n":"Data"}]
+ ]
+}

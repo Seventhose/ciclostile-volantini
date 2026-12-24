@@ -1,0 +1,21 @@
+{
+ "id": "fi-53",
+ "nome": "L’altra metà",
+ "area": "fi",
+ "idea": "Un uovo sodo tagliato in due: nel Simposio Aristofane dice che gli uomini furono divisi così, come si taglia un uovo con un crine",
+ "formato": "A6",
+ "colori": {"carta":"#1f7a58","nero":"#0f3b2b","bianco":"#fffdf4","tuorlo":"#fbb829"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Uovo"],
+  ["d","M49,6V88C9,88,-9,72,-9,50C-9,26,13,6,49,6Z",{"f":"bianco","n":"Metà"}],
+  ["d","M49,33A18,18,0,0,0,49,69Z",{"f":"tuorlo","n":"Tuorlo"}],
+  ["d","M56,6V88C96,88,114,72,114,50C114,26,92,6,56,6Z",{"f":"bianco","n":"Metà"}],
+  ["d","M56,33A18,18,0,0,1,56,69Z",{"f":"tuorlo","n":"Tuorlo"}],
+  ["liv","Crine"],
+  ["l",52.5,-3,52.5,92,{"s":"nero","sp":0.5}],
+  ["liv","Testi"],
+  ["t",9,97,87,"L’altra metà",{"f":"spectral","v":"b","adatta":1,"col":"bianco","n":"Titolo"}],
+  ["t",9,114,87,"Il Simposio di Platone, letto a tavola\n*Lunedì 14 febbraio 2028, ore 20.30*\nOsteria del Mulo, vicolo Corto 1\nCastelmora. Si viene anche da soli.",{"f":"spectral","c":11,"il":15.5,"col":"bianco"}]
+ ]
+}

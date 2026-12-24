@@ -1,0 +1,19 @@
+{
+ "id": "te-45",
+ "nome": "Per cento",
+ "area": "te",
+ "idea": "Il segno di percento grande come il foglio: i due tondi sono due zeri, perché la Bibbia vieta di chiedere interesse a chi è povero",
+ "formato": "A4",
+ "colori": {"carta":"#1c1a22","lilla":"#b9a2ff","nero":"#1c1a22","bianco":"#f5f2ff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Percento"],
+  ["d","M14,61a47,47,0,1,1,94,0a47,47,0,1,1,-94,0zM36,61a25,25,0,1,0,50,0a25,25,0,1,0,-50,0z",{"f":"lilla","n":"Zero"}],
+  ["d","M102,151a47,47,0,1,1,94,0a47,47,0,1,1,-94,0zM124,151a25,25,0,1,0,50,0a25,25,0,1,0,-50,0z",{"f":"lilla","n":"Zero"}],
+  ["d","M154 14H183L56 198H27Z",{"f":"bianco","n":"Barra"}],
+  ["liv","Testi"],
+  ["t",14,214,182,"Prestare a zero",{"f":"jost","v":"b","adatta":1,"max":74,"col":"bianco","n":"Titolo"}],
+  ["t",14,244,86,"Esodo 22, Levitico 25, Luca 6: che cosa dice la Bibbia a chi presta. Con una storica dei monti di pietà e il direttore di una banca vera.",{"f":"jost","c":14.5,"il":20,"col":"bianco"}],
+  ["t",110,244,86,"*Giovedì 25 novembre 2027, ore 18*\nPalazzo del Monte, sala dei Pegni\npiazza Vecchia 8, Castelmora\nIngresso libero",{"f":"jost","c":14.5,"il":20,"col":"lilla","n":"Data"}]
+ ]
+}

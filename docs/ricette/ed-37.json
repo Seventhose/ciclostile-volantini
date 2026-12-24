@@ -1,0 +1,24 @@
+{
+ "id": "ed-37",
+ "nome": "Scrivo io, firmi tu",
+ "area": "ed",
+ "idea": "Un fantasma con la penna in mano: è il ghostwriter, quello che scrive i libri degli altri e non si fa vedere alle presentazioni. Questa volta viene",
+ "formato": "A6",
+ "colori": {"carta":"#27346b","lenzuolo":"#f4f6ff","piega":"#c5cdea","nero":"#121836","rosso":"#ff6a4d","giallo":"#ffd95e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fantasma"],
+  ["d","M52 26C70 26 80 40 81 58C88 62 96 60 101 54C104 62 98 76 84 78C85 92 88 102 93 112C86 116 82 108 76 110C70 112 68 118 61 116C55 114 52 108 45 110C38 112 34 118 27 113C23 110 18 114 12 110C20 98 23 82 23 60C24 40 34 26 52 26Z",{"f":"lenzuolo","n":"Lenzuolo"}],
+  ["d","M36 104C38 94 38 84 37 74M56 108C58 98 58 88 57 80M72 102C72 94 71 88 70 82",{"s":"piega","sp":1.4,"tondo":1,"n":"Pieghe"}],
+  ["d","M41,52a4,6,0,1,1,8,0a4,6,0,1,1,-8,0zM59,52a4,6,0,1,1,8,0a4,6,0,1,1,-8,0z",{"f":"nero","n":"Occhi"}],
+  ["liv","Mano"],
+  ["d","M80 58C88 50 98 50 101 58C101 66 92 72 82 70Z",{"f":"lenzuolo","n":"Mano del lenzuolo"}],
+  ["liv","Penna"],
+  ["d","M-3 -44H3V6H-3Z",{"x":90,"y":66,"rot":14,"f":"rosso","n":"Penna"}],
+  ["d","M-3 6H3L0 17Z",{"x":90,"y":66,"rot":14,"f":"giallo","n":"Pennino"}],
+  ["liv","Testi"],
+  ["t",9,11,78,"Scrivo io, firmi tu",{"f":"playfair","v":"b","c":22,"col":"giallo","n":"Titolo"}],
+  ["t",9,122,42,"Un ghostwriter racconta tutto, tranne i nomi.",{"f":"spectral","c":10.5,"il":14,"col":"lenzuolo"}],
+  ["t",53,122,45,"*Sabato 30 ottobre 2027*\nore 18, Libreria\ndel Chiostro, Castelmora",{"f":"spectral","c":10.5,"il":14,"col":"lenzuolo","n":"Data"}]
+ ]
+}

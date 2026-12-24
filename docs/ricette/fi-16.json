@@ -1,0 +1,22 @@
+{
+ "id": "fi-16",
+ "nome": "Il rasoio di Occam",
+ "area": "fi",
+ "idea": "Una riga rossa taglia di traverso un nome enorme e tutto quello che sta sotto sparisce: resta solo ciò che serve",
+ "formato": "A4",
+ "colori": {"carta":"#fdfcf8","nero":"#121212","rosso":"#d92a18"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Nome"],
+  ["t",12,14,186,"OC",{"f":"archivo","adatta":1,"deco":1}],
+  ["t",12,104,186,"CAM",{"f":"archivo","adatta":1,"deco":1}],
+  ["liv","Taglio"],
+  ["d","M-3 217L213 112V300H-3Z",{"f":"carta"}],
+  ["d","M-3 215L213 110V113.6L-3 218.6Z",{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",108,199,88,"Il rasoio",{"f":"archivo","c":36}],
+  ["t",108,216,88,"Laboratorio per togliere dalle spiegazioni quello che avanza.",{"f":"plex","c":16.5,"il":22}],
+  ["t",108,241,88,"*Sabato 27 novembre 2027*\ndalle 10 alle 13\nBiblioteca civica, sala B\nCastelmora",{"f":"plex","c":16.5,"il":22}],
+  ["t",108,277,88,"Portate una matita rossa.",{"f":"plex","c":16.5,"col":"rosso"}]
+ ]
+}

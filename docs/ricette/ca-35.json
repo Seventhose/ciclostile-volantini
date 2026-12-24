@@ -1,0 +1,17 @@
+{
+ "id": "ca-35",
+ "nome": "Permesso?",
+ "area": "ca",
+ "idea": "La parola che si dice entrando in casa d’altri, grande quanto la striscia, e la risposta piccola di chi sta a letto: visitare un malato comincia sulla soglia",
+ "formato": "DLo",
+ "colori": {"carta":"#4a1f33","giallo":"#ffc94d","crema":"#fdeedd","nero":"#2a0f1c"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",9,12,192,"Permesso?",{"f":"display","v":"bi","adatta":1,"max":130,"col":"giallo","n":"Titolo"}],
+  ["t",120,53,81,"Avanti, è aperto.",{"f":"display","v":"i","c":17,"al":"r","col":"crema","n":"Risposta"}],
+  ["t",9,69,92,"Si suona, si aspetta, ci si toglie il cappotto. Quattro sere con un’infermiera e un medico di famiglia, per chi va a trovare malati e anziani a casa loro.",{"f":"literata","c":11,"il":15.6,"col":"crema"}],
+  ["t",120,69,81,"*Martedì 18 e 25 gennaio 2028\ne martedì 1 e 8 febbraio, ore 20.45*\nCasa Santa Marta\nvia dell’Olmo 3, Castelmora",{"f":"literata","c":11,"il":15.6,"col":"crema","al":"r","n":"Data"}]
+ ]
+}

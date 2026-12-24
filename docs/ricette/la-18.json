@@ -1,0 +1,25 @@
+{
+ "id": "la-18",
+ "nome": "Eureka",
+ "area": "la",
+ "idea": "La vasca di Archimede che trabocca con dentro la parola giusta: il perfetto greco, ho trovato e adesso lo so",
+ "formato": "A4o",
+ "colori": {"carta":"#f6c9a8","nero":"#17334a","bianco":"#ffffff","acqua":"#2a86b8","ombra":"#d6e4ea"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Acqua"],
+  ["d","M22 34C40 28 60 40 82 34S124 28 148 34S196 40 216 34S256 28 275 34C288 40 292 60 291 88C290 116 296 130 300 141V213H-3V141C2 130 7 116 6 88C5 60 9 40 22 34Z",{"f":"acqua","n":"Acqua"}],
+  ["d","M-3 150C30 142 50 154 90 148S160 142 200 149S270 154 300 147V213H-3Z",{"f":"nero","n":"Pavimento"}],
+  ["liv","Vasca"],
+  ["d","M74 128L62 154H76L92 132ZM223 128L235 154H221L205 132Z",{"f":"bianco","n":"Piedi"}],
+  ["d","M27 50H270C268 100 246 138 206 138H91C51 138 29 100 27 50Z",{"f":"bianco","n":"Vasca"}],
+  ["r",17,42,263,10,{"f":"ombra","n":"Bordo"}],
+  ["liv","Testi"],
+  ["t",56,68,185,"Εὕρηκα",{"f":"literata","v":"b","adatta":1,"max":118,"al":"c","n":"Titolo"}],
+  ["t",56,114,185,"Ho trovato. E ce l’ho ancora in mano.",{"f":"literata","v":"i","c":19,"al":"c"}],
+  ["t",14,165,84,"In greco il perfetto dice un gesto finito che dura adesso. Archimede, uscendo dalla vasca, usò proprio quello.",{"f":"literata","c":14,"il":20,"col":"bianco"}],
+  ["t",110,165,84,"*Sei venerdì sul verbo greco*\ndal 21 gennaio al 25 febbraio 2028\nore 18, secondo livello",{"f":"literata","c":14,"il":20,"col":"bianco"}],
+  ["t",206,165,78,"*Ex Bagni pubblici, sala calda*\nvia delle Terme 3, Castelmora\n60 euro, dispense comprese",{"f":"literata","c":14,"il":20,"col":"bianco"}]
+ ]
+}

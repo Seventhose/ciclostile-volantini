@@ -1,0 +1,25 @@
+{
+ "id": "fi-61",
+ "nome": "Lo scoiattolo di James",
+ "area": "fi",
+ "idea": "Un tronco e ai lati la coda e il muso di uno scoiattolo: William James racconta la lite su chi gli gira davvero intorno",
+ "formato": "DL",
+ "colori": {"carta":"#d9e7b5","tronco":"#5b3520","solco":"#42240f","arancio":"#d9601f","nero":"#24140a","chiaro":"#fff1da"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Scoiattolo"],
+  ["d","M30 124C12 126 2 112 4 94C6 78 16 72 12 58C10 50 2 50 0 56C-2 40 12 34 20 42C32 54 22 72 24 86C25 94 28 98 32 100Z",{"f":"arancio","n":"Coda"}],
+  ["d","M68 78C70 70 74 66 79 65L80 56L85 65C92 67 96 73 97 78C97 81 94 83 90 83C86 88 78 90 68 90Z",{"f":"arancio","n":"Muso"}],
+  ["e",86,73,1.5,{"f":"nero","n":"Occhio"}],
+  ["e",96.4,78,1.4,{"f":"nero","n":"Naso"}],
+  ["d","M68 98H78M68 102H77",{"s":"arancio","sp":3,"tondo":1,"n":"Zampa"}],
+  ["liv","Tronco"],
+  ["d","M24 -3C27 60 24 120 22 160C21 184 18 200 14 213H87C80 198 78 182 77 160C74 120 73 60 76 -3Z",{"f":"tronco","n":"Tronco"}],
+  ["d","M29 -3C31 30 30 44 29 60M71 -3C69 24 70 40 71 58M28 92C27 104 28 112 27 122M72 100C73 112 72 118 73 126",{"s":"solco","sp":1.6,"tondo":1,"n":"Solchi"}],
+  ["liv","Testi"],
+  ["t",32,14,40,"Gli gira\nintorno\no no?",{"f":"dmserif","c":30,"il":32,"col":"chiaro","n":"Titolo"}],
+  ["t",32,62,38,"L’uomo gira attorno all’albero, lo scoiattolo pure, sempre dal lato opposto. William James lo usa per spiegare il pragmatismo.",{"f":"ssans","c":12,"il":16.5,"col":"chiaro"}],
+  ["t",30,128,42,"*Domenica\n17 ottobre 2027\nore 10.30*",{"f":"ssans","c":14,"il":18.5,"col":"chiaro"}],
+  ["t",30,156,42,"Parco della Rocca\nquercia grande\nCastelmora\nCon la pioggia si va\nnella serra.",{"f":"ssans","c":12,"il":16.5,"col":"chiaro"}]
+ ]
+}

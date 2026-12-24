@@ -1,0 +1,19 @@
+{
+ "id": "st-01",
+ "nome": "Segnalibro, fin qui",
+ "area": "st",
+ "idea": "Una mano che indica la riga: il segnalibro fa una cosa sola, dire dove ci si è fermati, e la dice a voce alta",
+ "formato": "SB",
+ "colori": {"carta":"#0f6a68","crema":"#fdf0d8","nero":"#fdf0d8","corallo":"#ffab90"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",7,14,41,"fin\nqui",{"f":"caslon","v":"b","c":66,"il":60,"col":"corallo","n":"Titolo"}],
+  ["liv","Mano"],
+  ["fig","mano-in-basso",27.5,66,36,{"al":"c","f":"crema"}],
+  ["liv","Testi"],
+  ["t",7,146,41,"Biblioteca civica\ndi Castelmora",{"f":"caslon","v":"b","c":10.5,"il":15}],
+  ["t",7,159,41,"da lunedì a venerdì, 9-19\nsabato, 9-13\nvia dei Tintori 11",{"f":"caslon","c":8.5,"il":13}],
+  ["t",7,177,41,"Il prestito dura trenta\ngiorni e si allunga con una\ntelefonata: 000 000 0000",{"f":"caslon","c":8.5,"il":13}]
+ ]
+}

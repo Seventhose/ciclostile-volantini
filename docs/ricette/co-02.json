@@ -1,0 +1,20 @@
+{
+ "id": "co-02",
+ "nome": "Save the date",
+ "area": "co",
+ "idea": "Due numeri impilati alti quanto il foglio; tutto il resto in una colonna stretta. Si legge dall’altra parte della strada",
+ "formato": "Q",
+ "colori": {"carta":"#f0702f","notte":"#131f3a","crema":"#fff2df"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",6,9,86,"14\n15",{"f":"bebas","c":260,"il":193,"col":"notte","intero":1}],
+  ["t",92,12,48,"ottobre\n2027",{"f":"oswald","v":"b","c":27,"il":33,"col":"notte"}],
+  ["liv","Filetti"],
+  ["r",92,42,44,1.2,{"f":"notte"}],
+  ["liv","Testi"],
+  ["t",92,50,46,"Il Sud che studia",{"f":"oswald","v":"b","c":20,"il":26,"col":"notte"}],
+  ["t",92,74,46,"Primo incontro nazionale dei centri studi di provincia",{"f":"oswald","c":14,"il":20,"col":"notte"}],
+  ["t",92,117,46,"Tieniti libero:\nil programma\narriva a giugno",{"f":"oswald","v":"b","c":13,"il":18.5,"col":"notte"}]
+ ]
+}

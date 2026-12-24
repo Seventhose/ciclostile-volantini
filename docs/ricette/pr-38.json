@@ -1,0 +1,33 @@
+{
+ "id": "pr-38",
+ "nome": "L’imbianchino, la rullata",
+ "area": "pr",
+ "idea": "Il rullo ha appena finito la prima passata: il colore nuovo è la striscia dove sta scritto tutto, il vecchio è quello che resta intorno",
+ "formato": "A4",
+ "colori": {"carta":"#d3cbbd","macchia":"#c3baaa","fresco":"#1e5bd6","chiaro":"#dfe9ff","rullo":"#2f6cf0","manico":"#e8401c","nero":"#1c1d22","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Muro"],
+  ["r",18,118,34,44,{"f":"macchia","n":"Dove stava un quadro"}],
+  ["e",35,113,1.2,{"f":"nero","n":"Chiodo"}],
+  ["liv","Passata"],
+  ["d","M70 303L70 296L71.6 290L70.26 284L70.3 278L70.08 272L71.58 266L71.38 260L70.62 254L71.39 248L70.08 242L70.62 236L71.23 230L70.51 224L70.32 218L70.47 212L71.57 206L70.29 200L70.57 194L71.15 188L71.45 182L71.54 176L71.26 170L71 164L70.13 158L70.18 152L70.47 146L70.89 140L71.48 134L70.12 128L70.78 122L70.24 116L70.86 110L71.49 104L71.03 98L70.54 92L71.5 86L70.18 80L71.24 74L70.02 68L70 62L192 62L191.78 68L190.94 74L191.48 80L191.59 86L191.4 92L190.73 98L190.46 104L192 110L191.09 116L191.93 122L191.58 128L191.03 134L191.9 140L191.68 146L191.63 152L191.27 158L191.86 164L191.88 170L191.92 176L191.42 182L191.81 188L190.63 194L191.03 200L191.04 206L190.74 212L190.94 218L190.73 224L191.08 230L190.66 236L191.36 242L191.02 248L190.96 254L190.84 260L190.59 266L191.8 272L191.06 278L190.51 284L191.76 290L190.97 296L192 303Z",{"f":"fresco","n":"Colore fresco"}],
+  ["liv","Rullo"],
+  ["d","M192 54H203V22H131V-3",{"s":"nero","sp":3.4,"tondo":1,"n":"Ferro"}],
+  ["r",125,-3,12,18,{"f":"manico","n":"Manico"}],
+  ["d","M68 34H194Q197 34 197 37V71Q197 74 194 74H68Q65 74 65 71V37Q65 34 68 34Z",{"f":"rullo","n":"Rullo"}],
+  ["r",65,38.5,132,1.1,{"f":"fresco","n":"Pelo"}],
+  ["r",65,45.5,132,1.1,{"f":"fresco","n":"Pelo"}],
+  ["r",65,52.5,132,1.1,{"f":"fresco","n":"Pelo"}],
+  ["r",65,59.5,132,1.1,{"f":"fresco","n":"Pelo"}],
+  ["r",65,66.5,132,1.1,{"f":"fresco","n":"Pelo"}],
+  ["d","M82.5 73V93a2.2 2.2 0 1 0 3 0V73Z",{"f":"rullo","n":"Colatura"}],
+  ["d","M148.5 73V86a2.2 2.2 0 1 0 3 0V73Z",{"f":"rullo","n":"Colatura"}],
+  ["d","M176.5 73V100a2.2 2.2 0 1 0 3 0V73Z",{"f":"rullo","n":"Colatura"}],
+  ["liv","Testi"],
+  ["t",82,112,104,"Vernice\nfresca",{"f":"jost","v":"b","c":74,"il":66,"col":"bianco","n":"Titolo"}],
+  ["t",82,168,100,"Una stanza al giorno, compreso\nspostare i mobili e rimetterli dov’erano.\nDue mani sempre, tre se sotto\nc’era il verde pistacchio.",{"f":"jost","c":16,"il":23,"col":"bianco"}],
+  ["t",82,208,100,"Camera 190 euro\nCucina 240 euro\nScale, si va a vedere",{"f":"jost","v":"m","c":19,"il":27,"col":"chiaro"}],
+  ["t",82,250,100,"Marino Sabbatini, imbianchino\nCastelmora e paesi vicini\n000 000 0000, meglio dopo le 18",{"f":"jost","c":16,"il":23,"col":"bianco","n":"Contatto"}]
+ ]
+}

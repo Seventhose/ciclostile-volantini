@@ -1,0 +1,26 @@
+{
+ "id": "ct-13",
+ "nome": "Un po’ di lievito",
+ "area": "ct",
+ "idea": "L’impasto cresciuto di notte che esce dalla ciotola: nella parabola la donna usa tre misure di farina, abbastanza per sfamare un paese",
+ "formato": "A4",
+ "colori": {"carta":"#b9dfd0","rosso":"#c5341f","scuro":"#9a2415","pasta":"#fff2d4","ombra":"#ecd6a4","nero":"#1f2a26"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ciotola"],
+  ["d","M24 118H186C186 162 156 194 128 196H82C54 194 24 162 24 118Z",{"f":"rosso","n":"Ciotola"}],
+  ["d","M31 150C39 176 60 194 82 196H128C150 194 171 176 179 150C160 170 134 178 105 178C76 178 50 170 31 150Z",{"f":"scuro","n":"Ombra della ciotola"}],
+  ["liv","Impasto"],
+  ["d","M16 122C4 96 26 66 54 54C74 26 134 20 158 48C190 58 208 92 194 122C196 140 182 148 176 134C170 126 160 128 158 138C156 162 136 164 134 142C132 128 118 126 104 128C84 130 74 126 70 140C66 156 50 154 50 138C48 126 38 128 34 136C26 146 14 138 16 122Z",{"f":"pasta","n":"Impasto"}],
+  ["d","M40 92C44 78 54 70 66 68M84 56C100 44 124 44 136 52M150 78C162 80 172 90 174 102",{"s":"ombra","sp":3,"tondo":1,"n":"Pieghe"}],
+  ["e",92,84,5,{"f":"ombra","n":"Bolla"}],
+  ["e",122,74,3.4,{"f":"ombra","n":"Bolla"}],
+  ["e",112,100,4.2,{"f":"ombra","n":"Bolla"}],
+  ["e",70,104,3.2,{"f":"ombra","n":"Bolla"}],
+  ["e",146,106,5.4,{"f":"ombra","n":"Bolla"}],
+  ["liv","Testi"],
+  ["t",14,212,182,"Un po’ di lievito",{"f":"dmserif","adatta":1,"max":80,"n":"Titolo"}],
+  ["t",14,243,84,"Le parabole spiegate in cucina, per catechiste e genitori. Si legge Matteo 13, si impasta, si aspetta: è la parte che i bambini capiscono meglio.",{"f":"atkinson","c":15,"il":21}],
+  ["t",110,243,86,"*Sabato 9, 16 e 23 ottobre 2027*\ndalle 15.30 alle 18\nCucina dell’oratorio, via dei Fornai 9\nCastelmora. Portare un grembiule",{"f":"atkinson","c":15,"il":21,"n":"Data"}]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "or-34",
+ "nome": "Leggere il Vangelo in greco",
+ "area": "or",
+ "idea": "Il primo versetto di Giovanni in lettere enormi con la parola italiana sotto ogni parola greca: il manifesto è la prima lezione",
+ "formato": "A5o",
+ "colori": {"carta":"#fbfaf5","blu":"#1746a0","rosso":"#c92f22","nero":"#14213d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",10,31.5,52,"Ἐν",{"f":"cardo","c":80,"b":1,"col":"blu"}],
+  ["t",11,44.1,52,"in",{"f":"cardo","v":"i","c":15,"b":1,"col":"rosso"}],
+  ["t",70,31.5,100,"ἀρχῇ",{"f":"cardo","c":80,"b":1,"col":"blu"}],
+  ["t",71,44.1,100,"principio",{"f":"cardo","v":"i","c":15,"b":1,"col":"rosso"}],
+  ["t",10,74.5,48,"ἦν",{"f":"cardo","c":80,"b":1,"col":"blu"}],
+  ["t",11,87.1,48,"era",{"f":"cardo","v":"i","c":15,"b":1,"col":"rosso"}],
+  ["t",70,74.5,24,"ὁ",{"f":"cardo","c":80,"b":1,"col":"blu"}],
+  ["t",71,87.1,24,"il",{"f":"cardo","v":"i","c":15,"b":1,"col":"rosso"}],
+  ["t",104,74.5,100,"Λόγος",{"f":"cardo","c":80,"b":1,"col":"blu"}],
+  ["t",105,87.1,100,"Verbo",{"f":"cardo","v":"i","c":15,"b":1,"col":"rosso"}],
+  ["liv","Fascia"],
+  ["r",-3,98,216,53,{"f":"blu"}],
+  ["liv","Testi"],
+  ["t",12,107,94,"Il Vangelo\nin greco",{"f":"cardo","c":34,"il":38,"col":"carta"}],
+  ["t",114,107,86,"*Ogni lunedì alle 20.30, dal 4 ottobre 2027*\nVenti incontri per imparare l’alfabeto\ne leggere san Giovanni. Non serve\naver fatto il classico.",{"f":"cardo","c":12.5,"il":17,"col":"carta"}],
+  ["t",114,134,86,"Sala di San Nicola, Castelmora",{"f":"cardo","c":12.5,"col":"carta"}]
+ ]
+}

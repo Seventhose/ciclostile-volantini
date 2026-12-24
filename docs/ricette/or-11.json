@@ -1,0 +1,27 @@
+{
+ "id": "or-11",
+ "nome": "La prosfora, sigillo",
+ "area": "or",
+ "idea": "Il timbro del pane liturgico ingrandito fino a riempire la pagina: croce e ΙC ΧC ΝΙ ΚΑ, testo piccolo in basso",
+ "formato": "A5",
+ "colori": {"carta":"#ead9b5","pane":"#c98f4a","crosta":"#7a431b","nero":"#33190b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Pane"],
+  ["e",74,72,66,{"f":"pane"}],
+  ["e",74,72,62,{"s":"crosta","sp":0.6}],
+  ["liv","Sigillo"],
+  ["r",34,32,80,80,{"s":"crosta","sp":2.2}],
+  ["r",37.4,35.4,73.2,73.2,{"s":"crosta","sp":0.6}],
+  ["r",70,35.4,8,73.2,{"f":"crosta"}],
+  ["r",37.4,68,73.2,8,{"f":"crosta"}],
+  ["t",38,43,31,"IC",{"f":"cardo","v":"b","c":46,"al":"c","col":"crosta","deco":1}],
+  ["r",44,38.4,19,1.6,{"f":"crosta"}],
+  ["t",79,43,31,"XC",{"f":"cardo","v":"b","c":46,"al":"c","col":"crosta","deco":1}],
+  ["r",85,38.4,19,1.6,{"f":"crosta"}],
+  ["t",38,84,31,"NI",{"f":"cardo","v":"b","c":46,"al":"c","col":"crosta","deco":1}],
+  ["t",79,84,31,"KA",{"f":"cardo","v":"b","c":46,"al":"c","col":"crosta","deco":1}],
+  ["liv","Testi"],
+  ["col",12,150,124,[["Il pane dell’altare",{"f":"cardo","v":"b","c":30,"col":"nero"}],6,["Laboratorio: come si impasta, si timbra e si cuoce la prosfora",{"f":"cardo","v":"i","c":13.5}],8,["*Sabato 16 ottobre 2027*, dalle 9 alle 13, cucina della parrocchia di San Nicola.\nPortare un grembiule. Farina, lievito madre e sigillo li mettiamo noi.\nMassimo dodici persone, si prenota in chiesa.",{"f":"cardo","c":12,"il":16.5}]]]
+ ]
+}

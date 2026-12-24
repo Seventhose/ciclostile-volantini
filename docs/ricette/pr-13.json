@@ -1,0 +1,25 @@
+{
+ "id": "pr-13",
+ "nome": "Idraulico, un gomito solo",
+ "area": "pr",
+ "idea": "Un tubo di rame grosso entra dal bordo alto ed esce da quello destro con un solo gomito: dal giunto cade una goccia, ed è lì che serve l’idraulico",
+ "formato": "A5",
+ "colori": {"carta":"#0a3f8f","rame":"#e07b3c","luce":"#f6ab74","giunto":"#a94f1d","goccia":"#8fd3f4","bianco":"#ffffff","nero":"#0b1f42"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tubo"],
+  ["d","M34 -6V52A32 32 0 0 0 66 84H154",{"s":"rame","sp":32,"n":"Tubo"}],
+  ["d","M27 -6V52A39 39 0 0 0 66 91H154",{"s":"luce","sp":3,"n":"Riflesso"}],
+  ["r",14,40,40,11,{"f":"giunto","n":"Giunto"}],
+  ["r",67,64,11,40,{"f":"giunto","n":"Giunto"}],
+  ["liv","Goccia"],
+  ["d","M0 -11C5 -3 8 1 8 6A8 8 0 0 1 -8 6C-8 1 -5 -3 0 -11Z",{"x":72.5,"y":121,"f":"goccia","n":"Goccia"}],
+  ["liv","Testi"],
+  ["t",68,14,70,"Perde?",{"f":"jost","v":"b","c":55,"col":"bianco","n":"Titolo"}],
+  ["t",68,38,68,"Arrivo entro due ore,\nanche la domenica",{"f":"jost","c":14.5,"il":20,"col":"bianco"}],
+  ["t",12,142,124,"Renzo Tubaldi, idraulico",{"f":"jost","v":"b","c":25,"col":"bianco"}],
+  ["t",12,156,60,"Rubinetti, scarichi, caldaie, bagni nuovi. Il prezzo si dice prima di aprire la cassetta degli attrezzi.",{"f":"jost","c":13,"il":18,"col":"bianco"}],
+  ["t",80,156,58,"Castelmora e paesi vicini\nchiamata 25 euro,\nscalati dal conto",{"f":"jost","c":13,"il":18,"col":"bianco"}],
+  ["t",12,189,124,"000 000 0000",{"f":"jost","v":"b","c":30,"col":"luce","n":"Telefono"}]
+ ]
+}

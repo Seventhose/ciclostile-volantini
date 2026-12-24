@@ -1,0 +1,22 @@
+{
+ "id": "co-47",
+ "nome": "Lavori in corso",
+ "area": "co",
+ "idea": "Un cono stradale piantato in mezzo al foglio: qui si presentano solo ricerche non finite, e chi ha già le conclusioni resta fuori dal cantiere",
+ "formato": "A5",
+ "colori": {"carta":"#2c3238","arancio":"#ff6a13","bianco":"#ffffff","nero":"#1d2226"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cono"],
+  ["d","M68 4H80L128.91,150H19.09Z",{"f":"arancio","n":"Cono"}],
+  ["d","M53.93 46L94.07 46L102.11 70L45.89 70Z",{"f":"bianco","n":"Fascia"}],
+  ["d","M36.51 98L111.49 98L122.21 130L25.79 130Z",{"f":"bianco","n":"Fascia"}],
+  ["d","M0,150h148a6,6,0,0,1,6,6v54a6,6,0,0,1,-6,6h-148a6,6,0,0,1,-6,-6v-54a6,6,0,0,1,6,-6z",{"f":"arancio","n":"Base"}],
+  ["liv","Testi"],
+  ["t",36,104,76,"*Martedì*\n*8 febbraio 2028*",{"f":"oswald","c":21,"il":27,"al":"c","n":"Data"}],
+  ["t",12,157,124,"Lavori in corso",{"f":"oswald","v":"b","adatta":1,"max":60,"n":"Titolo"}],
+  ["t",12,183,62,"Convegno di ricerche a metà.\nSi portano dubbi, tabelle storte\ne la domanda che non torna.",{"f":"atkinson","c":12,"il":16.5}],
+  ["t",80,183,58,"dalle 9.30 alle 16\nEx Mulino, strada bassa 2\nCastelmora, 000 000 0000",{"f":"atkinson","c":12,"il":16.5}]
+ ]
+}

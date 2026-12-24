@@ -1,0 +1,22 @@
+{
+ "id": "or-49",
+ "nome": "Qui si può piangere",
+ "area": "or",
+ "idea": "Un ciuccio grande quanto il foglio appeso all’ingresso della chiesa: dice ai genitori che i bambini restano dentro, anche quando fanno rumore",
+ "formato": "A6",
+ "colori": {"carta":"#ffb8a3","blu":"#1f3d91","bianco":"#fffaf2","giallo":"#ffd45c","nero":"#1a2550"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Ciuccio"],
+  ["e",52.5,74,17,{"s":"giallo","sp":6.5,"n":"Anello"}],
+  ["d","M52.5 -4C64.5 -4 69.5 5 68.5 13C67.5 21 61.5 24 61.5 32L61.5 42L52.5 42L43.5 42L43.5 32C43.5 24 37.5 21 36.5 13C35.5 5 40.5 -4 52.5 -4Z",{"f":"bianco","n":"Tettarella"}],
+  ["d","M9 38C9 30 24 31 36 35C46 38 59 38 69 35C81 31 96 30 96 38C96 52 80 60 66 57C57 55 48 55 39 57C25 60 9 52 9 38Z",{"f":"blu","n":"Scudo"}],
+  ["e",25,44,4.6,{"f":"carta","n":"Foro"}],
+  ["e",80,44,4.6,{"f":"carta","n":"Foro"}],
+  ["d","M42 47H63V60C63 66 42 66 42 60Z",{"f":"bianco","n":"Perno"}],
+  ["liv","Testi"],
+  ["t",9,103,87,"Qui si può piangere",{"f":"nunito","v":"bk","adatta":1,"col":"blu","n":"Titolo"}],
+  ["t",9,114,87,"I bambini restano in chiesa con noi.\nSe serve aria c’è il cortile, poi si rientra.",{"f":"nunito","v":"b","c":10.5,"il":14.5}],
+  ["t",9,128,87,"Domenica, Divina Liturgia alle 10.30\nSan Nicola di Mira, Castelmora",{"f":"nunito","c":10.5,"il":14.5}]
+ ]
+}

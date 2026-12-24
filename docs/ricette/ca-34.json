@@ -1,0 +1,24 @@
+{
+ "id": "ca-34",
+ "nome": "La colla finisce a novembre",
+ "area": "ca",
+ "idea": "Una colla stick consumata fino in fondo: negli astucci è la prima cosa che manca, e nessuno la mette negli elenchi della solidarietà",
+ "formato": "A6",
+ "colori": {"carta":"#ffdf3a","viola":"#5a2bc4","scuro":"#3d1a90","bianco":"#ffffff","nero":"#24104f","colla":"#fff8e6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Colla"],
+  ["d","M-11,-40h22a2,2,0,0,1,2,2v5a2,2,0,0,1,-2,2h-22a2,2,0,0,1,-2,-2v-5a2,2,0,0,1,2,-2z",{"x":77,"y":86,"rot":13,"f":"colla","s":"nero","sp":0.4,"n":"Colla rimasta"}],
+  ["d","M-16 -34H16V40H-16Z",{"x":77,"y":86,"rot":13,"f":"viola","n":"Tubetto"}],
+  ["d","M8 -34H16V40H8Z",{"x":77,"y":86,"rot":13,"f":"scuro","n":"Ombra"}],
+  ["d","M-16 -18H16V22H-16Z",{"x":77,"y":86,"rot":13,"f":"bianco","n":"Etichetta"}],
+  ["d","M-19 40H19V56H-19Z",{"x":77,"y":86,"rot":13,"f":"scuro","n":"Rotella"}],
+  ["d","M-16 42V54M-12 42V54M-8 42V54M-4 42V54M0 42V54M4 42V54M8 42V54M12 42V54M16 42V54",{"x":77,"y":86,"rot":13,"s":"viola","sp":1,"n":"Zigrino"}],
+  ["liv","Testi"],
+  ["t",66.5,78,27,"COLLA",{"f":"nunito","v":"bk","c":19,"rot":13,"al":"c","col":"viola"}],
+  ["t",9,12,87,"Finisce\na novembre",{"f":"nunito","v":"bk","c":34,"il":32,"n":"Titolo"}],
+  ["t",9,52,44,"Gli astucci si riempiono\na settembre e a metà\nautunno sono vuoti.\nServono colle, gomme\ne quaderni a quadretti.",{"f":"nunito","c":10.5,"il":14.6}],
+  ["t",9,90,42,"*Sabato 13 novembre\n2027, dalle 9 alle 12*\nCartoleria Ghisleri\nvia Garibaldi 21\nCastelmora",{"f":"nunito","c":10.5,"il":14.6,"n":"Data"}],
+  ["t",9,127,42,"Li dividono i maestri,\nsenza fare nomi.",{"f":"nunito","c":10.5,"il":14.6}]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ct-26",
+ "nome": "I primi passi",
+ "area": "ct",
+ "idea": "L’impronta del piede di un neonato a grandezza vera, sette centimetri e mezzo: chi chiede il battesimo per un figlio decide da che parte cominciare a camminare",
+ "formato": "A6",
+ "colori": {"carta":"#fdeee6","blu":"#1d3f86","nero":"#152a57","rosso":"#c43a2b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Impronta"],
+  ["d","M-14 -15C-11 -26 9 -27 15 -17C19 -9 15 2 13 12C12 20 14 28 11 35C7 43 -8 43 -11 35C-14 27 -8 20 -10 10C-12 2 -17 -6 -14 -15Z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Pianta"}],
+  ["d","M-16.5,-28.4a5,6,0,1,1,10,0a5,6,0,1,1,-10,0z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Dito"}],
+  ["d","M-5.8,-31.4a3.4,4,0,1,1,6.8,0a3.4,4,0,1,1,-6.8,0z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Dito"}],
+  ["d","M1.6,-30a3,3.6,0,1,1,6,0a3,3.6,0,1,1,-6,0z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Dito"}],
+  ["d","M8.1,-26.8a2.7,3.2,0,1,1,5.4,0a2.7,3.2,0,1,1,-5.4,0z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Dito"}],
+  ["d","M13.4,-22a2.4,2.8,0,1,1,4.8,0a2.4,2.8,0,1,1,-4.8,0z",{"x":74,"y":52,"rot":14,"f":"blu","n":"Dito"}],
+  ["d","M-5 -14C0 -17 6 -15 8 -12M-4 -9C0 -11 4 -10 7 -7M-6 30C-2 33 3 33 6 30",{"x":74,"y":52,"rot":14,"s":"carta","sp":0.5,"tondo":1,"n":"Pieghe"}],
+  ["liv","Testi"],
+  ["t",9,12,48,"I primi\npassi",{"f":"cormorant","v":"sb","c":36,"il":31,"n":"Titolo"}],
+  ["t",9,42,42,"Nei primi mesi li fa\nin braccio a voi.",{"f":"cormorant","v":"sbi","c":14,"il":17.5,"col":"rosso"}],
+  ["t",9,104,40,"Tre incontri per chi\nchiede il battesimo di\nun figlio. Il bambino può\npiangere, dormire,\nmangiare.",{"f":"garamond","c":11,"il":14.6}],
+  ["t",54,104,44,"*Domenica 3, 10 e 17\nottobre 2027, ore 16*\nCasa parrocchiale\nvia dei Fornai 11\nCastelmora",{"f":"garamond","c":11,"il":14.6,"n":"Data"}],
+  ["t",9,134,87,"Impronta a grandezza vera, Teresa, tre giorni.",{"f":"garamond","c":11,"il":14.6,"v":"i"}]
+ ]
+}

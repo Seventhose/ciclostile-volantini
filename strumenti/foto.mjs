@@ -1,0 +1,4 @@
+// node foto.mjs pagina.html cartella nome nome…  → una foto per ogni <svg> della pagina
+import { apri } from './chrome.mjs'; import { writeFileSync } from 'node:fs'; import { resolve } from 'node:path';
+const [p, dir, ...nomi] = process.argv.slice(2), b = await apri('file://' + resolve(p)); try { await b.valuta('document.fonts.ready.then(()=>1)'); const R = await b.valuta('[...document.querySelectorAll("svg")].map(s=>{const r=s.getBoundingClientRect();return[r.x,r.y+scrollY,r.width,r.height]})');
+  for (const [i, r] of R.entries()) { const s = await b.cmd('Page.captureScreenshot', { format: 'png', clip: { x: r[0], y: r[1], width: r[2], height: r[3], scale: 1 }, captureBeyondViewport: true }); writeFileSync(dir + '/' + nomi[i] + '.png', Buffer.from(s.data, 'base64')); } } finally { await b.chiudi(); }

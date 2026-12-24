@@ -1,0 +1,23 @@
+{
+ "id": "af-49",
+ "nome": "La maniglia",
+ "area": "af",
+ "idea": "Una maniglia a grandezza vera: Wittgenstein passò due anni a progettare porte, termosifoni e maniglie della casa della sorella a Vienna, e poi tornò a scrivere",
+ "formato": "A6",
+ "colori": {"carta":"#3a5a63","ottone":"#efb93f","luce":"#ffe199","scuro":"#1d3239","bianco":"#f6f3e8"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Porta"],
+  ["r",-3,-3,17,154,{"f":"scuro","n":"Battuta"}],
+  ["liv","Maniglia"],
+  ["d","M27 52A12 12 0 0 1 39 40H108V56H46C43 56 43 57 43 60V63A8 8 0 0 1 27 63Z",{"f":"ottone","n":"Maniglia"}],
+  ["d","M42 45H108",{"s":"luce","sp":2.2,"n":"Luce"}],
+  ["e",35,82,4.2,{"f":"scuro","n":"Serratura"}],
+  ["d","M33 83H37L39 94H31Z",{"f":"scuro"}],
+  ["liv","Testi"],
+  ["t",23,12,74,"La maniglia",{"f":"jost","v":"b","adatta":1,"max":44,"col":"bianco","n":"Titolo"}],
+  ["t",47,74,50,"Vienna, 1926-1928:\nil filosofo fa l’architetto\ne fa alzare un soffitto\ndi tre centimetri.",{"f":"jost","c":11.5,"il":15,"col":"bianco"}],
+  ["t",23,109,74,"*Lunedì 24 gennaio 2028, ore 18*\nWittgenstein e la casa, lezione\ncon una porta vera in aula Zeta\nDipartimento di Filosofia\nCastelmora",{"f":"jost","c":12.5,"il":17,"col":"bianco","n":"Data"}]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "co-23",
+ "nome": "Dieci minuti a testa",
+ "area": "co",
+ "idea": "Il semaforo che i relatori hanno davanti sul palco: verde si parla, giallo si chiude, rosso si ascoltano le domande",
+ "formato": "DL",
+ "colori": {"carta":"#15171a","rosso":"#ff5542","giallo":"#ffc928","verde":"#3ccb7f","nero":"#15171a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Luci"],
+  ["e",49.5,37,32.5,{"f":"rosso","n":"Luce"}],
+  ["e",49.5,105,32.5,{"f":"giallo","n":"Luce"}],
+  ["e",49.5,173,32.5,{"f":"verde","n":"Luce"}],
+  ["liv","Testi"],
+  ["t",18,20.5,63,"Dieci\nminuti\na testa",{"f":"plexc","al":"c","v":"b","c":40,"il":36,"n":"Titolo"}],
+  ["t",20,84,59,"*Venerdì*\n*28 gennaio*\n*2028*",{"f":"plexc","al":"c","c":24,"il":25,"n":"Data"}],
+  ["t",20,113,59,"dalle 9 alle 13\nBiblioteca civica\nCastelmora",{"f":"plexc","al":"c","c":14,"il":17}],
+  ["t",20,154,59,"Chi ha una ricerca\nin corso la racconta.\nPosti per venti voci:",{"f":"plexc","al":"c","c":14,"il":17.5}],
+  ["t",20,175,59,"scrivi entro\nlunedì 10 gennaio",{"f":"plexc","al":"c","v":"b","c":14,"il":17.5}],
+  ["t",20,189,59,"voci@castelmora.example",{"f":"plexc","al":"c","c":12}]
+ ]
+}

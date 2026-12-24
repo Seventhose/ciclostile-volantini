@@ -1,0 +1,22 @@
+{
+ "id": "or-10",
+ "nome": "Natale, la stella",
+ "area": "or",
+ "idea": "Cielo blu scuro, un raggio d’oro scende dal margine alto e si apre in tre sull’icona della Natività",
+ "formato": "A5",
+ "colori": {"carta":"#12213f","notte":"#12213f","oro":"#d8a93e","neve":"#f5efe0"},
+ "passi": [
+  ["fondo","notte"],
+  ["liv","Raggio"],
+  ["d","M72.6 -3H75.4L78 60H70Z",{"f":"oro"}],
+  ["d","M70 58L46 84H52L73 60Z M78 58L102 84H96L75 60Z",{"f":"oro"}],
+  ["fig","stella",74,20,26,{"al":"c","n":8,"q":0.3,"f":"oro"}],
+  ["liv","Icona"],
+  ["r",34,80,80,74,{"f":"oro"}],
+  ["img","natale",36,82,76,70,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",12,22,52,"Χριστὸς\nγεννᾶται",{"f":"alegreya","v":"b","c":21,"il":25,"col":"neve"}],
+  ["t",84,22,52,"Cristo\nnasce",{"f":"alegreya","v":"b","c":21,"il":25,"col":"neve","al":"r"}],
+  ["col",12,163,124,[["Natività secondo la carne del Signore",{"f":"alegreya","v":"i","c":17.5,"col":"oro"}],6,["*Venerdì 24 dicembre 2027* ore 18, Grandi Ore e Vespro\n*Sabato 25 dicembre 2027* ore 9.30, Mattutino e Divina Liturgia",{"f":"alegreya","c":12.5,"il":17,"col":"neve"}],6.5,["Parrocchia di San Nicola, via del Pozzo Antico 7, Castelmora",{"f":"alegreya","c":11.5,"col":"oro"}]],{"al":"c"}]
+ ]
+}

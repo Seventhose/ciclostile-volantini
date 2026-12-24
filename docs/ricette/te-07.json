@@ -1,0 +1,25 @@
+{
+ "id": "te-07",
+ "nome": "Teologia dell’icona",
+ "area": "te",
+ "idea": "Un nimbo crocesignato vuoto, geometrico, su fondo oro: al posto del volto una frase del Vangelo",
+ "formato": "A5",
+ "colori": {"carta":"#dba83f","nero":"#36180f","crema":"#fff3d3","rosso":"#97261a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Nimbo"],
+  ["e",74,66,52,{"f":"carta/70/crema","s":"rosso","sp":1.6}],
+  ["d","M25 -5L51 -10.5V10.5L25 5Z",{"x":74,"y":66,"rot":180,"f":"rosso"}],
+  ["d","M25 -5L51 -10.5V10.5L25 5Z",{"x":74,"y":66,"rot":270,"f":"rosso"}],
+  ["d","M25 -5L51 -10.5V10.5L25 5Z",{"x":74,"y":66,"rot":0,"f":"rosso"}],
+  ["e",74,66,29,{"f":"carta","s":"rosso","sp":0.8}],
+  ["e",74,66,54.6,{"s":"nero","sp":0.3}],
+  ["liv","Testi"],
+  ["t",26,60.8,20,"Ὁ",{"f":"cardo","v":"b","c":31,"al":"c","col":"crema"}],
+  ["t",64,19.5,20,"Ὢ",{"f":"cardo","v":"b","c":27,"al":"c","col":"crema"}],
+  ["t",102,61.8,20,"Ν",{"f":"cardo","v":"b","c":31,"al":"c","col":"crema"}],
+  ["t",48,56,52,"«Chi ha visto me\nha visto il Padre»",{"f":"cardo","v":"i","c":16,"il":21,"al":"c"}],
+  ["t",48,74,52,"Giovanni 14, 9",{"f":"cardo","c":11.5,"al":"c"}],
+  ["col",12,136,124,[["Teologia dell’icona",{"v":"b","c":31}],7,["Luce, volto, nome, prospettiva: quattro lezioni davanti alle tavole",{"v":"i","c":14}],8,["*Sabato 6, 13, 20 e 27 febbraio 2027, ore 10*\nMuseo delle Icone, piano nobile. A ogni lezione si guarda una sola tavola per un’ora.",{"c":13,"il":18}]],{"f":"cardo","al":"c"}]
+ ]
+}

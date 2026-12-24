@@ -1,0 +1,30 @@
+{
+ "id": "mo-27",
+ "nome": "La erre va e viene",
+ "area": "mo",
+ "idea": "L’insegna al neon di un bar con l’ultima lettera spenta: nella mostra le insegne sono accese tutte insieme, e fanno anche rumore",
+ "formato": "A4o",
+ "colori": {"carta":"#17122b","rosa":"#ff4f8b","chiaro":"#ffd9e6","spento":"#4a4266","azzurro":"#5fe0ff","bianco":"#ffffff","nero":"#17122b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Attacchi"],
+  ["d","M-3 14H300",{"s":"spento","sp":1.4,"n":"Binario"}],
+  ["r",32,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["r",62,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["r",126,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["r",158,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["r",210,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["r",240,14,1.2,14,{"f":"spento","n":"Attacco"}],
+  ["liv","Neon"],
+  ["d","M28 118V28H62C90 28 90 70 62 70H28M62 70C98 70 98 118 62 118H28",{"s":"rosa","sp":8,"tondo":1,"n":"Tubo"}],
+  ["d","M28 118V28H62C90 28 90 70 62 70H28M62 70C98 70 98 118 62 118H28",{"s":"chiaro","sp":2.6,"tondo":1,"n":"Luce"}],
+  ["d","M108 118L142 28L176 118M121 88H163",{"s":"rosa","sp":8,"tondo":1,"n":"Tubo"}],
+  ["d","M108 118L142 28L176 118M121 88H163",{"s":"chiaro","sp":2.6,"tondo":1,"n":"Luce"}],
+  ["d","M204 118V28H238C266 28 266 72 238 72H204M236 72L262 118",{"s":"spento","sp":8,"tondo":1,"n":"Tubo"}],
+  ["liv","Testi"],
+  ["t",14,138,150,"La erre\nva e viene",{"f":"jost","v":"b","c":56,"il":55,"col":"azzurro","n":"Titolo"}],
+  ["t",14,184,126,"Quaranta insegne di bar, cinema e pelliccerie, salvate dai cassonetti.",{"f":"jost","c":15,"il":21,"col":"bianco"}],
+  ["t",158,139,126,"*Dal 12 novembre 2027 al 16 gennaio 2028*\nsolo la sera, dalle 18 alle 23\nEx rimessa dei tram, Castelmora\nda giovedì a domenica, 6 euro",{"f":"jost","c":15,"il":21,"col":"bianco","n":"Data"}],
+  ["t",158,177,126,"Il ronzio è vero. Chi porta la foto di un’insegna spenta entra gratis e la appende.",{"f":"jost","c":15,"il":21,"col":"bianco"}]
+ ]
+}

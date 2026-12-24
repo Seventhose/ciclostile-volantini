@@ -1,0 +1,26 @@
+{
+ "id": "la-35",
+ "nome": "Candidatus, il fustino",
+ "area": "la",
+ "idea": "Un fustino di detersivo come quelli della pubblicità: candidatus era chi si presentava alle elezioni con la toga sbiancata con il gesso",
+ "formato": "A4",
+ "colori": {"carta":"#1e63c9","bianco":"#ffffff","rosso":"#e0301e","giallo":"#ffd52e","ombra":"#cfdcf0","nero":"#0f1f45"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fustino"],
+  ["d","M40 48C40 4 170 4 170 48",{"s":"giallo","sp":5,"tondo":1,"n":"Manico"}],
+  ["d","M30 46H180V222C180 232 146 238 105 238C64 238 30 232 30 222Z",{"f":"bianco","n":"Fustino"}],
+  ["d","M164 60H180V222C180 226 174 229 164 231.5Z",{"f":"ombra","n":"Ombra"}],
+  ["d","M26 40C26 34 60 30 105 30S184 34 184 40V54C184 60 150 63 105 63S26 60 26 54Z",{"f":"rosso","n":"Coperchio"}],
+  ["liv","Scoppio"],
+  ["d","M105 50L113.25 64.59L125.28 52.92L129.09 69.24L143.93 61.43L142.98 78.17L159.41 74.85L153.79 90.64L170.49 92.09L160.65 105.66L176.27 111.75L163 122L176.27 132.25L160.65 138.34L170.49 151.91L153.79 153.36L159.41 169.15L142.98 165.83L143.93 182.57L129.09 174.76L125.28 191.08L113.25 179.41L105 194L96.75 179.41L84.72 191.08L80.91 174.76L66.07 182.57L67.02 165.83L50.59 169.15L56.21 153.36L39.51 151.91L49.35 138.34L33.73 132.25L47 122L33.73 111.75L49.35 105.66L39.51 92.09L56.21 90.64L50.59 74.85L67.02 78.17L66.07 61.43L80.91 69.24L84.72 52.92L96.75 64.59Z",{"f":"giallo","n":"Scoppio"}],
+  ["d","M30 190C70 180 130 206 180 190V222C180 232 146 238 105 238C64 238 30 232 30 222Z",{"f":"rosso","n":"Onda"}],
+  ["liv","Testi"],
+  ["t",30,43,150,"dieci lezioni, formula concentrata",{"f":"oswald","c":19,"al":"c","col":"bianco"}],
+  ["t",37,124,137,"Candidatus",{"f":"oswald","v":"b","adatta":1,"max":92,"al":"c","rot":-7,"n":"Titolo"}],
+  ["t",64,154,90,"cioè sbiancato",{"f":"oswald","c":26,"al":"c","rot":-7,"col":"rosso"}],
+  ["t",40,210,130,"Il latino della politica, senza macchie",{"f":"oswald","c":22,"al":"c","col":"bianco"}],
+  ["t",14,251,88,"Chi cercava voti a Roma girava per il foro con la toga passata nel gesso. Si leggono manifesti elettorali, promesse e insulti.",{"f":"plexc","c":14.5,"il":20,"col":"bianco"}],
+  ["t",112,251,84,"*Ogni martedì alle 18.30*\ndal 5 ottobre al 14 dicembre 2027\nBiblioteca civica, Castelmora\n50 euro, 000 000 0000",{"f":"plexc","c":14.5,"il":20,"col":"bianco","n":"Data"}]
+ ]
+}

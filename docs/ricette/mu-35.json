@@ -1,0 +1,33 @@
+{
+ "id": "mu-35",
+ "nome": "In fondo al cassetto",
+ "area": "mu",
+ "idea": "Il flauto dolce di plastica delle medie, lungo quanto la striscia: ce l’hanno tutti in fondo a un cassetto, e una sola canzone la sanno ancora le dita",
+ "formato": "DL",
+ "colori": {"carta":"#1c6345","avorio":"#f7ecd2","ombra":"#d8c7a0","bruno":"#7a4427","nero":"#10291e","giallo":"#ffd54a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Flauto"],
+  ["d","M70,5C72,1,82,1,84,5L87,24V50H67V24Z",{"f":"bruno","n":"Becco"}],
+  ["d","M72.5,27H81.5V33L83,42H71L72.5,33Z",{"f":"nero","n":"Finestra"}],
+  ["d","M72.5,34H81.5L83,42H71Z",{"f":"avorio","n":"Labbro"}],
+  ["d","M68,54H86L84.5,172H69.5Z",{"f":"avorio","n":"Corpo"}],
+  ["d","M66,48H88V57H66ZM67,166H87V175H67Z",{"f":"bruno","n":"Giunto"}],
+  ["d","M69,175H85C85,186,86,194,90,203H64C68,194,69,186,69,175Z",{"f":"avorio","n":"Piede"}],
+  ["e",77,72,3.1,{"f":"nero","n":"Foro"}],
+  ["e",77,87,3.1,{"f":"nero","n":"Foro"}],
+  ["e",77,102,3.1,{"f":"nero","n":"Foro"}],
+  ["e",77,119,3.1,{"f":"nero","n":"Foro"}],
+  ["e",77,134,3.1,{"f":"nero","n":"Foro"}],
+  ["e",74.4,149,2.3,{"f":"nero","n":"Foro doppio"}],
+  ["e",80,149,1.7,{"f":"nero","n":"Foro doppio"}],
+  ["e",74.4,184,2.3,{"f":"nero","n":"Foro doppio"}],
+  ["e",80,184,1.7,{"f":"nero","n":"Foro doppio"}],
+  ["liv","Testi"],
+  ["t",9,13,54,"In fondo\nal cassetto",{"f":"atkinson","v":"b","c":26,"il":29,"col":"avorio","n":"Titolo"}],
+  ["t",9,58,50,"Il flauto delle medie è ancora lì, con il nome sul nastro adesivo.",{"f":"atkinson","c":12,"il":16.5,"col":"avorio"}],
+  ["t",9,96,50,"Una sera\nper cinquanta flauti stonati e un corale di Bach.",{"f":"atkinson","c":12,"il":16.5,"col":"avorio"}],
+  ["t",9,140,52,"Giovedì 18\nnovembre 2027\nore 20.45",{"f":"atkinson","v":"b","c":16,"il":21,"col":"giallo","n":"Data"}],
+  ["t",9,172,50,"Sala di San Vito\nvia dei Tigli 9\nCastelmora. Chi l’ha\nbuttato, ne trova\nuno da noi.",{"f":"atkinson","c":12,"il":16.5,"col":"avorio","n":"Luogo"}]
+ ]
+}

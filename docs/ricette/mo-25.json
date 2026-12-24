@@ -1,0 +1,28 @@
+{
+ "id": "mo-25",
+ "nome": "Chi tiene i fili",
+ "area": "mo",
+ "idea": "Il bilancino di legno in cima alla striscia e i fili che scendono oltre il bordo: la marionetta non si vede, come non si vede mai chi la muove",
+ "formato": "DL",
+ "colori": {"carta":"#8f1730","legno":"#f0b56a","scuro":"#c07d36","filo":"#ffe9cf","nero":"#33060f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fili"],
+  ["l",10.49,40.26,11,214,{"s":"filo","sp":0.5,"n":"Filo"}],
+  ["l",89.51,27.74,90,214,{"s":"filo","sp":0.5,"n":"Filo"}],
+  ["l",82.59,28.84,84,214,{"s":"filo","sp":0.5,"n":"Filo"}],
+  ["l",76.83,50,78,214,{"s":"filo","sp":0.5,"n":"Filo"}],
+  ["liv","Bilancino"],
+  ["d","M-31,16h56a3,3,0,0,1,3,3v1a3,3,0,0,1,-3,3h-56a3,3,0,0,1,-3,-3v-1a3,3,0,0,1,3,-3z",{"x":50,"y":34,"rot":-9,"f":"scuro","n":"Traversa"}],
+  ["d","M-2,-24h4a3,3,0,0,1,3,3v56a3,3,0,0,1,-3,3h-4a3,3,0,0,1,-3,-3v-56a3,3,0,0,1,3,-3z",{"x":50,"y":34,"rot":-9,"f":"scuro","n":"Impugnatura"}],
+  ["d","M-41,-5h82a4,4,0,0,1,4,4v2a4,4,0,0,1,-4,4h-82a4,4,0,0,1,-4,-4v-2a4,4,0,0,1,4,-4z",{"x":50,"y":34,"rot":-9,"f":"legno","n":"Bilancino"}],
+  ["e",10.49,40.26,1.3,{"f":"nero","n":"Foro"}],
+  ["e",89.51,27.74,1.3,{"f":"nero","n":"Foro"}],
+  ["e",82.59,28.84,1.3,{"f":"nero","n":"Foro"}],
+  ["e",76.83,50,1.3,{"f":"nero","n":"Foro"}],
+  ["liv","Testi"],
+  ["t",18,86,55,"Chi\ntiene\ni fili",{"f":"fell","c":50,"il":45,"col":"legno","n":"Titolo"}],
+  ["t",18,139,56,"Novanta marionette di\nuna famiglia di girovaghi,\ne le voci di chi le muoveva.",{"f":"fell","c":13,"il":17,"col":"filo"}],
+  ["t",18,163,56,"Dal 6 novembre 2027\nal 27 febbraio 2028\nTeatro vecchio, Castelmora\nsabato e domenica, 10-18\nSpettacolo alle 16, 7 euro",{"f":"fell","c":13,"il":17,"col":"filo","n":"Data"}]
+ ]
+}

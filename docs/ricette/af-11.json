@@ -1,0 +1,24 @@
+{
+ "id": "af-11",
+ "nome": "Bayle, nota a piè di pagina",
+ "area": "af",
+ "idea": "La pagina è quasi vuota e tutto l’avviso sta nelle note, come nel Dizionario di Bayle, dove il testo occupa tre righe e le note il resto del foglio",
+ "formato": "A4",
+ "colori": {"carta":"#fbfaf6","nero":"#17171a","rosso":"#c4231c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",22,26,160,"Bayle",{"f":"caslon","v":"b","c":150,"n":"Titolo"}],
+  ["t",180,20,16,"1",{"f":"caslon","v":"b","c":62,"col":"rosso","n":"Richiamo"}],
+  ["t",22,96,150,"Un seminario di dottorato{rosso|^2^} per chi legge le note prima del testo.{rosso|^3^}",{"f":"caslon","c":17,"il":25}],
+  ["liv","Filetti"],
+  ["r",22,187,58,0.5,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",22,193,8,"1",{"f":"caslon","v":"b","c":14,"col":"rosso"}],
+  ["t",31,194,157,"Pierre Bayle pubblica il *Dizionario storico e critico* nel 1697. In cima alla pagina mette due righe prudenti. Sotto, in corpo piccolo, colonne di dubbi, prove e pettegolezzi: lì diceva quello che pensava.",{"f":"caslon","c":13,"il":20,"n":"Nota"}],
+  ["t",22,226,8,"2",{"f":"caslon","v":"b","c":14,"col":"rosso"}],
+  ["t",31,227,157,"*Sei mercoledì, dal 13 ottobre al 17 novembre 2027, dalle 15 alle 17.* Dipartimento di Filosofia, aula Zeta, via dei Librai 6, Castelmora. Una voce per volta: Pirrone, Spinoza, i Manichei.",{"f":"caslon","c":13,"il":20,"n":"Nota"}],
+  ["t",22,259,8,"3",{"f":"caslon","v":"b","c":14,"col":"rosso"}],
+  ["t",31,260,157,"Conduce Aurelio Tesei. Il francese si traduce insieme. Per avere le fotocopie: seminari@filosofia.example",{"f":"caslon","c":13,"il":20,"n":"Nota"}]
+ ]
+}

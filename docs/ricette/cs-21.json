@@ -1,0 +1,20 @@
+{
+ "id": "cs-21",
+ "nome": "Ssst",
+ "area": "cs",
+ "idea": "Il verso con cui si chiede silenzio, che cala di corpo lettera dopo lettera: il volantino abbassa la voce",
+ "formato": "Q",
+ "colori": {"carta":"#ff8fa6","nero":"#2b0f1a","bianco":"#fff5f2"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",10,4.68,60.62,"s",{"f":"nunito","v":"bk","c":335,"n":"Titolo"}],
+  ["t",69.62,41.74,34.55,"s",{"f":"nunito","v":"bk","c":186,"n":"Titolo"}],
+  ["t",103.17,62.13,20.2,"s",{"f":"nunito","v":"bk","c":104,"n":"Titolo"}],
+  ["t",122.36,72.58,11.32,"t",{"f":"nunito","v":"bk","c":62,"n":"Titolo"}],
+  ["t",12,100,66,"Sala studio\nsenza parole",{"f":"nunito","v":"bk","c":19,"il":23,"col":"nero"}],
+  ["t",12,121,62,"Niente telefoni, niente bisbigli.\nIl tè si beve in cortile.",{"f":"nunito","v":"b","c":11.5,"il":16}],
+  ["t",82,100,54,"*Dal 10 gennaio\nal 25 febbraio 2028*\nda lunedì a venerdì\ndalle 8 alle 22\n \nCentro studi, via Lunga 40",{"f":"nunito","c":12,"il":16.5,"n":"Data"}]
+ ]
+}

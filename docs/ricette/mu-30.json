@@ -1,0 +1,31 @@
+{
+ "id": "mu-30",
+ "nome": "Se vi addormentate, grazie",
+ "area": "mu",
+ "idea": "La giostrina appesa sopra la culla, vista da chi ci sta sotto: è un concerto di ninne nanne e il pubblico che dorme è il complimento migliore",
+ "formato": "A4",
+ "colori": {"carta":"#1c2452","legno":"#e9b98a","luna":"#ffd86b","pesce":"#ff8d7a","uccello":"#7fd6c2","nuvola":"#eef1ff","campana":"#c9a4ff","nero":"#0d1230","crema":"#fff4e0"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fili"],
+  ["l",105,-3,105,36,{"s":"legno","sp":1.4,"n":"Cordone"}],
+  ["l",24,58,24,118,{"s":"crema","sp":0.7,"n":"Filo"}],
+  ["l",66,47,66,70,{"s":"crema","sp":0.7,"n":"Filo"}],
+  ["l",105,42,105,134,{"s":"crema","sp":0.7,"n":"Filo"}],
+  ["l",146,47,146,84,{"s":"crema","sp":0.7,"n":"Filo"}],
+  ["l",186,58,186,106,{"s":"crema","sp":0.7,"n":"Filo"}],
+  ["liv","Giostrina"],
+  ["d","M22 58C60 38 150 38 188 58",{"s":"legno","sp":6,"tondo":1,"n":"Braccio"}],
+  ["e",105,41,8,{"f":"legno","n":"Nodo"}],
+  ["d","M99 134C126 134 136 160 122 176C114 186 98 188 88 180C108 178 116 152 99 134Z",{"f":"luna","n":"Luna"}],
+  ["fig","uccellino",66,68,38,{"al":"c","f":"uccello","f2":"carta","f3":"carta"}],
+  ["fig","stella",146,82,36,{"al":"c","n":5,"q":0.5,"f":"nuvola"}],
+  ["fig","campana",24,116,27,{"al":"c","f":"campana","f2":"carta"}],
+  ["fig","pesce-intero",183,106,38,{"al":"c","f":"pesce","f2":"carta","f3":"carta"}],
+  ["liv","Testi"],
+  ["t",14,201,182,"Se vi addormentate,\ngrazie",{"f":"fraunces","v":"b","c":51,"il":51,"col":"crema","n":"Titolo"}],
+  ["t",14,247,86,"Ninne nanne di otto paesi, cantate dalle madri della parrocchia. Portate i bambini, il cuscino e il pigiama.",{"f":"fraunces","c":15.5,"il":21.5,"col":"crema"}],
+  ["t",112,247,84,"*Domenica 9 gennaio 2028*\nore 19, San Vito, Castelmora\nMaterassi al posto dei banchi\nIngresso libero",{"f":"fraunces","c":15.5,"il":21.5,"col":"luna","n":"Data"}]
+ ]
+}

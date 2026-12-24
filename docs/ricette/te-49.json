@@ -1,0 +1,23 @@
+{
+ "id": "te-49",
+ "nome": "L’asina ha visto prima",
+ "area": "te",
+ "idea": "Due orecchie d’asino dritte, alte quanto la striscia: nel libro dei Numeri l’asina di Balaam vede l’angelo tre volte prima del profeta",
+ "formato": "DL",
+ "colori": {"carta":"#ffd43a","pelo":"#6f6a72","dentro":"#f2b8b0","ciuffo":"#2c2830","nero":"#241f27","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Orecchie"],
+  ["d","M5 160C8,128,14,84,35,62C50,86,46,130,32,164Z",{"x":49.5,"y":0,"f":"pelo","n":"Orecchio"}],
+  ["d","M14 154C16,126,22,96,34.5,76C43,98,38,130,27,156Z",{"x":49.5,"y":0,"f":"dentro","n":"Interno"}],
+  ["d","M-5 160C-8,128,-14,84,-35,62C-50,86,-46,130,-32,164Z",{"x":49.5,"y":0,"f":"pelo","n":"Orecchio"}],
+  ["d","M-14 154C-16,126,-22,96,-34.5,76C-43,98,-38,130,-27,156Z",{"x":49.5,"y":0,"f":"dentro","n":"Interno"}],
+  ["liv","Testa"],
+  ["d","M8 213C8 168 12 145 49.5 145C87 145 91 168 91 213Z",{"f":"pelo","n":"Testa"}],
+  ["d","M49.5 128C54 138 58 146 57 156C56 164 53 168 49.5 174C46 168 43 164 42 156C41 146 45 138 49.5 128Z",{"f":"ciuffo","n":"Ciuffo"}],
+  ["liv","Testi"],
+  ["t",9,14,81,"L’asina ha\nvisto prima",{"f":"caslon","v":"b","c":32,"il":35,"n":"Titolo"}],
+  ["t",9,41,81,"Balaam e la profezia,\nNumeri 22-24",{"f":"caslon","c":13,"il":17.5}],
+  ["t",16,179,67,"*Sabato 2 ottobre 2027, ore 17*\nStalla didattica del Grano\nCastelmora, ingresso libero",{"f":"caslon","c":11,"il":15.5,"al":"c","col":"bianco","n":"Data"}]
+ ]
+}

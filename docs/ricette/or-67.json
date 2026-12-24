@@ -1,0 +1,27 @@
+{
+ "id": "or-67",
+ "nome": "Benedizione delle auto, lo specchietto",
+ "area": "or",
+ "idea": "Lo specchietto visto dal posto di guida, con la crocetta che dondola: la benedizione delle auto si annuncia da dove tutti la vedranno",
+ "formato": "DLo",
+ "colori": {"carta":"#a9d4e6","plastica":"#1b2027","vetro":"#f4f8f6","prato":"#7fae5a","legno":"#e3a94f","rosso":"#c4281c","crema":"#fdf3dc","nero":"#1b2027"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Strada"],
+  ["d","M-3 62C40 50 80 58 120 54C160 50 190 58 213 54V80H-3Z",{"f":"prato","n":"Prato"}],
+  ["liv","Specchietto"],
+  ["r",101,-3,8,14,{"f":"plastica","n":"Attacco"}],
+  ["d","M44 9H166C173 9 176 13 175 20L172 40C171 46 167 49 161 49H49C43 49 39 46 38 40L35 20C34 13 37 9 44 9Z",{"f":"plastica","n":"Specchietto"}],
+  ["d","M46 13H164C169 13 171 16 170 21L168 38C167 43 164 45 160 45H50C46 45 43 43 42 38L40 21C39 16 41 13 46 13Z",{"f":"vetro","n":"Vetro"}],
+  ["liv","Cruscotto"],
+  ["d","M-3 71C40 64 170 64 213 71V102H-3Z",{"f":"plastica","n":"Cruscotto"}],
+  ["liv","Crocetta"],
+  ["d","M105 49C104 54 107 58 106 61",{"s":"rosso","sp":1.1,"n":"Cordino"}],
+  ["e",106,61.6,1.6,{"f":"rosso"}],
+  ["fig","croce",106,63,17,{"al":"c","tipo":"greca","f":"legno","rot":6}],
+  ["liv","Testi"],
+  ["t",48,23,114,"Benedizione delle auto",{"f":"atkinson","v":"b","adatta":1,"n":"Titolo"}],
+  ["t",12,76,78,"*Domenica 14 maggio 2028, ore 12*\ndopo la Divina Liturgia. Anche moto,\nbiciclette e furgoni da lavoro.",{"f":"atkinson","c":11.5,"il":16,"col":"crema"}],
+  ["t",124,76,78,"Parcheggio di via del Pozzo Antico\nSan Nicola di Mira, Castelmora\nMotore spento, finestrini aperti.",{"f":"atkinson","c":11.5,"il":16,"col":"crema"}]
+ ]
+}

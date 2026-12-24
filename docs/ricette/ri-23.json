@@ -1,0 +1,31 @@
+{
+ "id": "ri-23",
+ "nome": "Risposta automatica",
+ "area": "ri",
+ "idea": "Il volantino è la risposta automatica della posta elettronica: tre parole enormi che al lavoro si scrivono di nascosto e qui si prendono sul serio",
+ "formato": "A5",
+ "colori": {"carta":"#f7f6f1","nero":"#16181d","blu":"#1c3fd1","riga":"#c9ccd6"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,14,22,"Da",{"f":"ssans","c":12,"col":"blu"}],
+  ["t",34,14,100,"Elena, ufficio acquisti",{"f":"ssans","v":"sb","c":12}],
+  ["liv","Filetti"],
+  ["l",12,20,136,20,{"s":"riga","sp":0.3,"n":"Filetto"}],
+  ["liv","Testi"],
+  ["t",12,22.5,22,"A",{"f":"ssans","c":12,"col":"blu"}],
+  ["t",34,22.5,100,"tutti",{"f":"ssans","v":"sb","c":12}],
+  ["liv","Filetti"],
+  ["l",12,28.5,136,28.5,{"s":"riga","sp":0.3,"n":"Filetto"}],
+  ["liv","Testi"],
+  ["t",12,31,22,"Oggetto",{"f":"ssans","c":12,"col":"blu"}],
+  ["t",34,31,100,"risposta automatica",{"f":"ssans","v":"sb","c":12}],
+  ["liv","Filetti"],
+  ["l",12,37,136,37,{"s":"riga","sp":0.3,"n":"Filetto"}],
+  ["liv","Testi"],
+  ["t",12,52,124,"Sono fuori\nfino a lunedì,\ne non leggo\nniente.",{"f":"ssans","v":"sb","c":54,"il":58,"col":"blu","n":"Titolo"}],
+  ["t",12,147,58,"Grazie del messaggio. Sono in monastero, dormo in una cella con la stufa e il telefono è rimasto a casa. Per le cose urgenti: anche quelle aspettano.",{"f":"ssans","c":12.5,"il":17}],
+  ["t",78,147,58,"*Da giovedì 9 a domenica\n12 dicembre 2027*\nMonastero di Santa Chiara\nsalita delle Mura 1, Castelmora\nUndici stanze, 120 euro",{"f":"ssans","c":12.5,"il":17,"n":"Data"}],
+  ["t",12,190,124,"Per rispondere davvero: 000 000 0000, dalle 9 alle 11",{"f":"ssans","c":12.5,"col":"blu"}]
+ ]
+}

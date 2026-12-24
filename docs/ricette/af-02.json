@@ -1,0 +1,16 @@
+{
+ "id": "af-02",
+ "nome": "Epoché, fra parentesi",
+ "area": "af",
+ "idea": "Due parentesi alte quanto il foglio mettono il mondo fra parentesi: tutto il testo sta sospeso nel mezzo",
+ "formato": "A5o",
+ "colori": {"carta":"#cbdde6","nero":"#0f212b","rosso":"#b8371f"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Parentesi"],
+  ["d","M44 8C14 38 14 110 44 140C24 108 24 40 44 8Z",{"f":"rosso"}],
+  ["d","M166 8C196 38 196 110 166 140C186 108 186 40 166 8Z",{"f":"rosso"}],
+  ["liv","Testi"],
+  ["col",40,27,130,[["il mondo",{"f":"spectral","c":58,"sp":-15}],10,["Seminario su Husserl, Idee I",{"f":"spectral","v":"i","c":18}],13,["Che cosa resta quando smettiamo di dare per scontato\nche le cose siano là fuori?",{"f":"spectral","c":14.5,"il":20}],13,["giovedì 4, 11, 18 e 25 marzo 2027, ore 14.30",{"f":"spectral","v":"b","c":14.5}],6,["Dipartimento di Filosofia, aula Zeta",{"f":"spectral","c":14}]],{"al":"c"}]
+ ]
+}

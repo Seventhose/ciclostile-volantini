@@ -1,0 +1,33 @@
+{
+ "id": "mo-09",
+ "nome": "Meno uno",
+ "area": "mo",
+ "idea": "La pulsantiera di un ascensore con un solo tasto acceso, quello che di solito è chiuso a chiave: il piano dei depositi",
+ "formato": "DL",
+ "colori": {"carta":"#24282c","spento":"#4a5157","luce":"#ffb319","nero":"#f3f1ea","scuro":"#24282c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tasti"],
+  ["e",20,22,11,{"f":"spento","n":"Tasto"}],
+  ["liv","Testi"],
+  ["t",9,18,22,"2",{"f":"oswald","v":"b","c":32,"al":"c"}],
+  ["t",37,20.1,53,"pittura",{"f":"oswald","c":15}],
+  ["liv","Tasti"],
+  ["e",20,48,11,{"f":"spento","n":"Tasto"}],
+  ["liv","Testi"],
+  ["t",9,44,22,"1",{"f":"oswald","v":"b","c":32,"al":"c"}],
+  ["t",37,46.1,53,"ceramiche e argenti",{"f":"oswald","c":15}],
+  ["liv","Tasti"],
+  ["e",20,74,11,{"f":"spento","n":"Tasto"}],
+  ["liv","Testi"],
+  ["t",9,70,22,"0",{"f":"oswald","v":"b","c":32,"al":"c"}],
+  ["t",37,72.1,53,"biglietti e bar",{"f":"oswald","c":15}],
+  ["liv","Tasti"],
+  ["e",49.5,124,38,{"s":"luce","sp":1.4,"n":"Alone"}],
+  ["e",49.5,124,34,{"f":"luce","n":"Tasto acceso"}],
+  ["liv","Testi"],
+  ["t",14,106,71,"−1",{"f":"oswald","v":"b","c":126,"al":"c","col":"scuro","n":"Titolo"}],
+  ["t",9,170,81,"Stanotte si scende",{"f":"oswald","v":"b","adatta":1,"max":30,"col":"luce"}],
+  ["t",9,182.5,81,"I depositi del museo aperti con la torcia:\nottomila oggetti, dodici persone per volta.\n*Sabato 25 settembre 2027*, dalle 20 alle 24\nMuseo civico, piazza del Grano, Castelmora",{"f":"plexc","c":11,"il":15.5,"n":"Data"}]
+ ]
+}

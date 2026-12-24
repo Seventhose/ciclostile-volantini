@@ -1,0 +1,24 @@
+{
+ "id": "cs-15",
+ "nome": "Sotto la lampada",
+ "area": "cs",
+ "idea": "Un paralume verde da sala di lettura e il suo cono di luce, che contiene tutto il testo: fuori dalla luce non c’è niente da sapere",
+ "formato": "A5",
+ "colori": {"carta":"#14201d","verde":"#1f8a5b","scuro":"#12573a","luce":"#ffe08a","nero":"#1a231c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Luce"],
+  ["d","M26 50H122L166 213H-18Z",{"f":"luce","n":"Cono di luce"}],
+  ["liv","Lampada"],
+  ["r",73,-3,2,14,{"f":"verde"}],
+  ["d","M62 10H86L90 17H58Z",{"f":"scuro"}],
+  ["d","M54 17H94C112 21 128 34 131 50H17C20 34 36 21 54 17Z",{"f":"verde","n":"Paralume"}],
+  ["r",17,47,114,3.6,{"f":"scuro"}],
+  ["liv","Testi"],
+  ["t",24,62,100,"Letto\na voce alta",{"f":"fraunces","v":"b","c":43,"il":45,"al":"c","n":"Titolo"}],
+  ["t",20,101,108,"Una lampada, un libro, chi vuole legge\ne gli altri ascoltano. Si comincia\ncon i racconti di Čechov.",{"f":"fraunces","c":14,"il":20,"al":"c"}],
+  ["t",12,134,124,"Ogni lunedì alle 21",{"f":"fraunces","v":"b","c":23,"al":"c","n":"Data"}],
+  ["t",12,147,124,"dall’8 novembre 2027 al 28 febbraio 2028",{"f":"fraunces","c":14,"al":"c"}],
+  ["t",8,172,132,"Centro studi di Castelmora\nsala piccola, via Lunga 40\nIngresso libero, si entra anche a metà racconto",{"f":"fraunces","c":13,"il":19,"al":"c","n":"Luogo"}]
+ ]
+}

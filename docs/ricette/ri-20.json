@@ -1,0 +1,24 @@
+{
+ "id": "ri-20",
+ "nome": "Un libro solo, intonso",
+ "area": "ri",
+ "idea": "Il foglio è una pagina ancora chiusa e il tagliacarte la sta aprendo: cinque giorni con un libro solo, letto alla velocità della lama",
+ "formato": "A5",
+ "colori": {"carta":"#f4ead2","taglio":"#5b1f2c","ottone":"#c99a3b","lama":"#e9ce86","nero":"#2a1216"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Taglio"],
+  ["d","M44 97L47,95.6L50,96.57L53,95.25L56,94.21L59,94.06L62,93.13L65,93.39L68,92.6L71,92.96L74,92.25L77,92.28L80,90.27L83,91.11L86,90.7L89,90.07L92,88.48L95,87.86L98,87.61L101,87.08L104,86.64L107,85.97L110,86.19L113,85.19L116,85.37L119,84.5L122,84.09L125,83.92L128,82.17L131,82.2L134,81.42L137,82.32L140,81.31L143,80.62L146,79.49L149,79.88L152,79.86V126L151,119.16L148,119.63L145,117.26L142,118.16L139,116.71L136,116.19L133,116.11L130,115.17L127,115.22L124,113.36L121,112.75L118,112.71L115,112.06L112,110.93L109,111.06L106,110.55L103,108.52L100,109.29L97,107.61L94,107.71L91,107.32L88,107.25L85,105.05L82,105.21L79,104.88L76,102.95L73,104.11L70,103.41L67,102.53L64,101.04L61,100.07L58,99.14L55,100.22L52,99.76L49,97.52L46,97.16Z",{"f":"taglio","n":"Taglio"}],
+  ["liv","Tagliacarte"],
+  ["d","M0 0C20 -7 50 -8 70 -7V7C50 8 20 6 0 0Z",{"x":52,"y":97,"rot":4,"f":"lama","n":"Lama"}],
+  ["d","M4 0L70 0",{"x":52,"y":97,"rot":4,"s":"ottone","sp":0.7,"n":"Filo della lama"}],
+  ["d","M70 -10H75V10H70ZM75 -5.5H106V5.5H75Z",{"x":52,"y":97,"rot":4,"f":"ottone","n":"Impugnatura"}],
+  ["liv","Testi"],
+  ["t",12,18,124,"Un libro\nsolo",{"f":"fell","c":70,"il":66,"n":"Titolo"}],
+  ["t",12,66,108,"ancora da tagliare, scelto dalla bibliotecaria\ndel monastero dopo dieci minuti di colloquio",{"f":"fell","v":"i","c":15,"il":20}],
+  ["t",12,134,60,"Cinque giorni di lettura, sei ore al giorno. Le pagine unite si aprono una per volta: nessuno riesce ad andare di fretta. Il libro resta a voi.",{"f":"fell","c":13,"il":18}],
+  ["t",82,134,54,"Da mercoledì 3\na domenica\n7 novembre 2027",{"f":"fell","c":17,"il":22,"col":"taglio","n":"Data"}],
+  ["t",82,161,54,"Monastero di Santa Chiara\nsalita delle Mura 1\nCastelmora",{"f":"fell","c":13,"il":18,"n":"Luogo"}],
+  ["t",12,188,124,"Dodici stanze, 210 euro con i pasti e il libro. Tel. 000 000 0000",{"f":"fell","c":13}]
+ ]
+}

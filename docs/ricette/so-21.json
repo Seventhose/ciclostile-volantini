@@ -1,0 +1,27 @@
+{
+ "id": "so-21",
+ "nome": "Ancora tre giorni",
+ "area": "so",
+ "idea": "Cinque fiammiferi in fila: due sono già bruciati, il terzo è acceso adesso. Il conto dei giorni si fa guardando quelli che restano",
+ "formato": "ST",
+ "colori": {"carta":"#f6cf3c","legno":"#fff4d6","rosso":"#d3241b","cenere":"#3a3330","fiamma":"#f2600c","nero":"#2a1d10"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fiammiferi"],
+  ["d","M16 118V62C16 50 20 46 17 38",{"s":"cenere","sp":3,"tondo":1,"n":"Bruciato"}],
+  ["d","M35 118V70C35 58 30 54 34 45",{"s":"cenere","sp":3,"tondo":1,"n":"Bruciato"}],
+  ["e",17,37,2.8,{"f":"cenere","n":"Capocchia"}],
+  ["e",34,44,2.8,{"f":"cenere","n":"Capocchia"}],
+  ["r",51.5,40,5,78,{"f":"legno","n":"Fiammifero"}],
+  ["e",54,38,4.2,{"ry":5.8,"f":"rosso","n":"Capocchia"}],
+  ["r",70.5,40,5,78,{"f":"legno","n":"Fiammifero"}],
+  ["e",73,38,4.2,{"ry":5.8,"f":"rosso","n":"Capocchia"}],
+  ["r",89.5,40,5,78,{"f":"legno","n":"Fiammifero"}],
+  ["e",92,38,4.2,{"ry":5.8,"f":"rosso","n":"Capocchia"}],
+  ["d","M54 5C59 15 66 22 66 32C66 41 60 46 54 46C48 46 42 41 42 32C42 22 50 16 54 5Z",{"f":"fiamma","n":"Fiamma"}],
+  ["d","M54 23C57 28 60 31 60 36C60 41 57 44 54 44C51 44 48 41 48 36C48 31 52 28 54 23Z",{"f":"legno","n":"Fiamma"}],
+  ["liv","Testi"],
+  ["t",8,130,92,"Ancora\ntre giorni",{"f":"oswald","v":"b","c":46,"il":47,"n":"Titolo"}],
+  ["t",8,167,92,"La raccolta per la stufa della scuola\nchiude domenica 28 novembre 2027.\nMancano ottocento euro.",{"f":"atkinson","v":"b","c":13.5,"il":19,"n":"Data"}]
+ ]
+}

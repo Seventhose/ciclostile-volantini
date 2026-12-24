@@ -1,0 +1,29 @@
+{
+ "id": "te-03",
+ "nome": "Pagina glossata",
+ "area": "te",
+ "idea": "La disposizione della Glossa medievale: poche parole grandi al centro, commenti piccoli tutt’attorno",
+ "formato": "A5",
+ "colori": {"carta":"#f6efdf","nero":"#231b14","rosso":"#a8281c","blu":"#264f8c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Iniziale"],
+  ["d","M44 40H56V43L53 45V113L56 115V118H44V115L47 113V45L44 43Z",{"f":"blu"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":51,"f":"carta"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":61,"f":"carta"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":71,"f":"carta"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":81,"f":"carta"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":91,"f":"carta"}],
+  ["d","M50 0L52 4L50 8L48 4Z",{"x":0,"y":101,"f":"carta"}],
+  ["liv","Testi"],
+  ["t",12,13,124,"Leggere con i maestri",{"f":"cardo","v":"i","c":28,"al":"c"}],
+  ["t",60,42,46,"n princípio\ncreávit\nDeus\ncælum\net terram.",{"f":"cardo","c":25,"il":45,"intero":1}],
+  ["t",12,34,27,"{rosso|*Basilio*} predicò nove omelie sui sei giorni, in una sola settimana di Quaresima, a operai e artigiani.\n \n{blu|*Ambrogio*} lo riprese in latino per i fedeli di Milano.\n \n{rosso|*Agostino*} vi tornò cinque volte e non si disse mai soddisfatto.",{"f":"cardo","c":9.8,"il":13.2}],
+  ["t",109,34,27,"{blu|*Rashi*} si domanda perché la Torah non cominci dal primo comandamento.\n \n{rosso|*Tommaso*} discute se che il mondo sia iniziato si possa dimostrare, e conclude di no: è articolo di fede.",{"f":"cardo","c":9.8,"il":13.2}],
+  ["liv","Filetti"],
+  ["l",12,133,136,133,{"s":"rosso","sp":0.4}],
+  ["liv","Testi"],
+  ["col",12,140,58,[["Genesi 1, 1\nin sei incontri",{"f":"cardo","v":"b","c":18,"il":22}],6,["Ogni sera un maestro solo: si legge la sua glossa, poi si torna al versetto.",{"f":"cardo","c":12,"il":16.5}]]],
+  ["t",78,140,58,"*Giovedì alle 20.45*\ndal 7 ottobre all’11 novembre 2027\n \nBiblioteca del Seminario,\nsala delle Cinquecentine\n \nOfferta libera. Testi in fotocopia, traduzione a fronte.",{"f":"cardo","c":12,"il":16.5}]
+ ]
+}

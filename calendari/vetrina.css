@@ -1,0 +1,36 @@
+@font-face{font-family:"Cal Garamond";src:url("caratteri/garamond-r-latino.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cal Garamond";src:url("caratteri/garamond-b-latino.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Cal Display";src:url("caratteri/display-r-latino.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--carta:#f4efe4;--foglio:#fffdf7;--inchiostro:#221c18;--tenue:#6a5c4e;--rosso:#8f1d12;--oro:#a9792b;--filo:#d9cdb6;--testo:"Cal Garamond","EB Garamond",Georgia,serif;--titoli:"Cal Display","Noto Serif Display",var(--testo);--corpo:1.125rem;--voce:1.0625rem;--nome:1.75rem;--invito:1.25rem;--opera:2.2rem;--codice:1rem;--grande:clamp(2.6rem,7vw,5.5rem);--passo:clamp(1rem,2.6vw,2.5rem)}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+.vetrina{margin:0;background:var(--carta);color:var(--inchiostro);font:var(--corpo)/1.45 var(--testo)}
+.vetrina__testa{padding:clamp(2rem,6vw,5rem) var(--passo) 1.5rem}
+.vetrina__titolo{margin:0;font:400 var(--grande)/1 var(--titoli);letter-spacing:-.01em}
+.vetrina__invito{max-width:44rem;margin:1rem 0 0;font-size:var(--invito);color:var(--tenue)}
+.vetrina__sala{padding:0 var(--passo) 4rem}
+.filtri{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;padding:0 var(--passo) 1.6rem}
+.filtri__gruppo{display:flex;flex-wrap:wrap;margin:0;padding:0;border:0}
+.filtri__voce{min-height:44px;padding:0 .8rem;border:0;border-bottom:2px solid transparent;background:none;color:var(--tenue);font:var(--voce)/1 var(--testo);cursor:pointer}
+.filtri__voce:hover{color:var(--inchiostro)}
+.filtri__voce[aria-pressed="true"]{color:var(--rosso);border-bottom-color:var(--rosso)}
+.sala{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:clamp(1.4rem,3vw,2.6rem);margin:0;padding:0;list-style:none}
+.opera{display:block;color:inherit;text-decoration:none}
+.opera__foto{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 0;background:var(--filo);transition:transform .4s,box-shadow .4s;box-shadow:0 1px 0 var(--filo),0 14px 30px -18px rgb(40 24 8/.55)}
+.opera:hover .opera__foto{transform:translateY(-4px);box-shadow:0 1px 0 var(--filo),0 26px 44px -20px rgb(40 24 8/.65)}
+.opera__nome{margin:.9rem 0 .1rem;font:400 var(--nome)/1.1 var(--titoli)}
+.opera__genere{margin:0;color:var(--rosso);font-size:var(--voce)}
+.opera__idea{margin:.3rem 0 0;color:var(--tenue)}
+.scena{margin:0 calc(-1*var(--passo))}
+.scena__barra{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.2rem 1.2rem;padding:.3rem var(--passo);background:var(--foglio);border-block:1px solid var(--filo)}
+.scena__torna{display:inline-flex;align-items:center;min-height:44px;color:var(--rosso)}
+.scena__scelte{display:flex;flex-wrap:wrap;margin:0;padding:0;border:0}
+.scena__palco{margin:0 auto;transition:max-width .4s}
+.scena__palco--telefono{max-width:390px;margin-block:1.5rem;box-shadow:0 20px 60px -20px rgb(40 24 8/.6)}
+.scena__nota{max-width:46rem;padding:1.8rem var(--passo) 3rem}
+.scena__nome{margin:0 0 .3rem;font:400 var(--opera)/1.1 var(--titoli)}
+.scena__codice{display:block;overflow-x:auto;margin:1rem 0 0;padding:1rem;background:var(--foglio);border:1px solid var(--filo);font:var(--codice)/1.5 ui-monospace,"IBM Plex Mono",monospace;white-space:pre}
+.scena__vicini{display:flex;justify-content:space-between;gap:1rem;margin-top:1.4rem}
+.scena__vicino{display:inline-flex;align-items:center;min-height:44px;color:var(--rosso)}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.opera__foto,.scena__palco{transition:none}}

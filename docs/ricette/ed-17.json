@@ -1,0 +1,22 @@
+{
+ "id": "ed-17",
+ "nome": "Fai le orecchie",
+ "area": "ed",
+ "idea": "L’angolo della pagina piegato, grande come mezzo foglio: chi lo fa di nascosto si riconosce subito, e questa volta può confessare",
+ "formato": "A5",
+ "colori": {"carta":"#fff6e0","fondo":"#1f6f8b","piega":"#ffc0a6","nero":"#1b2b33"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Angolo"],
+  ["d","M33 -3H151V115Z",{"f":"fondo","n":"Sotto la pagina"}],
+  ["d","M33 -3L151 115H40Q33 115 33 108Z",{"f":"piega","n":"Orecchia"}],
+  ["liv","Testi"],
+  ["t",40,44,60,"Fai",{"f":"literata","v":"b","c":46}],
+  ["t",40,63.5,60,"le",{"f":"literata","v":"b","c":46,"n":"Titolo"}],
+  ["t",40,83,92,"orecchie?",{"f":"literata","v":"b","c":46,"n":"Titolo"}],
+  ["t",12,128,124,"Serata di confessioni fra lettori: chi piega le pagine, chi sottolinea a penna, chi salta le descrizioni, chi legge prima il finale. Il bibliotecario assolve tutti, tranne chi non restituisce.",{"f":"literata","c":13,"il":18.5}],
+  ["t",12,169,60,"*Giovedì 13 gennaio 2028*\nore 21\ningresso libero",{"f":"literata","c":13,"il":18.5,"n":"Data"}],
+  ["t",80,169,58,"Biblioteca comunale\nvia Garibaldi 12\nCastelmora",{"f":"literata","c":13,"il":18.5,"n":"Luogo"}]
+ ]
+}

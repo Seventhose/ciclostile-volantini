@@ -1,0 +1,28 @@
+{
+ "id": "af-05",
+ "nome": "Scienza nuova, frontespizio",
+ "area": "af",
+ "idea": "Frontespizio settecentesco a due inchiostri: righe di corpo diverso, sfera armillare, luogo e anno in calce",
+ "formato": "A5",
+ "colori": {"carta":"#efe2c4","nero":"#1e1611","rosso":"#9f2517"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cornice"],
+  ["cornice","doppia",8,8,132,194,{"s":"nero","sp":0.4,"sp2":0.4,"gap":1.6}],
+  ["liv","Testi"],
+  ["t",18,18,112,"SEMINARIO",{"f":"fell","al":"c","adatta":1,"max":44,"col":"rosso"}],
+  ["t",18,36,112,"INTORNO A’ PRINCIPJ DI",{"f":"fell","al":"c","c":14,"sp":60}],
+  ["t",18,45,112,"SCIENZA NUOVA",{"f":"fell","al":"c","adatta":1,"max":38}],
+  ["t",18,61,112,"di Giambattista Vico",{"f":"fell","al":"c","v":"i","c":20,"col":"rosso"}],
+  ["t",18,72,112,"d’intorno alla comune natura\ndelle nazioni",{"f":"fell","al":"c","v":"i","c":17,"il":21}],
+  ["liv","Vignetta"],
+  ["fig","armilla",74,91,46,{"al":"c","f":"nero","f2":"rosso","hmax":46}],
+  ["liv","Filetti"],
+  ["r",20,146,108,0.3,{"f":"nero"}],
+  ["r",20,147.2,108,0.8,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",18,153,112,"Si tiene ogni venerdì alle ore tre dopo mezzodì, dal primo di ottobre MMXXVII, nel Dipartimento di Filosofia, sala dei Busti",{"f":"fell","al":"c","c":14,"il":18.5}],
+  ["t",18,178,112,"IN CASTELMORA",{"f":"fell","al":"c","c":16,"sp":80,"col":"rosso"}],
+  ["t",18,187,112,"Con licenza di fare domande",{"f":"fell","al":"c","v":"i","c":14}]
+ ]
+}

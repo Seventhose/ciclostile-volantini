@@ -1,0 +1,23 @@
+{
+ "id": "ec-37",
+ "nome": "Un bicchiere d’acqua",
+ "area": "ec",
+ "idea": "Un bicchiere colmo grande come il foglio, su un arancio da mezzogiorno d’agosto: è il gesto più piccolo del Vangelo e basta un rubinetto",
+ "formato": "A5",
+ "colori": {"carta":"#f4692e","vetro":"#ffd9bf","acqua":"#8fd6ea","chiara":"#c9eef6","nero":"#12283a"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Bicchiere"],
+  ["d","M24 14H124L111 138Q110.5 143 105 143H43Q37.5 143 37 138Z",{"f":"vetro","n":"Vetro"}],
+  ["d","M31.4 38H116.6L107.4 134Q107 138 103 138H45Q41 138 40.6 134Z",{"f":"acqua","n":"Acqua"}],
+  ["d","M31.4,38a42.6,4.6,0,1,1,85.2,0a42.6,4.6,0,1,1,-85.2,0z",{"f":"chiara","n":"Pelo dell’acqua"}],
+  ["d","M40 56L45 116",{"s":"chiara","sp":2.6,"tondo":1,"n":"Riflesso"}],
+  ["liv","Testi"],
+  ["t",48,60,56,"Un\nbicchiere\nd’acqua",{"f":"marcellus","c":35,"il":39,"n":"Titolo"}],
+  ["t",48,108,52,"fresca, senza chiedere\nda dove vieni",{"f":"marcellus","c":13,"il":18}],
+  ["t",12,156,60,"Dal 1 al 31 agosto 2028\nogni giorno dalle 11 alle 16",{"f":"marcellus","c":14,"il":20,"n":"Data"}],
+  ["t",12,173,58,"Tettoia della stazione, Castelmora, dove passa il cammino",{"f":"marcellus","c":12.5,"il":17.5,"n":"Luogo"}],
+  ["t",80,156,56,"Cinque Chiese, sei giorni ciascuna: brocche, bicchieri lavabili e una panca all’ombra. Per fare un turno:\nacqua@castelmora.example",{"f":"marcellus","c":12.5,"il":17.5}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "or-02",
+ "nome": "Pasqua, Cristo è risorto",
+ "area": "or",
+ "idea": "Le due parole greche dell’annuncio occupano tutta la giustezza in rosso; sotto, il sole che sorge esce dal foglio",
+ "formato": "A5",
+ "colori": {"carta":"#fffaf0","nero":"#2b1512","rosso":"#c1201b","oro":"#e2a93b","alba":"#f3cf7e"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Sole"],
+  ["fig","alba",74,120,236,{"al":"c","f":"alba","f2":"rosso","n":21,"r1":30,"largo":0.52}],
+  ["r",-3,199,154,14,{"f":"rosso"}],
+  ["liv","Testi"],
+  ["righe",12,14,124,[["ΧΡΙΣΤΟΣ",{"f":"alegreya","v":"b","col":"rosso","gap":5}],["ΑΝΕΣΤΗ",{"f":"alegreya","v":"b","col":"rosso"}]]],
+  ["t",12,66.09,124,"Cristo è risorto",{"f":"alegreya","v":"i","c":27,"al":"c"}],
+  ["liv","Riquadro"],
+  ["r",24,106,100,50,{"f":"carta","s":"rosso","sp":0.8}],
+  ["liv","Testi"],
+  ["col",30,113,88,[["Santa e Grande Domenica di Pasqua",{"f":"alegreya","v":"b","c":13.5}],5.5,["notte tra sabato 1 maggio\ne domenica 2 maggio 2027",{"f":"alegreya","c":14,"il":17.5}],5.5,["*Ore 23.30* Ufficio di mezzanotte, luce,\nannuncio, Mattutino e Divina Liturgia",{"f":"alegreya","c":11.5,"il":15}]],{"al":"c"}],
+  ["t",12,202.6,124,"Parrocchia di San Nicola, via del Pozzo Antico 7",{"f":"alegreya","v":"b","c":12,"col":"carta","al":"c"}]
+ ]
+}

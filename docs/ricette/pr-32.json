@@ -1,0 +1,31 @@
+{
+ "id": "pr-32",
+ "nome": "Lo spazzacamino",
+ "area": "pr",
+ "idea": "La canna fumaria vista da sotto: quadrati neri uno dentro l’altro e, in fondo, un pezzetto di cielo",
+ "formato": "A6",
+ "colori": {"carta":"#0e0c0b","c1":"#2b2421","c2":"#1b1614","cielo":"#8fd0ee","crema":"#f3e8d8","nero":"#0e0c0b"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Canna fumaria"],
+  ["d","M-61,-61h122v122h-122z",{"x":52.5,"y":46,"rot":0,"f":"c1","n":"Anello"}],
+  ["d","M-49.72,-49.72h99.43v99.43h-99.43z",{"x":53.59,"y":44.91,"rot":0.9,"f":"c2","n":"Anello"}],
+  ["d","M-40.52,-40.52h81.035v81.035h-81.035z",{"x":54.68,"y":43.82,"rot":1.8,"f":"c1","n":"Anello"}],
+  ["d","M-33.02,-33.02h66.044v66.044h-66.044z",{"x":55.77,"y":42.73,"rot":2.7,"f":"c2","n":"Anello"}],
+  ["d","M-26.91,-26.91h53.826v53.826h-53.826z",{"x":56.86,"y":41.64,"rot":3.6,"f":"c1","n":"Anello"}],
+  ["d","M-21.93,-21.93h43.868v43.868h-43.868z",{"x":57.95,"y":40.55,"rot":4.5,"f":"c2","n":"Anello"}],
+  ["d","M-17.88,-17.88h35.752v35.752h-35.752z",{"x":59.05,"y":39.45,"rot":5.4,"f":"c1","n":"Anello"}],
+  ["d","M-14.57,-14.57h29.138v29.138h-29.138z",{"x":60.14,"y":38.36,"rot":6.3,"f":"c2","n":"Anello"}],
+  ["d","M-11.87,-11.87h23.748v23.748h-23.748z",{"x":61.23,"y":37.27,"rot":7.2,"f":"c1","n":"Anello"}],
+  ["d","M-9.68,-9.68h19.354v19.354h-19.354z",{"x":62.32,"y":36.18,"rot":8.1,"f":"c2","n":"Anello"}],
+  ["d","M-7.89,-7.89h15.774v15.774h-15.774z",{"x":63.41,"y":35.09,"rot":9,"f":"c1","n":"Anello"}],
+  ["d","M-6.43,-6.43h12.856v12.856h-12.856z",{"x":64.5,"y":34,"rot":9.9,"f":"c2","n":"Anello"}],
+  ["d","M-5.2,-5.2h10.4v10.4h-10.4z",{"x":64.5,"y":34,"rot":10,"f":"cielo","n":"Cielo"}],
+  ["liv","Fuliggine"],
+  ["r",-3,92,111,59,{"f":"carta"}],
+  ["liv","Testi"],
+  ["t",9,100,87,"Lassù c’è il cielo",{"f":"cormorant","v":"sb","adatta":1,"max":40,"col":"cielo","n":"Titolo"}],
+  ["t",9,114,87,"Se non lo vedi, il camino va pulito.",{"f":"cormorant","v":"sbi","c":15,"col":"crema"}],
+  ["t",9,125,87,"Tino Fumagalli, spazzacamino in Castelmora\n70 euro con certificato, 000 000 0000",{"f":"cormorant","v":"sb","c":13,"il":17,"col":"crema","n":"Contatto"}]
+ ]
+}

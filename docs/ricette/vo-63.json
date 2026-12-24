@@ -1,0 +1,20 @@
+{
+ "id": "vo-63",
+ "nome": "Una notte intera",
+ "area": "vo",
+ "idea": "Un cuscino grande quanto il foglio con il segno della testa: per una madre di figli piccoli il primo esercizio spirituale è dormire",
+ "formato": "A5o",
+ "colori": {"carta":"#ffffff","lilla":"#a9a3e4","piega":"#d9d6f3","nero":"#2a2359"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","lilla"],
+  ["liv","Cuscino"],
+  ["d","M20 9C62 17 148 17 190 9C200 7 205 13 202 22C195 44 195 72 202 94C205 103 200 109 190 107C148 99 62 99 20 107C10 109 5 103 8 94C15 72 15 44 8 22C5 13 10 7 20 9Z",{"f":"carta","n":"Cuscino"}],
+  ["d","M35,57a70,29,0,1,1,140,0a70,29,0,1,1,-140,0z",{"f":"piega/45","n":"Segno della testa"}],
+  ["d","M17 18C28 24 36 27 48 29M18 25C26 33 30 36 36 44M193 18C182 24 174 27 162 29M192 25C184 33 180 36 174 44M17 98C28 92 36 89 48 87M18 91C26 83 30 80 36 72M193 98C182 92 174 89 162 87M192 91C184 83 180 80 174 72",{"s":"piega","sp":1.5,"tondo":1,"n":"Pieghe"}],
+  ["liv","Testi"],
+  ["t",42,47,126,"Una notte intera",{"f":"dmserif","adatta":1,"max":50,"al":"c","n":"Titolo"}],
+  ["t",12,117,92,"Ritiro per madri di famiglia. Si arriva, si cena, si dorme. Le meditazioni cominciano dopo colazione; ai bambini pensano i padri.",{"f":"nunito","v":"b","c":12,"il":16}],
+  ["t",116,117,84,"Da venerdì 3 marzo, ore 19\na domenica 5 marzo 2028\nSan Girolamo al Monte, 90 euro\nLucia, 000 000 0000",{"f":"nunito","v":"b","c":12,"il":16,"n":"Data"}]
+ ]
+}

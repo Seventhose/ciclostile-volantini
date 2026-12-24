@@ -1,0 +1,25 @@
+{
+ "id": "te-34",
+ "nome": "La trave",
+ "area": "te",
+ "idea": "Una trave da tetto attraversa il foglio e copre quasi tutto; la pagliuzza è lì sotto, lunga due centimetri: è la proporzione del Vangelo presa sul serio",
+ "formato": "A4o",
+ "colori": {"carta":"#a9d3e8","legno":"#b8703a","chiaro":"#d9965a","scuro":"#7f4720","testa":"#eec08a","nero":"#2a170b","crema":"#fff3dc","paglia":"#f6c927"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Trave"],
+  ["d","M0 0L26 -20H330V0Z",{"x":38,"y":64,"rot":-9,"f":"chiaro","n":"Faccia di sopra"}],
+  ["d","M0 0H330V84H0Z",{"x":38,"y":64,"rot":-9,"f":"legno","n":"Faccia davanti"}],
+  ["d","M0 0V84L-3 84V0Z",{"x":38,"y":64,"rot":-9,"f":"scuro"}],
+  ["d","M29.14,5C90,3.14,180,6.86,255.23,4.07M31.81,15.95C90,16.07,180,15.83,310.4,16.01M17.65,24.33C90,24.33,180,24.32,251.77,24.33M19.25,34.36C90,34.59,180,34.12,294.78,34.47M30.79,42.92C90,43.69,180,42.14,285.79,43.3M27.91,51.99C90,52.36,180,51.63,275.82,52.18M9.81,61.03C90,62.74,180,59.32,279.92,61.88M30.1,70.7C90,72.38,180,69.02,268.25,71.54M5.72,79.73C90,79.72,180,79.74,301.49,79.72",{"x":38,"y":64,"rot":-9,"s":"scuro","sp":0.6,"tondo":1,"n":"Venature"}],
+  ["d","M6 60C6 53 22 53 22 60C22 67 6 67 6 60ZM10 60C10 57 18 57 18 60C18 63 10 63 10 60Z",{"x":252,"y":2,"rot":-9,"s":"scuro","sp":0.8,"n":"Nodo"}],
+  ["liv","Pagliuzza"],
+  ["d","M0 0L20 -5",{"x":247,"y":163,"s":"paglia","sp":1.4,"n":"Pagliuzza"}],
+  ["liv","Testi"],
+  ["t",50,88,240,"Prima la trave",{"f":"dmserif","c":104,"rot":-9,"col":"crema","n":"Titolo"}],
+  ["t",14,13,130,"Come si dice a qualcuno\nche sbaglia",{"f":"dmserif","c":23,"il":27}],
+  ["t",237,170,48,"la pagliuzza",{"f":"dmserif","v":"i","c":16}],
+  ["t",14,166,104,"La correzione fraterna in Matteo 7 e 18, letta con una mediatrice di quartiere e un priore. Ognuno porta un rimprovero ricevuto.",{"f":"ssans","c":16,"il":22}],
+  ["t",130,166,104,"*Sabato 20 novembre 2027*\ndalle 9.30 alle 16.30\nFalegnameria sociale, via dell’Olmo 3\nCastelmora. Con il pranzo, 12 euro",{"f":"ssans","c":16,"il":22,"n":"Data"}]
+ ]
+}

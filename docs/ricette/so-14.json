@@ -1,0 +1,19 @@
+{
+ "id": "so-14",
+ "nome": "Ping pong",
+ "area": "so",
+ "idea": "Una racchetta rossa e la pallina appena partita: due tondi di misura diversa bastano a far sentire il rumore del torneo",
+ "formato": "PQ",
+ "colori": {"carta":"#0fb5a6","rosso":"#d9233b","legno":"#e9b872","nero":"#06302c","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Racchetta"],
+  ["d","M-7 28H7V74H-7Z",{"x":73,"y":36,"rot":-38,"f":"legno","n":"Manico"}],
+  ["d","M-33,0a33,33,0,1,1,66,0a33,33,0,1,1,-66,0z",{"x":73,"y":36,"rot":-38,"f":"rosso","n":"Gomma"}],
+  ["d","M-24.6 22H24.6C17 31 9 32 7 42H-7C-9 32 -17 31 -24.6 22Z",{"x":73,"y":36,"rot":-38,"f":"legno","n":"Collo"}],
+  ["e",20,20,8.5,{"f":"bianco","n":"Pallina"}],
+  ["liv","Testi"],
+  ["t",8,57,60,"Ping\npong",{"f":"jost","v":"b","c":46,"il":40,"n":"Titolo"}],
+  ["t",8,89,80,"Torneo a coppie, tavoli in piazza\nsabato 18 settembre 2027, ore 16",{"f":"jost","v":"b","c":13,"il":17.5,"n":"Data"}]
+ ]
+}

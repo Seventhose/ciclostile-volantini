@@ -1,0 +1,24 @@
+{
+ "id": "pr-15",
+ "nome": "Il fabbro",
+ "area": "pr",
+ "idea": "Una chiave alta quanto il foglio: nella testa stanno i dati, il pettine in basso si ferma sul numero di telefono",
+ "formato": "DL",
+ "colori": {"carta":"#c8371f","nero":"#17120f","crema":"#fff0dc"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Chiave"],
+  ["d","M4.5,53a45,45,0,1,1,90,0a45,45,0,1,1,-90,0zM15,53a34.5,34.5,0,1,0,69,0a34.5,34.5,0,1,0,-69,0z",{"f":"nero","n":"Testa"}],
+  ["r",41.5,96,16,117,{"f":"nero","n":"Canna"}],
+  ["r",36,101,27,6,{"f":"nero"}],
+  ["r",38,110,23,4,{"f":"nero"}],
+  ["d","M57 160H90V171H79V178H90V188H72V194H90V204H57Z",{"f":"nero","n":"Pettine"}],
+  ["liv","Testi"],
+  ["t",21,33,57,"Chiusi\nfuori?",{"f":"oswald","v":"b","c":43,"il":48,"al":"c","col":"crema","n":"Titolo"}],
+  ["t",22,69,55,"apro senza rompere",{"f":"oswald","c":13.5,"al":"c","col":"crema"}],
+  ["t",9,122,30,"Serrature,\ncancelli,\ninferriate,\nchiavi\nantiche",{"f":"oswald","c":14,"il":20,"col":"crema"}],
+  ["t",62,122,31,"Nico Ferrante,\nfabbro in\nCastelmora\ndal 1994",{"f":"oswald","c":14,"il":20,"col":"crema"}],
+  ["t",9,177,30,"Di giorno\nin bottega,\nvia del Maglio 3",{"f":"oswald","c":12,"il":17,"col":"crema"}],
+  ["t",51.7,153,48,"000 000 0000",{"f":"oswald","v":"b","adatta":1,"max":24,"rot":90,"col":"crema","n":"Telefono"}]
+ ]
+}

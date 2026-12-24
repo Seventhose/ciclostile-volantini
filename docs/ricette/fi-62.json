@@ -1,0 +1,19 @@
+{
+ "id": "fi-62",
+ "nome": "Carneade",
+ "area": "fi",
+ "idea": "La domanda di don Abbondio in lettere enormi: il filosofo più famoso per non essere conosciuto trova finalmente una risposta",
+ "formato": "A3",
+ "colori": {"carta":"#141210","nero":"#141210","carne":"#f6ead8","arancio":"#f2701d"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["righe",18,26,261,[["Carneade!",{"col":"arancio","n":"Titolo"}],["Chi era",{"n":"Titolo"}],["costui?",{"n":"Titolo"}]],{"f":"bodoni","v":"b","col":"carne"},17],
+  ["t",18,262,261,"Un greco che nel 155 avanti Cristo venne a Roma\ne parlò un giorno a favore della giustizia\ne il giorno dopo contro, con lo stesso successo.",{"f":"plexs","c":27,"il":38,"col":"carne"}],
+  ["liv","Filetto"],
+  ["r",18,327,261,1.2,{"f":"arancio"}],
+  ["liv","Testi"],
+  ["t",18,343,124,"Don Abbondio non lo trovò. Noi lo leggiamo in una sera, con Cicerone e il capitolo ottavo dei Promessi sposi.",{"f":"plexs","c":19,"il":27,"col":"carne"}],
+  ["t",156,343,123,"*Venerdì 28 gennaio 2028, ore 21*\nCanonica di San Girolamo\npiazza della Pieve 1, Castelmora\nIngresso libero",{"f":"plexs","c":19,"il":27,"col":"carne"}]
+ ]
+}

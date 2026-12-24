@@ -1,0 +1,30 @@
+{
+ "id": "ed-34",
+ "nome": "Vai al 12",
+ "area": "ed",
+ "idea": "Il volantino è un librogame: si leggono solo i paragrafi scelti, si salta da un numero all’altro, e tutte le strade tranne una portano all’appuntamento",
+ "formato": "A4",
+ "colori": {"carta":"#f6f2ff","viola":"#5a22c8","acido":"#c8f03c","nero":"#1a1033","filo":"#b9a5e8"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,186,216,114,{"f":"viola","n":"Arrivo"}],
+  ["liv","Frecce"],
+  ["l",105,18,105,170,{"s":"filo","sp":0.5,"n":"Filetto"}],
+  ["l",14,92,196,92,{"s":"filo","sp":0.5,"n":"Filetto"}],
+  ["liv","Testi"],
+  ["t",14,20,60,"1",{"f":"spectral","v":"b","c":74,"col":"viola","n":"Numero"}],
+  ["t",14,54,86,"È sabato pomeriggio e piove.\nSe resti sul divano, *vai al 4*.\nSe metti le scarpe, *vai al 7*.",{"f":"spectral","c":16.5,"il":24,"n":"Paragrafo"}],
+  ["t",112,20,60,"4",{"f":"spectral","v":"b","c":74,"col":"viola","n":"Numero"}],
+  ["t",112,54,86,"Ti addormenti alle 15.10.\nTi svegli ed è lunedì.\n*Fine*. Puoi ricominciare dall’1.",{"f":"spectral","c":16.5,"il":24,"n":"Paragrafo"}],
+  ["t",14,104,60,"7",{"f":"spectral","v":"b","c":74,"col":"viola","n":"Numero"}],
+  ["t",14,138,86,"In via dei Tigli c’è una porta\naperta. Se ti vergogni, *vai al 9*.\nSe entri senza pensarci, *vai al 12*.",{"f":"spectral","c":16.5,"il":24,"n":"Paragrafo"}],
+  ["t",112,104,60,"9",{"f":"spectral","v":"b","c":74,"col":"viola","n":"Numero"}],
+  ["t",112,138,86,"Dentro si vergognano tutti.\nNessuno te lo fa notare.\nPrendi una matita, *vai al 12*.",{"f":"spectral","c":16.5,"il":24,"n":"Paragrafo"}],
+  ["t",12,199,94,"12",{"f":"spectral","v":"b","c":232,"col":"acido","n":"Titolo"}],
+  ["t",112,200,84,"Sei arrivato.",{"f":"spectral","v":"b","c":33,"col":"acido"}],
+  ["t",112,221,86,"Si scrive un librogame in gruppo: trenta paragrafi, quattro finali, uno solo buono.",{"f":"spectral","c":16.5,"il":24,"col":"carta"}],
+  ["t",112,252,86,"*Sabato 5 febbraio 2028, ore 15*\nLibreria del Chiostro\nCastelmora, 10 euro con i dadi",{"f":"spectral","c":16.5,"il":24,"col":"carta","n":"Data"}]
+ ]
+}

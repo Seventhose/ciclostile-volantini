@@ -1,0 +1,28 @@
+{
+ "id": "vo-33",
+ "nome": "San Biagio, le candele incrociate",
+ "area": "vo",
+ "idea": "Le due candele della benedizione della gola si incrociano da angolo ad angolo e dividono il foglio in quattro notizie",
+ "formato": "Q",
+ "colori": {"carta":"#17665f","cera":"#f8f0d8","rosso":"#d5382c","nero":"#0c2b28"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Candele"],
+  ["d","M-12,158L2,172L140,34L126,20Z",{"f":"cera"}],
+  ["d","M160,158L146,172L8,34L22,20Z",{"f":"cera"}],
+  ["d","M133 27L139 21M15 27L9 21",{"s":"rosso","sp":1.6,"tondo":1}],
+  ["liv","Nastro"],
+  ["d","M74 74L88 88L74 102L60 88Z",{"f":"rosso"}],
+  ["d","M62 88L44 93L49 84L42 76ZM86 88L104 93L99 84L106 76Z",{"f":"rosso"}],
+  ["liv","Testi"],
+  ["t",34,14,80,"San Biagio",{"f":"oswald","v":"b","adatta":1,"max":48,"al":"c","col":"cera"}],
+  ["t",39,34,70,"benedizione della gola",{"f":"oswald","c":15,"al":"c","col":"cera"}],
+  ["t",8,80,34,"3",{"f":"oswald","v":"b","c":62,"col":"cera"}],
+  ["t",8,71,30,"giovedì",{"f":"oswald","c":14,"col":"cera"}],
+  ["t",110,71,30,"ore",{"f":"oswald","c":14,"al":"r","col":"cera"}],
+  ["t",8,101,34,"febbraio\n2028",{"f":"oswald","c":14,"il":19,"col":"cera"}],
+  ["t",106,80,34,"18",{"f":"oswald","v":"b","c":62,"al":"r","col":"cera"}],
+  ["t",100,101,40,"dopo\nla Messa",{"f":"oswald","c":14,"il":19,"al":"r","col":"cera"}],
+  ["t",39,124,70,"Santa Lucia al Colle\nPortate anche i bambini",{"f":"oswald","c":14,"il":19,"al":"c","col":"cera"}]
+ ]
+}

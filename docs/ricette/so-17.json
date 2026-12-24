@@ -1,0 +1,20 @@
+{
+ "id": "so-17",
+ "nome": "Uno da leggere",
+ "area": "so",
+ "idea": "Il bollino rosso della notifica, quello che nessuno riesce a lasciare lì: conta il posto ancora libero nel coro",
+ "formato": "PQ",
+ "colori": {"carta":"#dfe5ff","blu":"#3346d3","rosso":"#e5231b","nero":"#161c4a","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Icona"],
+  ["d","M22,14h30a14,14,0,0,1,14,14v30a14,14,0,0,1,-14,14h-30a14,14,0,0,1,-14,-14v-30a14,14,0,0,1,14,-14z",{"f":"blu","n":"Icona"}],
+  ["fig","nota",33,28,28,{"al":"c","f":"bianco"}],
+  ["liv","Bollino"],
+  ["e",74,27,20,{"f":"rosso","n":"Bollino"}],
+  ["liv","Testi"],
+  ["t",54,17,40,"1",{"f":"plex","v":"b","c":84,"al":"c","col":"bianco","n":"Numero"}],
+  ["t",8,80,92,"posto libero fra i bassi",{"f":"plex","v":"b","adatta":1,"max":30,"n":"Titolo"}],
+  ["t",8,91.5,92,"Coro di San Nicola, prove ogni martedì alle 21\nda martedì 5 ottobre 2027",{"f":"plex","v":"sb","c":11,"il":15,"n":"Data"}]
+ ]
+}

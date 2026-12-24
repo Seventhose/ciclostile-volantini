@@ -1,0 +1,25 @@
+{
+ "id": "mu-29",
+ "nome": "Canti solo in bagno",
+ "area": "mu",
+ "idea": "La paperella di gomma nella vasca: è l’unico pubblico che molti hanno mai avuto, e il coro cerca proprio quelle voci",
+ "formato": "A5",
+ "colori": {"carta":"#ffb3c0","acqua":"#0b5c8f","onda":"#2f8fc7","giallo":"#ffd21f","ala":"#f2a900","becco":"#f2561d","nero":"#1a2430","bianco":"#ffffff"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Paperella"],
+  ["d","M14 104C24 112 38 110 50 104C62 98 74 98 84 100C112 96 134 112 132 134C130 158 106 172 76 172C38 172 14 146 14 104Z",{"f":"giallo","n":"Corpo"}],
+  ["e",98,80,28,{"f":"giallo","n":"Testa"}],
+  ["d","M122 76C132 70 142 71 148 76C142 80 140 82 146 88C138 92 128 91 121 88Z",{"f":"becco","n":"Becco"}],
+  ["e",107,71,4.4,{"f":"nero","n":"Occhio"}],
+  ["e",108.6,69.4,1.4,{"f":"bianco","n":"Riflesso"}],
+  ["d","M34 122C46 116 66 116 82 122C84 136 74 146 58 146C44 146 34 136 34 122Z",{"f":"ala","n":"Ala"}],
+  ["liv","Acqua"],
+  ["d","M-3 213V141c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0V213Z",{"f":"onda","n":"Onda"}],
+  ["d","M-3 213V148c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0c6 -5 16 -5 22 0V213Z",{"f":"acqua","n":"Acqua"}],
+  ["liv","Testi"],
+  ["t",12,14,124,"Canti solo\nin bagno?",{"f":"nunito","v":"bk","c":43,"il":43,"n":"Titolo"}],
+  ["t",12,158,58,"Il coro di San Girolamo cerca voci mai uscite dalla doccia. Non si fanno provini, si canta e basta.",{"f":"nunito","v":"b","c":13,"il":18,"col":"bianco"}],
+  ["t",78,158,60,"Mercoledì 22 settembre 2027\nore 20.45, sala parrocchiale\nSan Girolamo, Castelmora\nAda, 000 000 0000",{"f":"nunito","v":"b","c":12,"il":18,"col":"giallo","n":"Data"}]
+ ]
+}

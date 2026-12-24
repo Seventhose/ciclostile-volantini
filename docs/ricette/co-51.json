@@ -1,0 +1,17 @@
+{
+ "id": "co-51",
+ "nome": "D come Domodossola",
+ "area": "co",
+ "idea": "L’iniziale che tutti dettano al telefono: ci sono città conosciute in tutta Italia solo per la loro prima lettera, e per un giorno parlano loro",
+ "formato": "A6",
+ "colori": {"carta":"#c9182b","crema":"#fff3e2"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",-6,9,150,"D",{"f":"sserif","v":"b","c":330,"col":"crema","deco":1,"n":"Iniziale"}],
+  ["t",9,95,87,"come Domodossola",{"f":"sserif","v":"b","adatta":1,"max":34,"col":"crema","n":"Titolo"}],
+  ["t",9,109,87,"Convegno delle città da telefono:\nEmpoli, Imola, Otranto, Savona e la più famosa.",{"f":"sserif","c":10.5,"il":14,"col":"crema"}],
+  ["t",9,125,87,"*Sabato 29 aprile 2028, dalle 10 alle 16*\nMercato coperto di Castelmora, ingresso libero",{"f":"sserif","c":10.5,"il":14,"col":"crema","n":"Data"}]
+ ]
+}

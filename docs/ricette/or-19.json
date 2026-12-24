@@ -1,0 +1,31 @@
+{
+ "id": "or-19",
+ "nome": "Icona a destra, Trasfigurazione",
+ "area": "or",
+ "idea": "Due terzi di colore pieno e l’icona attaccata al bordo destro; il testo scende a sinistra come una didascalia di museo",
+ "formato": "A5",
+ "colori": {"porpora":"#94212a","fondo":"#6b1721","oro":"#ebc474","filo":"#d9a93f","crema":"#f6edda","nero":"#332329","carta":"#f6edda","monte":"#1e4650"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Campo"],
+  ["r",-3,-3,154,142,{"f":"monte"}],
+  ["liv","Icona"],
+  ["r",61.2,11,90,117,{"f":"filo"}],
+  ["img","trasfigurazione",62,11.8,89,115.4,{"n":"Icona"}],
+  ["liv","Testi"],
+  ["t",9,13,50,"Trasfi-\ngurazione\ndi Cristo",{"f":"garamond","c":26.5,"il":30,"col":"oro"}],
+  ["t",9,53,50,"Mostrando ai discepoli\nla tua gloria,\nper quanto potevano\nsopportarla",{"f":"garamond","v":"i","c":12.5,"il":16.5,"col":"crema"}],
+  ["t",9,84,50,"Venerdì\n{crema|6 agosto}\nore 9.30",{"f":"garamond","c":22,"il":25,"col":"oro"}],
+  ["t",9,114,50,"Divina Liturgia\ne benedizione dell’uva",{"f":"garamond","v":"b","c":13,"il":16,"col":"crema"}],
+  ["t",9,151,130,"Chiesa ortodossa",{"f":"garamond","al":"c","c":31,"col":"porpora"}],
+  ["t",9,164,130,"di San Nicola di Mira",{"f":"garamond","al":"c","c":16,"col":"porpora"}],
+  ["t",9,173,130,"via del Pozzo Antico 7, Castelmora",{"f":"garamond","al":"c","c":12.5}],
+  ["liv","Firme"],
+  ["fig","bizantina",9,191,7.88,{"f":"nero","f2":"carta","hmax":7.5}],
+  ["e",135.25,194.75,3.75,{"s":"nero","sp":0.25}],
+  ["fig","croce",135.25,192.5,4.5,{"al":"c","tipo":"patente","f":"nero"}],
+  ["liv","Testi"],
+  ["t",18.38,191.3,57.5,"Parrocchia ortodossa\ndi San Nicola di Mira\nCastelmora",{"f":"garamond","c":8.2,"il":9.43,"col":"nero"}],
+  ["t",74,191.3,55.63,"Comunità ortodosse\ndella città e della provincia\nItalia",{"f":"garamond","c":8.2,"il":9.43,"col":"nero","al":"r"}]
+ ]
+}

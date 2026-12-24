@@ -1,0 +1,23 @@
+{
+ "id": "af-13",
+ "nome": "Che cos’è un numero, insiemi",
+ "area": "af",
+ "idea": "Due dischi larghi quanto il foglio, uno dei filosofi e uno dei matematici: la domanda comune sta dove si sovrappongono",
+ "formato": "A4",
+ "colori": {"carta":"#f7f5ee","giallo":"#ffc928","cielo":"#74bdea","verde":"#0d6a48","nero":"#10211c","bianco":"#ffffff"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Insiemi"],
+  ["e",105,92,104,{"f":"giallo","n":"Filosofi"}],
+  ["e",105,205,104,{"f":"cielo","n":"Matematici"}],
+  ["d","M17.69,148.5A104,104,0,0,1,192.31,148.5A104,104,0,0,1,17.69,148.5Z",{"f":"verde","n":"Intersezione"}],
+  ["liv","Testi"],
+  ["t",35,28,140,"chi pensa",{"f":"jost","v":"b","c":34,"al":"c"}],
+  ["t",35,49,140,"Gottlob Frege\nFondamenti dell’aritmetica, 1884\nlegge Ada Morpurgo",{"f":"jost","c":17,"il":24,"al":"c"}],
+  ["t",25,124,160,"Che cos’è\nun numero?",{"f":"jost","v":"b","c":70,"il":70,"al":"c","col":"bianco","n":"Titolo"}],
+  ["t",35,209,140,"chi conta",{"f":"jost","v":"b","c":34,"al":"c"}],
+  ["t",35,229,140,"Richard Dedekind\nChe cosa sono e a che servono i numeri, 1888\nlegge Tommaso Greppi",{"f":"jost","c":17,"il":24,"al":"c"}],
+  ["t",45,262,120,"*Mercoledì 19 gennaio 2028, ore 16*\nCastelmora, Istituto di Matematica, aula 2",{"f":"jost","c":15,"il":21,"al":"c","n":"Data"}]
+ ]
+}

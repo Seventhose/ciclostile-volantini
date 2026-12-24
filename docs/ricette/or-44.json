@@ -1,0 +1,25 @@
+{
+ "id": "or-44",
+ "nome": "Due giorni in monastero, il tàlanton",
+ "area": "or",
+ "idea": "La lunga tavola di legno che i monaci battono per svegliare: attraversa la striscia da bordo a bordo, con il martelletto e i colpi che accelerano",
+ "formato": "DLo",
+ "colori": {"carta":"#d8dfd3","legno":"#7a4524","scuro":"#532b14","rosso":"#b8341f","nero":"#1f2a24"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Tàlanton"],
+  ["d","M-6 13H78C84 13 86 17 90 17H104C108 17 110 13 116 13H184C194 13 200 20 203 24.5C200 29 194 36 184 36H116C110 36 108 32 104 32H90C86 32 84 36 78 36H-6Z",{"f":"legno","n":"Tavola"}],
+  ["d","M33.8,24.5a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM31.3,28.83a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM26.3,28.83a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM23.8,24.5a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM26.3,20.17a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM31.3,20.17a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0z",{"f":"carta","n":"Fori"}],
+  ["d","M173.8,24.5a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM171.3,28.83a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM166.3,28.83a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM163.8,24.5a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM166.3,20.17a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0zM171.3,20.17a1.2,1.2,0,1,1,2.4,0a1.2,1.2,0,1,1,-2.4,0z",{"f":"carta","n":"Fori"}],
+  ["d","M-6 18H74M120 31H182M-6 32H24",{"s":"scuro","sp":0.5}],
+  ["liv","Martelletto"],
+  ["d","M148.22 4.05L152.63 6.4L134.79 39.95L130.38 37.6Z",{"f":"scuro","n":"Manico"}],
+  ["d","M143.44 -1.88L160.22 7.04L155.99 14.98L139.22 6.06Z",{"f":"scuro","n":"Martelletto"}],
+  ["liv","Colpi"],
+  ["d","M12,42h1.4v5h-1.4zM29.2,42h1.4v5h-1.4zM44.9,42h1.4v5h-1.4zM59.25,42h1.4v5h-1.4zM72.39,42h1.4v5h-1.4zM84.43,42h1.4v5h-1.4zM95.48,42h1.4v5h-1.4zM105.66,42h1.4v5h-1.4zM115.03,42h1.4v5h-1.4zM123.69,42h1.4v5h-1.4zM131.7,42h1.4v5h-1.4zM139.13,42h1.4v5h-1.4zM146.04,42h1.4v5h-1.4zM152.47,42h1.4v5h-1.4zM158.49,42h1.4v5h-1.4zM164.12,42h1.4v5h-1.4zM169.41,42h1.4v5h-1.4zM174.38,42h1.4v5h-1.4zM179.09,42h1.4v5h-1.4zM183.54,42h1.4v5h-1.4zM187.76,42h1.4v5h-1.4zM191.79,42h1.4v5h-1.4zM195.63,42h1.4v5h-1.4zM199.31,42h1.4v5h-1.4zM202.84,42h1.4v5h-1.4zM206.23,42h1.4v5h-1.4z",{"f":"rosso","n":"Colpi"}],
+  ["liv","Testi"],
+  ["t",12,57,100,"Sveglia alle quattro",{"f":"jost","v":"b","adatta":1}],
+  ["t",12,75,104,"Due giorni in monastero: si prega, si lavora\nnell’orto, si mangia in silenzio.",{"f":"jost","c":13,"il":18}],
+  ["t",122,57,80,"*Sabato 13 e domenica 14 maggio 2028*\nMonastero della Trasfigurazione\nPulmino da San Nicola alle 14.30\nDodici posti: 000 000 0000",{"f":"jost","c":12,"il":18}]
+ ]
+}

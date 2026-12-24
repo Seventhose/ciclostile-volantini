@@ -1,0 +1,23 @@
+{
+ "id": "mo-05",
+ "nome": "Uomo che aspetta",
+ "area": "mo",
+ "idea": "Il cartellino di un quadro ingrandito fino a coprire la parete: del quadro si legge tutto e non si vede niente, per vederlo bisogna venire",
+ "formato": "A4",
+ "colori": {"carta":"#2d55c9","bianco":"#fdfcf8","nero":"#17181c","rosso":"#c8281c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Cartellino"],
+  ["r",12,12,186,273,{"f":"bianco","n":"Cartellino"}],
+  ["liv","Testi"],
+  ["t",26,28,100,"Ignoto lombardo",{"f":"sserif","v":"sb","c":27}],
+  ["t",134,28,50,"inv. 407",{"f":"sserif","c":27,"al":"r","col":"rosso"}],
+  ["t",26,57,160,"Uomo\nche\naspetta",{"f":"sserif","v":"i","c":116,"il":113,"n":"Titolo"}],
+  ["t",26,183,158,"1612 circa\nolio su tela, 74 × 58 cm\ndono di una vedova, 1931",{"f":"sserif","c":27,"il":36}],
+  ["liv","Filetto"],
+  ["r",26,227,158,0.6,{"f":"nero"}],
+  ["liv","Testi"],
+  ["t",26,236,82,"È rimasto in deposito novantasei\nanni. Nessuno sa chi sia, né chi\nlo abbia dipinto. Adesso ha una\nparete tutta per sé.",{"f":"sserif","c":14,"il":20}],
+  ["t",114,236,74,"*Dal 9 ottobre 2027\nal 9 gennaio 2028*\nMuseo civico, Castelmora\nda martedì a domenica, 10-18",{"f":"sserif","c":14,"il":20,"n":"Data"}]
+ ]
+}

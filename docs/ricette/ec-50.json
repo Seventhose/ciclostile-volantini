@@ -1,0 +1,25 @@
+{
+ "id": "ec-50",
+ "nome": "Attaccare bottone",
+ "area": "ec",
+ "idea": "Un bottone enorme cucito a croce con il filo rosso: si rammendano i vestiti di tutti e intanto si attacca bottone",
+ "formato": "A6",
+ "colori": {"carta":"#27607c","osso":"#fbeccd","ombra":"#dcc59b","rosso":"#ff6a4d","nero":"#102a38"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Bottone"],
+  ["e",63,48,49,{"f":"osso","n":"Bottone"}],
+  ["e",63,48,39,{"s":"ombra","sp":2.4,"f":null,"n":"Bordo"}],
+  ["e",50,35,6,{"f":"nero","n":"Foro"}],
+  ["e",76,35,6,{"f":"nero","n":"Foro"}],
+  ["e",76,61,6,{"f":"nero","n":"Foro"}],
+  ["e",50,61,6,{"f":"nero","n":"Foro"}],
+  ["liv","Filo"],
+  ["d","M50 35L76 61",{"s":"rosso","sp":4,"tondo":1,"n":"Filo"}],
+  ["d","M76 35L50 61C38 72 20 66 -3 84",{"s":"rosso","sp":4,"tondo":1,"n":"Filo"}],
+  ["liv","Testi"],
+  ["t",9,104,87,"Attaccare bottone",{"f":"playfair","v":"b","adatta":1,"col":"osso","n":"Titolo"}],
+  ["t",9,116,42,"Portate camicie, cerniere rotte, orli da fare. Cuciono le donne di tre Chiese, si parla di tutto.",{"f":"atkinson","c":9,"il":12.4,"col":"osso"}],
+  ["t",55,116,42,"*Ogni secondo sabato\ndal 9 ottobre 2027*\nore 10-12.30, sala Ghisleri\nvia Garibaldi 21\nCastelmora",{"f":"atkinson","c":9,"il":12.4,"col":"osso","n":"Data"}]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "vo-51",
+ "nome": "D. e R., il catechismo",
+ "area": "vo",
+ "idea": "Due lettere col punto, come nei catechismi di una volta: la domanda e la risposta occupano il foglio e sono già la prima lezione",
+ "formato": "A5",
+ "colori": {"carta":"#fbf0d5","verde":"#1c6b4a","giallo":"#ffcf45","nero":"#0d2f20"},
+ "passi": [
+  ["fondo","verde"],
+  ["liv","Lettere"],
+  ["r",74,-3,77,141,{"f":"giallo","n":"Risposta"}],
+  ["liv","Testi"],
+  ["t",10,14,62,"D.",{"f":"caslon","v":"b","c":140,"col":"carta","n":"Domanda"}],
+  ["t",82,14,62,"R.",{"f":"caslon","v":"b","c":140,"n":"Risposta"}],
+  ["t",12,68,58,"Chi ci\nha creato?",{"f":"caslon","v":"b","c":27,"il":34,"col":"carta","n":"Titolo"}],
+  ["t",82,68,60,"Ci ha\ncreato Dio.",{"f":"caslon","v":"b","c":27,"il":34,"n":"Titolo"}],
+  ["t",12,104,54,"La fa il catechista,\ne aspetta.",{"f":"caslon","v":"i","c":12.5,"il":18,"col":"carta"}],
+  ["t",82,104,54,"La dicono tutti,\ne poi si spiega.",{"f":"caslon","v":"i","c":12.5,"il":18}],
+  ["t",12,152,124,"Catechismo per bambini dai 6 agli 11 anni",{"f":"caslon","v":"b","c":15,"col":"carta"}],
+  ["t",12,164,124,"Ogni sabato, dalle 15 alle 16, da sabato 9 ottobre 2027.\nOratorio di San Girolamo, via dei Fabbri 10, Castelmora.\nSi impara a memoria una risposta per volta, senza fretta.",{"f":"caslon","c":12,"il":18,"col":"carta","n":"Data"}]
+ ]
+}

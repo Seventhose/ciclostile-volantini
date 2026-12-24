@@ -1,0 +1,21 @@
+{
+ "id": "or-35",
+ "nome": "Il coro cerca voci, l’ison",
+ "area": "or",
+ "idea": "La barra ferma è l’ison, la nota tenuta che regge il canto bizantino; sopra si muove la melodia, a gradini. Al coro servono tutte e due",
+ "formato": "A5",
+ "colori": {"carta":"#f3cdb8","blu":"#1c2f63","rosso":"#cf3a24","nero":"#1c1f33"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Melodia"],
+  ["d","M-6 92V92H5.56V79.4H14.11V66.8H22.67V79.4H31.22V54.2H39.78V41.6H48.33V54.2H56.89V29H65.44V16.4H74V29H82.56V41.6H91.11V29H99.67V54.2H108.22V66.8H116.78V54.2H125.33V79.4H133.89V66.8H142.44V92H154",{"s":"rosso","sp":5.4,"n":"Melodia"}],
+  ["liv","Ison"],
+  ["r",-3,107,154,20,{"f":"blu","n":"Ison"}],
+  ["liv","Testi"],
+  ["t",12,113.4,124,"ison, la nota che non si muove",{"f":"sserif","v":"sb","c":20,"col":"carta"}],
+  ["t",12,139,124,"Il coro cerca voci",{"f":"sserif","v":"b","adatta":1,"col":"blu"}],
+  ["t",12,163,60,"Uomini e donne, anche\nsenza leggere la musica:\nsi comincia dall’ison.",{"f":"sserif","c":12.5,"il":17.5}],
+  ["t",80,163,58,"*Prove il venerdì, ore 20.30*\ndal 1 ottobre 2027\nCanto in italiano e in greco",{"f":"sserif","c":12.5,"il":17.5}],
+  ["t",12,194,124,"San Nicola di Mira, via del Pozzo Antico 7, Castelmora",{"f":"sserif","c":11}]
+ ]
+}

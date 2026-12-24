@@ -1,0 +1,22 @@
+{
+ "id": "at-02",
+ "nome": "Dies academicus, epigrafe a calice",
+ "area": "at",
+ "idea": "Capitali romane centrate che si restringono riga dopo riga come un calice, su rosso pompeiano",
+ "formato": "A5",
+ "colori": {"carta":"#7a1f16","avorio":"#f5e8d0","ocra":"#e8b25c"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Testi"],
+  ["t",12,15,124,"FACVLTAS · SACRÆ · THEOLOGIÆ",{"f":"cinzel","v":"r","adatta":1,"al":"c","col":"avorio"}],
+  ["t",21,27.96,106,"DIEM · ACADEMICVM",{"f":"cinzel","v":"b","adatta":1,"al":"c","col":"ocra"}],
+  ["t",33,42.26,82,"ANNI · MMXXVII",{"f":"cinzel","v":"r","adatta":1,"al":"c","col":"avorio"}],
+  ["t",44,56.94,60,"SOLLEMNITER",{"f":"cinzel","v":"r","adatta":1,"al":"c","col":"avorio"}],
+  ["t",54,70.49,40,"CELEBRAT",{"f":"cinzel","v":"b","adatta":1,"al":"c","col":"ocra"}],
+  ["liv","Ornamento"],
+  ["fig","grano",74,85.22,11,{"al":"c","f":"ocra","f2":"ocra","hmax":24}],
+  ["r",60,113.22,28,0.5,{"f":"ocra"}],
+  ["liv","Testi"],
+  ["col",12,128,124,[["Giovedì 28 gennaio 2027",{"v":"sb","c":21,"col":"ocra"}],7.5,["festa di san Tommaso d’Aquino",{"v":"sbi","c":16}],10,["ore 10 Messa in latino, coro degli studenti\nore 11 prolusione del preside\nore 12.30 rinfresco nel chiostro",{"c":14.5,"il":21}],10,["Facoltà di Teologia, via dei Chierici 2, Castelmora",{"v":"sbi","c":14}]],{"f":"cormorant","v":"sb","al":"c","col":"avorio"}]
+ ]
+}

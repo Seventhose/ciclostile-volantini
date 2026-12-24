@@ -1,0 +1,26 @@
+{
+ "id": "pe-27",
+ "nome": "Un sasso a testa",
+ "area": "pe",
+ "idea": "L’ometto di pietre che in montagna tiene il posto dei cartelli: lo fanno quelli che passano, un sasso ciascuno, e serve a chi arriva con la nebbia",
+ "formato": "A4",
+ "colori": {"carta":"#243b53","uno":"#e9c79a","due":"#c99a6b","tre":"#f4e2c4","quattro":"#a87a54","rosso":"#ff6b4a","nero":"#101d2b","crema":"#fff6e6"},
+ "anno": 2028,
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Prato"],
+  ["d","M-3 236C50 226 160 226 213 238V300H-3Z",{"f":"nero","n":"Terra"}],
+  ["liv","Ometto"],
+  ["d","M-62 0C-66 -18 -40 -28 -8 -27C30 -28 64 -22 63 -4C62 6 40 9 0 9C-36 9 -60 8 -62 0Z",{"x":138,"y":231,"f":"quattro","n":"Sasso"}],
+  ["d","M-50 0C-50 -16 -28 -24 4 -23C36 -23 52 -14 50 -2C48 7 24 8 -4 8C-32 8 -49 7 -50 0Z",{"x":134,"y":197,"f":"uno","n":"Sasso"}],
+  ["d","M-42 2C-46 -10 -30 -24 2 -24C28 -24 44 -16 42 -2C40 6 20 9 -6 9C-26 9 -40 8 -42 2Z",{"x":142,"y":166,"f":"due","n":"Sasso"}],
+  ["d","M-32 0C-32 -14 -16 -20 4 -20C24 -20 34 -10 32 0C30 7 14 8 -4 8C-20 8 -32 6 -32 0Z",{"x":136,"y":135,"f":"tre","n":"Sasso"}],
+  ["d","M-25 2C-27 -10 -14 -20 2 -20C18 -19 27 -8 24 2C22 8 8 9 -4 9C-16 9 -24 8 -25 2Z",{"x":141,"y":107,"f":"uno","n":"Sasso"}],
+  ["d","M-16 2C-18 -8 -8 -17 2 -17C12 -16 18 -6 16 2C14 8 -14 9 -16 2Z",{"x":137,"y":80,"f":"rosso","n":"Sasso"}],
+  ["liv","Testi"],
+  ["t",14,17,110,"Un sasso\na testa",{"f":"marcellus","c":64,"il":62,"col":"crema","n":"Titolo"}],
+  ["t",14,92,62,"Sul crinale di Santa Tecla la neve ha buttato giù undici ometti. Sono quelli che indicano la strada con la nebbia. Si sale a rifarli.",{"f":"alegreya","c":16.5,"il":23,"col":"crema"}],
+  ["t",14,249,92,"*Sabato 10 giugno 2028, ore 7.30*\nda Pian dei Frati, rientro alle 17",{"f":"alegreya","c":16.5,"il":23,"col":"rosso","n":"Data"}],
+  ["t",112,249,84,"Guanti da lavoro e pranzo al sacco\nBruno, 000 000 0000",{"f":"alegreya","c":16.5,"il":23,"col":"crema"}]
+ ]
+}

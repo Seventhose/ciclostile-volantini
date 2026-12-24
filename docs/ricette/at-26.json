@@ -1,0 +1,19 @@
+{
+ "id": "at-26",
+ "nome": "Loquerisne Latine?",
+ "area": "at",
+ "idea": "Due fumetti: uno chiede se parli latino, l’altro risponde «un pochino». Basta questo per iscriversi",
+ "formato": "Q",
+ "colori": {"carta":"#ffb9c6","verde":"#0c6b4f","crema":"#fff6e6","nero":"#21161a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Fumetti"],
+  ["d","M22,9H110A14,14,0,0,1,124,23V43A14,14,0,0,1,110,57H42L20,72L24,57H22A14,14,0,0,1,8,43V23A14,14,0,0,1,22,9Z",{"f":"verde","n":"Domanda"}],
+  ["d","M71,66H127A13,13,0,0,1,140,79V81A13,13,0,0,1,127,94H126L131,107L108,94H71A13,13,0,0,1,58,81V79A13,13,0,0,1,71,66Z",{"f":"crema","n":"Risposta"}],
+  ["liv","Testi"],
+  ["t",18,19,100,"Loquerisne\nLatine?",{"f":"nunito","v":"bk","c":44,"il":44,"col":"crema","n":"Titolo"}],
+  ["t",66,75.4,66,"Paululum.",{"f":"nunito","v":"bk","c":34,"al":"c"}],
+  ["t",12,114,62,"*Latino parlato*\nper studenti di teologia\nche finora l’hanno solo tradotto",{"f":"nunito","c":11.5,"il":16}],
+  ["t",80,114,58,"*Ogni giovedì alle 13*\ndal 7 ottobre al 16 dicembre\n2027, mensa della Facoltà\ndi Teologia, Castelmora",{"f":"nunito","c":11.5,"il":16,"n":"Data"}]
+ ]
+}

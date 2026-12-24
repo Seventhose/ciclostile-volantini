@@ -1,0 +1,22 @@
+{
+ "id": "so-02",
+ "nome": "Torniamo subito",
+ "area": "so",
+ "idea": "Il cartello appeso alla porta del negozio, storto come sempre: l’avviso di chiusura che nessuno scambia per un altro",
+ "formato": "PQ",
+ "colori": {"carta":"#1f7a62","cartello":"#fff2d6","rosso":"#c8321f","nero":"#2a1b14"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Spago"],
+  ["d","M14.69 42L56 10L88.29 34.26",{"s":"cartello","sp":1,"n":"Spago"}],
+  ["e",56,10,2.4,{"f":"nero","n":"Chiodo"}],
+  ["liv","Cartello"],
+  ["d","M-40,-29H40A5,5,0,0,1,45,-24V24A5,5,0,0,1,40,29H-40A5,5,0,0,1,-45,24V-24A5,5,0,0,1,-40,-29Z",{"x":54,"y":62,"rot":-6,"f":"cartello","n":"Cartello"}],
+  ["e",14.74,42.4,1.5,{"f":"carta","n":"Foro"}],
+  ["e",88.33,34.66,1.5,{"f":"carta","n":"Foro"}],
+  ["liv","Testi"],
+  ["t",12.23,47.29,80,"Torniamo\nsubito",{"f":"fraunces","v":"bk","c":43,"il":41,"al":"c","rot":-6,"col":"rosso","n":"Titolo"}],
+  ["t",15.73,80.6,80,"cioè lunedì 10 gennaio 2028,\nalle 9 in punto",{"f":"fraunces","v":"b","c":14,"il":19,"al":"c","rot":-6,"n":"Data"}],
+  ["t",8,97,92,"Segreteria di San Marco",{"f":"fraunces","v":"b","c":14,"col":"cartello","al":"c"}]
+ ]
+}

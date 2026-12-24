@@ -1,0 +1,31 @@
+{
+ "id": "ct-37",
+ "nome": "Portate l’accappatoio",
+ "area": "ct",
+ "idea": "Un accappatoio bianco appeso al gancio: quando a ricevere il battesimo è un adulto ci si bagna davvero, ed è la prima cosa pratica da sapere",
+ "formato": "A5",
+ "colori": {"carta":"#0a737b","bianco":"#ffffff","piega":"#cfe0e4","ombra":"#a9c5cb","ottone":"#ffce55","nero":"#06363a"},
+ "passi": [
+  ["fondo","carta"],
+  ["liv","Gancio"],
+  ["d","M110,6h6a3,3,0,0,1,3,3v12a3,3,0,0,1,-3,3h-6a3,3,0,0,1,-3,-3v-12a3,3,0,0,1,3,-3z",{"f":"ottone","n":"Piastra"}],
+  ["d","M113 14V25C113 32 124 32 124 25",{"s":"ottone","sp":3.4,"tondo":1,"n":"Gancio"}],
+  ["liv","Accappatoio"],
+  ["d","M108 36C104 26 122 24 120 36",{"s":"piega","sp":1.6,"n":"Asola"}],
+  ["d","M106 34C96 42 88 50 85 66L80 216H152V62C146 50 132 42 121 34Z",{"f":"bianco","n":"Accappatoio"}],
+  ["d","M92 49C80 58 76 82 74 106L71 140C76 146 90 146 95 141L101 96Z",{"f":"bianco","s":"ombra","sp":1.1,"n":"Manica"}],
+  ["d","M72.4 126C78 131 91 131 97 127",{"s":"ombra","sp":1.1,"n":"Polsino"}],
+  ["d","M121 34C130 54 130 86 118 128H129C140 88 142 60 128 38Z",{"f":"piega","n":"Collo"}],
+  ["d","M106 34C99 54 101 92 116 128H128C113 92 109 60 114 38Z",{"f":"ombra","n":"Collo"}],
+  ["d","M122 128V216",{"s":"ombra","sp":1.4,"n":"Apertura"}],
+  ["d","M96 124H152V132H96Z",{"f":"piega","n":"Cintura"}],
+  ["d","M103 124H111V186H103ZM136 124H144V168H136Z",{"f":"piega","n":"Capi della cintura"}],
+  ["d","M103 181H111M136 163H144",{"s":"ombra","sp":1.4,"n":"Orlo"}],
+  ["d","M127 176H152V204H127Z",{"s":"ombra","sp":1.4,"n":"Tasca"}],
+  ["d","M127 181H152",{"s":"ombra","sp":1.4,"n":"Orlo"}],
+  ["liv","Testi"],
+  ["t",12,14,74,"Portate\nl’accap-\npatoio",{"f":"baskerville","c":40,"il":41,"col":"bianco","n":"Titolo"}],
+  ["t",12,74,52,"Si può chiedere il battesimo a trent’anni o a settanta. Il cammino dura un anno e ha una fine molto bagnata.",{"f":"atkinson","c":12,"il":16.6,"col":"bianco"}],
+  ["t",12,150,62,"*Primo incontro\nmartedì 28 settembre 2027\nore 21*\nCasa parrocchiale di San Marco\nvia dei Fornai 11, Castelmora\nDon Sergio, 000 000 0000",{"f":"atkinson","c":12,"il":16.6,"col":"bianco","n":"Data"}]
+ ]
+}
