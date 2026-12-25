@@ -77,7 +77,7 @@ function ritaglia(id, G) {
   for (const k of K) { r.asc(k).u32(somma(T[k])).u32(d).u32(T[k].length); if (k === 'head') c0 = d; d += T[k].length + 3 & ~3; } for (const k of K) r.b(T[k]).zeri(-T[k].length & 3); const u = r.tutto.slice(); new DataView(u.buffer).setUint32(c0 + 8, 0xB1B0AFBA - somma(u) >>> 0); return u;
 }
 const esa4 = s => [...Array(s.length)].map((_, i) => s.charCodeAt(i).toString(16).padStart(4, '0')).join('');
-async function pdf(F, { sangue = SANGUE } = {}) {
+async function pdf(F, { sangue = SANGUE, foglio } = {}) {
   const O = [], nuovo = (s = null) => (O.push(s), O.length), K = 1 / PT, n = v => +v.toFixed(3) || 0, W = n((F.w + 2 * sangue) * K), H = n((F.h + 2 * sangue) * K), I = await icone(F), hex = s => '<FEFF' + esa4(s) + '>';
   const flusso = async (d, u, gia) => { const z = gia ? u : await strizza(ott(u), 'deflate'); return [ott('<<' + d + (gia ? '' : '/Filter/FlateDecode') + '/Length ' + z.length + '>>stream\n'), z, ott('\nendstream')]; }, col = (h, k) => esa(h).map(v => n(v / 255)).join(' ') + ' ' + k;
   const cat = nuovo(), pagine = nuovo(), pag = nuovo(), X = {}, fo = {}, oc = [], traccia = P => P.map(([c, ...v]) => c === 'Z' ? 'h' : v.map(n).join(' ') + ' ' + { M: 'm', L: 'l', C: 'c' }[c]).join('\n');
@@ -101,7 +101,7 @@ async function pdf(F, { sangue = SANGUE } = {}) {
         } S += 'ET Q\n';
       }
     } S += 'EMC\n';
-  } S += 'Q'; const con = nuovo(await flusso('', S)), Fo = [];
+  } S += 'Q'; const con = nuovo(foglio ? null : await flusso('', S)), Fo = [];
   for (const [id, f] of Object.entries(fo)) {
     const v = voceFont(id), t = leggiTTF(id), z = x => Math.round(x * 1000 / v.upm), bb = [36, 38, 40, 42].map(o => z(new DataView(t.b.buffer, t.b.byteOffset).getInt16(t.T.head.o + o))), L = [...f.g].sort((a, b) => a[0] - b[0]), nome = 'CICL' + String.fromCharCode(65 + f.k % 26, 65 + (f.k / 26 | 0)) + '+' + v.ps, r = ritaglia(id, f.g.keys()), pz = [];
     const ff = nuovo(await flusso('/Length1 ' + r.length, r)), de = nuovo('<</Type/FontDescriptor/FontName/' + nome + '/Flags ' + (v.cor ? 68 : 4) + '/FontBBox[' + bb.join(' ') + ']/ItalicAngle ' + (v.cor ? -12 : 0) + '/Ascent ' + z(v.asc) + '/Descent ' + -Math.abs(z(v.desc)) + '/CapHeight ' + z(v.cap) + '/StemV ' + (v.peso > 500 ? 120 : 80) + '/FontFile2 ' + ff + ' 0 R>>');
@@ -110,7 +110,11 @@ async function pdf(F, { sangue = SANGUE } = {}) {
   }
   const L = oc.map(s => nuovo('<</Type/OCG/Name' + hex(s) + '>>')), rr = L.map(i => i + ' 0 R').join(' '), q = n(sangue * K), box = '[' + [q, q, n(W - q), n(H - q)].join(' ') + ']', info = nuovo('<</Title' + hex(F.m.nome) + '/Creator(Ciclostile)/Producer(Ciclostile)>>');
   O[cat - 1] = '<</Type/Catalog/Pages ' + pagine + ' 0 R/Lang(it-IT)/OCProperties<</OCGs[' + rr + ']/D<</Order[' + L.map(i => i + ' 0 R').reverse().join(' ') + ']/ON[' + rr + ']>>>>>>'; O[pagine - 1] = '<</Type/Pages/Count 1/Kids[' + pag + ' 0 R]>>';
-  O[pag - 1] = '<</Type/Page/Parent ' + pagine + ' 0 R/MediaBox[0 0 ' + W + ' ' + H + ']/BleedBox[0 0 ' + W + ' ' + H + ']/TrimBox' + box + '/Contents ' + con + ' 0 R/Resources<</Font<<' + Fo.join('') + '>>/XObject<<' + [...new Set(Object.values(X))].map(i => '/I' + i + ' ' + i + ' 0 R').join('') + '>>/Properties<<' + L.map((i, j) => '/L' + (j + 1) + ' ' + i + ' 0 R').join('') + '>>>>>>';
+  const ris = '/Resources<</Font<<' + Fo.join('') + '>>/XObject<<' + [...new Set(Object.values(X))].map(i => '/I' + i + ' ' + i + ' 0 R').join('') + '>>/Properties<<' + L.map((i, j) => '/L' + (j + 1) + ' ' + i + ' 0 R').join('') + '>>>>';
+  if (foglio) { /* più copie su una carta grande: il volantino è un oggetto solo, richiamato tante volte */
+    const u = nuovo(await flusso('/Type/XObject/Subtype/Form/BBox[0 0 ' + W + ' ' + H + ']' + ris, S)), P = foglio; O[con - 1] = await flusso('', P.posti.map(([x, y]) => 'q ' + [n(P.k), 0, 0, n(P.k), n(x * K), n((P.PH - y - P.h) * K)].join(' ') + ' cm /U Do Q\n').join('') + '0 G .4 w\n' + P.segni.map(([a, b, c, d]) => [a, P.PH - b].map(v => n(v * K)).join(' ') + ' m ' + [c, P.PH - d].map(v => n(v * K)).join(' ') + ' l S\n').join(''));
+    O[pag - 1] = '<</Type/Page/Parent ' + pagine + ' 0 R/MediaBox[0 0 ' + n(P.PW * K) + ' ' + n(P.PH * K) + ']/Contents ' + con + ' 0 R/Resources<</XObject<</U ' + u + ' 0 R>>>>>>';
+  } else O[pag - 1] = '<</Type/Page/Parent ' + pagine + ' 0 R/MediaBox[0 0 ' + W + ' ' + H + ']/BleedBox[0 0 ' + W + ' ' + H + ']/TrimBox' + box + '/Contents ' + con + ' 0 R' + ris + '>>';
   const o = new Ott(1 << 20), P0 = []; o.asc('%PDF-1.7\n%\xe2\xe3\xcf\xd3\n'); O.forEach((s, i) => { P0.push(o.n); o.asc(i + 1 + ' 0 obj\n'); if (Array.isArray(s)) s.forEach(u => o.b(u)); else o.b(ott(s)); o.asc('\nendobj\n'); }); const x0 = o.n; o.asc('xref\n0 ' + (O.length + 1) + '\n0000000000 65535 f \n' + P0.map(v => String(v).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<</Size ' + (O.length + 1) + '/Root ' + cat + ' 0 R/Info ' + info + ' 0 R>>\nstartxref\n' + x0 + '\n%%EOF\n'); return o.tutto;
 }
 

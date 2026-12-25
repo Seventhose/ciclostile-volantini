@@ -15,7 +15,9 @@ const FORMATI = {
 };
 const MODELLI = [];
 /** Registra un modello: M('vo-01', 'Nome', {formato, stile, colori, font, …}, p => { … }) */
-const M = (id, nome, meta, fn) => MODELLI.push(Object.assign({ id, nome, fn, area: id.split('-')[0], formato: 'A5' }, meta));
+const _indice = new Map(), M = (id, nome, meta, fn) => { const m = Object.assign({ id, nome, fn, area: id.split('-')[0], formato: 'A5' }, meta), q = _indice.get(id); if (q) Object.assign(q, m); else MODELLI.push(m); };
+/** la prima pagina parte da questo elenco leggero (modelli/indice.js); i volantini veri arrivano dopo e riempiono le stesse voci */
+const INDICE = L => { for (const [id, nome, formato, idea, tinte] of L) { const q = { id, nome, formato, idea, area: id.split('-')[0], tinte_: tinte.split(' ') }; _indice.set(id, q); MODELLI.push(q); } };
 
 /* ---------- colori ---------- */
 const esa = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -30,7 +32,7 @@ function CARATTERE(id, b64) { _attesa[id](b64); }
 const caricaFont = ids => Promise.all([...new Set(ids)].map(id => _pronto[id] ||= new Promise((ok, no) => {
   _attesa[id] = async b64 => {
     try {
-      const gz = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+      const s = atob(b64), gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i);
       const buf = await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
       TTF[id] = new Uint8Array(buf);
       document.fonts.add(await new FontFace('c-' + id, buf).load()); ok();
@@ -70,7 +72,7 @@ function alfabeto(f, v, s) {
 const fontDi = m => [...(m.font_ ||= (F => (m.img_ = [...F.usate], F.raccolta))(new Foglio(m, { raccolta: new Set() })))];
 
 /* ---------- tracciati: stringa SVG → comandi assoluti M L C Z ---------- */
-const N = v => +(+v).toFixed(3);
+const N = v => Math.round(v * 1000) / 1000;
 function tracciato(d) {
   const tk = d.match(/[a-zA-Z]|-?(?:\d*\.\d+|\d+\.?)(?:e-?\d+)?/g) || [], o = []; let i = 0, x = 0, y = 0, sx = 0, sy = 0, c = '', px, py;
   const n = () => +tk[i++], arco = (x1, y1, rx, ry, fi, fa, fs, x2, y2) => {
@@ -88,7 +90,7 @@ function tracciato(d) {
     }
   };
   while (i < tk.length) {
-    if (/[a-zA-Z]/.test(tk[i])) c = tk[i++]; const r = c === c.toLowerCase(), C = c.toUpperCase(), ox = r ? x : 0, oy = r ? y : 0;
+    if (tk[i].charCodeAt(0) > 64) c = tk[i++]; const r = c === c.toLowerCase(), C = c.toUpperCase(), ox = r ? x : 0, oy = r ? y : 0;
     if (C === 'M') { x = ox + n(); y = oy + n(); sx = x; sy = y; o.push(['M', x, y]); c = r ? 'l' : 'L'; }
     else if (C === 'L') { x = ox + n(); y = oy + n(); o.push(['L', x, y]); }
     else if (C === 'H') { x = ox + n(); o.push(['L', x, y]); }
@@ -104,9 +106,9 @@ function tracciato(d) {
 }
 const muovi = (P, { x = 0, y = 0, sx = 1, sy = sx, rot = 0, cx = 0, cy = 0 } = {}) => {
   const a = rot * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a);
-  return P.map(([c, ...v]) => { const r = [c]; for (let i = 0; i < v.length; i += 2) { const X = (v[i] - cx) * sx, Y = (v[i + 1] - cy) * sy; r.push(X * ca - Y * sa + x, X * sa + Y * ca + y); } return r; });
+  return P.map(q => { const n = q.length, r = new Array(n); r[0] = q[0]; for (let i = 1; i < n; i += 2) { const X = (q[i] - cx) * sx, Y = (q[i + 1] - cy) * sy; r[i] = X * ca - Y * sa + x; r[i + 1] = X * sa + Y * ca + y; } return r; });
 };
-const inStringa = P => P.map(([c, ...v]) => c + v.map(N).join(' ')).join('');
+const inStringa = P => { let s = ''; for (const q of P) { s += q[0]; for (let i = 1; i < q.length; i++) s += (i > 1 ? ' ' : '') + N(q[i]); } return s; };
 const scatola = P => { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const [, ...v] of P) for (let i = 0; i < v.length; i += 2) { a = Math.min(a, v[i]); c = Math.max(c, v[i]); b = Math.min(b, v[i + 1]); d = Math.max(d, v[i + 1]); } return [a, b, c - a, d - b]; };
 
 /* ---------- testo ---------- */

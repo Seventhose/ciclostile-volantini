@@ -34,7 +34,7 @@ const IMPIANTI = [];
       col: (x, y, w, B, o = {}, a) => P.push(['col', x, y, w, B, { f: X[0], v: X[1], ...o }, ...(a ? [a] : [])]) };
     m.fn(k); return { id: 'mio-01', nome: m.nome, area: 'im', idea: m.idea, formato: m.formato, colori, passi: P };
   };
-  IMPIANTI.ricetta = ricettaImpianto; IMPIANTI.ammesso = ammesso; IMPIANTI.VESTITI = VESTITI;
+  IMPIANTI.ricetta = ricettaImpianto; IMPIANTI.sacro = ogg => SACRO.test(ogg); IMPIANTI.ammesso = ammesso; IMPIANTI.VESTITI = VESTITI;
 
   IMPIANTO('gigante', 'L’oggetto gigante', 'L’oggetto è enorme ed esce dal basso: si vede da lontano prima di leggere. Per feste, sport, corsi, animali, cibo', 'A4', ['forte', 'largo', 'stampa'], k => { k.fai('fondo', 'campo'); k.ogg(-10, 132, 230, 190, 'ct', { sotto: 'campo' }); k.liv('Testi'); k.col(14, 15, 182, [k.tit(84, { col: 'su' }), 11, k.sot(20.5, { col: 'su' })], { col: 'su' }); k.col(14, 91, 88, [k.qua(18.5), 2.5, k.dov(15.5)], { col: 'su' }); k.col(110, 91, 86, [k.tes(13.5), 2.5, k.con(15)], { col: 'su' }); });
   IMPIANTO('tondo', 'Il disco', 'L’oggetto davanti a un disco di colore, tutto in asse: calmo e chiaro, va bene quasi per tutto', 'A4', ['morbido', 'tondo', 'antico'], k => { k.fai('fondo', 'carta'); k.liv('Disco'); k.fai('e', 105, 95, 80, { f: 'campo', n: 'Disco' }); k.ogg(32, 22, 146, 146, 'cm', { sotto: 'campo' }); k.liv('Testi'); k.col(20, 187, 170, [k.tit(74.5), 10, k.sot(19), 6, k.qua(19), 2.5, k.dov(15.5), 3, k.tes(14.5)], { al: 'c' }); });

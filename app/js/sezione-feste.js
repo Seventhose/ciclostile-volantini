@@ -45,5 +45,9 @@ const SEZIONEFESTE = (() => {
   /** da indirizzo a modello: #fo-natale-07/el/2027/antico */
   function trova(h) { const m = String(h).match(/^((?:fo|fv)-[a-z0-9-]+-\d\d)(?:\/(it|el|ro|uk|ru))?(?:\/(\d{4}))?(\/antico)?$/); if (!m) return null; const P = mie(), q = FESTE.trova(m[1], m[2] || 'it', { anno: +m[3] || undefined, calendario: m[4] ? 'antico' : 'nuovo', dati: P.miei ? pref('dati') : {} }); return q && { modello: q, torna: '#festa/' + (m[1][1] === 'o' ? 'or' : 'vo') + '/' + q.festa }; }
   const quante = () => FESTE.TUTTE.reduce((t, f) => { t[f.gruppo] += FESTE.VARIANTI[f.gruppo].length; return t; }, { or: 0, vo: 0 });
-  return { pagina, trova, quante };
+  /** alcune composizioni di una festa, per le altre pagine */
+  const assaggio = (f, n) => { const P = mie(), o = opzioni(P), l = FESTE.GRUPPI[f.gruppo].lingue.includes(P.lingua) ? P.lingua : 'it', V = FESTE.VARIANTI[f.gruppo]; return V.filter(z => z.formato === 'A5' || z.formato === 'A4').slice(0, n).map(z => { const m = FESTE.modello(f, z, l, o); return foglio(m, via(m, l, P), z.nome, FORMATI[z.formato].n); }); };
+  /** le prossime feste, dalla più vicina */
+  function inArrivo(n) { const P = mie(), l = lingua(P), o = { ...opzioni(P), anno: undefined }, A5 = FESTE.VARIANTI[P.gruppo].filter(v => v.formato === 'A5'), H = new Date(), h = Date.UTC(H.getFullYear(), H.getMonth(), H.getDate()); return FESTE.TUTTE.filter(f => f.gruppo === P.gruppo).map((f, i) => ({ f, i, d: FESTE.quando(f, { ...o, lingua: l }).d })).filter(x => +x.d >= h).sort((a, b) => a.d - b.d).slice(0, n).map(({ f, i, d }) => foglio(FESTE.modello(f, A5[(i * 7) % A5.length], l, o), '#festa/' + f.gruppo + '/' + f.id, FESTE.pacchetto(f, l, o).titolo, FESTE.dataIn(d, 'it').giorno)); }
+  return { pagina, trova, quante, assaggio, inArrivo };
 })();

@@ -2,7 +2,7 @@
    I lavori stanno nel browser (IndexedDB) e le preferenze in localStorage: niente esce dal computer. */
 'use strict';
 const ARCHIVIO = (() => {
-  const CHIAVE = 'ciclostile:preferenze', BASE = { tema: 'auto', guide: true, griglia: false, calamita: true, sangue: false, dpi: 300, dati: { ente: '', luogo: '', indirizzo: '', telefono: '', email: '', sito: '' }, ia: { chi: 'claude', modelli: {}, ricorda: false, sforzo: 'alto' } };
+  const CHIAVE = 'ciclostile:preferenze', BASE = { tema: 'auto', guide: true, griglia: false, calamita: true, sangue: false, dpi: 300, dati: { ente: '', luogo: '', indirizzo: '', telefono: '', email: '', sito: '' }, uso: {}, preferiti: {}, ia: { chi: 'claude', modelli: {}, ricorda: false, sforzo: 'alto' } };
   let P, porta; const memoria = new Map(), oggetto = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
   const tutte = () => { if (P) return P; let j = {}; try { j = oggetto(JSON.parse(localStorage.getItem(CHIAVE))); } catch {} P = Object.fromEntries(Object.entries(BASE).map(([k, v]) => [k, typeof v === 'object' ? { ...v, ...oggetto(j[k]) } : typeof j[k] === typeof v ? j[k] : v])); return P; };
   /** pref('tema') legge, pref('tema', 'scuro') scrive */

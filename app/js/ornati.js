@@ -81,7 +81,7 @@ const _treccia = (n, m, A, sp, luce) => { const C = []; for (let k = 0; k < n; k
 /** punto croce: righe di caratteri, # colore 1, o colore 2, + colore 3 */
 const _ricamo = R => { const u = 10 / R.length, g = u * .06, D = { '#': '', o: '', '+': '' }; R.forEach((r, j) => [...r].forEach((c, i) => { if (D[c] !== undefined) D[c] += S.ret(i * u + g, j * u + g, u - 2 * g, u - 2 * g); })); return { m: R[0].length * u, p: i => [['#', 1], ['o', 2], ['+', 3]].filter(q => D[q[0]]).map(([c, f]) => ({ d: S.sposta(D[c], i * R[0].length * u, 0), f })) }; };
 /** banda da un modulo disegnato una volta sola: pezzi come nelle figure */
-const _mod = (m, L) => ({ m, p: i => L.map(q => ({ ...q, d: S.sposta(q.d, i * m, 0) })) });
+const _mod = (m, L) => ({ m, p: i => (typeof L === 'function' ? L = L() : L).map(q => ({ ...q, d: S.sposta(q.d, i * m, 0) })) });
 const _riga = (m, y) => 'M0 ' + y + 'H' + (m + .05);
 const _f = (d, f = 1) => ({ d, f }), _l = (d, sp, s = 1) => ({ d, s, sp });
 const CUORE = 'M0 0C-3 -1.6 -4.4 -4 -3.6 -6.2C-2.8 -8.2 -.6 -8 0 -6.4C.6 -8 2.8 -8.2 3.6 -6.2C4.4 -4 3 -1.6 0 0Z';
@@ -94,11 +94,11 @@ Object.assign(BANDE, {
   'meandro-doppio': _mod(12, [_l('M0 9.2H3.4V2.8H8.6V9.2H12.05', .8), _l('M0 7.2H1.4V.8H10.6V7.2H12.05', .8)]),
   scaletta: _mod(12, [_f('M.3 9.4V7.6H2.1V5.8H3.9V4H5.1V.8H6.9V4H8.1V5.8H9.9V7.6H11.7V9.4Z')]),
   /* ---- trecce e nodi ---- */
-  'treccia-tre': _mod(18, [_l(_treccia(3, 18, 3.7, 1.9, .5), 1.9)]),
-  'treccia-quattro': _mod(16, [_l(_treccia(4, 16, 4, 1.35, .4), 1.35)]),
-  'treccia-fitta': _mod(15, [_l(_treccia(6, 15, 4.3, .8, .3), .8)]),
-  'rombi-intrecciati': _mod(14, [_l(_treccia(2, 14, 4, 1.2, .5), 1.2), _f(S.poli([[3.5, 3.4], [5.1, 5], [3.5, 6.6], [1.9, 5]]) + S.poli([[10.5, 3.4], [12.1, 5], [10.5, 6.6], [8.9, 5]]), 2)]),
-  anelli: _mod(12, [_l((() => { const C = []; for (let i = -1; i < 4; i++) { const P = []; for (let a = 0; a <= 360; a += 6) { const [x, y] = pol(i * 6 + 3, 5, 4, a); P.push([x, y, Math.sign((x - i * 6 - 3) * (5 - y))]); } C.push(P); } return _intreccia(C, 1.1, .4, [0, 12]); })(), 1.1)]),
+  'treccia-tre': _mod(18, () => [_l(_treccia(3, 18, 3.7, 1.9, .5), 1.9)]),
+  'treccia-quattro': _mod(16, () => [_l(_treccia(4, 16, 4, 1.35, .4), 1.35)]),
+  'treccia-fitta': _mod(15, () => [_l(_treccia(6, 15, 4.3, .8, .3), .8)]),
+  'rombi-intrecciati': _mod(14, () => [_l(_treccia(2, 14, 4, 1.2, .5), 1.2), _f(S.poli([[3.5, 3.4], [5.1, 5], [3.5, 6.6], [1.9, 5]]) + S.poli([[10.5, 3.4], [12.1, 5], [10.5, 6.6], [8.9, 5]]), 2)]),
+  anelli: _mod(12, () => [_l((() => { const C = []; for (let i = -1; i < 4; i++) { const P = []; for (let a = 0; a <= 360; a += 6) { const [x, y] = pol(i * 6 + 3, 5, 4, a); P.push([x, y, Math.sign((x - i * 6 - 3) * (5 - y))]); } C.push(P); } return _intreccia(C, 1.1, .4, [0, 12]); })(), 1.1)]),
   catena: _mod(13, [_l(S.ell(6.5, 5, 3.9, 2.9), 1.3), _l('M0 5H3.8M9.2 5H13.05', 1.7)]),
   /* ---- foglie e tralci ---- */
   'tralcio-edera': _mod(24, [_l('M0 5C4 .4 8 .4 12 5S20 9.6 24.05 5M8.6 2.2C9.4 4 9 5 7.6 5.4M20.6 7.8C21.4 6 21 5 19.6 4.6', .55), _f(_posa(S.sposta(CUORE, 0, 0, .62), -200, 6.6, 3.6) + _posa(S.sposta(CUORE, 0, 0, .62), 20, 18.6, 6.4) + S.cer(2.6, 7.4, .7) + S.cer(4, 8.4, .7) + S.cer(14.6, 2.6, .7) + S.cer(16, 1.6, .7))]),
@@ -154,14 +154,14 @@ Object.assign(BANDE, {
 
 /* ---------- motivi ----------
    _cella(k, pezzi): la stessa cella ovunque; pezzi che toccano il bordo continuano nella cella accanto */
-const _cella = (k, L) => ({ k, p: () => L });
+const _cella = (k, L) => ({ k, p: () => typeof L === 'function' ? L = L() : L });
 const R3 = Math.sqrt(3), _reg = (cx, cy, r, n, a = -90) => S.poli(Array.from({ length: n }, (_, i) => pol(cx, cy, r, a + i * 360 / n)));
 /** poligono rientrato di t verso il centro */
 const _rientra = (P, t) => { const cx = P.reduce((a, q) => a + q[0], 0) / P.length, cy = P.reduce((a, q) => a + q[1], 0) / P.length; return S.poli(P.map(([x, y]) => { const r = Math.hypot(x - cx, y - cy), z = (r - t) / r; return [cx + (x - cx) * z, cy + (y - cy) * z]; })); };
 /** lati di un poligono come punti con quota che alterna sopra e sotto: per le stelle intrecciate */
 const _quadroZ = (cx, cy, r, a, n, sotto) => { const P = []; for (let i = 0; i < n; i++) { const p = pol(cx, cy, r, a + i * 360 / n), q = pol(cx, cy, r, a + (i + 1) * 360 / n); for (let j = 0; j <= 30; j++) { const t = j / 30; P.push([p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t, sotto(t)]); } } return P; };
-const STELLA8 = _intreccia([_quadroZ(5, 5, 4.9, 0, 4, t => t < .5 ? 1 : -1), _quadroZ(5, 5, 4.9, 45, 4, t => t < .5 ? 1 : -1)], .55, .22);
-const STELLA12 = _intreccia([0, 30, 60].map(a => _quadroZ(5, 5, 4.9, a, 4, t => t < .25 || (t > .5 && t < .75) ? 1 : -1)), .42, .16);
+let _s8, _s12; const STELLA8 = () => _s8 ||= _intreccia([_quadroZ(5, 5, 4.9, 0, 4, t => t < .5 ? 1 : -1), _quadroZ(5, 5, 4.9, 45, 4, t => t < .5 ? 1 : -1)], .55, .22);
+const STELLA12 = () => _s12 ||= _intreccia([0, 30, 60].map(a => _quadroZ(5, 5, 4.9, a, 4, t => t < .25 || (t > .5 && t < .75) ? 1 : -1)), .42, .16);
 /** quote di livello di una superficie che si ripete ogni 6 celle, tracciate cella per cella */
 const _quote = (() => { let M; const G = 10, P = 6, f = (x, y) => { const a = 2 * Math.PI * x / (10 * P), b = 2 * Math.PI * y / (10 * P); return 1.5 * Math.sin(a + .7 * Math.sin(b)) + 1.2 * Math.cos(b - a + .4) + .8 * Math.sin(2 * b + a) + .55 * Math.cos(2 * a - b); };
   const fai = (ci, cj) => { const L = [], s = 10 / G, seg = new Map(), ch = p => p.map(v => v.toFixed(3)).join(); for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) { const x = i * s, y = j * s, v = [[x, y], [x + s, y], [x + s, y + s], [x, y + s]].map(q => [...q, f(ci * 10 + q[0], cj * 10 + q[1])]); for (let l = -3.4; l < 3.6; l += .42) { const c = []; for (let e = 0; e < 4; e++) { const A = v[e], B = v[(e + 1) % 4]; if ((A[2] > l) !== (B[2] > l)) { const t = (l - A[2]) / (B[2] - A[2]); c.push([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]); } } for (let e = 0; e + 1 < c.length; e += 2) L.push([c[e], c[e + 1]]); } }
@@ -188,9 +188,9 @@ Object.assign(MOTIVI, {
   'esagoni-pieni': _cella(R3, [_f(_reg(5, 10 / R3, 5.2, 6) + _reg(5, 10 / R3, 3.1, 6)), _f(_reg(10, 25 / R3, 5.2, 6), 2)]),
   ottagoni: _cella(1, [_l(S.poli([[2.93, 0], [7.07, 0], [10, 2.93], [10, 7.07], [7.07, 10], [2.93, 10], [0, 7.07], [0, 2.93]]), .32), _f(S.poli([[0, -1.7], [1.7, 0], [0, 1.7], [-1.7, 0]])), _f(S.lobi(5, 5, 1.5, 4, -90, .5), 2)]),
   /* ---- stelle intrecciate ---- */
-  'stelle-otto': _cella(1, [_l(STELLA8, .55), _f(S.stella(5, 5, 8, 1.5, .8), 2)]),
-  'stelle-dodici': _cella(1, [_l(STELLA12, .42), _f(S.cer(5, 5, .9), 2), _f(S.stella(0, 0, 4, 1.5, .6), 2)]),
-  'stelle-sei': _cella(R3, (() => { const r = 4.7, s = (x, y) => _intreccia([_quadroZ(x, y, r, -90, 3, t => t < .5 ? 1 : -1), _quadroZ(x, y, r, 90, 3, t => t < .5 ? 1 : -1)], .5, .22); return [_l(s(5, 5 * R3 / 2) + s(10, 15 * R3 / 2), .5), _f(_reg(5, 5 * R3 / 2, 1.1, 6) + _reg(10, 15 * R3 / 2, 1.1, 6), 2)]; })()),
+  'stelle-otto': _cella(1, () => [_l(STELLA8(), .55), _f(S.stella(5, 5, 8, 1.5, .8), 2)]),
+  'stelle-dodici': _cella(1, () => [_l(STELLA12(), .42), _f(S.cer(5, 5, .9), 2), _f(S.stella(0, 0, 4, 1.5, .6), 2)]),
+  'stelle-sei': _cella(R3, () => { const r = 4.7, s = (x, y) => _intreccia([_quadroZ(x, y, r, -90, 3, t => t < .5 ? 1 : -1), _quadroZ(x, y, r, 90, 3, t => t < .5 ? 1 : -1)], .5, .22); return [_l(s(5, 5 * R3 / 2) + s(10, 15 * R3 / 2), .5), _f(_reg(5, 5 * R3 / 2, 1.1, 6) + _reg(10, 15 * R3 / 2, 1.1, 6), 2)]; }),
   arabesco: _cella(1, [_l('M5 0L7.07 2.93L10 5L7.07 7.07L5 10L2.93 7.07L0 5L2.93 2.93Z' + S.ret(2.93, 2.93, 4.14, 4.14), .34), _f(S.stella(0, 0, 8, 2, 1.2)), _f(S.stella(5, 5, 4, 1.4, .5), 2)]),
   'foglia-canapa': _cella(R3, (() => { let d = ''; const T = (a, b, c) => { const g = [(a[0] + b[0] + c[0]) / 3, (a[1] + b[1] + c[1]) / 3]; d += S.poli([a, b, c]) + [a, b, c].map(q => S.lin(q, g)).join(''); }; const y = 5 * R3; T([0, 0], [10, 0], [5, y]); T([0, 0], [5, y], [-5, y]); T([0, 2 * y], [10, 2 * y], [5, y]); T([-5, y], [5, y], [0, 2 * y]); return [_l(d, .22)]; })()),
   /* ---- vetrate ---- */

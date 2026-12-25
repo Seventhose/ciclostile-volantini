@@ -27,16 +27,22 @@ Al primo avvio copia il programma (circa 85 MB) in una cartella che il browser p
 | `--connettore` | avvia il connettore per Claude, Codex e Gemini; vuole Node 22 e Chrome |
 | `--versione` | dice la versione |
 
-L'app pesa 33 MB, quasi tutti caratteri, icone e miniature. Il programma è di circa 600 KB, senza librerie. I calendari sono a parte, altri 33 MB.
+L'app pesa 33 MB, quasi tutti caratteri, icone e miniature. Il programma è di circa 700 KB, senza librerie. I calendari sono a parte, altri 33 MB.
 
 ## Usarla
 
-1. Scegli un volantino. A sinistra ci sono gli argomenti, in alto la ricerca e il formato.
-2. Cambia testi, colori, immagini, misura e, dove c'è, la lingua. Il lavoro resta in memoria nel browser.
-3. Sotto il foglio leggi i controlli: corpi troppo piccoli, margini, contrasti, sovrapposizioni, giorni della settimana sbagliati.
-4. Esporta.
+**La via corta.** Scrivi in una riga che cosa succede, quando e dove, come lo diresti a un amico, e premi «Crea». Escono dodici volantini finiti, senza rete e senza intelligenza artificiale. Correggi i testi una volta sola e cambiano tutti; «Altre proposte» ne fa altri dodici. Se manca l'anno o il giorno, l'app li aggiunge e te lo dice; se la data e il giorno non vanno d'accordo, avvisa.
 
-«Salva lavoro» crea un file da riaprire con «Apri un lavoro». Le immagini si caricano dal computer e restano lì. L'assistente, se lo usi con una chiave, manda al servizio scelto la tua richiesta, il foglio che gli chiedi di guardare e le immagini di prova.
+**La via lunga.**
+
+1. Scegli un volantino. A sinistra ci sono gli argomenti, in alto la ricerca, il formato, il colore e i preferiti.
+2. In «Scritte» cambi le parole come in un modulo. Negli altri pannelli: colori, immagini, misura, livelli, codice QR e, dove c'è, la lingua. Il lavoro resta in memoria nel browser.
+3. Leggi i controlli: corpi troppo piccoli, margini, contrasti, sovrapposizioni, giorni della settimana sbagliati.
+4. Esporta, copia l'immagine da incollare in un messaggio, oppure «Stampa in casa»: più copie su un A4 o un A3, con i segni di taglio.
+
+**Codice QR.** Apre un sito, una mappa, WhatsApp, il telefono, un'email, un appuntamento nel calendario o un bonifico. Si calcola nell'app, senza servizi esterni. Provalo con il telefono prima di stampare.
+
+In «Lavori» c'è la copia di sicurezza: un file solo con tutti i lavori, da riaprire con «Apri» anche su un altro computer. Le immagini si caricano dal computer e restano lì. L'assistente, se lo usi con una chiave, manda al servizio scelto la tua richiesta, il foglio che gli chiedi di guardare e le immagini di prova.
 
 ## Feste
 
@@ -49,9 +55,12 @@ Nome della parrocchia, luogo e contatti si scrivono una volta sola nelle imposta
 
 ## Assistente
 
-L'assistente compone volantini nuovi partendo dalle guide in `docs/` e dagli esempi più vicini alla richiesta. Lavora in due modi:
+In «Crea», «Scrivi meglio con l'IA» propone titoli e parole con una richiesta minuscola, adatta anche a un modello piccolo. In «Scritte» lo stesso tasto accorcia, riscrive, corregge o traduce un testo solo. Se la risposta contiene numeri che non hai scritto tu, l'app non la usa.
+
+L'assistente intero compone volantini nuovi partendo dalle guide in `docs/` e dagli esempi più vicini alla richiesta. Lavora in tre modi:
 
 - **Con una chiave** di Claude, ChatGPT o Gemini. La chiave resta in memoria finché l'app è aperta; si salva nel browser solo con «Ricorda la chiave». Il consumo si paga al servizio scelto.
+- **Sul computer**, con Ollama o LM Studio e un modello già scaricato: gratis, senza chiave, niente esce dalla macchina. In LM Studio serve la voce «Enable CORS»; in Ollama la variabile `OLLAMA_ORIGINS`. Provato con un servizio finto, non ancora con un modello vero.
 - **Senza chiave:** l'app prepara la richiesta da copiare nella chat che usi e legge la risposta incollata.
 
 È l'unica parte dell'app che usa la rete, e solo quando la avvii.
@@ -127,7 +136,7 @@ La documentazione è in `docs/`. Un volantino è una ricetta JSON, che anche un 
 node strumenti/prova-ricetta.mjs mia.json mia.png
 ```
 
-Dopo aver cambiato un modello o un carattere: `node strumenti/genera-docs.mjs` rifà schede, ricette e tavole; `node strumenti/genera-elementi.mjs` rifà gli indici di scene e oggetti; `strumenti/miniature.sh <cartella temporanea>` rifà le miniature; `node strumenti/controlla.mjs` controlla tutti i volantini. `2-ricetta.md` e le schede in `aree/` sono generate: si modificano `docs/2-ricetta.sorgente.md`, `strumenti/aree.mjs` e `strumenti/idee.mjs`.
+Dopo aver cambiato un modello o un carattere: `node strumenti/genera-docs.mjs` rifà schede, ricette e tavole; `node strumenti/genera-elementi.mjs` rifà gli indici di scene e oggetti; `node strumenti/genera-indice.mjs` rifà l'elenco leggero della prima pagina; `strumenti/miniature.sh <cartella temporanea>` rifà le miniature; `node strumenti/controlla.mjs` controlla tutti i volantini. `2-ricetta.md` e le schede in `aree/` sono generate: si modificano `docs/2-ricetta.sorgente.md`, `strumenti/aree.mjs` e `strumenti/idee.mjs`.
 
 ## Prove
 

@@ -64,7 +64,9 @@ const UI = (() => {
   const fila = (...f) => nuovo('div', { class: 'fila' }, ...f);
 
   /** disegna solo ciò che entra nella vista */
-  const vista = new IntersectionObserver(V => { for (const v of V) if (v.isIntersecting) { vista.unobserve(v.target); const f = v.target.fai_; v.target.fai_ = null; f?.(v.target); } }, { rootMargin: '300px' });
+  const attesa_ = []; let operai = 0; /* tre alla volta e mai più di 14 ms di fila: la pagina resta pronta ai clic anche su un computer lento */
+  async function operaio() { operai++; let t = performance.now(); while (attesa_.length) { const e = attesa_.shift(), f = e.fai_; e.fai_ = null; if (!e.isConnected) { e.fai_ = f; vista.observe(e); continue; } try { await f?.(e); } catch (x) { console.warn(x); } if (performance.now() - t > 14) { await new Promise(r => setTimeout(r, 0)); t = performance.now(); } } operai--; }
+  const vista = new IntersectionObserver(V => { for (const v of V) if (v.isIntersecting) { vista.unobserve(v.target); if (v.target.fai_) attesa_.push(v.target); } while (operai < 3 && attesa_.length > operai) operaio(); }, { rootMargin: '300px' });
   const pigro = (e, f) => { e.fai_ = f; vista.observe(e); return e; };
   function scarica(b, nome) { const u = URL.createObjectURL(b), a = nuovo('a', { href: u, download: nome }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); avvisa('Scaricato: ' + nome + ' (' + (b.size > 1e6 ? (b.size / 1048576).toFixed(1).replace('.', ',') + ' MB' : Math.max(1, Math.round(b.size / 1024)) + ' KB') + ')'); }
   const copiaTesto = async t => { try { await navigator.clipboard.writeText(t); return true; } catch { const a = nuovo('textarea', { class: 'nascosto', value: t }); document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); return ok; } };

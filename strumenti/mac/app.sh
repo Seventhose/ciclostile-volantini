@@ -19,7 +19,7 @@ cat > "$A/Contents/Info.plist" <<FINE
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>$nome</string><key>CFBundleIdentifier</key><string>$id</string><key>CFBundleExecutable</key><string>Ciclostile</string><key>CFBundleIconFile</key><string>Ciclostile</string>
 <key>CFBundlePackageType</key><string>APPL</string><key>CFBundleShortVersionString</key><string>$versione</string><key>CFBundleVersion</key><string>$versione</string><key>CFBundleDevelopmentRegion</key><string>it</string>
-<key>LSMinimumSystemVersion</key><string>12.0</string><key>LSApplicationCategoryType</key><string>public.app-category.graphics-design</string><key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>12.0</string><key>LSApplicationCategoryType</key><string>public.app-category.graphics-design</string><key>NSHighResolutionCapable</key><true/><key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
 </dict></plist>
 FINE
 plutil -lint "$A/Contents/Info.plist" >/dev/null
